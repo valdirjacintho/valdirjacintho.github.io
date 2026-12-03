@@ -1779,7 +1779,7 @@ footer {
 .case-cap h4 { font-size: 0.92rem; font-weight: 700; color: var(--white); margin-bottom: 0.4rem; }
 .case-cap p { font-size: 0.83rem; color: var(--muted); line-height: 1.6; }
 
-/* ══ ANÁLISE IA ↔ MINIGRAFO (lado a lado) ════════════════════════ */
+/* ══ ANÁLISE IA (painel lateral) ═════════════════════════════════ */
 .ia-evidence {
   display: grid; grid-template-columns: 1fr auto 1fr; gap: 1.5rem;
   align-items: center; margin-top: 2.5rem;
@@ -2158,7 +2158,7 @@ footer {
             <div class="pillar-name">EVIDENCE</div>
             <div class="pillar-tagline">Sustente a análise.</div>
             <div class="pillar-tags">
-              <span>Evidência Visual 2D</span><span>Vínculos factuais</span><span>Contexto</span>
+              <span>Evidência factual</span><span>Vínculos factuais</span><span>Contexto</span>
               <span>Proveniência</span><span>Artefatos e relatórios</span>
             </div>
           </div>
@@ -2166,8 +2166,46 @@ footer {
       </div>
     </section>
 
+    <!-- ═══ SCREENSHOTS ═══════════════════════════════════════════════ -->
+    <section class="section-block alt1" id="interface">
+      <div class="section-large">
+        <span class="section-label">Interface</span>
+        <h2 class="section-title">Projetado para analistas investigativos</h2>
+        <p class="section-sub">Interface web moderna, acessível pelo browser, com toda a profundidade analítica que investigações complexas exigem — sem instalação local.</p>
+        <div class="ex-screens">
+          <!-- Q3: grafo investigativo 3D -->
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img class="slot-video" src="img/sx-financeiro.jpg" alt="Análise de movimentação financeira no grafo" loading="lazy">
+            <span class="media-video-tag">Movimentação financeira</span>
+          </div>
+          <!-- Q4: evidência visual 2D -->
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img class="slot-video" src="img/sx-coincidencias.jpg" alt="Coincidências no diagrama no SEEAI EXPLORE" loading="lazy">
+            <span class="media-video-tag">Coincidências no diagrama</span>
+          </div>
+          <!-- Q5: painel de análise e detalhes -->
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img class="slot-video" src="img/sx-ficha.jpg" alt="Ficha de pessoa e painel de detalhes" loading="lazy">
+            <span class="media-video-tag">Ficha de pessoa</span>
+          </div>
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img class="slot-video" src="img/sx-monitoramento.jpg" alt="Monitoramento e alertas sobre o grafo no SEEAI EXPLORE" loading="lazy">
+            <span class="media-video-tag">Monitoramento e alertas</span>
+          </div>
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img class="slot-video" src="img/sx-formatacao.jpg" alt="Formatação condicional por regras no diagrama" loading="lazy">
+            <span class="media-video-tag">Formatação condicional</span>
+          </div>
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img class="slot-video" src="img/sx-analytics.jpg" alt="Analytics de conexões: ranking, centralidade e concentração" loading="lazy">
+            <span class="media-video-tag">Analytics de conexões</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ═══ DOR ══════════════════════════════════════════════════════ -->
-    <section class="section-block alt1" id="dor">
+    <section class="section-block" id="dor">
       <div class="section-large">
         <span class="section-label">O problema</span>
         <h2 class="section-title">Por que investigações com dados dispersos são difíceis</h2>
@@ -2210,8 +2248,76 @@ footer {
       </div>
     </section>
 
+    <!-- ═══ IA ANALÍTICA ═════════════════════════════════════════════ -->
+    <section class="section-block alt1" id="ia">
+      <div class="section-large">
+        <h2 class="section-title">O Assistente SEEAI investiga com você.</h2>
+        <p class="section-sub">
+          Dentro do SEEAI EXPLORE, o Assistente SEEAI entende seus dados, sugere ações e executa análises no gráfico a seu pedido, em linguagem natural. Ele trabalha sobre os fatos e os resultados calculados pela plataforma, apoiando o analista sem substituir a decisão. Você pede; ele faz, e mostra no gráfico o que sustenta cada achado.
+          <strong style="color:#fff">O assistente acelera o trabalho; a decisão permanece humana.</strong>
+        </p>
+        <div class="ex-ia-grid">
+          <ul class="ex-ia-list">
+            <li class="ex-ia-item">
+              <span class="ex-ia-dot"></span>
+              <div><h4>Entidades de alta conectividade</h4>
+              <p>Identifica os nós mais centrais na rede — pontos de controle, hubs de comunicação e entidades que agregam múltiplos vínculos relevantes.</p></div>
+            </li>
+            <li class="ex-ia-item">
+              <span class="ex-ia-dot"></span>
+              <div><h4>Detecção de comunidades e grupos</h4>
+              <p>Agrupa entidades fortemente conectadas, revelando comunidades, organizações e estruturas de interesse investigativo que não são óbvias nos dados brutos.</p></div>
+            </li>
+            <li class="ex-ia-item">
+              <span class="ex-ia-dot red"></span>
+              <div><h4>Entidades ponte</h4>
+              <p>Localiza os nós que ligam grupos distintos — frequentemente as peças mais importantes em esquemas de fraude, lavagem e corrupção.</p></div>
+            </li>
+            <li class="ex-ia-item">
+              <span class="ex-ia-dot"></span>
+              <div><h4>Achados, hipóteses e contexto</h4>
+              <p>Apresenta achados investigativos, hipóteses e contextos relevantes — sempre relacionados aos elementos do grafo que os sustentam.</p></div>
+            </li>
+            <li class="ex-ia-item">
+              <span class="ex-ia-dot"></span>
+              <div><h4>Evidência que sustenta a conclusão</h4>
+              <p>Cada resultado relevante é sustentado pelas entidades e vínculos reais que o fundamentam, prontos para leitura investigativa no grafo.</p></div>
+            </li>
+          </ul>
+          <!-- vídeo do painel IA analítica -->
+          <div class="media-video video" style="border-radius:1.2rem;">
+            <img class="slot-video" src="img/sx-assistente.jpg" alt="Assistente SEEAI atuando no gráfico" loading="lazy">
+            <span class="media-video-tag">Assistente IA</span>
+          </div>
+        </div>
+
+        <!-- capacidades analíticas reais -->
+        <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--border);">
+          <p style="font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);opacity:0.7;margin-bottom:1rem;">Capacidades analíticas disponíveis</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+            <span class="ex-tag">Análise estrutural</span>
+            <span class="ex-tag">Entidades de maior conectividade</span>
+            <span class="ex-tag">Hubs</span>
+            <span class="ex-tag">Pontos de articulação</span>
+            <span class="ex-tag">Links críticos</span>
+            <span class="ex-tag">Entidades isoladas</span>
+            <span class="ex-tag">Caminhos</span>
+            <span class="ex-tag">Vizinhanças</span>
+            <span class="ex-tag">Comunidades</span>
+            <span class="ex-tag">Comparação de comunidades</span>
+            <span class="ex-tag">Temporal</span>
+            <span class="ex-tag">Geográfica</span>
+            <span class="ex-tag">Transacional</span>
+            <span class="ex-tag">Achados fundamentados</span>
+            <span class="ex-tag">Hipóteses investigativas</span>
+            <span class="ex-tag">Evidência factual</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ═══ FLUXO: DA VISÃO GERAL À EVIDÊNCIA ════════════════════════ -->
-    <section class="section-block alt2" id="fluxo">
+    <section class="section-block" id="fluxo">
       <div class="section-large">
         <span class="section-label">Investigação navegável</span>
         <h2 class="section-title">Da visão geral à evidência</h2>
@@ -2243,15 +2349,93 @@ footer {
           </div>
           <div class="flow-node accent">
             <div class="flow-num">05</div>
-            <div class="flow-title">Evidência 2D</div>
-            <div class="flow-desc">MiniGrafo com as entidades e vínculos que sustentam o resultado.</div>
+            <div class="flow-title">Evidência</div>
+            <div class="flow-desc">Entidades e vínculos reais que sustentam o resultado, prontos para o caso.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CASOS INVESTIGATIVOS (nova seção principal) ══════════════ -->
+    <section class="section-block alt1" id="casos-investigativos">
+      <div class="section-large">
+        <span class="section-label">O diferencial</span>
+        <h2 class="section-title">Da análise ao caso investigativo</h2>
+        <p class="section-sub">
+          Uma investigação não termina quando uma conexão é encontrada. Em vez de análises isoladas,
+          o SEEAI EXPLORE transforma descobertas em uma investigação persistente e contextualizada.
+        </p>
+
+        <div class="cases-hero">
+          <div class="cases-hero-text">
+            <h3>O Caso é o espaço onde a investigação vive</h3>
+            <p>
+              O SEEAI EXPLORE permite organizar o trabalho em <strong>Casos Investigativos</strong>,
+              preservando contexto, participantes, atividades, grafos e evidências ao longo da investigação.
+            </p>
+            <p>
+              O Caso funciona como um espaço estruturado para manter o trabalho investigativo organizado
+              e permitir sua <strong>continuidade entre analistas e sessões</strong> — sem reconstruir todo
+              o raciocínio a cada retomada.
+            </p>
+          </div>
+          <div class="cases-diagram">
+            <div class="case-node accent">
+              <div class="case-node-ico">📁</div>
+              <div><div class="case-node-txt">Caso Investigativo</div><div class="case-node-sub">Operação, ocorrência, fraude, suspeita…</div></div>
+            </div>
+            <div class="case-connector">╎</div>
+            <div class="case-node"><div class="case-node-ico">🎯</div><div><div class="case-node-txt">Targets</div><div class="case-node-sub">Entidades de interesse</div></div></div>
+            <div class="case-node"><div class="case-node-ico">🕸</div><div><div class="case-node-txt">Grafos associados</div><div class="case-node-sub">O contexto visual acompanha o caso</div></div></div>
+            <div class="case-node"><div class="case-node-ico">📋</div><div><div class="case-node-txt">Atividades</div><div class="case-node-sub">Ações, responsáveis, períodos</div></div></div>
+            <div class="case-node"><div class="case-node-ico">🔖</div><div><div class="case-node-txt">Evidências e anotações</div><div class="case-node-sub">Elementos relevantes preservados</div></div></div>
+          </div>
+        </div>
+
+        <!-- Q7: vídeo real de Casos Investigativos -->
+        <div class="media-video video" style="margin:2.5rem 0 0;border-radius:1.2rem;max-width:960px;margin-left:auto;margin-right:auto;">
+          <img class="slot-video" src="img/sx-casos.jpg" alt="Gestão de casos investigativos no SEEAI EXPLORE" loading="lazy">
+          <span class="media-video-tag">Casos investigativos</span>
+        </div>
+        <p style="text-align:center;font-size:0.82rem;color:var(--muted);opacity:0.6;margin-top:0.9rem;">Do registro de evidências à gestão do caso e ao relatório investigativo</p>
+
+        <div class="cases-caps">
+          <div class="case-cap">
+            <div class="case-cap-ico">📁</div>
+            <h4>Casos estruturados</h4>
+            <p>Organize investigações por assunto, operação, ocorrência, suspeita, fraude ou qualquer contexto definido pela organização.</p>
+          </div>
+          <div class="case-cap">
+            <div class="case-cap-ico">👥</div>
+            <h4>Analistas e grupos de trabalho</h4>
+            <p>Associe usuários autorizados aos casos, respeitando grupos, clientes e permissões do ambiente.</p>
+          </div>
+          <div class="case-cap">
+            <div class="case-cap-ico">📋</div>
+            <h4>Atividades investigativas</h4>
+            <p>Registre e acompanhe ações relacionadas à investigação, com responsáveis e períodos de execução.</p>
+          </div>
+          <div class="case-cap">
+            <div class="case-cap-ico">🕸</div>
+            <h4>Grafos associados à investigação</h4>
+            <p>O contexto visual acompanha o Caso, permitindo que a investigação evolua sem perder o vínculo com a análise realizada.</p>
+          </div>
+          <div class="case-cap">
+            <div class="case-cap-ico">🔖</div>
+            <h4>Evidências e anotações</h4>
+            <p>Registre elementos relevantes encontrados durante a investigação e preserve o contexto necessário para análise posterior.</p>
+          </div>
+          <div class="case-cap">
+            <div class="case-cap-ico">🔄</div>
+            <h4>Continuidade investigativa</h4>
+            <p>O trabalho permanece disponível entre sessões, permitindo retomar a investigação sem reconstruir todo o raciocínio.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ═══ PARA QUEM ════════════════════════════════════════════════ -->
-    <section class="section-block alt1" id="para-quem">
+    <section class="section-block" id="para-quem">
       <div class="section-large">
         <span class="section-label">Audiência</span>
         <h2 class="section-title">Criado para quem precisa transformar dados em contexto</h2>
@@ -2297,8 +2481,36 @@ footer {
       </div>
     </section>
 
+    <!-- ═══ FACE EXPAND (recurso novo) ═══════════════════════════════ -->
+    <style>
+    .rx-split{display:grid;grid-template-columns:1fr 1.1fr;gap:2.4rem;align-items:center}
+    .rx-split .rx-lead{margin-bottom:1.3rem}
+    .rx-ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+    .rx-ul li{position:relative;padding-left:1.5rem;color:var(--muted);line-height:1.55}
+    .rx-ul li::before{content:"";position:absolute;left:0;top:.52em;width:7px;height:7px;border-radius:50%;background:var(--blue)}
+    .rx-split-media{margin:0}
+    @media(max-width:820px){.rx-split{grid-template-columns:minmax(0,1fr)}}
+    </style>
+    <section class="rx-show" id="face-expand" style="background:var(--card2)">
+      <div class="rx-wrap rx-split">
+        <div class="rx-split-text">
+          <h2 class="rx-h2">Face Expand: expanda a rede pela face.</h2>
+          <p class="rx-lead">Além dos atributos cadastrais, o SEEAI EXPLORE analisa a face das pessoas na base e aproxima quem tem o mesmo rosto. Você parte de uma imagem e expande os vínculos por semelhança facial, encontrando quem se repete sob nomes ou documentos diferentes.</p>
+          <ul class="rx-ul">
+            <li>Expansão por semelhança facial, não só por cadastro.</li>
+            <li>Revela a mesma pessoa sob identidades diferentes.</li>
+            <li>Integra ao grafo como qualquer outro vínculo investigativo.</li>
+          </ul>
+        </div>
+        <figure class="rx-shot rx-split-media">
+          <img src="img/sx-faceexpand.jpg" alt="Face Expand: expansão da rede por semelhança facial no SEEAI EXPLORE" loading="lazy" />
+          <figcaption>Expansão por semelhança facial</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <!-- ═══ FUNCIONALIDADES ══════════════════════════════════════════ -->
-    <section class="section-block alt2" id="funcionalidades">
+    <section class="section-block alt1" id="funcionalidades">
       <div class="section-large">
         <span class="section-label">Capacidades</span>
         <h2 class="section-title">O que o SEEAI EXPLORE entrega hoje</h2>
@@ -2341,32 +2553,39 @@ footer {
           </div>
           <div class="ex-feature">
             <div class="ex-feat-num">06</div>
-            <div class="ex-feat-icon">🔎</div>
-            <div class="ex-feat-title">Evidência visual 2D</div>
-            <div class="ex-feat-desc">O Assistente SEEAI atua sobre os resultados calculados pela plataforma para apoiar a interpretação, e cada resultado relevante pode virar um MiniGrafo 2D com as entidades e vínculos que o sustentam.</div>
-            <span class="ex-tag">MiniGrafo 2D</span>
-          </div>
-          <div class="ex-feature">
-            <div class="ex-feat-num">07</div>
             <div class="ex-feat-icon">🎯</div>
             <div class="ex-feat-title">Fidelidade entre análise e evidência</div>
             <div class="ex-feat-desc">Entidades, vínculos, direções, comunidades e quantidades representam o contexto factual analisado. A plataforma preserva a correspondência entre o que a análise identificou e o que é apresentado — sem criar relações artificiais para melhorar a aparência.</div>
             <span class="ex-tag">Rastreabilidade</span>
           </div>
           <div class="ex-feature">
-            <div class="ex-feat-num">08</div>
+            <div class="ex-feat-num">07</div>
             <div class="ex-feat-icon">🔌</div>
             <div class="ex-feat-title">Conectores e enriquecimento</div>
             <div class="ex-feat-desc">Consulte fontes e serviços externos por meio de conectores, enriquecendo a investigação com novas entidades, propriedades e relacionamentos conforme as fontes disponíveis e autorizadas.</div>
             <span class="ex-tag">APIs e fontes externas</span>
           </div>
           <div class="ex-feature">
-            <div class="ex-feat-num">09</div>
+            <div class="ex-feat-num">08</div>
             <div class="ex-feat-icon">🗄</div>
             <div class="ex-feat-title">Casos, evidências e banco multi-schema</div>
             <div class="ex-feat-desc">Organize investigações em casos estruturados, com evidências preservadas e controle de acesso. Grave e pesquise dados respeitando schemas, grupos, usuários e permissões, com isolamento entre dados privados, de grupo e de clientes.</div>
             <span class="ex-tag">Casos · PostgreSQL</span>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ DEMO ══════════════════════════════════════════════════════ -->
+    <section class="section-block" id="demo">
+      <div class="section-large">
+        <span class="section-label">Demonstração</span>
+        <h2 class="section-title">Veja o SEEAI EXPLORE em ação</h2>
+        <p class="section-sub">Do login à evidência — como uma investigação se constrói em tempo real, do grafo completo ao contexto que sustenta a decisão.</p>
+        <!-- Q2: vídeo de demonstração principal -->
+        <div class="media-video video" style="margin-top:2rem;border-radius:1.4rem;">
+          <img class="slot-video" src="img/sx-grafo3d.jpg" alt="Grafo investigativo em 3D no SEEAI EXPLORE" loading="lazy">
+          <span class="media-video-tag">Grafo em 3D</span>
         </div>
       </div>
     </section>
@@ -2459,115 +2678,6 @@ footer {
       </div>
     </section>
 
-    <!-- ═══ CASOS INVESTIGATIVOS (nova seção principal) ══════════════ -->
-    <section class="section-block alt1" id="casos-investigativos">
-      <div class="section-large">
-        <span class="section-label">O diferencial</span>
-        <h2 class="section-title">Da análise ao caso investigativo</h2>
-        <p class="section-sub">
-          Uma investigação não termina quando uma conexão é encontrada. Em vez de análises isoladas,
-          o SEEAI EXPLORE transforma descobertas em uma investigação persistente e contextualizada.
-        </p>
-
-        <div class="cases-hero">
-          <div class="cases-hero-text">
-            <h3>O Caso é o espaço onde a investigação vive</h3>
-            <p>
-              O SEEAI EXPLORE permite organizar o trabalho em <strong>Casos Investigativos</strong>,
-              preservando contexto, participantes, atividades, grafos e evidências ao longo da investigação.
-            </p>
-            <p>
-              O Caso funciona como um espaço estruturado para manter o trabalho investigativo organizado
-              e permitir sua <strong>continuidade entre analistas e sessões</strong> — sem reconstruir todo
-              o raciocínio a cada retomada.
-            </p>
-          </div>
-          <div class="cases-diagram">
-            <div class="case-node accent">
-              <div class="case-node-ico">📁</div>
-              <div><div class="case-node-txt">Caso Investigativo</div><div class="case-node-sub">Operação, ocorrência, fraude, suspeita…</div></div>
-            </div>
-            <div class="case-connector">╎</div>
-            <div class="case-node"><div class="case-node-ico">🎯</div><div><div class="case-node-txt">Targets</div><div class="case-node-sub">Entidades de interesse</div></div></div>
-            <div class="case-node"><div class="case-node-ico">🕸</div><div><div class="case-node-txt">Grafos associados</div><div class="case-node-sub">O contexto visual acompanha o caso</div></div></div>
-            <div class="case-node"><div class="case-node-ico">📋</div><div><div class="case-node-txt">Atividades</div><div class="case-node-sub">Ações, responsáveis, períodos</div></div></div>
-            <div class="case-node"><div class="case-node-ico">🔖</div><div><div class="case-node-txt">Evidências e anotações</div><div class="case-node-sub">Elementos relevantes preservados</div></div></div>
-          </div>
-        </div>
-
-        <!-- Q7: vídeo real de Casos Investigativos -->
-        <div class="media-video video" style="margin:2.5rem 0 0;border-radius:1.2rem;max-width:960px;margin-left:auto;margin-right:auto;">
-          <img class="slot-video" src="img/sx-casos.jpg" alt="Gestão de casos investigativos no SEEAI EXPLORE" loading="lazy">
-          <span class="media-video-tag">Casos investigativos</span>
-        </div>
-        <p style="text-align:center;font-size:0.82rem;color:var(--muted);opacity:0.6;margin-top:0.9rem;">Do registro de evidências à gestão do caso e ao relatório investigativo</p>
-
-        <div class="cases-caps">
-          <div class="case-cap">
-            <div class="case-cap-ico">📁</div>
-            <h4>Casos estruturados</h4>
-            <p>Organize investigações por assunto, operação, ocorrência, suspeita, fraude ou qualquer contexto definido pela organização.</p>
-          </div>
-          <div class="case-cap">
-            <div class="case-cap-ico">👥</div>
-            <h4>Analistas e grupos de trabalho</h4>
-            <p>Associe usuários autorizados aos casos, respeitando grupos, clientes e permissões do ambiente.</p>
-          </div>
-          <div class="case-cap">
-            <div class="case-cap-ico">📋</div>
-            <h4>Atividades investigativas</h4>
-            <p>Registre e acompanhe ações relacionadas à investigação, com responsáveis e períodos de execução.</p>
-          </div>
-          <div class="case-cap">
-            <div class="case-cap-ico">🕸</div>
-            <h4>Grafos associados à investigação</h4>
-            <p>O contexto visual acompanha o Caso, permitindo que a investigação evolua sem perder o vínculo com a análise realizada.</p>
-          </div>
-          <div class="case-cap">
-            <div class="case-cap-ico">🔖</div>
-            <h4>Evidências e anotações</h4>
-            <p>Registre elementos relevantes encontrados durante a investigação e preserve o contexto necessário para análise posterior.</p>
-          </div>
-          <div class="case-cap">
-            <div class="case-cap-ico">🔄</div>
-            <h4>Continuidade investigativa</h4>
-            <p>O trabalho permanece disponível entre sessões, permitindo retomar a investigação sem reconstruir todo o raciocínio.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ ANÁLISE IA → MINIGRAFO 2D (lado a lado) ══════════════════ -->
-    <section class="section-block alt2" id="evidencia-visual">
-      <div class="section-large">
-        <span class="section-label">Da interpretação à prova</span>
-        <h2 class="section-title">Da análise à evidência visual</h2>
-        <p class="section-sub">
-          Resultados relevantes da análise podem ser materializados em <strong style="color:#fff">MiniGrafos 2D
-          contextuais</strong>, permitindo visualizar exatamente as entidades e relações associadas àquele contexto
-          investigativo. A visualização preserva entidades, vínculos, direções, comunidades e quantidades presentes
-          na análise, ajudando o analista a confrontar interpretação e evidência.
-        </p>
-
-        <div class="ia-evidence">
-          <div class="ia-ev-card analysis">
-            <div class="ia-ev-label">Assistente IA</div>
-            <div class="ia-ev-quote">"A Comunidade 2 apresenta conexão relevante com a Comunidade 3, através de entidades ponte."</div>
-          </div>
-          <div class="ia-ev-arrow">→</div>
-          <div class="ia-ev-card evidence">
-            <div class="ia-ev-label">MiniGrafo 2D: evidência</div>
-            <div class="ia-ev-mini">
-              <span class="mini-comm">Comunidade 2</span>
-              <span class="mini-rel">← relações reais →</span>
-              <span class="mini-comm red">Comunidade 3</span>
-            </div>
-            <p style="font-size:0.78rem;color:var(--muted);margin-top:0.6rem;text-align:center;line-height:1.5;">Entidades, vínculos e direções factuais — sem relações artificiais.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ═══ CONNECT: enriquecimento como ciclo ═══════════════════════ -->
     <section class="section-block" id="conectores">
       <div class="section-large">
@@ -2649,48 +2759,8 @@ footer {
       </div>
     </section>
 
-    <!-- ═══ DEMO ══════════════════════════════════════════════════════ -->
-    <section class="section-block alt2" id="demo">
-      <div class="section-large">
-        <span class="section-label">Demonstração</span>
-        <h2 class="section-title">Veja o SEEAI EXPLORE em ação</h2>
-        <p class="section-sub">Do login à evidência — como uma investigação se constrói em tempo real, do grafo completo ao contexto que sustenta a decisão.</p>
-        <!-- Q2: vídeo de demonstração principal -->
-        <div class="media-video video" style="margin-top:2rem;border-radius:1.4rem;">
-          <img class="slot-video" src="img/sx-grafo3d.jpg" alt="Grafo investigativo em 3D no SEEAI EXPLORE" loading="lazy">
-          <span class="media-video-tag">Grafo em 3D</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ SCREENSHOTS ═══════════════════════════════════════════════ -->
-    <section class="section-block" id="interface">
-      <div class="section-large">
-        <span class="section-label">Interface</span>
-        <h2 class="section-title">Projetado para analistas investigativos</h2>
-        <p class="section-sub">Interface web moderna, acessível pelo browser, com toda a profundidade analítica que investigações complexas exigem — sem instalação local.</p>
-        <div class="ex-screens">
-          <!-- Q3: grafo investigativo 3D -->
-          <div class="media-video screenshot" style="border-radius:1rem;">
-            <img class="slot-video" src="img/sx-financeiro.jpg" alt="Análise de movimentação financeira no grafo" loading="lazy">
-            <span class="media-video-tag">Movimentação financeira</span>
-          </div>
-          <!-- Q4: evidência visual 2D -->
-          <div class="media-video screenshot" style="border-radius:1rem;">
-            <img class="slot-video" src="img/sx-coincidencias.jpg" alt="Coincidências no diagrama no SEEAI EXPLORE" loading="lazy">
-            <span class="media-video-tag">Coincidências no diagrama</span>
-          </div>
-          <!-- Q5: painel de análise e detalhes -->
-          <div class="media-video screenshot" style="border-radius:1rem;">
-            <img class="slot-video" src="img/sx-ficha.jpg" alt="Ficha de pessoa e painel de detalhes" loading="lazy">
-            <span class="media-video-tag">Ficha de pessoa</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ═══ ARTEFATOS ════════════════════════════════════════════════ -->
-    <section class="section-block alt1" id="artefatos">
+    <section class="section-block" id="artefatos">
       <div class="section-large">
         <span class="section-label">Exportação</span>
         <h2 class="section-title">Do grafo ao documento formal</h2>
@@ -2715,104 +2785,8 @@ footer {
       </div>
     </section>
 
-    <!-- ═══ IA ANALÍTICA ═════════════════════════════════════════════ -->
-    <section class="section-block alt2" id="ia">
-      <div class="section-large">
-        <h2 class="section-title">O Assistente SEEAI investiga com você.</h2>
-        <p class="section-sub">
-          Dentro do SEEAI EXPLORE, o Assistente SEEAI entende seus dados, sugere ações e executa análises no gráfico a seu pedido, em linguagem natural. Ele trabalha sobre os fatos e os resultados calculados pela plataforma, apoiando o analista sem substituir a decisão. Você pede; ele faz, e mostra no gráfico o que sustenta cada achado.
-          <strong style="color:#fff">O assistente acelera o trabalho; a decisão permanece humana.</strong>
-        </p>
-        <div class="ex-ia-grid">
-          <ul class="ex-ia-list">
-            <li class="ex-ia-item">
-              <span class="ex-ia-dot"></span>
-              <div><h4>Entidades de alta conectividade</h4>
-              <p>Identifica os nós mais centrais na rede — pontos de controle, hubs de comunicação e entidades que agregam múltiplos vínculos relevantes.</p></div>
-            </li>
-            <li class="ex-ia-item">
-              <span class="ex-ia-dot"></span>
-              <div><h4>Detecção de comunidades e grupos</h4>
-              <p>Agrupa entidades fortemente conectadas, revelando comunidades, organizações e estruturas de interesse investigativo que não são óbvias nos dados brutos.</p></div>
-            </li>
-            <li class="ex-ia-item">
-              <span class="ex-ia-dot red"></span>
-              <div><h4>Entidades ponte</h4>
-              <p>Localiza os nós que ligam grupos distintos — frequentemente as peças mais importantes em esquemas de fraude, lavagem e corrupção.</p></div>
-            </li>
-            <li class="ex-ia-item">
-              <span class="ex-ia-dot"></span>
-              <div><h4>Achados, hipóteses e contexto</h4>
-              <p>Apresenta achados investigativos, hipóteses e contextos relevantes — sempre relacionados aos elementos do grafo que os sustentam.</p></div>
-            </li>
-            <li class="ex-ia-item">
-              <span class="ex-ia-dot"></span>
-              <div><h4>Evidência que sustenta a conclusão</h4>
-              <p>Cada resultado relevante pode ser materializado em um MiniGrafo 2D com as entidades e vínculos reais que o fundamentam — pronto para leitura investigativa.</p></div>
-            </li>
-          </ul>
-          <!-- vídeo do painel IA analítica -->
-          <div class="media-video video" style="border-radius:1.2rem;">
-            <img class="slot-video" src="img/sx-assistente.jpg" alt="Assistente SEEAI atuando no gráfico" loading="lazy">
-            <span class="media-video-tag">Assistente IA</span>
-          </div>
-        </div>
-
-        <!-- capacidades analíticas reais -->
-        <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--border);">
-          <p style="font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);opacity:0.7;margin-bottom:1rem;">Capacidades analíticas disponíveis</p>
-          <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-            <span class="ex-tag">Análise estrutural</span>
-            <span class="ex-tag">Entidades de maior conectividade</span>
-            <span class="ex-tag">Hubs</span>
-            <span class="ex-tag">Pontos de articulação</span>
-            <span class="ex-tag">Links críticos</span>
-            <span class="ex-tag">Entidades isoladas</span>
-            <span class="ex-tag">Caminhos</span>
-            <span class="ex-tag">Vizinhanças</span>
-            <span class="ex-tag">Comunidades</span>
-            <span class="ex-tag">Comparação de comunidades</span>
-            <span class="ex-tag">Temporal</span>
-            <span class="ex-tag">Geográfica</span>
-            <span class="ex-tag">Transacional</span>
-            <span class="ex-tag">Achados fundamentados</span>
-            <span class="ex-tag">Hipóteses investigativas</span>
-            <span class="ex-tag">Evidência Visual 2D</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ FACE EXPAND (recurso novo) ═══════════════════════════════ -->
-    <style>
-    .rx-split{display:grid;grid-template-columns:1fr 1.1fr;gap:2.4rem;align-items:center}
-    .rx-split .rx-lead{margin-bottom:1.3rem}
-    .rx-ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
-    .rx-ul li{position:relative;padding-left:1.5rem;color:var(--muted);line-height:1.55}
-    .rx-ul li::before{content:"";position:absolute;left:0;top:.52em;width:7px;height:7px;border-radius:50%;background:var(--blue)}
-    .rx-split-media{margin:0}
-    @media(max-width:820px){.rx-split{grid-template-columns:minmax(0,1fr)}}
-    </style>
-    <section class="rx-show alt2" id="face-expand" style="background:var(--card2)">
-      <div class="rx-wrap rx-split">
-        <div class="rx-split-text">
-          <h2 class="rx-h2">Face Expand: expanda a rede pela face.</h2>
-          <p class="rx-lead">Além dos atributos cadastrais, o SEEAI EXPLORE analisa a face das pessoas na base e aproxima quem tem o mesmo rosto. Você parte de uma imagem e expande os vínculos por semelhança facial, encontrando quem se repete sob nomes ou documentos diferentes.</p>
-          <ul class="rx-ul">
-            <li>Expansão por semelhança facial, não só por cadastro.</li>
-            <li>Revela a mesma pessoa sob identidades diferentes.</li>
-            <li>Integra ao grafo como qualquer outro vínculo investigativo.</li>
-          </ul>
-        </div>
-        <figure class="rx-shot rx-split-media">
-          <img src="img/sx-faceexpand.jpg" alt="Face Expand: expansão da rede por semelhança facial no SEEAI EXPLORE" loading="lazy" />
-          <figcaption>Expansão por semelhança facial</figcaption>
-        </figure>
-      </div>
-    </section>
-
     <!-- ═══ ROADMAP ══════════════════════════════════════════════════ -->
-    <section class="section-block" id="roadmap">
+    <section class="section-block alt1" id="roadmap">
       <div class="section-large">
         <span class="section-label">O que vem a seguir</span>
         <h2 class="section-title">A evolução do ciclo investigativo</h2>
@@ -2878,7 +2852,7 @@ footer {
     </section>
 
     <!-- ═══ OBJEÇÕES ════════════════════════════════════════════════ -->
-    <section class="section-block alt1" id="perguntas">
+    <section class="section-block" id="perguntas">
       <div class="section-large">
         <span class="section-label">Dúvidas frequentes</span>
         <h2 class="section-title">Respostas para quem está avaliando</h2>
@@ -2913,7 +2887,7 @@ footer {
     </section>
 
     <!-- ═══ SEGURANÇA ════════════════════════════════════════════════ -->
-    <section class="section-block" id="seguranca">
+    <section class="section-block alt1" id="seguranca">
       <div class="section-large">
         <span class="section-label">Governança</span>
         <h2 class="section-title">Segurança e controle para ambientes corporativos</h2>
