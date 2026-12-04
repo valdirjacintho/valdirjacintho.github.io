@@ -1,0 +1,21 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:09.297
+Vamos localizar pessoas ligadas a um endereço em São Paulo. Em Pesquisa
+visual, adicione Pessoa Física e Endereço ao padrão.
+
+00:00:09.517 --> 00:00:17.297
+Ligue os dois tipos com Qualquer vínculo. No endereço, acrescente a
+condição Cidade contém São Paulo.
+
+00:00:17.517 --> 00:00:25.713
+O próprio painel descreve o padrão em palavras. Confira os tipos, o
+vínculo e a cidade antes de pesquisar.
+
+00:00:25.933 --> 00:00:34.588
+Neste banco de demonstração, a busca encontrou duas ocorrências. Cada uma
+mostra a pessoa e o endereço correspondente.
+
+00:00:34.808 --> 00:00:43.588
+Marque uma ocorrência e clique em Plotar. O gráfico recebe somente as duas
+entidades e o vínculo do par escolhido.
