@@ -1,63 +1,46 @@
 # SEEAI EXPLORE: importação, origem e mídias
 
-## Estado desta entrega
+## Estado da entrega
 
-O conteúdo está preparado em `explore/index.html` para revisão. As mídias novas ainda serão fornecidas pelo desenvolvedor. Os vídeos e as imagens existentes continuam nos mesmos caminhos. Nenhum arquivo novo de mídia é solicitado pela página nesta etapa.
+Os cinco vídeos, as quinze telas Full HD e os arquivos fictícios da demonstração estão integrados em `explore/index.html`. Esta versão permanece na revisão do site, sem publicação em `main`.
 
-A referência funcional informada é a governança `06e6c66c76a7edf02fba613c276235302ae881d3`, mapa da R20 revisão 8. Ela confirma os fluxos principais de importação, origem, pesquisa visual, permissões, auditoria e treinamento. A relação detalhada de formatos, os modelos de telefonia/RIF e a política de descarte temporário seguem o texto fornecido pelo responsável pelo produto. Conferir esses detalhes no runtime da edição a publicar, especialmente a eliminação de cópias temporárias, antes da publicação definitiva.
+As mídias foram copiadas do pacote SEEAI_Explore_Midias_Site_20261204 sem reencodificação. Os originais, as capturas brutas e a galeria recebida permanecem preservados. O manifesto local verifica os hashes das cópias.
 
-## Mudanças de conteúdo
+## Distribuição dos materiais
 
-- Seção própria `#importacao-documentos`, com nome e subtítulo aprovados, escolha de arquivos/pastas, revisão do lote e origem de entidades e vínculos.
-- Explicações expansíveis de formatos, OCR por página, CDR, SITTEL e RIF, preservando as ressalvas de conteúdo, modelo compatível e leitura parcial.
-- Seção `#pesquisa-visual`, com o exemplo pessoa, endereço e cidade contendo São Paulo, limitada aos registros autorizados.
-- Coincidências no diagrama e no banco em `#coincidencias`.
-- Exportação em XLSX com prévia e fichas investigativas de pessoa física e jurídica em `#artefatos`.
-- Tour e trilha básica de 18 aulas em `#treinamento`.
-- Auditoria administrativa, detalhes de pesquisa, sessões, tentativas recusadas e segundo fator em `#seguranca`.
-- Assistente descrito pelo chat, com a pergunta “Quem são os influenciadores deste gráfico?”. Removidas as chamadas de voz.
-- Face Expand descrito como busca de candidatos por semelhança para revisão, sem confirmação automática de identidade.
-
-## Pontos preparados para receber as mídias
-
-Os contêineres abaixo estão vazios e ocultos com `hidden`. Inserir as mídias reais e remover `hidden` somente depois de confirmar a existência dos arquivos. Não publicar molduras vazias, imagens genéricas nem botões que apontem a arquivos ainda ausentes.
-
-| Ponto de inserção | Material | Sugestão de arquivo, relativa à raiz do repositório |
+| Seção | Vídeos | Telas |
 | --- | --- | --- |
-| `#importacao-midia` | Vídeo de 75 a 90 s: “De onde veio este vínculo?” | `video/sx-importacao-origem.mp4` |
-| `#importacao-capturas` | Escolher arquivos e escolher pasta | `explore/img/sx-importacao-arquivos.jpg` |
-| `#importacao-capturas` | Resumo do lote, entidades por tipo e modelos reconhecidos | `explore/img/sx-importacao-lote.jpg` |
-| `#importacao-capturas` | Vínculo com Origem dos dados legível; usar como capa | `explore/img/sx-importacao-origem.jpg` |
-| `#pesquisa-visual-midia` | Vídeo de 30 a 45 s e captura da pergunta ao lado de uma ocorrência | `video/sx-pesquisa-visual.mp4`; `explore/img/sx-pesquisa-visual.jpg` |
-| `#coincidencias-midia` | Dois registros fictícios, campo coincidente e ação de levar ao gráfico | `explore/img/sx-coincidencias-banco.jpg` |
-| `#exportacao-midia` | Prévia das planilhas/colunas e ficha do mesmo gráfico | `explore/img/sx-exportacao-excel.jpg`; `explore/img/sx-ficha-investigativa.jpg` |
-| `#treinamento-midia` | Uma etapa do tour e tela do curso | `explore/img/sx-tour.jpg`; `explore/img/sx-treinamento.jpg` |
-| `#auditoria-midia` | Sequência de eventos fictícios, com pesquisa aberta em detalhe | `explore/img/sx-auditoria.jpg` |
+| Importação de documentos | De onde veio este vínculo? (87 s); Da planilha Excel ao gráfico (25 s) | Origem do vínculo, escolha de arquivos/pasta, resumo do lote, página do OCR, linha da chamada e importação de Excel |
+| Pesquisa visual | Pesquisa visual no banco (44 s) | Padrão da pergunta e ocorrências encontradas |
+| Coincidências | Conferir coincidências no diagrama (24 s) | Comparação no diagrama e no banco |
+| Exportação | Exportar em HTML, PDF e Excel (24 s) | Prévia de Excel e ficha da pessoa |
+| Auditoria | Nenhum vídeo novo | Evento de pesquisa aberto em detalhe |
+| Tour e treinamento | Nenhum vídeo novo | Tour guiado e trilha básica de 18 aulas |
 
-Os nomes são sugestões, não dependências já incluídas no HTML. Se o desenvolvedor entregar nomes diferentes, usar os arquivos efetivamente recebidos.
+Os vídeos estão em `video/explore-20261204/`, as telas em `explore/img/20261204/`, os pôsteres em `explore/img/20261204/posters/` e as legendas VTT em `explore/legendas/20261204/`. O PDF e o CSV fictícios estão em `explore/exemplos/20261204/`.
 
-## Roteiro do vídeo principal
+## Comportamento da página
 
-1. Usar uma pasta fictícia com um PDF digitalizado e uma planilha de chamadas.
-2. Mostrar a escolha da pasta e o Resumo do lote.
-3. Conferir um telefone identificado por OCR, revisar e importar.
-4. Selecionar o telefone e mostrar a referência à página do PDF.
-5. Selecionar o vínculo da chamada e mostrar a referência à aba e à linha da planilha.
+- O vídeo “De onde veio este vínculo?” aparece logo após a abertura da seção de importação.
+- Os vídeos novos usam autoplay, muted, loop e playsinline. A narração só é ouvida quando o visitante ativa o som nos controles.
+- A reprodução dos vídeos novos acompanha a visibilidade na tela para evitar vários vídeos em reprodução simultânea. A preferência de movimento reduzido é respeitada.
+- As legendas já estão incorporadas às imagens dos vídeos. Os VTT estão disponíveis como faixa adicional sem ativação padrão para não duplicar o texto.
+- Cada vídeo também oferece a narração em texto expansível.
+- As quinze telas podem ser ampliadas em uma galeria com Anterior, Próxima e Fechar. Escape fecha a galeria e as setas do teclado alternam as telas.
+- Os quatro vídeos antigos mantêm seus caminhos e atributos. Os quatro scripts anteriores foram preservados.
+- O Assistente é apresentado pelo chat. Face Expand apresenta candidatos por semelhança para revisão do analista.
 
-Para pesquisa visual: desenhar duas entidades e um vínculo, aplicar uma condição, executar a pesquisa e levar uma ocorrência ao gráfico.
+## Conteúdo e precisão
 
-As aulas 3, 14 e 17 podem fornecer trechos de importação de Excel, coincidências e exportação. Usar apenas capturas da interface real, dados fictícios e legendas legíveis. Remover notificações, janelas pessoais e trechos que exponham informações privadas.
+A referência funcional é a governança `06e6c66c76a7edf02fba613c276235302ae881d3`, mapa da R20 revisão 8. Ela confirma os fluxos principais de importação, origem, pesquisa visual, permissões, auditoria e treinamento.
 
-## Integração e verificação
+A relação detalhada de formatos, os modelos de telefonia/RIF e o descarte de cópias temporárias seguem o texto fornecido pelo responsável pelo produto. Conferir esses detalhes no runtime da edição a publicar antes da publicação definitiva.
 
-- Vídeos novos devem iniciar automaticamente, sem som, com `autoplay muted loop playsinline`, como os vídeos atuais. Adicionar um controle de pausa acessível. Não exigir clique inicial para reprodução.
-- Preferir MP4/H.264, formato de pixels yuv420p e início rápido (`faststart`). Usar um pôster real e proporção correspondente à gravação.
-- Imagens com texto alternativo descritivo, legendas e carregamento sob demanda abaixo da primeira tela.
-- Ao inserir mídias, configurar o layout dos contêineres sem sobrescrever `[hidden]` e conferir desktop e celular.
-- Preservar links, login, consentimento de cookies, analytics e os quatro vídeos existentes, incluindo as duas gravações publicadas em 03/12.
-- Conferir que o relato de origem corresponde à entidade ou ao vínculo selecionado e que múltiplas referências permanecem legíveis.
-- Conferir que nenhum exemplo promete identificação facial conclusiva nem voz ativa nesta edição.
+## Verificação
 
-## Verificação desta etapa
-
-A verificação estrutural compara scripts, referências de mídia e vídeos com a base; verifica os links internos, identificadores, quantidade de cartões e a presença dos conteúdos solicitados. A conferência visual de desktop/celular e o roteiro com as mídias finais devem ser feitos após o recebimento dos arquivos. Não foi alegada inspeção visual em navegador nesta etapa.
+- Cinco MP4 H.264/AAC, todos 1920 por 1080; durações e faixas conferidas.
+- Quinze telas PNG 1920 por 1080, cinco pôsteres JPEG e cinco VTT.
+- A chamada de 42 segundos corresponde à primeira linha de dados, linha 2 do CSV.
+- Verificação estrutural dos scripts anteriores, vídeos, links internos, IDs, arquivos novos e legendas.
+- A prévia local usa os arquivos novos desta entrega e os recursos antigos do site publicado.
+- A inspeção visual interativa em navegador continua pendente nesta sessão. Não foi alegado teste manual de reprodução, galeria ou navegação.
