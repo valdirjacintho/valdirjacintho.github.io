@@ -38,6 +38,17 @@ A relação detalhada de formatos, os modelos de telefonia/RIF e o descarte de c
 
 ## Verificação
 
+### Navegação por funcionalidade e ações
+
+- Os cinco itens do hero agora são links reais para análise de vínculos, fluxos financeiros, redes sociais, mapas/tempo e casos.
+- A faixa de links soltos foi substituída por um catálogo expansível com 34 atalhos: importar/conectar, explorar/encontrar, analisar, organizar, exportar/compartilhar e aprender/administrar.
+- O botão Recursos fica disponível no cabeçalho fixo. Os atalhos apontam para a seção ou o cartão específico. Ao chegar a conteúdo recolhido, a navegação abre os detalhes e move o foco ao destino.
+- As quinze ações Ampliar tela usam botões compactos com ícone; as imagens têm indicação de ampliação ao passar o mouse ou focar pelo teclado.
+- Os downloads PDF/CSV usam cartões com formato e descrição. A navegação relacionada usa um bloco Continue explorando.
+- Cores, bordas, preenchimentos, ícones e estados de foco são compartilhados. O catálogo usa três, duas ou uma coluna conforme a largura da tela; movimento reduzido desativa as transições acrescentadas.
+- Conferência estrutural: 88 IDs únicos e 46 links internos resolvidos. Os cinco scripts anteriores à revisão de navegação e todas as mídias foram preservados.
+- A prévia leve demonstra os mesmos componentes da página completa. A inspeção visual em navegador permanece pendente.
+
 - Cinco MP4 H.264/AAC, todos 1920 por 1080; durações e faixas conferidas.
 - Quinze telas PNG 1920 por 1080, cinco pôsteres JPEG e cinco VTT.
 - A chamada de 42 segundos corresponde à primeira linha de dados, linha 2 do CSV.

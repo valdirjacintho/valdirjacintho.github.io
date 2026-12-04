@@ -1990,12 +1990,14 @@ footer {
           <span class="brand-name">SEEAI</span>
         </a>
 
+        <div class="ex-header-actions"><a class="ex-header-resource" href="#ex-resource-menu" aria-label="Explorar todas as funcionalidades"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Recursos</span></a>
         <a class="explore-cta"
            href="https://explore.seeaidata.com.br"
            target="_blank" rel="noopener noreferrer">
           Acessar SEEAI EXPLORE
           <span class="explore-cta__arrow" aria-hidden="true">→</span>
         </a>
+        </div>
       </div>
     </header>
 
@@ -2037,11 +2039,11 @@ footer {
         </p>
 
         <ul class="ex-hero-chips">
-          <li>Análise de vínculos</li>
-          <li class="is-red">Fluxos financeiros</li>
-          <li>Redes sociais (ARS)</li>
-          <li>Mapas e linha do tempo</li>
-          <li class="is-red">Casos e evidências</li>
+          <li><a href="#grafos-2d-3d">Análise de vínculos</a></li>
+          <li class="is-red"><a href="#fluxos-financeiros">Fluxos financeiros</a></li>
+          <li><a href="#analise-redes">Redes sociais (ARS)</a></li>
+          <li><a href="#mapas-linha-tempo">Mapas e linha do tempo</a></li>
+          <li class="is-red"><a href="#casos-investigativos">Casos e evidências</a></li>
         </ul>
 
         <div class="hero-actions">
@@ -2054,7 +2056,17 @@ footer {
 
     </section>
 
-    <nav class="ex-media-jumps section-large" aria-label="Demonstrações por funcionalidade"><a href="#importacao-documentos">De onde veio este vínculo?</a><a href="#pesquisa-visual">Pesquisa visual</a><a href="#coincidencias">Coincidências</a><a href="#artefatos">Exportação</a><a href="#treinamento">Tour e treinamento</a></nav>
+    <details class="ex-resource-menu" id="ex-resource-menu">
+<summary><span class="ex-resource-menu__icon"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="ex-resource-menu__heading"><strong>Explore todas as funcionalidades</strong><span>34 atalhos organizados por etapa da investigação</span></span><span class="ex-resource-menu__toggle"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+<nav class="ex-resource-grid" aria-label="Todas as funcionalidades do SEEAI EXPLORE">
+<div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h8l4 4v14H7zM15 3v5h4M3 7v14M10 12h6m-6 4h6"/></svg>Importar e conectar</h3><ul><li><a href="#importacao-documentos">Documentos, imagens e pastas</a></li><li><a href="#importar-excel">Importação de Excel</a></li><li><a href="#importacao-ocr">OCR e página de origem</a></li><li><a href="#importacao-telefonia">Telefonia, SITTEL e RIF</a></li><li><a href="#importacao-capturas">Origem de entidades e vínculos</a></li><li><a href="#conectores">Conectores e fontes externas</a></li></ul></div>
+<div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="m7.5 6 8-1M6 8l5 8m6-9-4 9"/></svg>Explorar e encontrar</h3><ul><li><a href="#grafos-2d-3d">Análise de vínculos em 2D e 3D</a></li><li><a href="#pesquisa-visual">Pesquisa visual no banco</a></li><li><a href="#busca-rapida">Busca rápida por qualquer dado</a></li><li><a href="#coincidencias">Coincidências no diagrama e no banco</a></li><li><a href="#comunidades-caminhos">Comunidades e caminhos</a></li><li><a href="#face-expand">Face Expand</a></li></ul></div>
+<div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 3v17h17M8 15v-4m5 4V6m5 9V9"/></svg>Analisar relações e padrões</h3><ul><li><a href="#analise-redes">Redes sociais, centralidade e conexões</a></li><li><a href="#fluxos-financeiros">Fluxos e padrões financeiros</a></li><li><a href="#mapas-linha-tempo">Mapas e linha do tempo</a></li><li><a href="#dashboard">Dashboard analítico</a></li><li><a href="#ia">Assistente SEEAI no chat</a></li><li><a href="#formatacao-condicional">Formatação condicional</a></li></ul></div>
+<div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h7l2-3h7a2 2 0 0 1 2 2v14H3zM3 10h18"/></svg>Organizar a investigação</h3><ul><li><a href="#casos-investigativos">Casos e evidências</a></li><li><a href="#notas-hipoteses">Notas e hipóteses</a></li><li><a href="#monitoramento-alertas">Monitoramento e alertas</a></li><li><a href="#banco-integrado">Banco de dados integrado</a></li><li><a href="#permissoes-dados">Acesso por grupos e schemas</a></li><li><a href="#fidelidade-evidencia">Fidelidade entre análise e evidência</a></li></ul></div>
+<div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-3m-6 7 6 3"/></svg>Exportar e compartilhar</h3><ul><li><a href="#exportar-html">Grafo HTML navegável</a></li><li><a href="#exportar-pdf">Exportação em PDF</a></li><li><a href="#exportar-excel">Prévia e exportação em Excel</a></li><li><a href="#relatorio-investigativo">Relatório Investigativo</a></li><li><a href="#fichas-investigativas">Fichas de pessoa física e jurídica</a></li><li><a href="#relatorio-protegido">Relatórios com dados protegidos</a></li></ul></div>
+<div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5zM6 12v6c4 3 8 3 12 0v-6M22 9v8"/></svg>Aprender e administrar</h3><ul><li><a href="#treinamento">Tour guiado e curso de 18 aulas</a></li><li><a href="#auditoria-midia">Auditoria administrativa</a></li><li><a href="#seguranca">Segurança e controle de acesso</a></li><li><a href="#demo">Demonstração completa em vídeo</a></li></ul></div>
+</nav>
+</details>
 
     <!-- ═══ VITRINE DO PRODUTO (redesign Hallmark · telas nas primeiras seções) ═══ -->
     <style>
@@ -2088,7 +2100,7 @@ footer {
         </figure>
         <div class="rx-grid">
           <figure><img src="img/sx-dashboard.jpg" alt="Dashboard analítico do SEEAI EXPLORE" loading="lazy" /><figcaption>Dashboard analítico</figcaption></figure>
-          <figure><img src="img/sx-ars.jpg" alt="Análise de Redes Sociais no SEEAI EXPLORE" loading="lazy" /><figcaption>Análise de Redes Sociais (ARS)</figcaption></figure>
+          <figure><img id="redes-sociais-tela" data-explore-destination tabindex="-1" src="img/sx-ars.jpg" alt="Análise de Redes Sociais no SEEAI EXPLORE" loading="lazy" /><figcaption>Análise de Redes Sociais (ARS)</figcaption></figure>
           <figure><img src="img/sx-mapas.jpg" alt="Análise geográfica em mapa" loading="lazy" /><figcaption>Análise geográfica em mapa</figcaption></figure>
           <figure><img src="img/sx-relatorio.jpg" alt="Relatório investigativo" loading="lazy" /><figcaption>Relatórios investigativos</figcaption></figure>
         </div>
@@ -2195,7 +2207,7 @@ footer {
             <span class="media-video-tag">Monitoramento e alertas</span>
           </div>
           <div class="media-video screenshot" style="border-radius:1rem;">
-            <img class="slot-video" src="img/sx-formatacao.jpg" alt="Formatação condicional por regras no diagrama" loading="lazy">
+            <img id="formatacao-condicional" data-explore-destination tabindex="-1" class="slot-video" src="img/sx-formatacao.jpg" alt="Formatação condicional por regras no diagrama" loading="lazy">
             <span class="media-video-tag">Formatação condicional</span>
           </div>
           <div class="media-video screenshot" style="border-radius:1rem;">
@@ -2341,9 +2353,6 @@ footer {
     .ex-media-extra>summary:focus-visible,.ex-media-transcript>summary:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
     .ex-media-extra[open]>summary{margin-bottom:1rem}
     .ex-media-transcript p{margin-top:1rem;max-width:74ch}
-    .ex-media-jumps{display:flex;gap:.8rem 1.4rem;flex-wrap:wrap;padding-top:1rem;padding-bottom:1rem;font-size:1rem}
-    .ex-media-jumps a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
-    .ex-media-jumps a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
     .ex-screen-dialog{padding:1rem;border:1px solid var(--border);border-radius:.6rem;background:var(--card);color:var(--white);width:min(96%,1600px);max-width:96%;max-height:95dvh;overflow:auto}
     .ex-screen-dialog::backdrop{background:var(--shadow)}
     .ex-screen-dialog header{position:static;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 0 1rem;background:var(--card);border:0;backdrop-filter:none}
@@ -2386,11 +2395,6 @@ footer {
     .ex-update-feature{border-top:1px solid var(--border);padding-top:1.5rem}
     .ex-update-feature p+p{margin-top:1rem}
     .ex-update-feature ul{padding-left:1.2rem;margin-top:1rem;color:var(--muted);line-height:1.7;font-size:1rem}
-    .ex-update-link{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
-    .ex-update-link:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
-    .ex-update-nav{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;margin:1.5rem 0 0;font-size:1rem}
-    .ex-update-nav a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
-    .ex-update-nav a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
     .ex-assistant-question q{color:var(--white)}
     .ex-media-grid[hidden]{display:none}
     #artefatos .ex-artifacts{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -2431,33 +2435,33 @@ footer {
         <div id="importacao-capturas" class="ex-media-grid" data-media-ready="true">
 <figure class="ex-screen ex-screen-featured">
   <a href="img/20261204/01-origem-do-vinculo.png" class="ex-screen-open" data-explore-screen data-screen-title="De onde veio este vínculo?" aria-label="Ampliar tela: De onde veio este vínculo?" target="_blank" rel="noopener">
-    <img src="img/20261204/01-origem-do-vinculo.png" alt="Uma chamada de 42 segundos aponta para a linha 2 do registro de telefonia." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/01-origem-do-vinculo.png" alt="Uma chamada de 42 segundos aponta para a linha 2 do registro de telefonia." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>De onde veio este vínculo?</strong><span>Uma chamada de 42 segundos aponta para a linha 2 do registro de telefonia.</span><a href="img/20261204/01-origem-do-vinculo.png" data-explore-screen data-screen-title="De onde veio este vínculo?" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>De onde veio este vínculo?</strong><span>Uma chamada de 42 segundos aponta para a linha 2 do registro de telefonia.</span><a href="img/20261204/01-origem-do-vinculo.png" data-explore-screen data-screen-title="De onde veio este vínculo?" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure>
 <div class="ex-screens"><figure class="ex-screen">
   <a href="img/20261204/02-escolher-arquivos-ou-pasta.png" class="ex-screen-open" data-explore-screen data-screen-title="Escolher arquivos ou uma pasta" aria-label="Ampliar tela: Escolher arquivos ou uma pasta" target="_blank" rel="noopener">
-    <img src="img/20261204/02-escolher-arquivos-ou-pasta.png" alt="A escolha de pasta também inclui os arquivos encontrados nas subpastas." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/02-escolher-arquivos-ou-pasta.png" alt="A escolha de pasta também inclui os arquivos encontrados nas subpastas." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Escolher arquivos ou uma pasta</strong><span>A escolha de pasta também inclui os arquivos encontrados nas subpastas.</span><a href="img/20261204/02-escolher-arquivos-ou-pasta.png" data-explore-screen data-screen-title="Escolher arquivos ou uma pasta" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>Escolher arquivos ou uma pasta</strong><span>A escolha de pasta também inclui os arquivos encontrados nas subpastas.</span><a href="img/20261204/02-escolher-arquivos-ou-pasta.png" data-explore-screen data-screen-title="Escolher arquivos ou uma pasta" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure>
 <figure class="ex-screen">
   <a href="img/20261204/03-resumo-do-lote.png" class="ex-screen-open" data-explore-screen data-screen-title="Resumo do lote" aria-label="Ampliar tela: Resumo do lote" target="_blank" rel="noopener">
-    <img src="img/20261204/03-resumo-do-lote.png" alt="Confira entidades por tipo, vínculos sugeridos, modelos reconhecidos e avisos antes de importar." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/03-resumo-do-lote.png" alt="Confira entidades por tipo, vínculos sugeridos, modelos reconhecidos e avisos antes de importar." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Resumo do lote</strong><span>Confira entidades por tipo, vínculos sugeridos, modelos reconhecidos e avisos antes de importar.</span><a href="img/20261204/03-resumo-do-lote.png" data-explore-screen data-screen-title="Resumo do lote" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>Resumo do lote</strong><span>Confira entidades por tipo, vínculos sugeridos, modelos reconhecidos e avisos antes de importar.</span><a href="img/20261204/03-resumo-do-lote.png" data-explore-screen data-screen-title="Resumo do lote" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure></div><details class="ex-media-extra"><summary>Confira a página do OCR e o registro da chamada</summary><div class="ex-screens"><figure class="ex-screen">
   <a href="img/20261204/04-ocr-pagina-do-documento.png" class="ex-screen-open" data-explore-screen data-screen-title="Do telefone à página do PDF" aria-label="Ampliar tela: Do telefone à página do PDF" target="_blank" rel="noopener">
-    <img src="img/20261204/04-ocr-pagina-do-documento.png" alt="A referência identifica a página 2 do cadastro e a leitura por OCR." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/04-ocr-pagina-do-documento.png" alt="A referência identifica a página 2 do cadastro e a leitura por OCR." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Do telefone à página do PDF</strong><span>A referência identifica a página 2 do cadastro e a leitura por OCR.</span><a href="img/20261204/04-ocr-pagina-do-documento.png" data-explore-screen data-screen-title="Do telefone à página do PDF" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>Do telefone à página do PDF</strong><span>A referência identifica a página 2 do cadastro e a leitura por OCR.</span><a href="img/20261204/04-ocr-pagina-do-documento.png" data-explore-screen data-screen-title="Do telefone à página do PDF" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure>
 <figure class="ex-screen">
   <a href="img/20261204/05-linha-do-registro-de-chamada.png" class="ex-screen-open" data-explore-screen data-screen-title="Da chamada à linha da planilha" aria-label="Ampliar tela: Da chamada à linha da planilha" target="_blank" rel="noopener">
-    <img src="img/20261204/05-linha-do-registro-de-chamada.png" alt="Confira os dois telefones e a duração de 42 segundos no registro de origem." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/05-linha-do-registro-de-chamada.png" alt="Confira os dois telefones e a duração de 42 segundos no registro de origem." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Da chamada à linha da planilha</strong><span>Confira os dois telefones e a duração de 42 segundos no registro de origem.</span><a href="img/20261204/05-linha-do-registro-de-chamada.png" data-explore-screen data-screen-title="Da chamada à linha da planilha" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
-</figure></div></details><details class="ex-media-extra"><summary>Veja também: da planilha Excel ao gráfico</summary><figure class="ex-media-video">
+  <figcaption><strong>Da chamada à linha da planilha</strong><span>Confira os dois telefones e a duração de 42 segundos no registro de origem.</span><a href="img/20261204/05-linha-do-registro-de-chamada.png" data-explore-screen data-screen-title="Da chamada à linha da planilha" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
+</figure></div></details><details class="ex-media-extra" id="importar-excel" data-explore-destination><summary>Veja também: da planilha Excel ao gráfico</summary><figure class="ex-media-video">
   <video id="ex-video-03" data-explore-media-video src="../video/explore-20261204/03-da-planilha-ao-grafico.mp4" poster="img/20261204/posters/15-importar-planilha-excel.jpg" width="1920" height="1080" autoplay muted loop playsinline controls preload="metadata" aria-label="Da planilha Excel ao gráfico" aria-describedby="ex-video-03-caption">
     <track kind="captions" src="legendas/20261204/03-da-planilha-ao-grafico.vtt" srclang="pt-BR" label="Português">
     Seu navegador não suporta vídeos HTML5. <a href="../video/explore-20261204/03-da-planilha-ao-grafico.mp4">Abrir o vídeo</a>.
@@ -2466,15 +2470,15 @@ footer {
   <details class="ex-media-transcript"><summary>Ler a narração do vídeo</summary><p>No painel Dados estruturados, escolha a planilha de exemplo. O Explore apresenta as opções para interpretar as colunas. Revise o mapeamento e confira os nomes na prévia. É aqui que você verifica o conteúdo que vai entrar no gráfico. Depois de importar, o painel confirma a operação. As duas pessoas da planilha aparecem no diagrama.</p></details>
 </figure><figure class="ex-screen">
   <a href="img/20261204/15-importar-planilha-excel.png" class="ex-screen-open" data-explore-screen data-screen-title="Da planilha ao gráfico" aria-label="Ampliar tela: Da planilha ao gráfico" target="_blank" rel="noopener">
-    <img src="img/20261204/15-importar-planilha-excel.png" alt="Revise o mapeamento e os valores que serão importados." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/15-importar-planilha-excel.png" alt="Revise o mapeamento e os valores que serão importados." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Da planilha ao gráfico</strong><span>Revise o mapeamento e os valores que serão importados.</span><a href="img/20261204/15-importar-planilha-excel.png" data-explore-screen data-screen-title="Da planilha ao gráfico" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>Da planilha ao gráfico</strong><span>Revise o mapeamento e os valores que serão importados.</span><a href="img/20261204/15-importar-planilha-excel.png" data-explore-screen data-screen-title="Da planilha ao gráfico" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure></details>
 </div>
         <details class="ex-import-detail" id="importacao-exemplos">
           <summary>Confira os arquivos fictícios usados na demonstração</summary>
           <p>O vídeo usa um cadastro digitalizado de duas páginas e uma planilha de chamadas da pasta Horizonte. Você pode conferir os arquivos que deram origem aos exemplos.</p>
-          <nav class="ex-update-nav" aria-label="Arquivos fictícios da demonstração"><a href="exemplos/20261204/cadastro-horizonte.pdf" target="_blank" rel="noopener">Abrir cadastro em PDF</a><a href="exemplos/20261204/chamadas-horizonte.csv" download>Baixar registros de chamadas em CSV</a></nav>
+          <nav class="ex-update-nav ex-file-nav" aria-label="Arquivos fictícios da demonstração"><a href="exemplos/20261204/cadastro-horizonte.pdf" target="_blank" rel="noopener"><span class="ex-action-icon"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h8l4 4v14H7zM15 3v5h4M3 7v14M10 12h6m-6 4h6"/></svg></span><span class="ex-file-copy"><strong>Abrir cadastro</strong><small>Documento digitalizado · 2 páginas</small></span><span class="ex-file-type">PDF</span></a><a href="exemplos/20261204/chamadas-horizonte.csv" download><span class="ex-action-icon"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></svg></span><span class="ex-file-copy"><strong>Baixar chamadas</strong><small>Registros de telefonia da demonstração</small></span><span class="ex-file-type">CSV</span></a></nav>
         </details>
         <details class="ex-import-detail" id="importacao-formatos">
           <summary>Que arquivos o Explore lê?</summary>
@@ -2501,7 +2505,7 @@ footer {
           <p>Em uma chamada, o analista pode conferir origem, destino, data, hora e duração, quando esses campos constam da fonte. Ao selecionar o vínculo no gráfico, pode voltar à referência do registro que documentou aquela chamada.</p>
           <p>O mesmo princípio vale para outros modelos conhecidos, como arquivos compatíveis de <strong>Relatório de Inteligência Financeira (RIF)</strong>, com comunicações, envolvidos e ocorrências.</p>
         </details>
-        <nav class="ex-update-nav" aria-label="Explore outros recursos de investigação"><a href="#pesquisa-visual">Pesquisa visual no banco</a><a href="#coincidencias">Coincidências</a><a href="#treinamento">Tour e treinamento</a></nav>
+        <nav class="ex-update-nav" aria-label="Explore outros recursos de investigação"><p class="ex-update-nav__title">Continue explorando</p><a href="#pesquisa-visual"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>Pesquisa visual no banco</span></a><a href="#coincidencias"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="m7.5 6 8-1M6 8l5 8m6-9-4 9"/></svg><span>Coincidências</span></a><a href="#treinamento"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5zM6 12v6c4 3 8 3 12 0v-6M22 9v8"/></svg><span>Tour e treinamento</span></a></nav>
       </div>
     </section>
 
@@ -2524,15 +2528,15 @@ footer {
   <details class="ex-media-transcript"><summary>Ler a narração do vídeo</summary><p>Vamos localizar pessoas ligadas a um endereço em São Paulo. Em Pesquisa visual, adicione Pessoa Física e Endereço ao padrão. Ligue os dois tipos com Qualquer vínculo. No endereço, acrescente a condição Cidade contém São Paulo. O próprio painel descreve o padrão em palavras. Confira os tipos, o vínculo e a cidade antes de pesquisar. Neste banco de demonstração, a busca encontrou duas ocorrências. Cada uma mostra a pessoa e o endereço correspondente. Marque uma ocorrência e clique em Plotar. O gráfico recebe somente as duas entidades e o vínculo do par escolhido.</p></details>
 </figure><div class="ex-screens"><figure class="ex-screen">
   <a href="img/20261204/06-pesquisa-visual-padrao.png" class="ex-screen-open" data-explore-screen data-screen-title="Desenhe a pergunta" aria-label="Ampliar tela: Desenhe a pergunta" target="_blank" rel="noopener">
-    <img src="img/20261204/06-pesquisa-visual-padrao.png" alt="Uma pessoa ligada a um endereço cuja cidade contém São Paulo." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/06-pesquisa-visual-padrao.png" alt="Uma pessoa ligada a um endereço cuja cidade contém São Paulo." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Desenhe a pergunta</strong><span>Uma pessoa ligada a um endereço cuja cidade contém São Paulo.</span><a href="img/20261204/06-pesquisa-visual-padrao.png" data-explore-screen data-screen-title="Desenhe a pergunta" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>Desenhe a pergunta</strong><span>Uma pessoa ligada a um endereço cuja cidade contém São Paulo.</span><a href="img/20261204/06-pesquisa-visual-padrao.png" data-explore-screen data-screen-title="Desenhe a pergunta" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure>
 <figure class="ex-screen">
   <a href="img/20261204/07-pesquisa-visual-resultados.png" class="ex-screen-open" data-explore-screen data-screen-title="Confira as ocorrências encontradas" aria-label="Ampliar tela: Confira as ocorrências encontradas" target="_blank" rel="noopener">
-    <img src="img/20261204/07-pesquisa-visual-resultados.png" alt="Escolha uma ocorrência e leve as duas entidades e o vínculo correspondente ao gráfico." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/07-pesquisa-visual-resultados.png" alt="Escolha uma ocorrência e leve as duas entidades e o vínculo correspondente ao gráfico." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Confira as ocorrências encontradas</strong><span>Escolha uma ocorrência e leve as duas entidades e o vínculo correspondente ao gráfico.</span><a href="img/20261204/07-pesquisa-visual-resultados.png" data-explore-screen data-screen-title="Confira as ocorrências encontradas" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>Confira as ocorrências encontradas</strong><span>Escolha uma ocorrência e leve as duas entidades e o vínculo correspondente ao gráfico.</span><a href="img/20261204/07-pesquisa-visual-resultados.png" data-explore-screen data-screen-title="Confira as ocorrências encontradas" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure></div>
 </div>
       </div>
@@ -2713,6 +2717,73 @@ footer {
     .rx-split-media{margin:0}
     @media(max-width:820px){.rx-split{grid-template-columns:minmax(0,1fr)}}
     </style>
+<style id="explore-navigation-style">
+/* Navegação de recursos: a mesma paleta e hierarquia da landing page. */
+.ex-header-actions{display:flex;align-items:center;justify-content:flex-end;gap:.85rem;min-width:0}
+.ex-header-resource{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;padding:.6rem .85rem;border:1px solid var(--border);border-radius:8px;color:var(--muted);font-size:.875rem;font-weight:600;transition:background .2s,border-color .2s}
+.ex-header-resource:hover{background:rgba(30,164,255,.12);border-color:var(--blue);color:var(--white)}
+.ex-header-resource:focus-visible{outline:2px solid #95d7ff;outline-offset:4px}
+.ex-hero-chips a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .85rem;border:1px solid rgba(30,164,255,.22);border-radius:999px;background:rgba(30,164,255,.055);color:var(--white);font-size:.875rem;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
+.ex-hero-chips li{padding:0!important;border:0!important;background:none!important}
+.ex-hero-chips li::before{display:none!important}
+.ex-hero-chips a::before{content:"";width:6px;height:6px;margin-right:.55rem;flex:none;border-radius:50%;background:var(--blue)}
+.ex-hero-chips .is-red a::before{background:var(--red)}
+.ex-hero-chips a:hover{border-color:var(--blue);background:rgba(30,164,255,.15);transform:translateY(-2px)}
+.ex-resource-menu{width:calc(100% - 4rem);max-width:1180px;margin:.5rem auto 1.5rem;border:1px solid var(--border);border-radius:16px;background:linear-gradient(115deg,rgba(30,164,255,.07),transparent 60%),var(--card2);overflow:clip}
+.ex-resource-menu>summary{display:flex;align-items:center;gap:1rem;min-height:92px;padding:1.35rem 1.6rem;cursor:pointer;list-style:none;color:var(--white)}
+.ex-resource-menu>summary::-webkit-details-marker{display:none}
+.ex-resource-menu__icon,.ex-action-icon{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:10px;border:1px solid rgba(30,164,255,.25);background:rgba(30,164,255,.08);color:#73c9ff}
+.ex-icon{width:21px;height:21px;display:block;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ex-resource-menu__heading{display:grid;gap:.3rem;min-width:0;flex:1}
+.ex-resource-menu__heading strong{font-size:1.125rem;font-weight:650;line-height:1.4}
+.ex-resource-menu__heading span{font-size:.875rem;line-height:1.5;color:var(--muted)}
+.ex-resource-menu__toggle{display:grid;place-items:center;min-width:44px;min-height:44px;border:1px solid var(--border);border-radius:50%;color:#73c9ff;transition:background .2s,transform .2s}
+.ex-resource-menu[open]>summary .ex-resource-menu__toggle{transform:rotate(45deg)}
+.ex-resource-menu>summary:hover .ex-resource-menu__toggle{background:rgba(30,164,255,.14)}
+.ex-resource-menu[open]>summary{border-bottom:1px solid var(--border)}
+.ex-resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.75rem 2rem;padding:1.6rem}
+.ex-resource-group{min-width:0}
+.ex-resource-group h3{display:flex;align-items:center;gap:.65rem;margin:0 0 .7rem;color:#73c9ff;font-size:.875rem;line-height:1.5;font-weight:650}
+.ex-resource-group ul{list-style:none;padding:0;margin:0;display:grid;gap:.2rem}
+.ex-resource-group a{display:block;padding:.6rem .7rem;border:1px solid transparent;border-radius:7px;font-size:.9375rem;line-height:1.45;color:var(--muted);text-decoration:none;transition:color .18s,background .18s,border-color .18s}
+.ex-resource-group a:hover{color:var(--white);background:rgba(30,164,255,.1);border-color:rgba(30,164,255,.2)}
+.ex-update-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1.5rem 0 0;padding:1.25rem;border:1px solid var(--border);border-radius:14px;background:var(--card2)}
+.ex-update-nav__title{grid-column:1/-1;font-size:1rem;font-weight:600;color:var(--white);margin:0 0 .25rem}
+.ex-update-nav a{display:flex;align-items:center;gap:.75rem;padding:.9rem 1rem;min-height:64px;min-width:0;border:1px solid var(--border);border-radius:10px;background:rgba(30,164,255,.035);color:var(--white);font-size:.9375rem;font-weight:500;line-height:1.45;text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
+.ex-update-nav a>.ex-icon{color:#73c9ff}
+.ex-update-nav a:hover{border-color:rgba(30,164,255,.65);background:rgba(30,164,255,.1);transform:translateY(-2px)}
+.ex-file-nav{grid-template-columns:repeat(2,minmax(0,1fr));padding:0;border:0;background:none}
+.ex-file-nav a{gap:1rem;padding:1.1rem;background:var(--card2)}
+.ex-file-copy{display:grid;gap:.3rem;flex:1;min-width:0}
+.ex-file-copy strong{font-size:1rem;font-weight:600}
+.ex-file-copy small{font-size:.875rem;font-weight:400;color:var(--muted);line-height:1.5}
+.ex-file-type{font-size:.8125rem;font-weight:650;color:#73c9ff;border:1px solid rgba(30,164,255,.25);border-radius:5px;padding:.25rem .4rem;flex:none}
+.ex-update-link{display:inline-flex;justify-content:center;align-items:center;gap:.5rem;justify-self:start;width:fit-content;max-width:100%;min-height:44px;padding:.6rem .9rem;margin:.45rem 0 0;border:1px solid rgba(30,164,255,.32);border-radius:8px;background:rgba(30,164,255,.065);font-size:.875rem;font-weight:600;line-height:1.45;color:#95d7ff;text-decoration:none;transition:background .2s,border-color .2s,color .2s}
+.ex-update-link .ex-icon{width:18px;height:18px}
+.ex-update-link:hover{color:var(--white);border-color:var(--blue);background:rgba(30,164,255,.16)}
+.ex-screen-open{position:relative;isolation:isolate}
+.ex-screen-open::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(30,164,255,0);background:rgba(5,13,31,0);transition:box-shadow .2s,background .2s}
+.ex-screen-open:hover{opacity:1}
+.ex-screen-open:hover::after,.ex-screen-open:focus-visible::after{box-shadow:inset 0 0 0 2px rgba(30,164,255,.65);background:rgba(5,13,31,.08)}
+.ex-screen-open__hint{position:absolute;right:1rem;bottom:1rem;z-index:1;display:flex;align-items:center;gap:.5rem;min-height:40px;padding:.45rem .7rem;border-radius:8px;background:rgba(5,13,31,.92);border:1px solid rgba(149,215,255,.4);color:var(--white);font-size:.875rem;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s}
+.ex-screen-open:hover .ex-screen-open__hint,.ex-screen-open:focus-visible .ex-screen-open__hint{opacity:1;transform:translateY(0)}
+.ex-media-extra{border:1px solid var(--border);border-radius:12px;padding:0 1.15rem;margin:1rem 0;background:var(--card2)}
+.ex-media-extra>summary,.ex-media-transcript>summary,.ex-import-detail>summary{display:flex;align-items:center;gap:1rem;justify-content:space-between;list-style:none;min-height:56px;padding:.8rem 0;font-size:1rem}
+.ex-media-extra>summary::-webkit-details-marker,.ex-media-transcript>summary::-webkit-details-marker,.ex-import-detail>summary::-webkit-details-marker{display:none}
+.ex-media-extra>summary::after,.ex-media-transcript>summary::after,.ex-import-detail>summary::after{content:"+";flex:none;display:grid;place-items:center;width:30px;height:30px;border:1px solid var(--border);border-radius:50%;color:#73c9ff;font-size:1.2rem;font-weight:400}
+.ex-media-extra[open]>summary::after,.ex-media-transcript[open]>summary::after,.ex-import-detail[open]>summary::after{content:"−"}
+.ex-media-extra>summary:hover,.ex-media-transcript>summary:hover,.ex-import-detail>summary:hover{color:#95d7ff}
+.ex-screen-dialog button:hover{background:rgba(30,164,255,.15);border-color:var(--blue)}
+.ex-resource-menu>summary:focus-visible,.ex-resource-group a:focus-visible,.ex-hero-chips a:focus-visible,.ex-update-link:focus-visible,.ex-update-nav a:focus-visible{outline:2px solid #95d7ff;outline-offset:4px}
+[data-explore-destination]{scroll-margin-top:100px}
+[data-explore-destination]:target{outline:2px solid rgba(30,164,255,.65);outline-offset:8px}
+@media(max-width:900px){.ex-resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ex-update-nav:not(.ex-file-nav){grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.nav-inner{padding:.85rem 1rem;gap:.75rem}.nav-inner .brand{min-width:0}.nav-inner .brand-name{display:none}.ex-header-resource span{display:none}.ex-header-resource{padding:.6rem}.ex-header-actions{gap:.5rem}.nav-inner .explore-cta{font-size:.75rem;padding:.65rem .8rem}}
+@media(max-width:560px){.ex-resource-menu{width:calc(100% - 2rem);margin-top:0}.ex-resource-menu>summary{padding:1rem;gap:.7rem}.ex-resource-menu__heading strong{font-size:1rem}.ex-resource-menu__icon{display:none}.ex-resource-grid{grid-template-columns:minmax(0,1fr);padding:1rem;gap:1.3rem}.ex-file-nav{grid-template-columns:minmax(0,1fr)}.ex-update-nav{padding:1rem}.ex-file-nav{padding:0}.ex-hero-chips{gap:.5rem!important}.ex-hero-chips a{font-size:.875rem;padding:.5rem .7rem}.ex-file-nav a{flex-wrap:wrap}}
+@media(hover:none){.ex-screen-open__hint{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.ex-hero-chips a,.ex-resource-menu__toggle,.ex-resource-group a,.ex-update-nav a,.ex-update-link,.ex-screen-open::after,.ex-screen-open__hint{transition:none}.ex-hero-chips a:hover,.ex-update-nav a:hover{transform:none}}
+
+</style>
     <section class="rx-show" id="face-expand" style="background:var(--card2)">
       <div class="rx-wrap rx-split">
         <div class="rx-split-text">
@@ -2738,56 +2809,56 @@ footer {
         <h2 class="section-title">O que o SEEAI EXPLORE entrega hoje</h2>
         <p class="section-sub">Capacidades disponíveis na plataforma para apoiar investigações reais — da exploração visual às análises sobre o grafo e às evidências que sustentam cada resultado.</p>
         <div class="ex-features">
-          <div class="ex-feature">
+          <div class="ex-feature" id="grafos-2d-3d" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">01</div>
             <div class="ex-feat-icon">🕸</div>
             <div class="ex-feat-title">Investigação visual em grafos 3D/2D</div>
             <div class="ex-feat-desc">Explore redes complexas de entidades e vínculos em um ambiente interativo. Navegue, selecione, filtre e organize informações para compreender estruturas difíceis de perceber em visualizações tradicionais.</div>
             <span class="ex-tag">3D/2D interativo</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="analise-redes" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">02</div>
             <div class="ex-feat-icon">📈</div>
             <div class="ex-feat-title">Analytics investigativo sobre o grafo</div>
             <div class="ex-feat-desc">A plataforma analisa características reais da rede para revelar entidades mais conectadas, pontos de articulação, estruturas relevantes, comunidades, caminhos, vizinhanças e componentes do grafo.</div>
             <span class="ex-tag">Estrutura e centralidade</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="comunidades-caminhos" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">03</div>
             <div class="ex-feat-icon">🧭</div>
             <div class="ex-feat-title">Comunidades e caminhos</div>
             <div class="ex-feat-desc">Identifique agrupamentos naturais de entidades, compare comunidades e investigue como duas entidades estão relacionadas — quais elementos participam de uma determinada cadeia de vínculos.</div>
             <span class="ex-tag">Comunidades · Caminhos</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="mapas-linha-tempo" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">04</div>
             <div class="ex-feat-icon">⏱</div>
             <div class="ex-feat-title">Análise temporal, geográfica e transacional</div>
             <div class="ex-feat-desc">Explore acontecimentos na sua dimensão temporal, acrescente contexto espacial a partir de localizações e examine participantes, relações e padrões presentes em informações transacionais.</div>
             <span class="ex-tag">Tempo · Lugar · Transação</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="assistente-analises" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">05</div>
             <div class="ex-feat-icon">🤖</div>
             <div class="ex-feat-title">Assistente IA</div>
             <div class="ex-feat-desc">A IA atua sobre resultados analíticos produzidos pelo SEEAI para ajudar a interpretar estruturas, relações e situações relevantes — apresentando achados, hipóteses e contextos que merecem atenção, sem substituir a análise humana.</div>
             <span class="ex-tag">IA com fundamento</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="fidelidade-evidencia" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">06</div>
             <div class="ex-feat-icon">🎯</div>
             <div class="ex-feat-title">Fidelidade entre análise e evidência</div>
             <div class="ex-feat-desc">Entidades, vínculos, direções, comunidades e quantidades representam o contexto factual analisado. A plataforma preserva a correspondência entre o que a análise identificou e o que é apresentado — sem criar relações artificiais para melhorar a aparência.</div>
             <span class="ex-tag">Rastreabilidade</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="enriquecimento" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">07</div>
             <div class="ex-feat-icon">🔌</div>
             <div class="ex-feat-title">Conectores e enriquecimento</div>
             <div class="ex-feat-desc">Consulte fontes e serviços externos por meio de conectores, enriquecendo a investigação com novas entidades, propriedades e relacionamentos conforme as fontes disponíveis e autorizadas.</div>
             <span class="ex-tag">APIs e fontes externas</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="permissoes-dados" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">08</div>
             <div class="ex-feat-icon">🗄</div>
             <div class="ex-feat-title">Casos, evidências e banco multi-schema</div>
@@ -2819,70 +2890,70 @@ footer {
         <h2 class="section-title">Novos recursos, já disponíveis na plataforma</h2>
         <p class="section-sub">Capacidades recentes do SEEAI EXPLORE para acelerar a investigação — da importação de documentos ao monitoramento, dos padrões financeiros à emissão de relatórios com dados protegidos.</p>
         <div class="ex-features">
-          <div class="ex-feature">
+          <div class="ex-feature" id="dashboard" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">01</div>
             <div class="ex-feat-icon">📊</div>
             <div class="ex-feat-title">Dashboard analítico sobre o gráfico</div>
             <div class="ex-feat-desc">Gráficos de pizza, barras, sazonalidade, linha do tempo e mapas de calor, calculados sobre o gráfico aberto. Você escolhe a paleta de cores.</div>
             <span class="ex-tag">Dashboard sobre o grafo</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="assistente-chat" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">02</div>
             <div class="ex-feat-icon" aria-hidden="true">IA</div>
             <div class="ex-feat-title">Assistente SEEAI no chat</div>
             <div class="ex-feat-desc">Pergunte, por exemplo: <q>Quem são os influenciadores deste gráfico?</q> O Assistente explica o contexto e executa análises usando as funções da plataforma, ao lado do analista.</div>
             <span class="ex-tag">Perguntas e análises pelo chat</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="banco-integrado" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">03</div>
             <div class="ex-feat-icon">💾</div>
             <div class="ex-feat-title">Banco de dados integrado</div>
             <div class="ex-feat-desc">Os trabalhos ficam salvos e recuperáveis no servidor, prontos para retomar a investigação de onde parou.</div>
             <span class="ex-tag">Trabalhos no servidor</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="relatorio-investigativo" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">04</div>
             <div class="ex-feat-icon">📄</div>
             <div class="ex-feat-title">Relatório Investigativo</div>
             <div class="ex-feat-desc">Relatório montado a partir do gráfico, com tópicos selecionáveis, exportado em PDF e DOCX.</div>
             <span class="ex-tag">PDF · DOCX</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="estudio-importacao-cartao" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">05</div>
             <div class="ex-feat-icon">📎</div>
             <div class="ex-feat-title">Estúdio de Importação de Documentos</div>
             <div class="ex-feat-desc">De arquivos e pastas a um gráfico com a origem de cada informação. Confira o Resumo do lote, revise os achados e consulte a origem de entidades e vínculos depois de importar.</div>
-            <a class="ex-update-link" href="#importacao-documentos">Conhecer o Estúdio de Importação de Documentos</a>
+            <a class="ex-update-link" href="#importacao-documentos"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h8l4 4v14H7zM15 3v5h4M3 7v14M10 12h6m-6 4h6"/></svg><span>Conhecer a importação</span></a>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="monitoramento-alertas" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">06</div>
             <div class="ex-feat-icon">🔔</div>
             <div class="ex-feat-title">Suas regras trabalhando enquanto você investiga</div>
             <div class="ex-feat-desc">Crie consultas salvas uma vez — por exemplo, "endereço com 2 ou mais empresas" ou "telefone usado por 3 ou mais pessoas" — e listas de vigilância de CPF, CNPJ, telefone, placa, e-mail, conta ou chave PIX. As regras ficam no seu perfil e acompanham qualquer estação. Ao abrir um gráfico ou importar dados, o Explore avisa o que encontrou, e "Focar no gráfico" leva direto às entidades envolvidas.</div>
             <span class="ex-tag">Monitoramento · consultas e vigilância</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="fluxos-financeiros" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">07</div>
             <div class="ex-feat-icon">💹</div>
             <div class="ex-feat-title">Padrões financeiros prontos, com explicação</div>
             <div class="ex-feat-desc">Oito padrões prontos para uso: fracionamento (smurfing), ida e volta, triangulação / fluxo circular, conta de passagem, pico de movimentação, convergência e dispersão, reativação de conta e valor atípico. Cada padrão explica o que é, por que importa e como ler o resultado, com parâmetros ajustáveis. Os resultados são indícios para análise — não detecção automática, prova ou conclusão.</div>
             <span class="ex-tag">Indícios para análise</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="notas-hipoteses" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">08</div>
             <div class="ex-feat-icon">📝</div>
             <div class="ex-feat-title">O raciocínio da investigação, registrado no gráfico</div>
             <div class="ex-feat-desc">Botão direito em uma entidade ou vínculo para registrar uma nota ou uma hipótese — aberta, sustentada ou refutada — com referências a documentos, links e citações. Um marcador discreto mostra onde há anotações; as notas são salvas junto com o trabalho e podem ir para o relatório.</div>
             <span class="ex-tag">Notas · Hipóteses</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="busca-rapida" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">09</div>
             <div class="ex-feat-icon">🔍</div>
             <div class="ex-feat-title">Busca rápida ampliada</div>
             <div class="ex-feat-desc">Encontra a entidade por qualquer informação: nome, CPF ou CNPJ com ou sem pontuação, endereço sem acento, valores, propriedades e o texto das notas.</div>
             <span class="ex-tag">Busca por qualquer dado</span>
           </div>
-          <div class="ex-feature">
+          <div class="ex-feature" id="relatorio-protegido" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">10</div>
             <div class="ex-feat-icon">🛡</div>
             <div class="ex-feat-title">Relatório com dados protegidos</div>
@@ -2940,15 +3011,15 @@ footer {
   <details class="ex-media-transcript"><summary>Ler a narração do vídeo</summary><p>Abra Coincidências no diagrama para examinar registros com dados em comum. Escolha uma sugestão para ver o par. Em Revisar, o painel coloca as duas entidades lado a lado e mostra quais atributos levaram à sugestão. Leia os critérios e confira os dados de cada registro. O grau de semelhança orienta a revisão da identidade.</p></details>
 </figure><div class="ex-screens"><figure class="ex-screen">
   <a href="img/20261204/08-coincidencias-no-diagrama.png" class="ex-screen-open" data-explore-screen data-screen-title="Coincidências no diagrama" aria-label="Ampliar tela: Coincidências no diagrama" target="_blank" rel="noopener">
-    <img src="img/20261204/08-coincidencias-no-diagrama.png" alt="Abra o par sugerido e revise os atributos que os registros têm em comum." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/08-coincidencias-no-diagrama.png" alt="Abra o par sugerido e revise os atributos que os registros têm em comum." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Coincidências no diagrama</strong><span>Abra o par sugerido e revise os atributos que os registros têm em comum.</span><a href="img/20261204/08-coincidencias-no-diagrama.png" data-explore-screen data-screen-title="Coincidências no diagrama" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>Coincidências no diagrama</strong><span>Abra o par sugerido e revise os atributos que os registros têm em comum.</span><a href="img/20261204/08-coincidencias-no-diagrama.png" data-explore-screen data-screen-title="Coincidências no diagrama" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure>
 <figure class="ex-screen">
   <a href="img/20261204/09-coincidencias-no-banco.png" class="ex-screen-open" data-explore-screen data-screen-title="Coincidências em outros trabalhos" aria-label="Ampliar tela: Coincidências em outros trabalhos" target="_blank" rel="noopener">
-    <img src="img/20261204/09-coincidencias-no-banco.png" alt="Confira o identificador coincidente e o diagrama de origem, respeitando o acesso da conta." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/09-coincidencias-no-banco.png" alt="Confira o identificador coincidente e o diagrama de origem, respeitando o acesso da conta." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Coincidências em outros trabalhos</strong><span>Confira o identificador coincidente e o diagrama de origem, respeitando o acesso da conta.</span><a href="img/20261204/09-coincidencias-no-banco.png" data-explore-screen data-screen-title="Coincidências em outros trabalhos" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>Coincidências em outros trabalhos</strong><span>Confira o identificador coincidente e o diagrama de origem, respeitando o acesso da conta.</span><a href="img/20261204/09-coincidencias-no-banco.png" data-explore-screen data-screen-title="Coincidências em outros trabalhos" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure></div>
 </div>
       </div>
@@ -3002,22 +3073,22 @@ footer {
         <h2 class="section-title">Do grafo ao documento formal</h2>
         <p class="section-sub">HTML navegável, PDF, Excel e relatórios para compartilhar os resultados da investigação conforme a necessidade.</p>
         <div class="ex-artifacts">
-          <div class="ex-artifact blue">
+          <div class="ex-artifact blue" id="exportar-html" data-explore-destination tabindex="-1">
             <div class="ex-artifact-bg">HTML</div>
             <h3>Artefato HTML 3D</h3>
             <p>Exporte o grafo como arquivo HTML interativo e autônomo. O destinatário abre no browser, navega e explora a rede completa — sem instalar nada, sem login.</p>
           </div>
-          <div class="ex-artifact red">
+          <div class="ex-artifact red" id="exportar-pdf" data-explore-destination tabindex="-1">
             <div class="ex-artifact-bg">PDF</div>
             <h3>Exportação em PDF</h3>
             <p>Gere PDFs com o grafo como imagem de alta qualidade. Prontos para juntada em processos, apresentações executivas e registros formais de investigação.</p>
           </div>
-          <div class="ex-artifact purple">
+          <div class="ex-artifact purple" id="fichas-investigativas" data-explore-destination tabindex="-1">
             <div class="ex-artifact-bg">REL</div>
             <h3>Relatório Investigativo e fichas</h3>
             <p>Relatórios em PDF e DOCX com entidades, vínculos, achados e narrativa. Entre os modelos, há fichas investigativas de pessoa física e jurídica produzidas a partir do gráfico.</p>
           </div>
-          <div class="ex-artifact blue">
+          <div class="ex-artifact blue" id="exportar-excel" data-explore-destination tabindex="-1">
             <div class="ex-artifact-bg" aria-hidden="true">XLSX</div>
             <h3>Exportação em Excel</h3>
             <p>O Estúdio de Exportação permite conferir as planilhas e colunas antes de gerar o XLSX. Revise a prévia e escolha o conteúdo da entrega.</p>
@@ -3033,15 +3104,15 @@ footer {
   <details class="ex-media-transcript"><summary>Ler a narração do vídeo</summary><p>Na opção Gráfico HTML, ajuste a apresentação e confira a prévia interativa antes de exportar. No PDF, escolha o papel e a orientação. Atualize a prévia para ver como o gráfico vai ocupar a página. Em Excel, confira quais colunas vão para a planilha. Depois de revisar as opções, use Exportar Excel.</p></details>
 </figure><div class="ex-screens"><figure class="ex-screen">
   <a href="img/20261204/11-exportacao-excel.png" class="ex-screen-open" data-explore-screen data-screen-title="Confira as colunas antes de exportar" aria-label="Ampliar tela: Confira as colunas antes de exportar" target="_blank" rel="noopener">
-    <img src="img/20261204/11-exportacao-excel.png" alt="A prévia de Excel mostra como os registros do gráfico serão apresentados na planilha." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/11-exportacao-excel.png" alt="A prévia de Excel mostra como os registros do gráfico serão apresentados na planilha." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Confira as colunas antes de exportar</strong><span>A prévia de Excel mostra como os registros do gráfico serão apresentados na planilha.</span><a href="img/20261204/11-exportacao-excel.png" data-explore-screen data-screen-title="Confira as colunas antes de exportar" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>Confira as colunas antes de exportar</strong><span>A prévia de Excel mostra como os registros do gráfico serão apresentados na planilha.</span><a href="img/20261204/11-exportacao-excel.png" data-explore-screen data-screen-title="Confira as colunas antes de exportar" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure>
 <figure class="ex-screen">
   <a href="img/20261204/12-ficha-da-pessoa.png" class="ex-screen-open" data-explore-screen data-screen-title="Do gráfico à ficha da pessoa" aria-label="Ampliar tela: Do gráfico à ficha da pessoa" target="_blank" rel="noopener">
-    <img src="img/20261204/12-ficha-da-pessoa.png" alt="Selecione a entidade e confira o conteúdo da ficha investigativa." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/12-ficha-da-pessoa.png" alt="Selecione a entidade e confira o conteúdo da ficha investigativa." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Do gráfico à ficha da pessoa</strong><span>Selecione a entidade e confira o conteúdo da ficha investigativa.</span><a href="img/20261204/12-ficha-da-pessoa.png" data-explore-screen data-screen-title="Do gráfico à ficha da pessoa" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>Do gráfico à ficha da pessoa</strong><span>Selecione a entidade e confira o conteúdo da ficha investigativa.</span><a href="img/20261204/12-ficha-da-pessoa.png" data-explore-screen data-screen-title="Do gráfico à ficha da pessoa" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure></div>
 </div>
       </div>
@@ -3058,15 +3129,15 @@ footer {
         <div id="treinamento-midia" class="ex-media-grid" data-media-ready="true">
 <div class="ex-screens"><figure class="ex-screen">
   <a href="img/20261204/13-tour-guiado.png" class="ex-screen-open" data-explore-screen data-screen-title="Conheça a interface no tour" aria-label="Ampliar tela: Conheça a interface no tour" target="_blank" rel="noopener">
-    <img src="img/20261204/13-tour-guiado.png" alt="Uma rede de demonstração acompanha a visita guiada pelos controles da ferramenta." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/13-tour-guiado.png" alt="Uma rede de demonstração acompanha a visita guiada pelos controles da ferramenta." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Conheça a interface no tour</strong><span>Uma rede de demonstração acompanha a visita guiada pelos controles da ferramenta.</span><a href="img/20261204/13-tour-guiado.png" data-explore-screen data-screen-title="Conheça a interface no tour" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>Conheça a interface no tour</strong><span>Uma rede de demonstração acompanha a visita guiada pelos controles da ferramenta.</span><a href="img/20261204/13-tour-guiado.png" data-explore-screen data-screen-title="Conheça a interface no tour" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure>
 <figure class="ex-screen">
   <a href="img/20261204/14-treinamento-basico.png" class="ex-screen-open" data-explore-screen data-screen-title="Trilha básica de 18 aulas" aria-label="Ampliar tela: Trilha básica de 18 aulas" target="_blank" rel="noopener">
-    <img src="img/20261204/14-treinamento-basico.png" alt="O aluno acompanha as etapas concluídas e retoma de onde parou." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/14-treinamento-basico.png" alt="O aluno acompanha as etapas concluídas e retoma de onde parou." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Trilha básica de 18 aulas</strong><span>O aluno acompanha as etapas concluídas e retoma de onde parou.</span><a href="img/20261204/14-treinamento-basico.png" data-explore-screen data-screen-title="Trilha básica de 18 aulas" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>Trilha básica de 18 aulas</strong><span>O aluno acompanha as etapas concluídas e retoma de onde parou.</span><a href="img/20261204/14-treinamento-basico.png" data-explore-screen data-screen-title="Trilha básica de 18 aulas" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure></div>
 </div>
       </div>
@@ -3193,9 +3264,9 @@ footer {
         <div id="auditoria-midia" class="ex-media-grid" data-media-ready="true">
 <figure class="ex-screen ex-screen-featured">
   <a href="img/20261204/10-auditoria-por-evento.png" class="ex-screen-open" data-explore-screen data-screen-title="Auditoria por evento" aria-label="Ampliar tela: Auditoria por evento" target="_blank" rel="noopener">
-    <img src="img/20261204/10-auditoria-por-evento.png" alt="O administrador confere usuário, data, conector, valor pesquisado e resultado da ação." width="1920" height="1080" loading="lazy" decoding="async">
+    <img src="img/20261204/10-auditoria-por-evento.png" alt="O administrador confere usuário, data, conector, valor pesquisado e resultado da ação." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Auditoria por evento</strong><span>O administrador confere usuário, data, conector, valor pesquisado e resultado da ação.</span><a href="img/20261204/10-auditoria-por-evento.png" data-explore-screen data-screen-title="Auditoria por evento" class="ex-update-link" target="_blank" rel="noopener">Ampliar tela em Full HD</a></figcaption>
+  <figcaption><strong>Auditoria por evento</strong><span>O administrador confere usuário, data, conector, valor pesquisado e resultado da ação.</span><a href="img/20261204/10-auditoria-por-evento.png" data-explore-screen data-screen-title="Auditoria por evento" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure>
 </div>
       </div>
@@ -3306,6 +3377,34 @@ footer {
 })();
 </script>
 
+<script id="explore-resource-navigation">
+(() => {
+  const menu = document.getElementById('ex-resource-menu');
+  function revealDestination(hash, focus) {
+    if (!hash || hash === '#') return;
+    let destination;
+    try { destination = document.getElementById(decodeURIComponent(hash.slice(1))); } catch { return; }
+    if (!destination) return;
+    if (destination instanceof HTMLDetailsElement) destination.open = true;
+    for (let node = destination.parentElement; node; node = node.parentElement) {
+      if (node instanceof HTMLDetailsElement) node.open = true;
+    }
+    if (focus) requestAnimationFrame(() => {
+      if (!destination.hasAttribute('tabindex')) destination.setAttribute('tabindex', '-1');
+      destination.focus({ preventScroll: true });
+      destination.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
+    });
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (menu && link.closest('.ex-resource-grid')) menu.open = false;
+    revealDestination(link.getAttribute('href'), true);
+  });
+  window.addEventListener('hashchange', () => revealDestination(location.hash, true));
+  revealDestination(location.hash, Boolean(location.hash));
+})();
+</script>
 </body>
 </html>
 
