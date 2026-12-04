@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <title>SEEAI EXPLORE | Inteligência Investigativa para Compreender Relações e Apoiar Decisões</title>
-  <meta name="description" content="Plataforma de inteligência investigativa que transforma dados conectados em contexto. Exploração de grafos 3D, analytics investigativo, IA com fundamento e evidências visuais 2D — para fraude, PLD/FT, OSINT, seguros, compliance e segurança pública." />
+  <meta name="description" content="Importe documentos, planilhas e imagens para um gráfico investigativo. Confira a origem de entidades e vínculos, pesquise relações e organize casos no SEEAI EXPLORE." />
   <meta name="keywords" content="inteligência investigativa, análise de vínculos, contexto investigativo, grafo 3D investigativo, analytics de grafo, prevenção a fraudes, investigação de lavagem de dinheiro, PLD FT, OSINT e análise de redes, link analysis, fraude em seguros, crimes financeiros, evidência visual, IA investigativa explicável, SEEAI EXPLORE" />
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
   <link rel="canonical" href="https://seeaidata.com.br/explore/" />
@@ -2256,6 +2256,7 @@ footer {
           Dentro do SEEAI EXPLORE, o Assistente SEEAI entende seus dados, sugere ações e executa análises no gráfico a seu pedido, em linguagem natural. Ele trabalha sobre os fatos e os resultados calculados pela plataforma, apoiando o analista sem substituir a decisão. Você pede; ele faz, e mostra no gráfico o que sustenta cada achado.
           <strong style="color:#fff">O assistente acelera o trabalho; a decisão permanece humana.</strong>
         </p>
+        <p class="section-sub ex-assistant-question">Pergunte no chat: <q>Quem são os influenciadores deste gráfico?</q> O Assistente SEEAI usa as funções de análise da plataforma para explicar o resultado e seu contexto.</p>
         <div class="ex-ia-grid">
           <ul class="ex-ia-list">
             <li class="ex-ia-item">
@@ -2313,6 +2314,112 @@ footer {
             <span class="ex-tag">Evidência factual</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Importação e rastreabilidade: conteúdo da R20, governança 06e6c66. -->
+    <style>
+    .ex-import-title{max-width:28ch}
+    .ex-import-tagline{font-size:clamp(1.2rem,2.3vw,1.65rem);line-height:1.4;color:var(--white);max-width:46ch;margin:1.1rem 0}
+    .ex-import-copy{font-size:1rem;line-height:1.7;color:var(--muted);max-width:74ch;margin:1.2rem 0}
+    .ex-import-copy strong,.ex-import-copy b{color:var(--white)}
+    .ex-import-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.8rem;list-style:none;padding:0;margin:2.5rem 0}
+    .ex-import-steps li{min-width:0;border-top:2px solid var(--blue);padding-top:1.2rem}
+    .ex-import-steps h3,.ex-origin-example h3,.ex-import-detail h3,.ex-update-feature h3{color:var(--white);font-size:1.25rem;line-height:1.35;margin:0 0 .8rem}
+    .ex-import-steps p,.ex-origin-example dd,.ex-update-feature p{font-size:1rem;line-height:1.65;color:var(--muted)}
+    .ex-origin-example{background:var(--card2);color:var(--white);border:1px solid var(--border);border-radius:1rem;padding:1.8rem;margin:2rem 0}
+    .ex-origin-example dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:1.4rem 0 0}
+    .ex-origin-example dt{font-weight:600;color:var(--white);margin-bottom:.5rem}
+    .ex-origin-example dd{margin:0}
+    .ex-origin-note{color:var(--muted);font-size:.9rem;line-height:1.5;margin:1rem 0 0}
+    .ex-import-detail{border-top:1px solid var(--border);padding:1.3rem 0;color:var(--muted)}
+    .ex-import-detail:last-of-type{border-bottom:1px solid var(--border)}
+    .ex-import-detail summary{font-size:1.1rem;line-height:1.5;font-weight:600;color:var(--white);cursor:pointer;padding:.2rem 0}
+    .ex-import-detail summary:focus-visible{outline:2px solid var(--blue);outline-offset:5px}
+    .ex-import-detail[open] summary{margin-bottom:1rem}
+    .ex-import-detail p{font-size:1rem;line-height:1.7;max-width:74ch;margin:1rem 0}
+    .ex-format-table{width:100%;border-collapse:collapse;table-layout:fixed;margin:1.2rem 0;color:var(--muted);font-size:1rem;line-height:1.6}
+    .ex-format-table caption{text-align:left;color:var(--white);padding-bottom:1rem}
+    .ex-format-table th,.ex-format-table td{text-align:left;vertical-align:top;border-bottom:1px solid var(--border);padding:1rem;overflow-wrap:break-word}
+    .ex-format-table th{color:var(--white);font-weight:600}
+    .ex-format-table th:first-child{width:29%}
+    .ex-format-table td strong{color:var(--white)}
+    .ex-update-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2.4rem;align-items:start}
+    .ex-update-feature{border-top:1px solid var(--border);padding-top:1.5rem}
+    .ex-update-feature p+p{margin-top:1rem}
+    .ex-update-feature ul{padding-left:1.2rem;margin-top:1rem;color:var(--muted);line-height:1.7;font-size:1rem}
+    .ex-update-link{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+    .ex-update-link:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+    .ex-update-nav{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;margin:1.5rem 0 0;font-size:1rem}
+    .ex-update-nav a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+    .ex-update-nav a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+    .ex-assistant-question q{color:var(--white)}
+    .ex-media-grid[hidden]{display:none}
+    #artefatos .ex-artifacts{grid-template-columns:repeat(2,minmax(0,1fr))}
+    @media(max-width:768px){.ex-import-steps,.ex-update-layout,.ex-origin-example dl,#artefatos .ex-artifacts{grid-template-columns:minmax(0,1fr)}.ex-origin-example{padding:1.3rem}.ex-format-table th,.ex-format-table td{padding:.8rem .5rem}.ex-format-table th:first-child{width:34%}}
+    </style>
+    <section class="section-block" id="importacao-documentos" aria-labelledby="importacao-documentos-titulo">
+      <div class="section-large">
+        <h2 class="section-title ex-import-title" id="importacao-documentos-titulo">Estúdio de Importação de Documentos</h2>
+        <p class="ex-import-tagline">De arquivos e pastas a um gráfico com a origem de cada informação.</p>
+        <p class="section-sub">Transforme documentos, planilhas e imagens em um gráfico investigativo. Confira a origem de cada entidade e de cada vínculo.</p>
+        <p class="ex-import-copy">Uma investigação pode começar com uma pasta inteira. Selecione um arquivo, arraste vários de uma vez ou escolha uma pasta com suas subpastas. O Estúdio lê o material e apresenta um <strong>Resumo do lote</strong>. Antes de importar, você vê quantas pessoas, empresas, telefones e outras entidades foram identificadas, quantos vínculos foram sugeridos e quais arquivos precisam de conferência.</p>
+        <ol class="ex-import-steps" aria-label="Etapas da importação de documentos">
+          <li><h3>Escolha arquivos ou uma pasta</h3><p>Reúna documentos, imagens e tabelas em um lote. A escolha de pasta também percorre as subpastas.</p></li>
+          <li><h3>Confira o Resumo do lote</h3><p>Revise achados, entidades por tipo, modelos reconhecidos e avisos. Abra um trecho, ajuste o tipo e escolha o que entra no gráfico.</p></li>
+          <li><h3>Volte à origem dos dados</h3><p>Depois de importar, selecione uma entidade ou um vínculo e abra <strong>Detalhes → Origem dos dados</strong>.</p></li>
+        </ol>
+        <aside class="ex-origin-example" aria-labelledby="origem-exemplo-titulo">
+          <h3 id="origem-exemplo-titulo">De onde veio este vínculo?</h3>
+          <p class="ex-import-copy">Conforme a fonte, o Explore mostra o arquivo, a página do PDF, a aba e a linha da planilha, o cabeçalho da mensagem ou o item dentro de um ZIP. Quando várias fontes sustentam o mesmo registro, suas referências ficam reunidas. O vínculo também guarda sua própria origem.</p>
+          <dl>
+            <div><dt>Um telefone encontrado por OCR</dt><dd>A referência permite conferir a página digitalizada do PDF em que o telefone apareceu.</dd></div>
+            <div><dt>Uma chamada representada por um vínculo</dt><dd>A referência permite voltar à aba e à linha da planilha que documentou a ligação.</dd></div>
+          </dl>
+          <p class="ex-origin-note">Exemplos ilustrativos. As referências disponíveis dependem do conteúdo e do modelo reconhecido.</p>
+        </aside>
+        <!-- Mídias serão inseridas com capturas reais: vídeo principal e três telas. Ver docs/site-explore/IMPORTACAO_MIDIAS_20261204.md. -->
+        <div id="importacao-midia" class="ex-media-grid" data-media-slot="importacao-principal" hidden></div>
+        <div id="importacao-capturas" class="ex-media-grid" data-media-slot="importacao-capturas" hidden></div>
+        <details class="ex-import-detail" id="importacao-formatos">
+          <summary>Que arquivos o Explore lê?</summary>
+          <table class="ex-format-table">
+            <caption>Exemplos de materiais compatíveis, conforme o conteúdo e o modelo de leitura.</caption>
+            <thead><tr><th scope="col">Material</th><th scope="col">Exemplos e o que o analista pode aproveitar</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Documentos e apresentações</th><td>PDF, Word (DOC e DOCX), ODT, RTF, PowerPoint (PPTX), HTML salvo e textos TXT, MD ou LOG. O Estúdio identifica ocorrências como CPF, CNPJ, telefone, e-mail e placa, conforme o conteúdo e os tipos usados no gráfico.</td></tr>
+              <tr><th scope="row">Imagens e digitalizações</th><td>PDF escaneado, PNG, JPEG e TIFF, inclusive TIFF com várias páginas. O OCR reconhece texto em português e conserva a referência à página ou imagem de origem.</td></tr>
+              <tr><th scope="row">E-mails, conversas e contatos</th><td>EML, mensagens do Outlook em MSG, conversas exportadas do WhatsApp em TXT e contatos vCard. Em um e-mail, os campos de remetente e destinatário podem sustentar um vínculo de comunicação.</td></tr>
+              <tr><th scope="row">Planilhas, tabelas e bases</th><td>Excel (XLS e XLSX), planilhas ODS, CSV, TSV, JSON, XML tabular e arquivos de banco SQLite. Em <strong>Documentos</strong>, o Explore reconhece modelos conhecidos. Em <strong>Dados estruturados</strong>, o analista decide o que cada coluna representa e pode reutilizar esse mapeamento.</td></tr>
+              <tr><th scope="row">Lotes compactados</th><td>Arquivos ZIP com itens compatíveis. Um achado pode indicar tanto o pacote recebido quanto o arquivo que estava dentro dele.</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details class="ex-import-detail" id="importacao-ocr">
+          <summary>Como funciona o OCR?</summary>
+          <p>Um mesmo PDF pode ter uma primeira página com texto selecionável e uma segunda que é apenas uma digitalização. O Explore lê diretamente o texto da primeira e aplica OCR à segunda. Ao revisar um telefone ou e-mail encontrado, o analista consegue ver em qual página ele apareceu e se a leitura veio do OCR.</p>
+          <p>O reconhecimento acontece no próprio ambiente do Explore. Os originais permanecem no computador do usuário e o servidor descarta as cópias temporárias ao fim da leitura. A qualidade da digitalização influencia o resultado, especialmente em nomes e números. Quando a leitura é parcial, o Estúdio avisa e preserva o que conseguiu extrair.</p>
+        </details>
+        <details class="ex-import-detail" id="importacao-telefonia">
+          <summary>Registros de telefonia e outros modelos conhecidos</summary>
+          <p>O Explore reconhece modelos compatíveis de registros telefônicos <strong>CDR</strong> e arquivos <strong>XML do SITTEL</strong>. Ele distingue chamadas realizadas e recebidas, SMS, sessões de dados, cadastros de assinantes e estações rádio base.</p>
+          <p>Em uma chamada, o analista pode conferir origem, destino, data, hora e duração, quando esses campos constam da fonte. Ao selecionar o vínculo no gráfico, pode voltar à referência do registro que documentou aquela chamada.</p>
+          <p>O mesmo princípio vale para outros modelos conhecidos, como arquivos compatíveis de <strong>Relatório de Inteligência Financeira (RIF)</strong>, com comunicações, envolvidos e ocorrências.</p>
+        </details>
+        <nav class="ex-update-nav" aria-label="Explore outros recursos de investigação"><a href="#pesquisa-visual">Pesquisa visual no banco</a><a href="#coincidencias">Coincidências</a><a href="#treinamento">Tour e treinamento</a></nav>
+      </div>
+    </section>
+
+    <section class="section-block alt1" id="pesquisa-visual" aria-labelledby="pesquisa-visual-titulo">
+      <div class="section-large">
+        <h2 class="section-title" id="pesquisa-visual-titulo">Pesquisa visual no banco</h2>
+        <p class="section-sub">Desenhe o que deseja encontrar. O Explore procura o padrão nos casos e diagramas que o usuário pode consultar.</p>
+        <div class="ex-update-layout">
+          <article class="ex-update-feature"><h3>Uma pergunta feita com relações</h3><p>Por exemplo: uma pessoa ligada a um endereço cuja cidade contém <q>São Paulo</q>. Monte o padrão com entidades, vínculos e condições, execute a pesquisa e leve uma ocorrência encontrada ao gráfico.</p></article>
+          <article class="ex-update-feature"><h3>Resultados dentro do seu acesso</h3><p>A consulta respeita os casos, diagramas e registros autorizados para aquela conta. O padrão desenhado ajuda o analista a conferir por que uma ocorrência foi encontrada.</p></article>
+        </div>
+        <!-- Captura do padrão e ocorrência lado a lado; vídeo real de 30 a 45 segundos. -->
+        <div id="pesquisa-visual-midia" class="ex-media-grid" data-media-slot="pesquisa-visual" hidden></div>
       </div>
     </section>
 
@@ -2494,17 +2601,17 @@ footer {
     <section class="rx-show" id="face-expand" style="background:var(--card2)">
       <div class="rx-wrap rx-split">
         <div class="rx-split-text">
-          <h2 class="rx-h2">Face Expand: expanda a rede pela face.</h2>
-          <p class="rx-lead">Além dos atributos cadastrais, o SEEAI EXPLORE analisa a face das pessoas na base e aproxima quem tem o mesmo rosto. Você parte de uma imagem e expande os vínculos por semelhança facial, encontrando quem se repete sob nomes ou documentos diferentes.</p>
+          <h2 class="rx-h2">Face Expand: candidatos por semelhança facial.</h2>
+          <p class="rx-lead">A partir de uma imagem, o Face Expand encontra candidatos por semelhança facial para revisão do analista, nos escopos disponíveis para o serviço e para a conta. A semelhança é um indício e não confirma, por si só, que os registros pertencem à mesma pessoa.</p>
           <ul class="rx-ul">
-            <li>Expansão por semelhança facial, não só por cadastro.</li>
-            <li>Revela a mesma pessoa sob identidades diferentes.</li>
-            <li>Integra ao grafo como qualquer outro vínculo investigativo.</li>
+            <li>Busca candidatos por semelhança facial, além dos atributos cadastrais.</li>
+            <li>Permite conferir os resultados antes de levá-los ao gráfico.</li>
+            <li>A interpretação e a decisão permanecem com o analista.</li>
           </ul>
         </div>
         <figure class="rx-shot rx-split-media">
-          <img src="img/sx-faceexpand.jpg" alt="Face Expand: expansão da rede por semelhança facial no SEEAI EXPLORE" loading="lazy" />
-          <figcaption>Expansão por semelhança facial</figcaption>
+          <img src="img/sx-faceexpand.jpg" alt="Face Expand: candidatos por semelhança facial para revisão no SEEAI EXPLORE" loading="lazy" />
+          <figcaption>Candidatos por semelhança facial para revisão do analista</figcaption>
         </figure>
       </div>
     </section>
@@ -2606,10 +2713,10 @@ footer {
           </div>
           <div class="ex-feature">
             <div class="ex-feat-num">02</div>
-            <div class="ex-feat-icon">🗣</div>
-            <div class="ex-feat-title">Agente de IA do Explore</div>
-            <div class="ex-feat-desc">Assistente acionado por texto ou voz. Executa ações e faz análises diretamente no gráfico, ao lado do analista.</div>
-            <span class="ex-tag">Texto e voz</span>
+            <div class="ex-feat-icon" aria-hidden="true">IA</div>
+            <div class="ex-feat-title">Assistente SEEAI no chat</div>
+            <div class="ex-feat-desc">Pergunte, por exemplo: <q>Quem são os influenciadores deste gráfico?</q> O Assistente explica o contexto e executa análises usando as funções da plataforma, ao lado do analista.</div>
+            <span class="ex-tag">Perguntas e análises pelo chat</span>
           </div>
           <div class="ex-feature">
             <div class="ex-feat-num">03</div>
@@ -2628,9 +2735,9 @@ footer {
           <div class="ex-feature">
             <div class="ex-feat-num">05</div>
             <div class="ex-feat-icon">📎</div>
-            <div class="ex-feat-title">Do documento ao gráfico em um clique</div>
-            <div class="ex-feat-desc">Anexe PDF, Word, ODT, PowerPoint, RTF, e-mail ou texto. O Explore lê os documentos e sugere o que entendeu — pessoas, empresas, telefones, endereços, contas e como se ligam. Um clique importa conforme a sugestão, e você pode revisar antes. A leitura acontece no próprio ambiente, sem enviar documentos para serviços externos.</div>
-            <span class="ex-tag">Estúdio de Documentos · dados não estruturados</span>
+            <div class="ex-feat-title">Estúdio de Importação de Documentos</div>
+            <div class="ex-feat-desc">De arquivos e pastas a um gráfico com a origem de cada informação. Confira o Resumo do lote, revise os achados e consulte a origem de entidades e vínculos depois de importar.</div>
+            <a class="ex-update-link" href="#importacao-documentos">Conhecer o Estúdio de Importação de Documentos</a>
           </div>
           <div class="ex-feature">
             <div class="ex-feat-num">06</div>
@@ -2692,12 +2799,12 @@ footer {
         </div>
 
         <!-- COINCIDÊNCIAS -->
-        <div style="margin-top:3.5rem;padding-top:2.5rem;border-top:1px solid var(--border);">
-          <h3 style="font-size:1.3rem;color:var(--white);font-weight:700;margin-bottom:0.8rem;">Identifique informações coincidentes</h3>
+        <div id="coincidencias" style="margin-top:3.5rem;padding-top:2.5rem;border-top:1px solid var(--border);">
+          <h3 style="font-size:1.3rem;color:var(--white);font-weight:700;margin-bottom:0.8rem;">Coincidências no diagrama e no banco</h3>
           <p class="section-sub" style="margin-bottom:1.5rem;">
-            Telefones, documentos, endereços, contas, veículos ou outros atributos compartilhados podem revelar
-            relações que não são evidentes quando os registros são analisados separadamente. O SEEAI EXPLORE
-            permite utilizar essas coincidências como apoio à investigação e à expansão controlada do grafo.
+            Descubra se um telefone, e-mail ou outro identificador aparece em mais de um registro. Compare os itens
+            do gráfico atual ou procure correspondências em outros trabalhos autorizados. Confira o campo
+            coincidente e escolha o que levar ao gráfico. A coincidência é um apoio à investigação e exige análise de contexto.
           </p>
           <div style="display:flex;flex-wrap:wrap;gap:0.7rem;">
             <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">📞 Telefones</span>
@@ -2708,6 +2815,7 @@ footer {
             <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">🔗 Outros atributos</span>
           </div>
         </div>
+        <div id="coincidencias-midia" class="ex-media-grid" data-media-slot="coincidencias" hidden></div>
       </div>
     </section>
 
@@ -2757,7 +2865,7 @@ footer {
       <div class="section-large">
         <span class="section-label">Exportação</span>
         <h2 class="section-title">Do grafo ao documento formal</h2>
-        <p class="section-sub">Três formatos de entrega para cada necessidade — do destinatário técnico ao comitê executivo ou instância regulatória.</p>
+        <p class="section-sub">HTML navegável, PDF, Excel e relatórios para compartilhar os resultados da investigação conforme a necessidade.</p>
         <div class="ex-artifacts">
           <div class="ex-artifact blue">
             <div class="ex-artifact-bg">HTML</div>
@@ -2771,10 +2879,30 @@ footer {
           </div>
           <div class="ex-artifact purple">
             <div class="ex-artifact-bg">REL</div>
-            <h3>Relatório Analítico</h3>
-            <p>Relatórios investigativos estruturados com entidades, vínculos, achados e narrativa. Formatados para entrega a gestores, comitês e autoridades regulatórias.</p>
+            <h3>Relatório Investigativo e fichas</h3>
+            <p>Relatórios em PDF e DOCX com entidades, vínculos, achados e narrativa. Entre os modelos, há fichas investigativas de pessoa física e jurídica produzidas a partir do gráfico.</p>
+          </div>
+          <div class="ex-artifact blue">
+            <div class="ex-artifact-bg" aria-hidden="true">XLSX</div>
+            <h3>Exportação em Excel</h3>
+            <p>O Estúdio de Exportação permite conferir as planilhas e colunas antes de gerar o XLSX. Revise a prévia e escolha o conteúdo da entrega.</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Prévia real de planilha e ficha será integrada ao Estúdio de Exportação. -->
+    <div id="exportacao-midia" class="section-large ex-media-grid" data-media-slot="exportacao-fichas" hidden></div>
+
+    <section class="section-block alt1" id="treinamento" aria-labelledby="treinamento-titulo">
+      <div class="section-large">
+        <h2 class="section-title" id="treinamento-titulo">Tour guiado e treinamento</h2>
+        <p class="section-sub">Conheça a interface no primeiro acesso e avance por uma trilha básica de 18 aulas, com materiais de prática, retomada do progresso e certificado em PDF após a conclusão.</p>
+        <div class="ex-update-layout">
+          <article class="ex-update-feature"><h3>Conheça a ferramenta por dentro</h3><p>O primeiro acesso oferece um tour interativo, com escolha do usuário e dados fictícios. O tour e o treinamento também podem ser acessados pela Ajuda e pelo Perfil.</p></article>
+          <article class="ex-update-feature"><h3>Aprenda com a interface real</h3><p>A trilha básica acompanha as tarefas do analista. As aulas 3, 14 e 17 mostram importação de Excel, coincidências no diagrama e exportação em HTML, PDF e Excel.</p></article>
+        </div>
+        <div id="treinamento-midia" class="ex-media-grid" data-media-slot="tour-treinamento" hidden></div>
       </div>
     </section>
 
@@ -2893,11 +3021,13 @@ footer {
         <div class="ex-security">
           <div class="ex-sec-item"><h4>Sessão isolada</h4><p>Cada analista opera em sessão completamente isolada. Nenhum dado vaza entre usuários, mesmo em sessões simultâneas.</p></div>
           <div class="ex-sec-item"><h4>Grupos e permissões</h4><p>Grupos de trabalho para separar clientes, equipes ou áreas. Permissões configuráveis por perfil e schema de dados.</p></div>
-          <div class="ex-sec-item"><h4>Trilha de auditoria</h4><p>Cada login, pesquisa e expansão registrados com data, hora, usuário e ação. Conformidade real para compliance e auditoria interna.</p></div>
-          <div class="ex-sec-item"><h4>Painel administrativo</h4><p>Gestão de usuários, grupos, permissões, auditoria por perfil e histórico de ações. Controle operacional centralizado.</p></div>
+          <div class="ex-sec-item"><h4>Auditoria administrativa</h4><p>O administrador pode conferir quem entrou, quando, em qual conector pesquisou, qual valor consultou, de qual entidade partiu uma expansão e o que foi importado. Cada evento pode ser aberto em detalhe.</p></div>
+          <div class="ex-sec-item"><h4>Sessões, acessos e segundo fator</h4><p>O painel detalha sessões, tentativas recusadas e eventos do segundo fator. O alerta de recusas em várias contas aparece somente ao administrador, respeitando o perfil de acesso.</p></div>
         </div>
       </div>
     </section>
+
+    <div id="auditoria-midia" class="section-large ex-media-grid" data-media-slot="auditoria" hidden></div>
 
     <!-- ═══ CTA FINAL ════════════════════════════════════════════════ -->
     <section class="section-block alt3" id="contato">
@@ -2946,4 +3076,5 @@ footer {
   <script src="js/seeai-auth-hero.js" defer></script>
 </body>
 </html>
+
 
