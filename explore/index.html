@@ -1971,6 +1971,59 @@ footer {
 @media (prefers-reduced-motion:reduce){ .hero-aura::before,.hero-aura::after,.ex-logo-animado .logo-lockup{ animation:none; } }
 @media (prefers-reduced-motion:reduce){ .auth-v2-emblem::after{ animation:none; } }
 </style>
+<style id="cap-css">
+html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
+.cap-nav{position:sticky;top:var(--cap-hh,72px);z-index:25;background:color-mix(in srgb,var(--panel) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.cap-nav-in{max-width:1380px;margin:0 auto;padding:0 2rem;display:flex;gap:.25rem;overflow-x:auto;scrollbar-width:none}
+.cap-nav-in::-webkit-scrollbar{display:none}
+.cap-nav a{flex:none;padding:.7rem .85rem;color:var(--muted);font-size:.9rem;font-weight:600;text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap}
+.cap-nav a:hover{color:var(--white)}
+.cap-nav a.is-current{color:var(--white);border-bottom-color:var(--blue)}
+.cap{padding:4.5rem 0 3.5rem;border-top:1px solid var(--border)}
+.cap-alt{background:var(--card2)}
+.cap-head{max-width:1180px;margin:0 auto;padding:0 2rem}
+.cap-kicker{margin:0 0 .5rem;color:var(--blue);font-size:.95rem;font-weight:700;font-variant-numeric:tabular-nums}
+.cap-name{margin:0;color:var(--white);font-size:clamp(1.8rem,3.2vw,2.6rem);font-weight:800;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.cap-sub{margin:.8rem 0 0;max-width:62ch;color:var(--muted);font-size:1.08rem;line-height:1.55}
+.cap-tabs{max-width:1180px;margin:1.8rem auto 0;padding:0 2rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.cap-tab{appearance:none;font:inherit;cursor:pointer;padding:.6rem 1rem;border-radius:999px;border:1px solid var(--border);background:transparent;color:var(--muted);font-size:.95rem;font-weight:600;transition:background .15s,color .15s,border-color .15s}
+.cap-tab:hover{color:var(--white);border-color:var(--blue)}
+.cap-tab[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#04101f}
+.cap-tab:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.cap-panels>section{background:transparent!important;padding-top:2.2rem!important;padding-bottom:0!important;border:0!important}
+.cap.is-tabbed .cap-panels>section[hidden]{display:none!important}
+.cap-panels>section>.section-large,.cap-panels>section>.rx-wrap{max-width:1180px}
+.cap-step{max-width:1180px;margin:2.2rem auto 0;padding:0 2rem;display:flex;justify-content:space-between;gap:1rem}
+.cap-step button{appearance:none;font:inherit;cursor:pointer;background:none;border:0;padding:.4rem 0;color:var(--blue);font-weight:600;font-size:.95rem}
+.cap-step button:hover{text-decoration:underline}
+.cap-step button[disabled]{visibility:hidden}
+/* listas que abrem ao clicar */
+.ex-compact{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:0 2.5rem!important;align-items:start}
+.ex-compact .ex-feature{background:none!important;border:0!important;border-bottom:1px solid var(--border)!important;border-radius:0!important;box-shadow:none!important;padding:0!important;transform:none!important}
+.ex-compact .ex-feat-num,.ex-compact .ex-feat-icon{display:none!important}
+.ex-compact .ex-feat-title{margin:0!important}
+.ex-compact .ex-feat-title button{appearance:none;font:inherit;color:inherit;cursor:pointer;background:none;border:0;width:100%;text-align:left;padding:1rem 0;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:1.02rem;font-weight:650}
+.ex-compact .ex-feat-title button::after{content:"+";flex:none;color:var(--blue);font-size:1.3rem;font-weight:400;line-height:1}
+.ex-compact .ex-feature.is-open .ex-feat-title button::after{content:"–"}
+.ex-compact .ex-feat-title button:hover{color:var(--blue)}
+.ex-compact .ex-feat-title button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.ex-compact .ex-feature:not(.is-open)>:not(.ex-feat-title){display:none!important}
+.ex-compact .ex-feature.is-open{padding-bottom:1.1rem!important}
+.ex-compact .ex-feature.is-open .ex-feat-desc{font-size:.98rem;line-height:1.6;max-width:60ch}
+.ex-all{appearance:none;font:inherit;cursor:pointer;margin:0 0 .6rem;padding:.45rem .9rem;border-radius:999px;border:1px solid var(--border);background:transparent;color:var(--muted);font-size:.88rem;font-weight:600}
+.ex-all:hover{color:var(--white);border-color:var(--blue)}
+.obj-compact{display:block!important}
+.obj-compact .objection{background:none!important;border:0!important;border-bottom:1px solid var(--border)!important;border-radius:0!important;padding:0!important;max-width:78ch}
+.obj-compact .objection-q{margin:0!important}
+.obj-compact .objection-q button{appearance:none;font:inherit;color:inherit;cursor:pointer;background:none;border:0;width:100%;text-align:left;padding:1rem 0;display:flex;justify-content:space-between;gap:1rem;font-weight:650}
+.obj-compact .objection-q button::after{content:"+";color:var(--blue);font-size:1.3rem;font-weight:400;line-height:1}
+.obj-compact .objection.is-open .objection-q button::after{content:"–"}
+.obj-compact .objection:not(.is-open) .objection-a{display:none}
+.obj-compact .objection.is-open .objection-a{padding-bottom:1.1rem;line-height:1.6}
+@media(max-width:820px){.cap{padding:3rem 0 2.5rem}.cap-head,.cap-tabs,.cap-step{padding:0 1.15rem}.cap-nav-in{padding:0 .6rem}.ex-compact{grid-template-columns:minmax(0,1fr)!important}.cap-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.3rem}.cap-tab{flex:none}}
+@media(prefers-reduced-motion:reduce){.cap-tab{transition:none}}
+
+</style>
 </head>
 
 <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite">
@@ -2003,6 +2056,7 @@ footer {
         </div>
       </div>
     </header>
+    <nav class="cap-nav" aria-label="Capítulos da página"><div class="cap-nav-in"><a href="#cap-visao">Visão geral</a><a href="#cap-contexto">Contexto</a><a href="#cap-explore">Explorar</a><a href="#cap-connect">Conectar</a><a href="#cap-analyze">Analisar</a><a href="#cap-understand">Entender</a><a href="#cap-investigate">Investigar</a><a href="#cap-evidence">Evidência</a><a href="#cap-novidades-cap">Novidades</a><a href="#cap-adocao">Adoção</a><a href="#contato">Contato</a></div></nav>
 
     <section id="top" class="intro-explore" aria-labelledby="intro-title">
   <div class="intro-copy">
@@ -2076,7 +2130,14 @@ footer {
     .section-title{text-transform:none!important;letter-spacing:-.01em;line-height:1.14}
     .section-label{text-transform:none!important;letter-spacing:normal!important;font-size:.95rem!important;color:var(--muted)!important;opacity:1!important;font-weight:600}
     </style>
-    <section class="rx-show" id="vitrine">
+    <div class="cap" id="cap-visao" data-cap>
+      <div class="cap-head">
+        
+        <p class="cap-name" role="heading" aria-level="2">O SEEAI EXPLORE em três olhares</p>
+        <p class="cap-sub">Veja a plataforma em uso, assista à demonstração completa ou entenda o ciclo investigativo que organiza esta página.</p>
+      </div>
+      <div class="cap-panels">
+    <section data-tab="Em ação" class="rx-show" id="vitrine">
       <div class="rx-wrap">
         <h2 class="rx-h2">Veja o SEEAI EXPLORE em ação.</h2>
         <p class="rx-lead">Da rede completa à evidência: grafos de vínculos em 2D e 3D, fluxos financeiros, mapas, redes sociais e um assistente que investiga com você.</p>
@@ -2096,9 +2157,21 @@ footer {
         </div>
       </div>
     </section>
-
-    <!-- ═══ PILARES: EXPLORE → CONNECT → ANALYZE → UNDERSTAND → INVESTIGATE → EVIDENCE ═══ -->
-    <section class="section-block" id="pilares">
+    <section data-tab="Demonstração · 4min43s" class="section-block" id="demo">
+      <div class="section-large">
+        <span class="section-label">Demonstração</span>
+        <h2 class="section-title">Demonstração completa · 4min43s</h2>
+        <p class="section-sub">Do login à evidência — como uma investigação se constrói em tempo real, do grafo completo ao contexto que sustenta a decisão.</p>
+        <!-- Demonstração completa atual, preservando todas as funcionalidades -->
+        <div class="media-video video" style="aspect-ratio:1914 / 916;margin-top:2rem;border-radius:1.4rem;">
+          <video class="slot-video fit-contain" poster="img/demo-grafo.jpg" controls muted playsinline preload="metadata" aria-label="Demonstração completa das funcionalidades do SEEAI EXPLORE">
+    <source src="../video/webm/demo-aprovada.webm" type="video/webm">
+    <source src="../video/sx-demo-20261203.mp4" type="video/mp4">Seu navegador não suporta vídeos HTML5. <a href="../video/sx-demo-20261203.mp4">Baixar demonstração do SEEAI EXPLORE</a>.</video>
+          
+        </div>
+      </div>
+    </section>
+    <section data-tab="Os seis movimentos" class="section-block" id="pilares">
       <div class="section-large">
         <span class="section-label">A arquitetura de valor</span>
         <h2 class="section-title">Seis movimentos: dos dados à decisão</h2>
@@ -2165,47 +2238,17 @@ footer {
         </div>
       </div>
     </section>
-
-    <!-- ═══ SCREENSHOTS ═══════════════════════════════════════════════ -->
-    <section class="section-block alt1" id="interface">
-      <div class="section-large">
-        <span class="section-label">Interface</span>
-        <h2 class="section-title">Projetado para analistas investigativos</h2>
-        <p class="section-sub">Interface web moderna, acessível pelo browser, com toda a profundidade analítica que investigações complexas exigem — sem instalação local.</p>
-        <div class="ex-screens">
-          <!-- Q3: grafo investigativo 3D -->
-          <div class="media-video screenshot" style="border-radius:1rem;">
-            <img class="slot-video" src="img/sx-financeiro.jpg" alt="Análise de movimentação financeira no grafo" loading="lazy">
-            <span class="media-video-tag">Movimentação financeira</span>
-          </div>
-          <!-- Q4: evidência visual 2D -->
-          <div class="media-video screenshot" style="border-radius:1rem;">
-            <img class="slot-video" src="img/sx-coincidencias.jpg" alt="Coincidências no diagrama no SEEAI EXPLORE" loading="lazy">
-            <span class="media-video-tag">Coincidências no diagrama</span>
-          </div>
-          <!-- Q5: painel de análise e detalhes -->
-          <div class="media-video screenshot" style="border-radius:1rem;">
-            <img class="slot-video" src="img/sx-ficha.jpg" alt="Ficha de pessoa e painel de detalhes" loading="lazy">
-            <span class="media-video-tag">Ficha de pessoa</span>
-          </div>
-          <div class="media-video screenshot" style="border-radius:1rem;">
-            <img class="slot-video" src="img/sx-monitoramento.jpg" alt="Monitoramento e alertas sobre o grafo no SEEAI EXPLORE" loading="lazy">
-            <span class="media-video-tag">Monitoramento e alertas</span>
-          </div>
-          <div class="media-video screenshot" style="border-radius:1rem;">
-            <img id="formatacao-condicional" data-explore-destination tabindex="-1" class="slot-video" src="img/sx-formatacao.jpg" alt="Formatação condicional por regras no diagrama" loading="lazy">
-            <span class="media-video-tag">Formatação condicional</span>
-          </div>
-          <div class="media-video screenshot" style="border-radius:1rem;">
-            <img class="slot-video" src="img/sx-analytics.jpg" alt="Analytics de conexões: ranking, centralidade e concentração" loading="lazy">
-            <span class="media-video-tag">Analytics de conexões</span>
-          </div>
-        </div>
       </div>
-    </section>
+    </div>
 
-    <!-- ═══ DOR ══════════════════════════════════════════════════════ -->
-    <section class="section-block" id="dor">
+    <div class="cap cap-alt" id="cap-contexto" data-cap>
+      <div class="cap-head">
+        
+        <p class="cap-name" role="heading" aria-level="2">Para quem é e onde se aplica</p>
+        <p class="cap-sub">O problema que a plataforma resolve, quem usa e em que tipo de investigação.</p>
+      </div>
+      <div class="cap-panels">
+    <section data-tab="O problema" class="section-block" id="dor">
       <div class="section-large">
         <span class="section-label">O problema</span>
         <h2 class="section-title">Por que investigações com dados dispersos são difíceis</h2>
@@ -2247,146 +2290,296 @@ footer {
         </div>
       </div>
     </section>
-
-    <!-- ═══ IA ANALÍTICA ═════════════════════════════════════════════ -->
-    <section class="section-block alt1" id="ia">
+    <section data-tab="Para quem" class="section-block" id="para-quem">
       <div class="section-large">
-        <h2 class="section-title">O Assistente SEEAI investiga com você.</h2>
-        <p class="section-sub">
-          Dentro do SEEAI EXPLORE, o Assistente SEEAI entende seus dados, sugere ações e executa análises no gráfico a seu pedido, em linguagem natural. Ele trabalha sobre os fatos e os resultados calculados pela plataforma, apoiando o analista sem substituir a decisão. Você pede; ele faz, e mostra no gráfico o que sustenta cada achado.
-          <strong style="color:#fff">O assistente acelera o trabalho; a decisão permanece humana.</strong>
-        </p>
-        <p class="section-sub ex-assistant-question">Pergunte no chat: <q>Quem são os influenciadores deste gráfico?</q> O Assistente SEEAI usa as funções de análise da plataforma para explicar o resultado e seu contexto.</p>
-        <div class="ex-ia-grid">
-          <ul class="ex-ia-list">
-            <li class="ex-ia-item">
-              <span class="ex-ia-dot"></span>
-              <div><h4>Entidades de alta conectividade</h4>
-              <p>Identifica os nós mais centrais na rede — pontos de controle, hubs de comunicação e entidades que agregam múltiplos vínculos relevantes.</p></div>
-            </li>
-            <li class="ex-ia-item">
-              <span class="ex-ia-dot"></span>
-              <div><h4>Detecção de comunidades e grupos</h4>
-              <p>Agrupa entidades fortemente conectadas, revelando comunidades, organizações e estruturas de interesse investigativo que não são óbvias nos dados brutos.</p></div>
-            </li>
-            <li class="ex-ia-item">
-              <span class="ex-ia-dot red"></span>
-              <div><h4>Entidades ponte</h4>
-              <p>Localiza os nós que ligam grupos distintos — frequentemente as peças mais importantes em esquemas de fraude, lavagem e corrupção.</p></div>
-            </li>
-            <li class="ex-ia-item">
-              <span class="ex-ia-dot"></span>
-              <div><h4>Achados, hipóteses e contexto</h4>
-              <p>Apresenta achados investigativos, hipóteses e contextos relevantes — sempre relacionados aos elementos do grafo que os sustentam.</p></div>
-            </li>
-            <li class="ex-ia-item">
-              <span class="ex-ia-dot"></span>
-              <div><h4>Evidência que sustenta a conclusão</h4>
-              <p>Cada resultado relevante é sustentado pelas entidades e vínculos reais que o fundamentam, prontos para leitura investigativa no grafo.</p></div>
-            </li>
-          </ul>
-          <!-- vídeo do painel IA analítica -->
-          <div class="media-video video" style="border-radius:1.2rem;">
-            <img class="slot-video" src="img/sx-assistente.jpg" alt="Assistente SEEAI atuando no gráfico" loading="lazy">
-            <span class="media-video-tag">Assistente IA</span>
+        <span class="section-label">Audiência</span>
+        <h2 class="section-title">Criado para quem precisa transformar dados em contexto</h2>
+        <p class="section-sub">Cada perfil investigativo tem sua dor específica. O SEEAI EXPLORE foi desenhado para responder a cada uma delas.</p>
+        <div class="ex-targets">
+          <div class="ex-target">
+            <div class="ex-target-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+            <h3>Gestores antifraude</h3>
+            <span class="pain-tag">Alto volume de dados, redes suspeitas difíceis de identificar</span>
+            <p>Detecte padrões, vínculos ocultos e grupos relacionados com mais velocidade — antes que o prejuízo se consolide.</p>
           </div>
-        </div>
-
-        <!-- capacidades analíticas reais -->
-        <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--border);">
-          <p style="font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);opacity:0.7;margin-bottom:1rem;">Capacidades analíticas disponíveis</p>
-          <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-            <span class="ex-tag">Análise estrutural</span>
-            <span class="ex-tag">Entidades de maior conectividade</span>
-            <span class="ex-tag">Hubs</span>
-            <span class="ex-tag">Pontos de articulação</span>
-            <span class="ex-tag">Links críticos</span>
-            <span class="ex-tag">Entidades isoladas</span>
-            <span class="ex-tag">Caminhos</span>
-            <span class="ex-tag">Vizinhanças</span>
-            <span class="ex-tag">Comunidades</span>
-            <span class="ex-tag">Comparação de comunidades</span>
-            <span class="ex-tag">Temporal</span>
-            <span class="ex-tag">Geográfica</span>
-            <span class="ex-tag">Transacional</span>
-            <span class="ex-tag">Achados fundamentados</span>
-            <span class="ex-tag">Hipóteses investigativas</span>
-            <span class="ex-tag">Evidência factual</span>
+          <div class="ex-target">
+            <div class="ex-target-icon"><svg viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg></div>
+            <h3>Analistas investigativos</h3>
+            <span class="pain-tag">Trabalho manual em planilhas e consultas isoladas</span>
+            <p>Monte, explore e preserve grafos investigativos em uma interface web interativa — sem exportações manuais ou instalações locais.</p>
+          </div>
+          <div class="ex-target">
+            <div class="ex-target-icon"><svg viewBox="0 0 24 24"><path d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div>
+            <h3>Seguradoras e sinistros</h3>
+            <span class="pain-tag">Fraudes com beneficiários, veículos, oficinas e sinistros recorrentes</span>
+            <p>Conecte dados de seguros e visualize redes suspeitas — segurados, terceiros, oficinas e eventos relacionados — em múltiplos schemas.</p>
+          </div>
+          <div class="ex-target">
+            <div class="ex-target-icon"><svg viewBox="0 0 24 24"><path d="M3 6l9-4 9 4v6c0 5.25-3.75 10.15-9 11.25C6.75 22.15 3 17.25 3 12V6z"/></svg></div>
+            <h3>Segurança pública</h3>
+            <span class="pain-tag">Redes criminosas, telefonia, vínculos e eventos interligados</span>
+            <p>Apoie investigações com análise visual, casos estruturados, evidências preservadas e vínculos direcionais entre entidades.</p>
+          </div>
+          <div class="ex-target">
+            <div class="ex-target-icon"><svg viewBox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8v1m0 11v1M3 12a9 9 0 1118 0 9 9 0 01-18 0z"/></svg></div>
+            <h3>Compliance e PLD/FT</h3>
+            <span class="pain-tag">Monitorar relações, sócios, contas e riscos de lavagem</span>
+            <p>Identifique conexões indiretas, entidades ponte e padrões de lavagem de dinheiro entre empresas, sócios, contas e transações.</p>
+          </div>
+          <div class="ex-target">
+            <div class="ex-target-icon"><svg viewBox="0 0 24 24"><path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"/></svg></div>
+            <h3>OSINT e ciberinvestigação</h3>
+            <span class="pain-tag">Relacionar usernames, e-mails, domínios, IPs e perfis digitais</span>
+            <p>Explore conexões digitais, enriqueça grafos com fontes externas e conecte identidades em múltiplas redes e plataformas.</p>
           </div>
         </div>
       </div>
     </section>
+    <section data-tab="Onde aplicar" class="section-block alt1" id="aplicacoes">
+      <div class="section-large">
+        <span class="section-label">Aplicações investigativas</span>
+        <h2 class="section-title">Onde o SEEAI EXPLORE pode ser aplicado</h2>
+        <p class="section-sub">Da fraude cadastral ao crime organizado — a plataforma se adapta a diferentes domínios investigativos com o mesmo ambiente visual e analítico.</p>
+        <div class="use-cases">
+          <div class="use-case">
+            <span class="use-case-badge">Fraude cadastral</span>
+            <h3>Compartilhamento suspeito de dados</h3>
+            <p>Identifique cadastros que compartilham telefone, e-mail, endereço ou documentos. Visualize redes de vínculos em grafos direcionados e filtre por tipo de relação.</p>
+          </div>
+          <div class="use-case">
+            <span class="use-case-badge">Seguros</span>
+            <h3>Fraude em sinistros e beneficiários</h3>
+            <p>Relacione segurados, terceiros, veículos, oficinas, sinistros e beneficiários. Identifique estruturas suspeitas de uso repetido e relações ocultas entre envolvidos.</p>
+          </div>
+          <div class="use-case">
+            <span class="use-case-badge">PLD / FT</span>
+            <h3>Lavagem de dinheiro e compliance</h3>
+            <p>Explore empresas, sócios, contas, transações e entidades ponte entre clusters. Identifique padrões de movimentação e estruturas de ocultação de recursos.</p>
+          </div>
+          <div class="use-case">
+            <span class="use-case-badge">Telefonia</span>
+            <h3>Análise de comunicações e padrões</h3>
+            <p>Analise chamadas, múltiplos vínculos, direções e padrões de comunicação entre suspeitos. Visualize redes de contato e identifique hubs de comunicação.</p>
+          </div>
+          <div class="use-case">
+            <span class="use-case-badge">OSINT</span>
+            <h3>Inteligência de fontes abertas</h3>
+            <p>Conecte usuários, e-mails, domínios, IPs, perfis digitais e fontes abertas. Enriqueça grafos com dados externos e relacione identidades em múltiplas plataformas.</p>
+          </div>
+          <div class="use-case">
+            <span class="use-case-badge">Segurança pública</span>
+            <h3>Redes criminosas e investigação policial</h3>
+            <p>Apoie investigações com grafos, casos, vínculos, evidências e análise visual. Preserve o trabalho investigativo em casos estruturados com controle de acesso.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section data-tab="Da visão geral à evidência" class="section-block" id="fluxo">
+      <div class="section-large">
+        <span class="section-label">Investigação navegável</span>
+        <h2 class="section-title">Da visão geral à evidência</h2>
+        <p class="section-sub">
+          Uma investigação pode começar com milhares de entidades e vínculos. O SEEAI EXPLORE permite
+          partir dessa visão ampla e avançar progressivamente para comunidades, caminhos, entidades relevantes,
+          eventos e transações — até a evidência específica que realmente merece atenção.
+        </p>
+        <div class="flow-strip">
+          <div class="flow-node">
+            <div class="flow-num">01</div>
+            <div class="flow-title">Grafo completo</div>
+            <div class="flow-desc">Milhares de entidades e vínculos em uma visão ampla da rede.</div>
+          </div>
+          <div class="flow-node">
+            <div class="flow-num">02</div>
+            <div class="flow-title">Análise</div>
+            <div class="flow-desc">Estrutura, comunidades, centralidade, caminhos e padrões.</div>
+          </div>
+          <div class="flow-node">
+            <div class="flow-num">03</div>
+            <div class="flow-title">Achado</div>
+            <div class="flow-desc">Elementos relevantes que merecem atenção investigativa.</div>
+          </div>
+          <div class="flow-node">
+            <div class="flow-num">04</div>
+            <div class="flow-title">Contexto</div>
+            <div class="flow-desc">Interpretação que conecta o achado ao caso investigado.</div>
+          </div>
+          <div class="flow-node accent">
+            <div class="flow-num">05</div>
+            <div class="flow-title">Evidência</div>
+            <div class="flow-desc">Entidades e vínculos reais que sustentam o resultado, prontos para o caso.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+      </div>
+    </div>
 
-    <!-- Importação e rastreabilidade: conteúdo da R20, governança 06e6c66. -->
-    <style>
+    <div class="cap" id="cap-explore" data-cap>
+      <div class="cap-head">
+        <p class="cap-kicker">01 · Explore</p>
+        <p class="cap-name" role="heading" aria-level="2">Veja a rede</p>
+        <p class="cap-sub">A interface de trabalho, os layouts, a pesquisa por padrão e as capacidades de exploração.</p>
+      </div>
+      <div class="cap-panels">
+    <section data-tab="Interface" class="section-block alt1" id="interface">
+      <div class="section-large">
+        <span class="section-label">Interface</span>
+        <h2 class="section-title">Projetado para analistas investigativos</h2>
+        <p class="section-sub">Interface web moderna, acessível pelo browser, com toda a profundidade analítica que investigações complexas exigem — sem instalação local.</p>
+        <div class="ex-screens">
+          <!-- Q3: grafo investigativo 3D -->
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img class="slot-video" src="img/sx-financeiro.jpg" alt="Análise de movimentação financeira no grafo" loading="lazy">
+            <span class="media-video-tag">Movimentação financeira</span>
+          </div>
+          <!-- Q4: evidência visual 2D -->
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img class="slot-video" src="img/sx-coincidencias.jpg" alt="Coincidências no diagrama no SEEAI EXPLORE" loading="lazy">
+            <span class="media-video-tag">Coincidências no diagrama</span>
+          </div>
+          <!-- Q5: painel de análise e detalhes -->
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img class="slot-video" src="img/sx-ficha.jpg" alt="Ficha de pessoa e painel de detalhes" loading="lazy">
+            <span class="media-video-tag">Ficha de pessoa</span>
+          </div>
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img class="slot-video" src="img/sx-monitoramento.jpg" alt="Monitoramento e alertas sobre o grafo no SEEAI EXPLORE" loading="lazy">
+            <span class="media-video-tag">Monitoramento e alertas</span>
+          </div>
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img id="formatacao-condicional" data-explore-destination tabindex="-1" class="slot-video" src="img/sx-formatacao.jpg" alt="Formatação condicional por regras no diagrama" loading="lazy">
+            <span class="media-video-tag">Formatação condicional</span>
+          </div>
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img class="slot-video" src="img/sx-analytics.jpg" alt="Analytics de conexões: ranking, centralidade e concentração" loading="lazy">
+            <span class="media-video-tag">Analytics de conexões</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section data-tab="Layouts" class="rx-show" id="nv-layouts-detalhe" style="background:var(--card2)">
+      <div class="rx-wrap">
+        <h2 class="rx-h2">Um mesmo gráfico, vários jeitos de enxergar.</h2>
+        <p class="rx-lead">Peacock separa os núcleos em leques. Hierárquico e Organograma mostram cadeias de comando e de propriedade. Minimizar cruzamentos limpa redes emaranhadas. O Globo 3D distribui redes grandes numa esfera, e o orgânico 3D permite girar a rede.</p>
+        <div class="nv-quad">
+          <figure class="nv-shot"><img src="img/novo/01_rede_inteira.png" alt="Rede completa no layout orgânico 2D" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Orgânico 2D (ponto de partida)</figcaption></figure>
+          <figure class="nv-shot"><img src="img/novo/02_layout_peacock.png" alt="Layout Peacock 2D com a gaveta de visualizações" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Peacock 2D</figcaption></figure>
+          <figure class="nv-shot"><img src="img/novo/03_layout_compact_peacock.png" alt="Layout Compact Peacock 2D com a gaveta de visualizações" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Compact Peacock 2D</figcaption></figure>
+          <figure class="nv-shot"><img src="img/novo/05_layout_3d_organico.png" alt="Rede no layout orgânico 3D, girado" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Orgânico 3D, com a rede girada</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section data-tab="Pesquisa visual" class="section-block alt1" id="pesquisa-visual" aria-labelledby="pesquisa-visual-titulo">
+      <div class="section-large">
+        <h2 class="section-title" id="pesquisa-visual-titulo">Pesquisa visual no banco</h2>
+        <p class="section-sub">Desenhe o que deseja encontrar. O Explore procura o padrão nos casos e diagramas que o usuário pode consultar.</p>
+        <div class="ex-update-layout">
+          <article class="ex-update-feature"><h3>Uma pergunta feita com relações</h3><p>Por exemplo: uma pessoa ligada a um endereço cuja cidade contém <q>São Paulo</q>. Monte o padrão com entidades, vínculos e condições, execute a pesquisa e leve uma ocorrência encontrada ao gráfico.</p></article>
+          <article class="ex-update-feature"><h3>Resultados dentro do seu acesso</h3><p>A consulta respeita os casos, diagramas e registros autorizados para aquela conta. O padrão desenhado ajuda o analista a conferir por que uma ocorrência foi encontrada.</p></article>
+        </div>
+        <!-- Captura do padrão e ocorrência lado a lado; vídeo real de 30 a 45 segundos. -->
+        <div id="pesquisa-visual-midia" class="ex-media-grid" data-media-ready="true">
+<figure class="ex-media-video">
+  <video id="ex-video-02" data-explore-media-video poster="img/20261204/posters/06-pesquisa-visual-padrao.jpg" width="1920" height="1080" autoplay muted loop playsinline controls preload="metadata" aria-label="Pesquisa visual no banco" aria-describedby="ex-video-02-caption">
+    <source src="../video/webm/02-pesquisa-visual.webm" type="video/webm">
+    <source src="../video/explore-20261204/02-pesquisa-visual.mp4" type="video/mp4">
+    <track kind="captions" src="legendas/20261204/02-pesquisa-visual.vtt" srclang="pt-BR" label="Português">
+    Seu navegador não suporta vídeos HTML5. <a href="../video/explore-20261204/02-pesquisa-visual.mp4">Abrir o vídeo</a>.
+  </video>
+  <figcaption id="ex-video-02-caption"><strong>Pesquisa visual no banco</strong><span>44s. Interface real com dados fictícios. Narração e legendas em português; ative o som nos controles se desejar.</span></figcaption>
+  <details class="ex-media-transcript"><summary>Ler a narração do vídeo</summary><p>Vamos localizar pessoas ligadas a um endereço em São Paulo. Em Pesquisa visual, adicione Pessoa Física e Endereço ao padrão. Ligue os dois tipos com Qualquer vínculo. No endereço, acrescente a condição Cidade contém São Paulo. O próprio painel descreve o padrão em palavras. Confira os tipos, o vínculo e a cidade antes de pesquisar. Neste banco de demonstração, a busca encontrou duas ocorrências. Cada uma mostra a pessoa e o endereço correspondente. Marque uma ocorrência e clique em Plotar. O gráfico recebe somente as duas entidades e o vínculo do par escolhido.</p></details>
+</figure><div class="ex-screens"><figure class="ex-screen">
+  <a href="img/20261204/06-pesquisa-visual-padrao.png" class="ex-screen-open" data-explore-screen data-screen-title="Desenhe a pergunta" aria-label="Ampliar tela: Desenhe a pergunta" target="_blank" rel="noopener">
+    <img src="img/20261204/06-pesquisa-visual-padrao.png" alt="Uma pessoa ligada a um endereço cuja cidade contém São Paulo." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
+  </a>
+  <figcaption><strong>Desenhe a pergunta</strong><span>Uma pessoa ligada a um endereço cuja cidade contém São Paulo.</span><a href="img/20261204/06-pesquisa-visual-padrao.png" data-explore-screen data-screen-title="Desenhe a pergunta" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
+</figure>
+<figure class="ex-screen">
+  <a href="img/20261204/07-pesquisa-visual-resultados.png" class="ex-screen-open" data-explore-screen data-screen-title="Confira as ocorrências encontradas" aria-label="Ampliar tela: Confira as ocorrências encontradas" target="_blank" rel="noopener">
+    <img src="img/20261204/07-pesquisa-visual-resultados.png" alt="Escolha uma ocorrência e leve as duas entidades e o vínculo correspondente ao gráfico." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
+  </a>
+  <figcaption><strong>Confira as ocorrências encontradas</strong><span>Escolha uma ocorrência e leve as duas entidades e o vínculo correspondente ao gráfico.</span><a href="img/20261204/07-pesquisa-visual-resultados.png" data-explore-screen data-screen-title="Confira as ocorrências encontradas" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
+</figure></div>
+</div>
+      </div>
+    </section>
+    <section data-tab="Capacidades" class="section-block alt1" id="funcionalidades">
+      <div class="section-large">
+        <span class="section-label">Capacidades</span>
+        <h2 class="section-title">O que o SEEAI EXPLORE entrega hoje</h2>
+        <p class="section-sub">Capacidades disponíveis na plataforma para apoiar investigações reais — da exploração visual às análises sobre o grafo e às evidências que sustentam cada resultado.</p>
+        <div class="ex-features">
+          <div class="ex-feature" id="grafos-2d-3d" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">01</div>
+            <div class="ex-feat-icon">🕸</div>
+            <div class="ex-feat-title">Investigação visual em grafos 3D/2D</div>
+            <div class="ex-feat-desc">Explore redes complexas de entidades e vínculos em um ambiente interativo. Navegue, selecione, filtre e organize informações para compreender estruturas difíceis de perceber em visualizações tradicionais.</div>
+            <span class="ex-tag">3D/2D interativo</span>
+          </div>
+          <div class="ex-feature" id="analise-redes" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">02</div>
+            <div class="ex-feat-icon">📈</div>
+            <div class="ex-feat-title">Analytics investigativo sobre o grafo</div>
+            <div class="ex-feat-desc">A plataforma analisa características reais da rede para revelar entidades mais conectadas, pontos de articulação, estruturas relevantes, comunidades, caminhos, vizinhanças e componentes do grafo.</div>
+            <span class="ex-tag">Estrutura e centralidade</span>
+          </div>
+          <div class="ex-feature" id="comunidades-caminhos" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">03</div>
+            <div class="ex-feat-icon">🧭</div>
+            <div class="ex-feat-title">Comunidades e caminhos</div>
+            <div class="ex-feat-desc">Identifique agrupamentos naturais de entidades, compare comunidades e investigue como duas entidades estão relacionadas — quais elementos participam de uma determinada cadeia de vínculos.</div>
+            <span class="ex-tag">Comunidades · Caminhos</span>
+          </div>
+          <div class="ex-feature" id="mapas-linha-tempo" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">04</div>
+            <div class="ex-feat-icon">⏱</div>
+            <div class="ex-feat-title">Análise temporal, geográfica e transacional</div>
+            <div class="ex-feat-desc">Explore acontecimentos na sua dimensão temporal, acrescente contexto espacial a partir de localizações e examine participantes, relações e padrões presentes em informações transacionais.</div>
+            <span class="ex-tag">Tempo · Lugar · Transação</span>
+          </div>
+          <div class="ex-feature" id="assistente-analises" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">05</div>
+            <div class="ex-feat-icon">🤖</div>
+            <div class="ex-feat-title">Assistente IA</div>
+            <div class="ex-feat-desc">A IA atua sobre resultados analíticos produzidos pelo SEEAI para ajudar a interpretar estruturas, relações e situações relevantes — apresentando achados, hipóteses e contextos que merecem atenção, sem substituir a análise humana.</div>
+            <span class="ex-tag">IA com fundamento</span>
+          </div>
+          <div class="ex-feature" id="fidelidade-evidencia" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">06</div>
+            <div class="ex-feat-icon">🎯</div>
+            <div class="ex-feat-title">Fidelidade entre análise e evidência</div>
+            <div class="ex-feat-desc">Entidades, vínculos, direções, comunidades e quantidades representam o contexto factual analisado. A plataforma preserva a correspondência entre o que a análise identificou e o que é apresentado — sem criar relações artificiais para melhorar a aparência.</div>
+            <span class="ex-tag">Rastreabilidade</span>
+          </div>
+          <div class="ex-feature" id="enriquecimento" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">07</div>
+            <div class="ex-feat-icon">🔌</div>
+            <div class="ex-feat-title">Conectores e enriquecimento</div>
+            <div class="ex-feat-desc">Consulte fontes e serviços externos por meio de conectores, enriquecendo a investigação com novas entidades, propriedades e relacionamentos conforme as fontes disponíveis e autorizadas.</div>
+            <span class="ex-tag">APIs e fontes externas</span>
+          </div>
+          <div class="ex-feature" id="permissoes-dados" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">08</div>
+            <div class="ex-feat-icon">🗄</div>
+            <div class="ex-feat-title">Casos, evidências e banco multi-schema</div>
+            <div class="ex-feat-desc">Organize investigações em casos estruturados, com evidências preservadas e controle de acesso. Grave e pesquise dados respeitando schemas, grupos, usuários e permissões, com isolamento entre dados privados, de grupo e de clientes.</div>
+            <span class="ex-tag">Casos · PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+      </div>
+    </div>
 
-    /* Mídias reais da demonstração, 04/12/2026. */
-    .ex-media-grid{margin:2rem 0;min-width:0}
-    .ex-media-grid[hidden]{display:none}
-    .ex-media-video,.ex-screen{margin:0 0 1.5rem;background:var(--card2);color:var(--white);border:1px solid var(--border);border-radius:.9rem;overflow:clip;min-width:0}
-    .ex-media-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:var(--navy);border:0}
-    .ex-media-video video:focus-visible,.ex-screen-open:focus-visible{outline:3px solid var(--blue);outline-offset:-4px}
-    .ex-media-video figcaption,.ex-screen figcaption{display:grid;gap:.5rem;padding:1rem 1.2rem;line-height:1.6;font-size:1rem;color:var(--muted)}
-    .ex-media-video figcaption strong,.ex-screen figcaption strong{color:var(--white);font-weight:600}
-    .ex-screens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem;align-items:start}
-    .ex-screen-open{display:block;transition:opacity .18s ease-out}
-    .ex-screen-open:hover{opacity:.9}
-    .ex-screen img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
-    .ex-screen-featured{max-width:100%}
-    .ex-media-extra,.ex-media-transcript{color:var(--muted);border-top:1px solid var(--border);padding:1rem 0;font-size:1rem;line-height:1.7}
-    .ex-media-transcript{padding:1rem 1.2rem}
-    .ex-media-extra>summary,.ex-media-transcript>summary{color:var(--white);font-weight:600;cursor:pointer;padding:.3rem 0}
-    .ex-media-extra>summary:focus-visible,.ex-media-transcript>summary:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
-    .ex-media-extra[open]>summary{margin-bottom:1rem}
-    .ex-media-transcript p{margin-top:1rem;max-width:74ch}
-    .ex-screen-dialog{padding:1rem;border:1px solid var(--border);border-radius:.6rem;background:var(--card);color:var(--white);width:min(96%,1600px);max-width:96%;max-height:95dvh;overflow:auto}
-    .ex-screen-dialog::backdrop{background:var(--shadow)}
-    .ex-screen-dialog header{position:static;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 0 1rem;background:var(--card);border:0;backdrop-filter:none}
-    .ex-screen-dialog h2{font-size:1.25rem;line-height:1.4;margin:0;color:var(--white)}
-    .ex-screen-dialog button{font:inherit;font-size:1rem;color:var(--white);background:var(--card2);border:1px solid var(--border);border-radius:.3rem;min-height:44px;padding:.5rem 1rem;cursor:pointer;white-space:nowrap}
-    .ex-screen-dialog button:hover{background:var(--panel-2)}
-    .ex-screen-dialog button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-    .ex-screen-dialog img{display:block;width:100%;height:auto}
-    .ex-screen-dialog footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:1rem 0 0;padding:0;border:0;background:var(--card);font-size:1rem}
-    .ex-screen-dialog footer p{color:var(--muted);margin:0}
-    @media(max-width:720px){.ex-screens{grid-template-columns:minmax(0,1fr)}.ex-media-video figcaption,.ex-screen figcaption{padding:1rem}.ex-screen-dialog header{align-items:flex-start;flex-wrap:wrap}.ex-screen-dialog footer{flex-wrap:wrap}}
-    @media(prefers-reduced-motion:reduce){.ex-screen-open{transition:none}}
-
-    .ex-import-title{max-width:28ch}
-    .ex-import-tagline{font-size:clamp(1.2rem,2.3vw,1.65rem);line-height:1.4;color:var(--white);max-width:46ch;margin:1.1rem 0}
-    .ex-import-copy{font-size:1rem;line-height:1.7;color:var(--muted);max-width:74ch;margin:1.2rem 0}
-    .ex-import-copy strong,.ex-import-copy b{color:var(--white)}
-    .ex-import-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.8rem;list-style:none;padding:0;margin:2.5rem 0}
-    .ex-import-steps li{min-width:0;border-top:2px solid var(--blue);padding-top:1.2rem}
-    .ex-import-steps h3,.ex-origin-example h3,.ex-import-detail h3,.ex-update-feature h3{color:var(--white);font-size:1.25rem;line-height:1.35;margin:0 0 .8rem}
-    .ex-import-steps p,.ex-origin-example dd,.ex-update-feature p{font-size:1rem;line-height:1.65;color:var(--muted)}
-    .ex-origin-example{background:var(--card2);color:var(--white);border:1px solid var(--border);border-radius:1rem;padding:1.8rem;margin:2rem 0}
-    .ex-origin-example dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:1.4rem 0 0}
-    .ex-origin-example dt{font-weight:600;color:var(--white);margin-bottom:.5rem}
-    .ex-origin-example dd{margin:0}
-    .ex-origin-note{color:var(--muted);font-size:.9rem;line-height:1.5;margin:1rem 0 0}
-    .ex-import-detail{border-top:1px solid var(--border);padding:1.3rem 0;color:var(--muted)}
-    .ex-import-detail:last-of-type{border-bottom:1px solid var(--border)}
-    .ex-import-detail summary{font-size:1.1rem;line-height:1.5;font-weight:600;color:var(--white);cursor:pointer;padding:.2rem 0}
-    .ex-import-detail summary:focus-visible{outline:2px solid var(--blue);outline-offset:5px}
-    .ex-import-detail[open] summary{margin-bottom:1rem}
-    .ex-import-detail p{font-size:1rem;line-height:1.7;max-width:74ch;margin:1rem 0}
-    .ex-format-table{width:100%;border-collapse:collapse;table-layout:fixed;margin:1.2rem 0;color:var(--muted);font-size:1rem;line-height:1.6}
-    .ex-format-table caption{text-align:left;color:var(--white);padding-bottom:1rem}
-    .ex-format-table th,.ex-format-table td{text-align:left;vertical-align:top;border-bottom:1px solid var(--border);padding:1rem;overflow-wrap:break-word}
-    .ex-format-table th{color:var(--white);font-weight:600}
-    .ex-format-table th:first-child{width:29%}
-    .ex-format-table td strong{color:var(--white)}
-    .ex-update-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2.4rem;align-items:start}
-    .ex-update-feature{border-top:1px solid var(--border);padding-top:1.5rem}
-    .ex-update-feature p+p{margin-top:1rem}
-    .ex-update-feature ul{padding-left:1.2rem;margin-top:1rem;color:var(--muted);line-height:1.7;font-size:1rem}
-    .ex-assistant-question q{color:var(--white)}
-    .ex-media-grid[hidden]{display:none}
-    #artefatos .ex-artifacts{grid-template-columns:repeat(2,minmax(0,1fr))}
-    @media(max-width:768px){.ex-import-steps,.ex-update-layout,.ex-origin-example dl,#artefatos .ex-artifacts{grid-template-columns:minmax(0,1fr)}.ex-origin-example{padding:1.3rem}.ex-format-table th,.ex-format-table td{padding:.8rem .5rem}.ex-format-table th:first-child{width:34%}}
-    </style>
-    <section class="section-block" id="importacao-documentos" aria-labelledby="importacao-documentos-titulo">
+    <div class="cap cap-alt" id="cap-connect" data-cap>
+      <div class="cap-head">
+        <p class="cap-kicker">02 · Connect</p>
+        <p class="cap-name" role="heading" aria-level="2">Amplie o contexto</p>
+        <p class="cap-sub">Traga documentos, planilhas e bases para o mesmo gráfico e enriqueça com conectores.</p>
+      </div>
+      <div class="cap-panels">
+    <section data-tab="Importação de documentos" class="section-block" id="importacao-documentos" aria-labelledby="importacao-documentos-titulo">
       <div class="section-large">
         <h2 class="section-title ex-import-title" id="importacao-documentos-titulo">Estúdio de Importação: Documentos</h2>
         <p class="ex-import-tagline">De arquivos e pastas a um gráfico com a origem de cada informação.</p>
@@ -2498,84 +2691,268 @@ footer {
         <nav class="ex-update-nav" aria-label="Explore outros recursos de investigação"><p class="ex-update-nav__title">Continue explorando</p><a href="#pesquisa-visual"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>Pesquisa visual no banco</span></a><a href="#coincidencias"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="m7.5 6 8-1M6 8l5 8m6-9-4 9"/></svg><span>Coincidências</span></a><a href="#treinamento"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5zM6 12v6c4 3 8 3 12 0v-6M22 9v8"/></svg><span>Tour e treinamento</span></a></nav>
       </div>
     </section>
-
-    <section class="section-block alt1" id="pesquisa-visual" aria-labelledby="pesquisa-visual-titulo">
+    <section data-tab="Conectores e coincidências" class="section-block" id="conectores">
       <div class="section-large">
-        <h2 class="section-title" id="pesquisa-visual-titulo">Pesquisa visual no banco</h2>
-        <p class="section-sub">Desenhe o que deseja encontrar. O Explore procura o padrão nos casos e diagramas que o usuário pode consultar.</p>
-        <div class="ex-update-layout">
-          <article class="ex-update-feature"><h3>Uma pergunta feita com relações</h3><p>Por exemplo: uma pessoa ligada a um endereço cuja cidade contém <q>São Paulo</q>. Monte o padrão com entidades, vínculos e condições, execute a pesquisa e leve uma ocorrência encontrada ao gráfico.</p></article>
-          <article class="ex-update-feature"><h3>Resultados dentro do seu acesso</h3><p>A consulta respeita os casos, diagramas e registros autorizados para aquela conta. O padrão desenhado ajuda o analista a conferir por que uma ocorrência foi encontrada.</p></article>
+        <span class="section-label">Connect · Enriquecimento</span>
+        <h2 class="section-title">Enriqueça a investigação sem sair do contexto</h2>
+        <p class="section-sub">
+          O SEEAI EXPLORE pode integrar fontes internas e externas por meio de conectores, permitindo pesquisar
+          e incorporar novas informações à investigação a partir do próprio ambiente visual. A expansão contextual
+          ajuda o analista a sair de uma informação inicial e construir progressivamente uma rede investigativa
+          mais completa.
+        </p>
+        <div class="cycle-flow">
+          <div class="cycle-node"><div class="cycle-ico">🔍</div><div class="cycle-title">Encontrou uma entidade</div></div>
+          <div class="cycle-node"><div class="cycle-ico">🔌</div><div class="cycle-title">Consulta fonte autorizada</div></div>
+          <div class="cycle-node"><div class="cycle-ico">📥</div><div class="cycle-title">Recebe novos dados</div></div>
+          <div class="cycle-node"><div class="cycle-ico">✔</div><div class="cycle-title">Revisa</div></div>
+          <div class="cycle-node accent"><div class="cycle-ico">🕸</div><div class="cycle-title">Adiciona ao contexto</div></div>
+          <div class="cycle-node"><div class="cycle-ico">➜</div><div class="cycle-title">Continua a investigação</div></div>
         </div>
-        <!-- Captura do padrão e ocorrência lado a lado; vídeo real de 30 a 45 segundos. -->
-        <div id="pesquisa-visual-midia" class="ex-media-grid" data-media-ready="true">
+
+        <!-- COINCIDÊNCIAS -->
+        <div id="coincidencias" style="margin-top:3.5rem;padding-top:2.5rem;border-top:1px solid var(--border);">
+          <h3 style="font-size:1.3rem;color:var(--white);font-weight:700;margin-bottom:0.8rem;">Coincidências no diagrama e no banco</h3>
+          <p class="section-sub" style="margin-bottom:1.5rem;">
+            Descubra se um telefone, e-mail ou outro identificador aparece em mais de um registro. Compare os itens
+            do gráfico atual ou procure correspondências em outros trabalhos autorizados. Confira o campo
+            coincidente e escolha o que levar ao gráfico. A coincidência é um apoio à investigação e exige análise de contexto.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.7rem;">
+            <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">📞 Telefones</span>
+            <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">🪪 Documentos</span>
+            <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">📍 Endereços</span>
+            <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">💳 Contas</span>
+            <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">🚗 Veículos</span>
+            <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">🔗 Outros atributos</span>
+          </div>
+        </div>
+        <div id="coincidencias-midia" class="ex-media-grid" data-media-ready="true">
 <figure class="ex-media-video">
-  <video id="ex-video-02" data-explore-media-video poster="img/20261204/posters/06-pesquisa-visual-padrao.jpg" width="1920" height="1080" autoplay muted loop playsinline controls preload="metadata" aria-label="Pesquisa visual no banco" aria-describedby="ex-video-02-caption">
-    <source src="../video/webm/02-pesquisa-visual.webm" type="video/webm">
-    <source src="../video/explore-20261204/02-pesquisa-visual.mp4" type="video/mp4">
-    <track kind="captions" src="legendas/20261204/02-pesquisa-visual.vtt" srclang="pt-BR" label="Português">
-    Seu navegador não suporta vídeos HTML5. <a href="../video/explore-20261204/02-pesquisa-visual.mp4">Abrir o vídeo</a>.
+  <video id="ex-video-04" data-explore-media-video poster="img/20261204/posters/08-coincidencias-no-diagrama.jpg" width="1920" height="1080" autoplay muted loop playsinline controls preload="metadata" aria-label="Conferir coincidências no diagrama" aria-describedby="ex-video-04-caption">
+    <source src="../video/webm/04-conferir-coincidencias.webm" type="video/webm">
+    <source src="../video/explore-20261204/04-conferir-coincidencias.mp4" type="video/mp4">
+    <track kind="captions" src="legendas/20261204/04-conferir-coincidencias.vtt" srclang="pt-BR" label="Português">
+    Seu navegador não suporta vídeos HTML5. <a href="../video/explore-20261204/04-conferir-coincidencias.mp4">Abrir o vídeo</a>.
   </video>
-  <figcaption id="ex-video-02-caption"><strong>Pesquisa visual no banco</strong><span>44s. Interface real com dados fictícios. Narração e legendas em português; ative o som nos controles se desejar.</span></figcaption>
-  <details class="ex-media-transcript"><summary>Ler a narração do vídeo</summary><p>Vamos localizar pessoas ligadas a um endereço em São Paulo. Em Pesquisa visual, adicione Pessoa Física e Endereço ao padrão. Ligue os dois tipos com Qualquer vínculo. No endereço, acrescente a condição Cidade contém São Paulo. O próprio painel descreve o padrão em palavras. Confira os tipos, o vínculo e a cidade antes de pesquisar. Neste banco de demonstração, a busca encontrou duas ocorrências. Cada uma mostra a pessoa e o endereço correspondente. Marque uma ocorrência e clique em Plotar. O gráfico recebe somente as duas entidades e o vínculo do par escolhido.</p></details>
+  <figcaption id="ex-video-04-caption"><strong>Conferir coincidências no diagrama</strong><span>24s. Interface real com dados fictícios. Narração e legendas em português; ative o som nos controles se desejar.</span></figcaption>
+  <details class="ex-media-transcript"><summary>Ler a narração do vídeo</summary><p>Abra Coincidências no diagrama para examinar registros com dados em comum. Escolha uma sugestão para ver o par. Em Revisar, o painel coloca as duas entidades lado a lado e mostra quais atributos levaram à sugestão. Leia os critérios e confira os dados de cada registro. O grau de semelhança orienta a revisão da identidade.</p></details>
 </figure><div class="ex-screens"><figure class="ex-screen">
-  <a href="img/20261204/06-pesquisa-visual-padrao.png" class="ex-screen-open" data-explore-screen data-screen-title="Desenhe a pergunta" aria-label="Ampliar tela: Desenhe a pergunta" target="_blank" rel="noopener">
-    <img src="img/20261204/06-pesquisa-visual-padrao.png" alt="Uma pessoa ligada a um endereço cuja cidade contém São Paulo." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
+  <a href="img/20261204/08-coincidencias-no-diagrama.png" class="ex-screen-open" data-explore-screen data-screen-title="Coincidências no diagrama" aria-label="Ampliar tela: Coincidências no diagrama" target="_blank" rel="noopener">
+    <img src="img/20261204/08-coincidencias-no-diagrama.png" alt="Abra o par sugerido e revise os atributos que os registros têm em comum." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Desenhe a pergunta</strong><span>Uma pessoa ligada a um endereço cuja cidade contém São Paulo.</span><a href="img/20261204/06-pesquisa-visual-padrao.png" data-explore-screen data-screen-title="Desenhe a pergunta" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
+  <figcaption><strong>Coincidências no diagrama</strong><span>Abra o par sugerido e revise os atributos que os registros têm em comum.</span><a href="img/20261204/08-coincidencias-no-diagrama.png" data-explore-screen data-screen-title="Coincidências no diagrama" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure>
 <figure class="ex-screen">
-  <a href="img/20261204/07-pesquisa-visual-resultados.png" class="ex-screen-open" data-explore-screen data-screen-title="Confira as ocorrências encontradas" aria-label="Ampliar tela: Confira as ocorrências encontradas" target="_blank" rel="noopener">
-    <img src="img/20261204/07-pesquisa-visual-resultados.png" alt="Escolha uma ocorrência e leve as duas entidades e o vínculo correspondente ao gráfico." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
+  <a href="img/20261204/09-coincidencias-no-banco.png" class="ex-screen-open" data-explore-screen data-screen-title="Coincidências em outros trabalhos" aria-label="Ampliar tela: Coincidências em outros trabalhos" target="_blank" rel="noopener">
+    <img src="img/20261204/09-coincidencias-no-banco.png" alt="Confira o identificador coincidente e o diagrama de origem, respeitando o acesso da conta." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Confira as ocorrências encontradas</strong><span>Escolha uma ocorrência e leve as duas entidades e o vínculo correspondente ao gráfico.</span><a href="img/20261204/07-pesquisa-visual-resultados.png" data-explore-screen data-screen-title="Confira as ocorrências encontradas" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
+  <figcaption><strong>Coincidências em outros trabalhos</strong><span>Confira o identificador coincidente e o diagrama de origem, respeitando o acesso da conta.</span><a href="img/20261204/09-coincidencias-no-banco.png" data-explore-screen data-screen-title="Coincidências em outros trabalhos" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure></div>
 </div>
       </div>
     </section>
+      </div>
+    </div>
 
-    <!-- ═══ FLUXO: DA VISÃO GERAL À EVIDÊNCIA ════════════════════════ -->
-    <section class="section-block" id="fluxo">
+    <div class="cap" id="cap-analyze" data-cap>
+      <div class="cap-head">
+        <p class="cap-kicker">03 · Analyze</p>
+        <p class="cap-name" role="heading" aria-level="2">Descubra a estrutura</p>
+        <p class="cap-sub">Sugestões de vínculos, telefonia e antenas, tempo e lugar, semelhança facial e outras análises.</p>
+      </div>
+      <div class="cap-panels">
+    <section data-tab="Vínculos prováveis e score" class="rx-show" id="nv-analise">
+      <div class="rx-wrap rx-split">
+        <figure class="nv-shot rx-split-media">
+          <img src="img/novo/07_vinculos_provaveis.png" alt="Vínculos prováveis no SEEAI EXPLORE: sugestões com a coluna Por quê" loading="lazy" decoding="async" width="1600" height="849" />
+          <figcaption>Cada sugestão traz o motivo, e o analista decide</figcaption>
+        </figure>
+        <div class="rx-split-text">
+          <h2 class="rx-h2">Vínculos prováveis e Score de risco: por onde começar.</h2>
+          <p class="rx-lead">Dois apoios para priorizar a conferência, ambos calculados localmente, sem IA externa. Nenhum deles é prova nem probabilidade.</p>
+          <ul class="rx-ul">
+            <li><strong>Vínculos prováveis</strong> sugere pares com o mesmo valor em atributos, a mesma ERB, movimentação financeira ou vizinhos em comum, com a coluna "Por quê".</li>
+            <li><strong>Aceitar como hipótese</strong> cria um vínculo tracejado com um parecer em Notas e hipóteses.</li>
+            <li><strong>Score de risco</strong> ordena as entidades de 0 a 100 somando conexões, intermediação, tipo e variedade de vínculos: alto a partir de 60, médio de 30 a 59, baixo abaixo de 30.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="rx-wrap">
+        <div class="nv-duo">
+          <figure class="nv-shot"><img src="img/novo/06_score_risco.png" alt="Tabela de Score de risco com as entidades ordenadas por pontuação e nível" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Score de risco: pontuação, nível e atalho para destacar no gráfico</figcaption></figure>
+          <figure class="nv-shot"><img src="img/novo/09_ego_network.png" alt="Ego network de uma pessoa, com os vizinhos de primeiro nível" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Ego network: os vizinhos de primeiro nível de uma entidade</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section data-tab="Ligações e ERBs" class="rx-show" id="nv-telefonia">
+      <div class="rx-wrap rx-split">
+        <figure class="nv-shot rx-split-media">
+          <img src="img/novo/22_ligacoes_erbs_mapa.png" alt="Ligações no SEEAI EXPLORE: setores de cobertura das ERBs desenhados no mapa" loading="lazy" decoding="async" width="1600" height="849" />
+          <figcaption>Cada ERB aparece com o setor de cobertura (azimute e abertura)</figcaption>
+        </figure>
+        <div class="rx-split-text">
+          <h2 class="rx-h2">Ligações: da bilhetagem às antenas, no mapa.</h2>
+          <p class="rx-lead">Leia chamadas e mensagens de bilhetagem e veja por quais antenas cada telefone passou. Os dados de exemplo desta página são fictícios.</p>
+          <ul class="rx-ul">
+            <li>Abas de Resumo, Contatos, Horários, ERBs, Trajeto, Chamadas e Encontros.</li>
+            <li>No mapa, o setor de cobertura de cada ERB e a posição estimada do telefone dentro dele.</li>
+            <li>Provável residência (antena mais usada à noite) e provável trabalho (antena mais usada em dia útil, das 9h às 18h).</li>
+            <li>Cadastro, ERBs e chamadas entram juntos pelo Estúdio de Importação, com os tipos certos de entidade e vínculo.</li>
+          </ul>
+          <p class="nv-note">As posições e os locais prováveis são estimativas a partir das antenas e servem de indício para o analista conferir.</p>
+        </div>
+      </div>
+      <div class="rx-wrap">
+        <div class="nv-duo">
+          <figure class="nv-shot"><img src="img/novo/21_ligacoes_contatos.png" alt="Aba Contatos das Ligações, com os números mais frequentes e as antenas no mapa" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Contatos por número de chamadas, com as ERBs no mapa</figcaption></figure>
+          <figure class="nv-shot"><img src="img/novo/23_ligacoes_trajeto.png" alt="Trajeto do telefone entre antenas, numerado em ordem no mapa" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Trajeto do telefone entre as antenas, em ordem cronológica</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section data-tab="Tempo e lugar" class="rx-show" id="nv-tempo-lugar-detalhe" style="background:var(--card2)">
+      <div class="rx-wrap rx-split">
+        <div class="rx-split-text">
+          <h2 class="rx-h2">Tempo e lugar: toque a rede e veja como ela se formou.</h2>
+          <p class="rx-lead">Os registros passam em ordem cronológica e o gráfico e o mapa acompanham o período em reprodução. Pause num momento interessante e investigue dali.</p>
+          <ul class="rx-ul">
+            <li>Lista os encontros: quando duas entidades usaram a mesma antena em horários próximos.</li>
+            <li>Ajuste o intervalo de tempo e a distância para apertar ou ampliar o critério.</li>
+            <li>Funciona com vínculos datados e com ERB ou coordenada.</li>
+          </ul>
+          <p class="nv-note">Na tela, "encontro" significa proximidade, não encontro confirmado.</p>
+        </div>
+        <figure class="nv-shot rx-split-media">
+          <img src="img/novo/25_tempo_lugar.png" alt="Tempo e lugar no SEEAI EXPLORE: reprodução cronológica com gráfico e mapa acompanhando" loading="lazy" decoding="async" width="1600" height="849" />
+          <figcaption>Reprodução cronológica do gráfico e do mapa</figcaption>
+        </figure>
+      </div>
+      <div class="rx-wrap">
+        <div class="nv-duo">
+          <figure class="nv-shot"><img src="img/novo/26_tempo_lugar_encontros.png" alt="Encontros no mesmo lugar listados sobre o mapa e a linha do tempo" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Encontros: duas entidades perto uma da outra no tempo e no lugar</figcaption></figure>
+          <figure class="nv-shot"><img src="img/novo/27_mapa_cluster.png" alt="Cluster geográfico no mapa, agrupando pontos por região" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Cluster geográfico agrupa os pontos por região</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section data-tab="Semelhança facial" class="rx-show" id="face-expand" style="background:var(--card2)">
+      <div class="rx-wrap rx-split">
+        <div class="rx-split-text">
+          <h2 class="rx-h2">Expansão por semelhança facial: candidatos para revisão.</h2>
+          <p class="rx-lead">A partir de uma imagem, a Expansão por semelhança facial (antes chamada Face Expand) encontra candidatos por semelhança facial para revisão do analista, nos escopos disponíveis para o serviço e para a conta. A semelhança é um indício e não confirma, por si só, que os registros pertencem à mesma pessoa.</p>
+          <ul class="rx-ul">
+            <li>Busca candidatos por semelhança facial, além dos atributos cadastrais.</li>
+            <li>Permite conferir os resultados antes de levá-los ao gráfico.</li>
+            <li>A interpretação e a decisão permanecem com o analista.</li>
+          </ul>
+        </div>
+        <figure class="rx-shot rx-split-media">
+          <img src="img/sx-faceexpand.jpg" alt="Expansão por semelhança facial: candidatos para revisão no SEEAI EXPLORE" loading="lazy" />
+          <figcaption>Candidatos por semelhança facial para revisão do analista</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section data-tab="Mais telas" class="rx-show" id="nv-galeria" style="background:var(--card2)">
+      <div class="rx-wrap">
+        <h2 class="rx-h2">Mais telas da nova versão.</h2>
+        <p class="rx-lead">Todas as telas desta página usam dados de exemplo fictícios.</p>
+        <div class="nv-gal">
+          <figure class="nv-shot"><img src="img/novo/10_matriz_adjacencia.png" alt="Matriz de adjacência com as entidades nas linhas e colunas" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Matriz de adjacência</figcaption></figure>
+          <figure class="nv-shot"><img src="img/novo/11_expansao_facial.png" alt="Expansão por semelhança facial: pessoa de referência e resultados para revisão" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Expansão por semelhança facial: sugestões para o analista revisar</figcaption></figure>
+          <figure class="nv-shot"><img src="img/novo/12_gavetas.png" alt="Gaveta Mais conectados, com o ranking de entidades por critério" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Mais conectados: quem lidera em cada critério</figcaption></figure>
+          <figure class="nv-shot"><img src="img/novo/13_sino_alertas.png" alt="Sino de alertas avisando de arquivo importado fora da custódia" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Sino de alertas da custódia</figcaption></figure>
+          <figure class="nv-shot"><img src="img/novo/31_timeline.png" alt="Timeline no grafo, com eventos por tipo ao longo do tempo" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Timeline no grafo</figcaption></figure>
+          <figure class="nv-shot"><img src="img/novo/32_importacao_dados.png" alt="Estúdio de Importação, Dados estruturados, com mapeamento de colunas" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Estúdio de Importação: dados estruturados</figcaption></figure>
+        </div>
+      </div>
+    </section>
+      </div>
+    </div>
+
+    <div class="cap cap-alt" id="cap-understand" data-cap>
+      <div class="cap-head">
+        <p class="cap-kicker">04 · Understand</p>
+        <p class="cap-name" role="heading" aria-level="2">Entenda o que os dados revelam</p>
+        <p class="cap-sub">O Assistente SEEAI explica, sugere e executa análises no gráfico a seu pedido.</p>
+      </div>
+      <div class="cap-panels">
+    <section data-tab="Assistente SEEAI" class="section-block alt1" id="ia">
       <div class="section-large">
-        <span class="section-label">Investigação navegável</span>
-        <h2 class="section-title">Da visão geral à evidência</h2>
+        <h2 class="section-title">O Assistente SEEAI investiga com você.</h2>
         <p class="section-sub">
-          Uma investigação pode começar com milhares de entidades e vínculos. O SEEAI EXPLORE permite
-          partir dessa visão ampla e avançar progressivamente para comunidades, caminhos, entidades relevantes,
-          eventos e transações — até a evidência específica que realmente merece atenção.
+          Dentro do SEEAI EXPLORE, o Assistente SEEAI entende seus dados, sugere ações e executa análises no gráfico a seu pedido, em linguagem natural. Ele trabalha sobre os fatos e os resultados calculados pela plataforma, apoiando o analista sem substituir a decisão. Você pede; ele faz, e mostra no gráfico o que sustenta cada achado.
+          <strong style="color:#fff">O assistente acelera o trabalho; a decisão permanece humana.</strong>
         </p>
-        <div class="flow-strip">
-          <div class="flow-node">
-            <div class="flow-num">01</div>
-            <div class="flow-title">Grafo completo</div>
-            <div class="flow-desc">Milhares de entidades e vínculos em uma visão ampla da rede.</div>
+        <p class="section-sub ex-assistant-question">Pergunte no chat: <q>Quem são os influenciadores deste gráfico?</q> O Assistente SEEAI usa as funções de análise da plataforma para explicar o resultado e seu contexto.</p>
+        <div class="ex-ia-grid">
+          <ul class="ex-ia-list">
+            <li class="ex-ia-item">
+              <span class="ex-ia-dot"></span>
+              <div><h4>Entidades de alta conectividade</h4>
+              <p>Identifica os nós mais centrais na rede — pontos de controle, hubs de comunicação e entidades que agregam múltiplos vínculos relevantes.</p></div>
+            </li>
+            <li class="ex-ia-item">
+              <span class="ex-ia-dot"></span>
+              <div><h4>Detecção de comunidades e grupos</h4>
+              <p>Agrupa entidades fortemente conectadas, revelando comunidades, organizações e estruturas de interesse investigativo que não são óbvias nos dados brutos.</p></div>
+            </li>
+            <li class="ex-ia-item">
+              <span class="ex-ia-dot red"></span>
+              <div><h4>Entidades ponte</h4>
+              <p>Localiza os nós que ligam grupos distintos — frequentemente as peças mais importantes em esquemas de fraude, lavagem e corrupção.</p></div>
+            </li>
+            <li class="ex-ia-item">
+              <span class="ex-ia-dot"></span>
+              <div><h4>Achados, hipóteses e contexto</h4>
+              <p>Apresenta achados investigativos, hipóteses e contextos relevantes — sempre relacionados aos elementos do grafo que os sustentam.</p></div>
+            </li>
+            <li class="ex-ia-item">
+              <span class="ex-ia-dot"></span>
+              <div><h4>Evidência que sustenta a conclusão</h4>
+              <p>Cada resultado relevante é sustentado pelas entidades e vínculos reais que o fundamentam, prontos para leitura investigativa no grafo.</p></div>
+            </li>
+          </ul>
+          <!-- vídeo do painel IA analítica -->
+          <div class="media-video video" style="border-radius:1.2rem;">
+            <img class="slot-video" src="img/sx-assistente.jpg" alt="Assistente SEEAI atuando no gráfico" loading="lazy">
+            <span class="media-video-tag">Assistente IA</span>
           </div>
-          <div class="flow-node">
-            <div class="flow-num">02</div>
-            <div class="flow-title">Análise</div>
-            <div class="flow-desc">Estrutura, comunidades, centralidade, caminhos e padrões.</div>
-          </div>
-          <div class="flow-node">
-            <div class="flow-num">03</div>
-            <div class="flow-title">Achado</div>
-            <div class="flow-desc">Elementos relevantes que merecem atenção investigativa.</div>
-          </div>
-          <div class="flow-node">
-            <div class="flow-num">04</div>
-            <div class="flow-title">Contexto</div>
-            <div class="flow-desc">Interpretação que conecta o achado ao caso investigado.</div>
-          </div>
-          <div class="flow-node accent">
-            <div class="flow-num">05</div>
-            <div class="flow-title">Evidência</div>
-            <div class="flow-desc">Entidades e vínculos reais que sustentam o resultado, prontos para o caso.</div>
+        </div>
+
+        <!-- capacidades analíticas reais -->
+        <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--border);">
+          <p style="font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);opacity:0.7;margin-bottom:1rem;">Capacidades analíticas disponíveis</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+            <span class="ex-tag">Análise estrutural</span>
+            <span class="ex-tag">Entidades de maior conectividade</span>
+            <span class="ex-tag">Hubs</span>
+            <span class="ex-tag">Pontos de articulação</span>
+            <span class="ex-tag">Links críticos</span>
+            <span class="ex-tag">Entidades isoladas</span>
+            <span class="ex-tag">Caminhos</span>
+            <span class="ex-tag">Vizinhanças</span>
+            <span class="ex-tag">Comunidades</span>
+            <span class="ex-tag">Comparação de comunidades</span>
+            <span class="ex-tag">Temporal</span>
+            <span class="ex-tag">Geográfica</span>
+            <span class="ex-tag">Transacional</span>
+            <span class="ex-tag">Achados fundamentados</span>
+            <span class="ex-tag">Hipóteses investigativas</span>
+            <span class="ex-tag">Evidência factual</span>
           </div>
         </div>
       </div>
     </section>
+      </div>
+    </div>
 
-    <!-- ═══ CASOS INVESTIGATIVOS (nova seção principal) ══════════════ -->
-    <section class="section-block alt1" id="casos-investigativos">
+    <div class="cap" id="cap-investigate" data-cap>
+      <div class="cap-head">
+        <p class="cap-kicker">05 · Investigate</p>
+        <p class="cap-name" role="heading" aria-level="2">Conduza a investigação em casos</p>
+        <p class="cap-sub">Casos persistentes, equipe, atividades e evidências no mesmo lugar.</p>
+      </div>
+      <div class="cap-panels">
+    <section data-tab="Casos investigativos" class="section-block alt1" id="casos-investigativos">
       <div class="section-large">
         <span class="section-label">O diferencial</span>
         <h2 class="section-title">Da análise ao caso investigativo</h2>
@@ -2653,336 +3030,126 @@ footer {
         </div>
       </div>
     </section>
-
-    <!-- ═══ PARA QUEM ════════════════════════════════════════════════ -->
-    <section class="section-block" id="para-quem">
-      <div class="section-large">
-        <span class="section-label">Audiência</span>
-        <h2 class="section-title">Criado para quem precisa transformar dados em contexto</h2>
-        <p class="section-sub">Cada perfil investigativo tem sua dor específica. O SEEAI EXPLORE foi desenhado para responder a cada uma delas.</p>
-        <div class="ex-targets">
-          <div class="ex-target">
-            <div class="ex-target-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
-            <h3>Gestores antifraude</h3>
-            <span class="pain-tag">Alto volume de dados, redes suspeitas difíceis de identificar</span>
-            <p>Detecte padrões, vínculos ocultos e grupos relacionados com mais velocidade — antes que o prejuízo se consolide.</p>
-          </div>
-          <div class="ex-target">
-            <div class="ex-target-icon"><svg viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg></div>
-            <h3>Analistas investigativos</h3>
-            <span class="pain-tag">Trabalho manual em planilhas e consultas isoladas</span>
-            <p>Monte, explore e preserve grafos investigativos em uma interface web interativa — sem exportações manuais ou instalações locais.</p>
-          </div>
-          <div class="ex-target">
-            <div class="ex-target-icon"><svg viewBox="0 0 24 24"><path d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg></div>
-            <h3>Seguradoras e sinistros</h3>
-            <span class="pain-tag">Fraudes com beneficiários, veículos, oficinas e sinistros recorrentes</span>
-            <p>Conecte dados de seguros e visualize redes suspeitas — segurados, terceiros, oficinas e eventos relacionados — em múltiplos schemas.</p>
-          </div>
-          <div class="ex-target">
-            <div class="ex-target-icon"><svg viewBox="0 0 24 24"><path d="M3 6l9-4 9 4v6c0 5.25-3.75 10.15-9 11.25C6.75 22.15 3 17.25 3 12V6z"/></svg></div>
-            <h3>Segurança pública</h3>
-            <span class="pain-tag">Redes criminosas, telefonia, vínculos e eventos interligados</span>
-            <p>Apoie investigações com análise visual, casos estruturados, evidências preservadas e vínculos direcionais entre entidades.</p>
-          </div>
-          <div class="ex-target">
-            <div class="ex-target-icon"><svg viewBox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8v1m0 11v1M3 12a9 9 0 1118 0 9 9 0 01-18 0z"/></svg></div>
-            <h3>Compliance e PLD/FT</h3>
-            <span class="pain-tag">Monitorar relações, sócios, contas e riscos de lavagem</span>
-            <p>Identifique conexões indiretas, entidades ponte e padrões de lavagem de dinheiro entre empresas, sócios, contas e transações.</p>
-          </div>
-          <div class="ex-target">
-            <div class="ex-target-icon"><svg viewBox="0 0 24 24"><path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"/></svg></div>
-            <h3>OSINT e ciberinvestigação</h3>
-            <span class="pain-tag">Relacionar usernames, e-mails, domínios, IPs e perfis digitais</span>
-            <p>Explore conexões digitais, enriqueça grafos com fontes externas e conecte identidades em múltiplas redes e plataformas.</p>
-          </div>
-        </div>
       </div>
-    </section>
+    </div>
 
-    <!-- ═══ FACE EXPAND (recurso novo) ═══════════════════════════════ -->
-    <style>
-    .rx-split{display:grid;grid-template-columns:1fr 1.1fr;gap:2.4rem;align-items:center}
-    .rx-split .rx-lead{margin-bottom:1.3rem}
-    .rx-ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
-    .rx-ul li{position:relative;padding-left:1.5rem;color:var(--muted);line-height:1.55}
-    .rx-ul li::before{content:"";position:absolute;left:0;top:.52em;width:7px;height:7px;border-radius:50%;background:var(--blue)}
-    .rx-split-media{margin:0}
-    @media(max-width:820px){.rx-split{grid-template-columns:minmax(0,1fr)}}
-    </style>
-<style id="explore-navigation-style">
-/* Navegação de recursos: a mesma paleta e hierarquia da landing page. */
-.ex-header-actions{display:flex;align-items:center;justify-content:flex-end;gap:.85rem;min-width:0}
-.ex-header-resource{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;padding:.6rem .85rem;border:1px solid var(--border);border-radius:8px;color:var(--muted);font-size:.875rem;font-weight:600;transition:background .2s,border-color .2s}
-.ex-header-resource:hover{background:rgba(30,164,255,.12);border-color:var(--blue);color:var(--white)}
-.ex-header-resource:focus-visible{outline:2px solid #95d7ff;outline-offset:4px}
-.ex-hero-chips a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .85rem;border:1px solid rgba(30,164,255,.22);border-radius:999px;background:rgba(30,164,255,.055);color:var(--white);font-size:.875rem;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
-.ex-hero-chips li{padding:0!important;border:0!important;background:none!important}
-.ex-hero-chips li::before{display:none!important}
-.ex-hero-chips a::before{content:"";width:6px;height:6px;margin-right:.55rem;flex:none;border-radius:50%;background:var(--blue)}
-.ex-hero-chips .is-red a::before{background:var(--red)}
-.ex-hero-chips a:hover{border-color:var(--blue);background:rgba(30,164,255,.15);transform:translateY(-2px)}
-.ex-resource-menu{width:calc(100% - 4rem);max-width:1180px;margin:.5rem auto 1.5rem;border:1px solid var(--border);border-radius:16px;background:linear-gradient(115deg,rgba(30,164,255,.07),transparent 60%),var(--card2);overflow:clip}
-.ex-resource-menu>summary{display:flex;align-items:center;gap:1rem;min-height:92px;padding:1.35rem 1.6rem;cursor:pointer;list-style:none;color:var(--white)}
-.ex-resource-menu>summary::-webkit-details-marker{display:none}
-.ex-resource-menu__icon,.ex-action-icon{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:10px;border:1px solid rgba(30,164,255,.25);background:rgba(30,164,255,.08);color:#73c9ff}
-.ex-icon{width:21px;height:21px;display:block;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.ex-resource-menu__heading{display:grid;gap:.3rem;min-width:0;flex:1}
-.ex-resource-menu__heading strong{font-size:1.125rem;font-weight:650;line-height:1.4}
-.ex-resource-menu__heading span{font-size:.875rem;line-height:1.5;color:var(--muted)}
-.ex-resource-menu__toggle{display:grid;place-items:center;min-width:44px;min-height:44px;border:1px solid var(--border);border-radius:50%;color:#73c9ff;transition:background .2s,transform .2s}
-.ex-resource-menu[open]>summary .ex-resource-menu__toggle{transform:rotate(45deg)}
-.ex-resource-menu>summary:hover .ex-resource-menu__toggle{background:rgba(30,164,255,.14)}
-.ex-resource-menu[open]>summary{border-bottom:1px solid var(--border)}
-.ex-resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.75rem 2rem;padding:1.6rem}
-.ex-resource-group{min-width:0}
-.ex-resource-group h3{display:flex;align-items:center;gap:.65rem;margin:0 0 .7rem;color:#73c9ff;font-size:.875rem;line-height:1.5;font-weight:650}
-.ex-resource-group ul{list-style:none;padding:0;margin:0;display:grid;gap:.2rem}
-.ex-resource-group a{display:block;padding:.6rem .7rem;border:1px solid transparent;border-radius:7px;font-size:.9375rem;line-height:1.45;color:var(--muted);text-decoration:none;transition:color .18s,background .18s,border-color .18s}
-.ex-resource-group a:hover{color:var(--white);background:rgba(30,164,255,.1);border-color:rgba(30,164,255,.2)}
-.ex-update-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1.5rem 0 0;padding:1.25rem;border:1px solid var(--border);border-radius:14px;background:var(--card2)}
-.ex-update-nav__title{grid-column:1/-1;font-size:1rem;font-weight:600;color:var(--white);margin:0 0 .25rem}
-.ex-update-nav a{display:flex;align-items:center;gap:.75rem;padding:.9rem 1rem;min-height:64px;min-width:0;border:1px solid var(--border);border-radius:10px;background:rgba(30,164,255,.035);color:var(--white);font-size:.9375rem;font-weight:500;line-height:1.45;text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
-.ex-update-nav a>.ex-icon{color:#73c9ff}
-.ex-update-nav a:hover{border-color:rgba(30,164,255,.65);background:rgba(30,164,255,.1);transform:translateY(-2px)}
-.ex-file-nav{grid-template-columns:repeat(2,minmax(0,1fr));padding:0;border:0;background:none}
-.ex-file-nav a{gap:1rem;padding:1.1rem;background:var(--card2)}
-.ex-file-copy{display:grid;gap:.3rem;flex:1;min-width:0}
-.ex-file-copy strong{font-size:1rem;font-weight:600}
-.ex-file-copy small{font-size:.875rem;font-weight:400;color:var(--muted);line-height:1.5}
-.ex-file-type{font-size:.8125rem;font-weight:650;color:#73c9ff;border:1px solid rgba(30,164,255,.25);border-radius:5px;padding:.25rem .4rem;flex:none}
-.ex-update-link{display:inline-flex;justify-content:center;align-items:center;gap:.5rem;justify-self:start;width:fit-content;max-width:100%;min-height:44px;padding:.6rem .9rem;margin:.45rem 0 0;border:1px solid rgba(30,164,255,.32);border-radius:8px;background:rgba(30,164,255,.065);font-size:.875rem;font-weight:600;line-height:1.45;color:#95d7ff;text-decoration:none;transition:background .2s,border-color .2s,color .2s}
-.ex-update-link .ex-icon{width:18px;height:18px}
-.ex-update-link:hover{color:var(--white);border-color:var(--blue);background:rgba(30,164,255,.16)}
-.ex-screen-open{position:relative;isolation:isolate}
-.ex-screen-open::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(30,164,255,0);background:rgba(5,13,31,0);transition:box-shadow .2s,background .2s}
-.ex-screen-open:hover{opacity:1}
-.ex-screen-open:hover::after,.ex-screen-open:focus-visible::after{box-shadow:inset 0 0 0 2px rgba(30,164,255,.65);background:rgba(5,13,31,.08)}
-.ex-screen-open__hint{position:absolute;right:1rem;bottom:1rem;z-index:1;display:flex;align-items:center;gap:.5rem;min-height:40px;padding:.45rem .7rem;border-radius:8px;background:rgba(5,13,31,.92);border:1px solid rgba(149,215,255,.4);color:var(--white);font-size:.875rem;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s}
-.ex-screen-open:hover .ex-screen-open__hint,.ex-screen-open:focus-visible .ex-screen-open__hint{opacity:1;transform:translateY(0)}
-.ex-media-extra{border:1px solid var(--border);border-radius:12px;padding:0 1.15rem;margin:1rem 0;background:var(--card2)}
-.ex-media-extra>summary,.ex-media-transcript>summary,.ex-import-detail>summary{display:flex;align-items:center;gap:1rem;justify-content:space-between;list-style:none;min-height:56px;padding:.8rem 0;font-size:1rem}
-.ex-media-extra>summary::-webkit-details-marker,.ex-media-transcript>summary::-webkit-details-marker,.ex-import-detail>summary::-webkit-details-marker{display:none}
-.ex-media-extra>summary::after,.ex-media-transcript>summary::after,.ex-import-detail>summary::after{content:"+";flex:none;display:grid;place-items:center;width:30px;height:30px;border:1px solid var(--border);border-radius:50%;color:#73c9ff;font-size:1.2rem;font-weight:400}
-.ex-media-extra[open]>summary::after,.ex-media-transcript[open]>summary::after,.ex-import-detail[open]>summary::after{content:"−"}
-.ex-media-extra>summary:hover,.ex-media-transcript>summary:hover,.ex-import-detail>summary:hover{color:#95d7ff}
-.ex-screen-dialog button:hover{background:rgba(30,164,255,.15);border-color:var(--blue)}
-.ex-resource-menu>summary:focus-visible,.ex-resource-group a:focus-visible,.ex-hero-chips a:focus-visible,.ex-update-link:focus-visible,.ex-update-nav a:focus-visible{outline:2px solid #95d7ff;outline-offset:4px}
-[data-explore-destination]{scroll-margin-top:100px}
-[data-explore-destination]:target{outline:2px solid rgba(30,164,255,.65);outline-offset:8px}
-@media(max-width:900px){.ex-resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ex-update-nav:not(.ex-file-nav){grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.nav-inner{padding:.85rem 1rem;gap:.75rem}.nav-inner .brand{min-width:0}.nav-inner .brand-name{display:none}.ex-header-resource span{display:none}.ex-header-resource{padding:.6rem}.ex-header-actions{gap:.5rem}.nav-inner .explore-cta{font-size:.75rem;padding:.65rem .8rem}}
-@media(max-width:560px){.ex-resource-menu{width:calc(100% - 2rem);margin-top:0}.ex-resource-menu>summary{padding:1rem;gap:.7rem}.ex-resource-menu__heading strong{font-size:1rem}.ex-resource-menu__icon{display:none}.ex-resource-grid{grid-template-columns:minmax(0,1fr);padding:1rem;gap:1.3rem}.ex-file-nav{grid-template-columns:minmax(0,1fr)}.ex-update-nav{padding:1rem}.ex-file-nav{padding:0}.ex-hero-chips{gap:.5rem!important}.ex-hero-chips a{font-size:.875rem;padding:.5rem .7rem}.ex-file-nav a{flex-wrap:wrap}}
-@media(hover:none){.ex-screen-open__hint{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.ex-hero-chips a,.ex-resource-menu__toggle,.ex-resource-group a,.ex-update-nav a,.ex-update-link,.ex-screen-open::after,.ex-screen-open__hint{transition:none}.ex-hero-chips a:hover,.ex-update-nav a:hover{transform:none}}
-
-</style>
-    <section class="rx-show" id="face-expand" style="background:var(--card2)">
+    <div class="cap cap-alt" id="cap-evidence" data-cap>
+      <div class="cap-head">
+        <p class="cap-kicker">06 · Evidence</p>
+        <p class="cap-name" role="heading" aria-level="2">Sustente cada conclusão</p>
+        <p class="cap-sub">Da guarda do arquivo com hash ao relatório e à exportação formal.</p>
+      </div>
+      <div class="cap-panels">
+    <section data-tab="Cadeia de custódia" class="rx-show" id="nv-custodia-detalhe" style="background:var(--card2)">
       <div class="rx-wrap rx-split">
         <div class="rx-split-text">
-          <h2 class="rx-h2">Expansão por semelhança facial: candidatos para revisão.</h2>
-          <p class="rx-lead">A partir de uma imagem, a Expansão por semelhança facial (antes chamada Face Expand) encontra candidatos por semelhança facial para revisão do analista, nos escopos disponíveis para o serviço e para a conta. A semelhança é um indício e não confirma, por si só, que os registros pertencem à mesma pessoa.</p>
+          <h2 class="rx-h2">Cadeia de custódia: prove que o conteúdo não mudou.</h2>
+          <p class="rx-lead">Cada arquivo recebido como prova é guardado no servidor com seu hash SHA-256, dentro de um dossiê com diário encadeado. O analista mostra de onde veio cada dado, quem mexeu e quando.</p>
           <ul class="rx-ul">
-            <li>Busca candidatos por semelhança facial, além dos atributos cadastrais.</li>
-            <li>Permite conferir os resultados antes de levá-los ao gráfico.</li>
-            <li>A interpretação e a decisão permanecem com o analista.</li>
+            <li>Crie um dossiê com título e número do processo, guarde os arquivos e acompanhe o selo "Diário íntegro".</li>
+            <li>Importe da custódia: o diário registra que o arquivo foi aberto e processado.</li>
+            <li>A conferência responde "conferido" ou "divergente", e o pacote de entrega traz um verificador que responde "PACOTE ÍNTEGRO".</li>
+            <li>Defina o prazo de retenção: o descarte é recusado dentro do prazo.</li>
           </ul>
         </div>
-        <figure class="rx-shot rx-split-media">
-          <img src="img/sx-faceexpand.jpg" alt="Expansão por semelhança facial: candidatos para revisão no SEEAI EXPLORE" loading="lazy" />
-          <figcaption>Candidatos por semelhança facial para revisão do analista</figcaption>
+        <figure class="nv-shot rx-split-media">
+          <img src="img/novo/14_custodia.png" alt="Cadeia de custódia no SEEAI EXPLORE: dossiê com arquivos, hash SHA-256 e selo Diário íntegro" loading="lazy" decoding="async" width="1600" height="849" />
+          <figcaption>Dossiê de custódia com hash por arquivo e diário íntegro</figcaption>
         </figure>
       </div>
-    </section>
-
-    <!-- ═══ FUNCIONALIDADES ══════════════════════════════════════════ -->
-    <section class="section-block alt1" id="funcionalidades">
-      <div class="section-large">
-        <span class="section-label">Capacidades</span>
-        <h2 class="section-title">O que o SEEAI EXPLORE entrega hoje</h2>
-        <p class="section-sub">Capacidades disponíveis na plataforma para apoiar investigações reais — da exploração visual às análises sobre o grafo e às evidências que sustentam cada resultado.</p>
-        <div class="ex-features">
-          <div class="ex-feature" id="grafos-2d-3d" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">01</div>
-            <div class="ex-feat-icon">🕸</div>
-            <div class="ex-feat-title">Investigação visual em grafos 3D/2D</div>
-            <div class="ex-feat-desc">Explore redes complexas de entidades e vínculos em um ambiente interativo. Navegue, selecione, filtre e organize informações para compreender estruturas difíceis de perceber em visualizações tradicionais.</div>
-            <span class="ex-tag">3D/2D interativo</span>
-          </div>
-          <div class="ex-feature" id="analise-redes" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">02</div>
-            <div class="ex-feat-icon">📈</div>
-            <div class="ex-feat-title">Analytics investigativo sobre o grafo</div>
-            <div class="ex-feat-desc">A plataforma analisa características reais da rede para revelar entidades mais conectadas, pontos de articulação, estruturas relevantes, comunidades, caminhos, vizinhanças e componentes do grafo.</div>
-            <span class="ex-tag">Estrutura e centralidade</span>
-          </div>
-          <div class="ex-feature" id="comunidades-caminhos" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">03</div>
-            <div class="ex-feat-icon">🧭</div>
-            <div class="ex-feat-title">Comunidades e caminhos</div>
-            <div class="ex-feat-desc">Identifique agrupamentos naturais de entidades, compare comunidades e investigue como duas entidades estão relacionadas — quais elementos participam de uma determinada cadeia de vínculos.</div>
-            <span class="ex-tag">Comunidades · Caminhos</span>
-          </div>
-          <div class="ex-feature" id="mapas-linha-tempo" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">04</div>
-            <div class="ex-feat-icon">⏱</div>
-            <div class="ex-feat-title">Análise temporal, geográfica e transacional</div>
-            <div class="ex-feat-desc">Explore acontecimentos na sua dimensão temporal, acrescente contexto espacial a partir de localizações e examine participantes, relações e padrões presentes em informações transacionais.</div>
-            <span class="ex-tag">Tempo · Lugar · Transação</span>
-          </div>
-          <div class="ex-feature" id="assistente-analises" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">05</div>
-            <div class="ex-feat-icon">🤖</div>
-            <div class="ex-feat-title">Assistente IA</div>
-            <div class="ex-feat-desc">A IA atua sobre resultados analíticos produzidos pelo SEEAI para ajudar a interpretar estruturas, relações e situações relevantes — apresentando achados, hipóteses e contextos que merecem atenção, sem substituir a análise humana.</div>
-            <span class="ex-tag">IA com fundamento</span>
-          </div>
-          <div class="ex-feature" id="fidelidade-evidencia" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">06</div>
-            <div class="ex-feat-icon">🎯</div>
-            <div class="ex-feat-title">Fidelidade entre análise e evidência</div>
-            <div class="ex-feat-desc">Entidades, vínculos, direções, comunidades e quantidades representam o contexto factual analisado. A plataforma preserva a correspondência entre o que a análise identificou e o que é apresentado — sem criar relações artificiais para melhorar a aparência.</div>
-            <span class="ex-tag">Rastreabilidade</span>
-          </div>
-          <div class="ex-feature" id="enriquecimento" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">07</div>
-            <div class="ex-feat-icon">🔌</div>
-            <div class="ex-feat-title">Conectores e enriquecimento</div>
-            <div class="ex-feat-desc">Consulte fontes e serviços externos por meio de conectores, enriquecendo a investigação com novas entidades, propriedades e relacionamentos conforme as fontes disponíveis e autorizadas.</div>
-            <span class="ex-tag">APIs e fontes externas</span>
-          </div>
-          <div class="ex-feature" id="permissoes-dados" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">08</div>
-            <div class="ex-feat-icon">🗄</div>
-            <div class="ex-feat-title">Casos, evidências e banco multi-schema</div>
-            <div class="ex-feat-desc">Organize investigações em casos estruturados, com evidências preservadas e controle de acesso. Grave e pesquise dados respeitando schemas, grupos, usuários e permissões, com isolamento entre dados privados, de grupo e de clientes.</div>
-            <span class="ex-tag">Casos · PostgreSQL</span>
-          </div>
+      <div class="rx-wrap">
+        <div class="nv-duo">
+          <figure class="nv-shot"><img src="img/novo/15_conferir_custodia.png" alt="Conferência da custódia: arquivo conferido e arquivo divergente lado a lado" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Conferência: "conferido" e "divergente" lado a lado</figcaption></figure>
         </div>
       </div>
     </section>
-
-    <!-- ═══ DEMO ══════════════════════════════════════════════════════ -->
-    <section class="section-block" id="demo">
-      <div class="section-large">
-        <span class="section-label">Demonstração</span>
-        <h2 class="section-title">Demonstração completa · 4min43s</h2>
-        <p class="section-sub">Do login à evidência — como uma investigação se constrói em tempo real, do grafo completo ao contexto que sustenta a decisão.</p>
-        <!-- Demonstração completa atual, preservando todas as funcionalidades -->
-        <div class="media-video video" style="aspect-ratio:1914 / 916;margin-top:2rem;border-radius:1.4rem;">
-          <video class="slot-video fit-contain" poster="img/demo-grafo.jpg" controls muted playsinline preload="metadata" aria-label="Demonstração completa das funcionalidades do SEEAI EXPLORE">
-    <source src="../video/webm/demo-aprovada.webm" type="video/webm">
-    <source src="../video/sx-demo-20261203.mp4" type="video/mp4">Seu navegador não suporta vídeos HTML5. <a href="../video/sx-demo-20261203.mp4">Baixar demonstração do SEEAI EXPLORE</a>.</video>
-          
+    <section data-tab="Relatórios" class="rx-show" id="nv-relatorios">
+      <div class="rx-wrap rx-split">
+        <div class="rx-split-text">
+          <h2 class="rx-h2">Relatórios que contam como os alvos se conectam.</h2>
+          <p class="rx-lead">Do gráfico ao texto, em linguagem corrida, com as ligações entre quem importa para a investigação.</p>
+          <ul class="rx-ul">
+            <li><strong>Narrativo dos selecionados</strong> escreve quem são as pessoas ou empresas escolhidas e como se ligam, para copiar ou baixar em Word.</li>
+            <li><strong>Relatório de alvos</strong> narra como os alvos marcados se conectam, direto ou por intermédio de quem.</li>
+            <li><strong>Relatório por caso</strong> reúne o gráfico, a equipe, as evidências e as atividades da pasta da investigação.</li>
+            <li><strong>Relatório Investigativo</strong> monta o documento completo em PDF ou DOCX, com prévia e proveniência, e confere ou gera pacotes bancários no leiaute SIMBA.</li>
+          </ul>
+        </div>
+        <figure class="nv-shot rx-split-media">
+          <img src="img/novo/17_relatorio_alvos.png" alt="Relatório de alvos no SEEAI EXPLORE: seção Como os alvos se conectam" loading="lazy" decoding="async" width="1600" height="849" />
+          <figcaption>Seção "Como os alvos se conectam" no Relatório Investigativo</figcaption>
+        </figure>
+      </div>
+      <div class="rx-wrap">
+        <div class="nv-duo">
+          <figure class="nv-shot"><img src="img/novo/18_relatorio_narrativo.png" alt="Relatório narrativo de duas pessoas, com opção de copiar, imprimir ou baixar em Word" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Relatório narrativo dos selecionados, pronto para copiar ou baixar em Word</figcaption></figure>
+          <figure class="nv-shot"><img src="img/novo/16_casos_triagem.png" alt="Gestão e triagem de casos, com filtros por status, prioridade e risco" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Gestão e triagem de casos</figcaption></figure>
         </div>
       </div>
     </section>
-
-    <!-- ═══ NOVIDADES (recursos recentes) ═══════════════════════════ -->
-    <section class="section-block alt1" id="novidades">
+    <section data-tab="Exportação" class="section-block" id="artefatos">
       <div class="section-large">
-        <span class="section-label">Novidades</span>
-        <h2 class="section-title">Novos recursos, já disponíveis na plataforma</h2>
-        <p class="section-sub">Capacidades recentes do SEEAI EXPLORE para acelerar a investigação — da importação de documentos ao monitoramento, dos padrões financeiros à emissão de relatórios com dados protegidos.</p>
-        <div class="ex-features">
-          <div class="ex-feature" id="dashboard" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">01</div>
-            <div class="ex-feat-icon">📊</div>
-            <div class="ex-feat-title">Dashboard analítico sobre o gráfico</div>
-            <div class="ex-feat-desc">Gráficos de pizza, barras, sazonalidade, linha do tempo e mapas de calor, calculados sobre o gráfico aberto. Você escolhe a paleta de cores.</div>
-            <span class="ex-tag">Dashboard sobre o grafo</span>
+        <span class="section-label">Exportação</span>
+        <h2 class="section-title">Do grafo ao documento formal</h2>
+        <p class="section-sub">HTML navegável, PDF, Excel e relatórios para compartilhar os resultados da investigação conforme a necessidade.</p>
+        <div class="ex-artifacts">
+          <div class="ex-artifact blue" id="exportar-html" data-explore-destination tabindex="-1">
+            <div class="ex-artifact-bg">HTML</div>
+            <h3>Artefato HTML 3D</h3>
+            <p>Exporte o grafo como arquivo HTML interativo e autônomo. O destinatário abre no browser, navega e explora a rede completa — sem instalar nada, sem login.</p>
           </div>
-          <div class="ex-feature" id="assistente-chat" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">02</div>
-            <div class="ex-feat-icon" aria-hidden="true">IA</div>
-            <div class="ex-feat-title">Assistente SEEAI no chat</div>
-            <div class="ex-feat-desc">Pergunte, por exemplo: <q>Quem são os influenciadores deste gráfico?</q> O Assistente explica o contexto e executa análises usando as funções da plataforma, ao lado do analista.</div>
-            <span class="ex-tag">Perguntas e análises pelo chat</span>
+          <div class="ex-artifact red" id="exportar-pdf" data-explore-destination tabindex="-1">
+            <div class="ex-artifact-bg">PDF</div>
+            <h3>Exportação em PDF</h3>
+            <p>Gere PDFs com o grafo como imagem de alta qualidade. Prontos para juntada em processos, apresentações executivas e registros formais de investigação.</p>
           </div>
-          <div class="ex-feature" id="banco-integrado" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">03</div>
-            <div class="ex-feat-icon">💾</div>
-            <div class="ex-feat-title">Banco de dados integrado</div>
-            <div class="ex-feat-desc">Os trabalhos ficam salvos e recuperáveis no servidor, prontos para retomar a investigação de onde parou.</div>
-            <span class="ex-tag">Trabalhos no servidor</span>
+          <div class="ex-artifact purple" id="fichas-investigativas" data-explore-destination tabindex="-1">
+            <div class="ex-artifact-bg">REL</div>
+            <h3>Relatório Investigativo e fichas</h3>
+            <p>Relatórios em PDF e DOCX com entidades, vínculos, achados e narrativa. Entre os modelos, há fichas investigativas de pessoa física e jurídica produzidas a partir do gráfico.</p>
           </div>
-          <div class="ex-feature" id="relatorio-investigativo" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">04</div>
-            <div class="ex-feat-icon">📄</div>
-            <div class="ex-feat-title">Relatório Investigativo</div>
-            <div class="ex-feat-desc">Relatório montado a partir do gráfico, com tópicos selecionáveis, exportado em PDF e DOCX.</div>
-            <span class="ex-tag">PDF · DOCX</span>
-          </div>
-          <div class="ex-feature" id="estudio-importacao-cartao" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">05</div>
-            <div class="ex-feat-icon">📎</div>
-            <div class="ex-feat-title">Estúdio de Importação › Documentos</div>
-            <div class="ex-feat-desc">De arquivos e pastas a um gráfico com a origem de cada informação. Confira o Resumo do lote, revise os achados e consulte a origem de entidades e vínculos depois de importar.</div>
-            <a class="ex-update-link" href="#importacao-documentos"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h8l4 4v14H7zM15 3v5h4M3 7v14M10 12h6m-6 4h6"/></svg><span>Conhecer a importação</span></a>
-          </div>
-          <div class="ex-feature" id="monitoramento-alertas" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">06</div>
-            <div class="ex-feat-icon">🔔</div>
-            <div class="ex-feat-title">Suas regras trabalhando enquanto você investiga</div>
-            <div class="ex-feat-desc">Crie consultas salvas uma vez — por exemplo, "endereço com 2 ou mais empresas" ou "telefone usado por 3 ou mais pessoas" — e listas de vigilância de CPF, CNPJ, telefone, placa, e-mail, conta ou chave PIX. As regras ficam no seu perfil e acompanham qualquer estação. Ao abrir um gráfico ou importar dados, o Explore avisa o que encontrou, e "Focar no gráfico" leva direto às entidades envolvidas.</div>
-            <span class="ex-tag">Monitoramento · consultas e vigilância</span>
-          </div>
-          <div class="ex-feature" id="fluxos-financeiros" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">07</div>
-            <div class="ex-feat-icon">💹</div>
-            <div class="ex-feat-title">Padrões financeiros prontos, com explicação</div>
-            <div class="ex-feat-desc">Oito padrões prontos para uso: fracionamento (smurfing), ida e volta, triangulação / fluxo circular, conta de passagem, pico de movimentação, convergência e dispersão, reativação de conta e valor atípico. Cada padrão explica o que é, por que importa e como ler o resultado, com parâmetros ajustáveis. Os resultados são indícios para análise — não detecção automática, prova ou conclusão.</div>
-            <span class="ex-tag">Indícios para análise</span>
-          </div>
-          <div class="ex-feature" id="notas-hipoteses" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">08</div>
-            <div class="ex-feat-icon">📝</div>
-            <div class="ex-feat-title">O raciocínio da investigação, registrado no gráfico</div>
-            <div class="ex-feat-desc">Botão direito em uma entidade ou vínculo para registrar uma nota ou uma hipótese — aberta, sustentada ou refutada — com referências a documentos, links e citações. Um marcador discreto mostra onde há anotações; as notas são salvas junto com o trabalho e podem ir para o relatório.</div>
-            <span class="ex-tag">Notas · Hipóteses</span>
-          </div>
-          <div class="ex-feature" id="busca-rapida" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">09</div>
-            <div class="ex-feat-icon">🔍</div>
-            <div class="ex-feat-title">Busca rápida ampliada</div>
-            <div class="ex-feat-desc">Encontra a entidade por qualquer informação: nome, CPF ou CNPJ com ou sem pontuação, endereço sem acento, valores, propriedades e o texto das notas.</div>
-            <span class="ex-tag">Busca por qualquer dado</span>
-          </div>
-          <div class="ex-feature" id="relatorio-protegido" data-explore-destination tabindex="-1">
-            <div class="ex-feat-num">10</div>
-            <div class="ex-feat-icon">🛡</div>
-            <div class="ex-feat-title">Relatório com dados protegidos</div>
-            <div class="ex-feat-desc">Na emissão do relatório, uma opção simples: "Dados expostos" ou "Dados protegidos". No modo protegido, CPF, telefone, e-mail, contas, chaves PIX, placas e datas de nascimento saem mascarados no PDF e no DOCX — por exemplo, ***.111.222-**. O gráfico de trabalho não muda. Apoia o compartilhamento responsável de relatórios e a proteção de dados pessoais.</div>
-            <span class="ex-tag">Mascaramento no relatório</span>
+          <div class="ex-artifact blue" id="exportar-excel" data-explore-destination tabindex="-1">
+            <div class="ex-artifact-bg" aria-hidden="true">XLSX</div>
+            <h3>Exportação em Excel</h3>
+            <p>O Estúdio de Exportação permite conferir as planilhas e colunas antes de gerar o XLSX. Revise a prévia e escolha o conteúdo da entrega.</p>
           </div>
         </div>
+        <div id="exportacao-midia" class="ex-media-grid" data-media-ready="true">
+<figure class="ex-media-video">
+  <video id="ex-video-05" data-explore-media-video poster="img/20261204/posters/11-exportacao-excel.jpg" width="1920" height="1080" autoplay muted loop playsinline controls preload="metadata" aria-label="Exportar em HTML, PDF e Excel" aria-describedby="ex-video-05-caption">
+    <source src="../video/webm/05-exportar-html-pdf-excel.webm" type="video/webm">
+    <source src="../video/explore-20261204/05-exportar-html-pdf-excel.mp4" type="video/mp4">
+    <track kind="captions" src="legendas/20261204/05-exportar-html-pdf-excel.vtt" srclang="pt-BR" label="Português">
+    Seu navegador não suporta vídeos HTML5. <a href="../video/explore-20261204/05-exportar-html-pdf-excel.mp4">Abrir o vídeo</a>.
+  </video>
+  <figcaption id="ex-video-05-caption"><strong>Exportar em HTML, PDF e Excel</strong><span>24s. Interface real com dados fictícios. Narração e legendas em português; ative o som nos controles se desejar.</span></figcaption>
+  <details class="ex-media-transcript"><summary>Ler a narração do vídeo</summary><p>Na opção Gráfico HTML, ajuste a apresentação e confira a prévia interativa antes de exportar. No PDF, escolha o papel e a orientação. Atualize a prévia para ver como o gráfico vai ocupar a página. Em Excel, confira quais colunas vão para a planilha. Depois de revisar as opções, use Exportar Excel.</p></details>
+</figure><div class="ex-screens"><figure class="ex-screen">
+  <a href="img/20261204/11-exportacao-excel.png" class="ex-screen-open" data-explore-screen data-screen-title="Confira as colunas antes de exportar" aria-label="Ampliar tela: Confira as colunas antes de exportar" target="_blank" rel="noopener">
+    <img src="img/20261204/11-exportacao-excel.png" alt="A prévia de Excel mostra como os registros do gráfico serão apresentados na planilha." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
+  </a>
+  <figcaption><strong>Confira as colunas antes de exportar</strong><span>A prévia de Excel mostra como os registros do gráfico serão apresentados na planilha.</span><a href="img/20261204/11-exportacao-excel.png" data-explore-screen data-screen-title="Confira as colunas antes de exportar" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
+</figure>
+<figure class="ex-screen">
+  <a href="img/20261204/12-ficha-da-pessoa.png" class="ex-screen-open" data-explore-screen data-screen-title="Do gráfico à ficha da pessoa" aria-label="Ampliar tela: Do gráfico à ficha da pessoa" target="_blank" rel="noopener">
+    <img src="img/20261204/12-ficha-da-pessoa.png" alt="Selecione a entidade e confira o conteúdo da ficha investigativa." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
+  </a>
+  <figcaption><strong>Do gráfico à ficha da pessoa</strong><span>Selecione a entidade e confira o conteúdo da ficha investigativa.</span><a href="img/20261204/12-ficha-da-pessoa.png" data-explore-screen data-screen-title="Do gráfico à ficha da pessoa" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
+</figure></div>
+</div>
       </div>
     </section>
+      </div>
+    </div>
 
-    <!-- ═══ NOVA VERSÃO · dezembro de 2026 ═══ -->
-    <style>
-    .nv-shot{position:relative;margin:0;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--card)}
-    .nv-shot img{display:block;width:100%;height:auto;aspect-ratio:1600/849;object-fit:cover;background:linear-gradient(135deg,var(--card) 0%,var(--card2) 100%)}
-    .nv-shot figcaption{display:flex;align-items:center;gap:.55rem;padding:.75rem 1.1rem;color:var(--muted);font-size:.92rem;border-top:1px solid var(--border)}
-    .nv-shot figcaption::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--blue);flex:none}
-    .nv-note{margin:1.1rem 0 0;padding:.85rem 1rem;border-left:3px solid var(--blue);background:var(--card);border-radius:0 10px 10px 0;color:var(--muted);font-size:.95rem;line-height:1.55}
-    .nv-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
-    .nv-gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.8rem}
-    @media(max-width:980px){.nv-gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:620px){.nv-gal,.nv-duo{grid-template-columns:minmax(0,1fr)}}
-    .nv-quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
-    @media(max-width:820px){.nv-quad{grid-template-columns:minmax(0,1fr)}}
-    .nv-also{margin-top:2.4rem;padding:1.6rem;border:1px solid var(--border);border-radius:16px;background:var(--card)}
-    .nv-also h3{margin:0 0 1rem;font-size:1.15rem;color:var(--white)}
-    .nv-also ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem 2rem}
-    .nv-also li{position:relative;padding-left:1.3rem;color:var(--muted);line-height:1.5;font-size:.96rem}
-    .nv-also li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--blue)}
-    .nv-also li strong{color:var(--white);font-weight:600}
-    @media(max-width:820px){.nv-also ul{grid-template-columns:minmax(0,1fr)}}
-    </style>
-
-    <section class="section-block" id="nova-versao" aria-labelledby="nova-versao-titulo">
+    <div class="cap" id="cap-novidades-cap" data-cap>
+      <div class="cap-head">
+        
+        <p class="cap-name" role="heading" aria-level="2">O que mudou na plataforma</p>
+        <p class="cap-sub">A lista completa do que entrou na nova versão e dos recursos recentes. Clique em um item para ler os detalhes.</p>
+      </div>
+      <div class="cap-panels">
+    <section data-tab="Nova versão · dez/2026" class="section-block" id="nova-versao" aria-labelledby="nova-versao-titulo">
       <div class="section-large">
         <span class="section-label">Nova versão</span>
         <h2 class="section-title" id="nova-versao-titulo">O que há de novo no SEEAI EXPLORE</h2>
@@ -3099,319 +3266,122 @@ footer {
         </div>
       </div>
     </section>
-
-    <section class="rx-show" id="nv-custodia-detalhe" style="background:var(--card2)">
-      <div class="rx-wrap rx-split">
-        <div class="rx-split-text">
-          <h2 class="rx-h2">Cadeia de custódia: prove que o conteúdo não mudou.</h2>
-          <p class="rx-lead">Cada arquivo recebido como prova é guardado no servidor com seu hash SHA-256, dentro de um dossiê com diário encadeado. O analista mostra de onde veio cada dado, quem mexeu e quando.</p>
-          <ul class="rx-ul">
-            <li>Crie um dossiê com título e número do processo, guarde os arquivos e acompanhe o selo "Diário íntegro".</li>
-            <li>Importe da custódia: o diário registra que o arquivo foi aberto e processado.</li>
-            <li>A conferência responde "conferido" ou "divergente", e o pacote de entrega traz um verificador que responde "PACOTE ÍNTEGRO".</li>
-            <li>Defina o prazo de retenção: o descarte é recusado dentro do prazo.</li>
-          </ul>
-        </div>
-        <figure class="nv-shot rx-split-media">
-          <img src="img/novo/14_custodia.png" alt="Cadeia de custódia no SEEAI EXPLORE: dossiê com arquivos, hash SHA-256 e selo Diário íntegro" loading="lazy" decoding="async" width="1600" height="849" />
-          <figcaption>Dossiê de custódia com hash por arquivo e diário íntegro</figcaption>
-        </figure>
-      </div>
-      <div class="rx-wrap">
-        <div class="nv-duo">
-          <figure class="nv-shot"><img src="img/novo/15_conferir_custodia.png" alt="Conferência da custódia: arquivo conferido e arquivo divergente lado a lado" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Conferência: "conferido" e "divergente" lado a lado</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="rx-show" id="nv-telefonia">
-      <div class="rx-wrap rx-split">
-        <figure class="nv-shot rx-split-media">
-          <img src="img/novo/22_ligacoes_erbs_mapa.png" alt="Ligações no SEEAI EXPLORE: setores de cobertura das ERBs desenhados no mapa" loading="lazy" decoding="async" width="1600" height="849" />
-          <figcaption>Cada ERB aparece com o setor de cobertura (azimute e abertura)</figcaption>
-        </figure>
-        <div class="rx-split-text">
-          <h2 class="rx-h2">Ligações: da bilhetagem às antenas, no mapa.</h2>
-          <p class="rx-lead">Leia chamadas e mensagens de bilhetagem e veja por quais antenas cada telefone passou. Os dados de exemplo desta página são fictícios.</p>
-          <ul class="rx-ul">
-            <li>Abas de Resumo, Contatos, Horários, ERBs, Trajeto, Chamadas e Encontros.</li>
-            <li>No mapa, o setor de cobertura de cada ERB e a posição estimada do telefone dentro dele.</li>
-            <li>Provável residência (antena mais usada à noite) e provável trabalho (antena mais usada em dia útil, das 9h às 18h).</li>
-            <li>Cadastro, ERBs e chamadas entram juntos pelo Estúdio de Importação, com os tipos certos de entidade e vínculo.</li>
-          </ul>
-          <p class="nv-note">As posições e os locais prováveis são estimativas a partir das antenas e servem de indício para o analista conferir.</p>
-        </div>
-      </div>
-      <div class="rx-wrap">
-        <div class="nv-duo">
-          <figure class="nv-shot"><img src="img/novo/21_ligacoes_contatos.png" alt="Aba Contatos das Ligações, com os números mais frequentes e as antenas no mapa" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Contatos por número de chamadas, com as ERBs no mapa</figcaption></figure>
-          <figure class="nv-shot"><img src="img/novo/23_ligacoes_trajeto.png" alt="Trajeto do telefone entre antenas, numerado em ordem no mapa" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Trajeto do telefone entre as antenas, em ordem cronológica</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="rx-show" id="nv-tempo-lugar-detalhe" style="background:var(--card2)">
-      <div class="rx-wrap rx-split">
-        <div class="rx-split-text">
-          <h2 class="rx-h2">Tempo e lugar: toque a rede e veja como ela se formou.</h2>
-          <p class="rx-lead">Os registros passam em ordem cronológica e o gráfico e o mapa acompanham o período em reprodução. Pause num momento interessante e investigue dali.</p>
-          <ul class="rx-ul">
-            <li>Lista os encontros: quando duas entidades usaram a mesma antena em horários próximos.</li>
-            <li>Ajuste o intervalo de tempo e a distância para apertar ou ampliar o critério.</li>
-            <li>Funciona com vínculos datados e com ERB ou coordenada.</li>
-          </ul>
-          <p class="nv-note">Na tela, "encontro" significa proximidade, não encontro confirmado.</p>
-        </div>
-        <figure class="nv-shot rx-split-media">
-          <img src="img/novo/25_tempo_lugar.png" alt="Tempo e lugar no SEEAI EXPLORE: reprodução cronológica com gráfico e mapa acompanhando" loading="lazy" decoding="async" width="1600" height="849" />
-          <figcaption>Reprodução cronológica do gráfico e do mapa</figcaption>
-        </figure>
-      </div>
-      <div class="rx-wrap">
-        <div class="nv-duo">
-          <figure class="nv-shot"><img src="img/novo/26_tempo_lugar_encontros.png" alt="Encontros no mesmo lugar listados sobre o mapa e a linha do tempo" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Encontros: duas entidades perto uma da outra no tempo e no lugar</figcaption></figure>
-          <figure class="nv-shot"><img src="img/novo/27_mapa_cluster.png" alt="Cluster geográfico no mapa, agrupando pontos por região" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Cluster geográfico agrupa os pontos por região</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="rx-show" id="nv-analise">
-      <div class="rx-wrap rx-split">
-        <figure class="nv-shot rx-split-media">
-          <img src="img/novo/07_vinculos_provaveis.png" alt="Vínculos prováveis no SEEAI EXPLORE: sugestões com a coluna Por quê" loading="lazy" decoding="async" width="1600" height="849" />
-          <figcaption>Cada sugestão traz o motivo, e o analista decide</figcaption>
-        </figure>
-        <div class="rx-split-text">
-          <h2 class="rx-h2">Vínculos prováveis e Score de risco: por onde começar.</h2>
-          <p class="rx-lead">Dois apoios para priorizar a conferência, ambos calculados localmente, sem IA externa. Nenhum deles é prova nem probabilidade.</p>
-          <ul class="rx-ul">
-            <li><strong>Vínculos prováveis</strong> sugere pares com o mesmo valor em atributos, a mesma ERB, movimentação financeira ou vizinhos em comum, com a coluna "Por quê".</li>
-            <li><strong>Aceitar como hipótese</strong> cria um vínculo tracejado com um parecer em Notas e hipóteses.</li>
-            <li><strong>Score de risco</strong> ordena as entidades de 0 a 100 somando conexões, intermediação, tipo e variedade de vínculos: alto a partir de 60, médio de 30 a 59, baixo abaixo de 30.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="rx-wrap">
-        <div class="nv-duo">
-          <figure class="nv-shot"><img src="img/novo/06_score_risco.png" alt="Tabela de Score de risco com as entidades ordenadas por pontuação e nível" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Score de risco: pontuação, nível e atalho para destacar no gráfico</figcaption></figure>
-          <figure class="nv-shot"><img src="img/novo/09_ego_network.png" alt="Ego network de uma pessoa, com os vizinhos de primeiro nível" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Ego network: os vizinhos de primeiro nível de uma entidade</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="rx-show" id="nv-layouts-detalhe" style="background:var(--card2)">
-      <div class="rx-wrap">
-        <h2 class="rx-h2">Um mesmo gráfico, vários jeitos de enxergar.</h2>
-        <p class="rx-lead">Peacock separa os núcleos em leques. Hierárquico e Organograma mostram cadeias de comando e de propriedade. Minimizar cruzamentos limpa redes emaranhadas. O Globo 3D distribui redes grandes numa esfera, e o orgânico 3D permite girar a rede.</p>
-        <div class="nv-quad">
-          <figure class="nv-shot"><img src="img/novo/01_rede_inteira.png" alt="Rede completa no layout orgânico 2D" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Orgânico 2D (ponto de partida)</figcaption></figure>
-          <figure class="nv-shot"><img src="img/novo/02_layout_peacock.png" alt="Layout Peacock 2D com a gaveta de visualizações" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Peacock 2D</figcaption></figure>
-          <figure class="nv-shot"><img src="img/novo/03_layout_compact_peacock.png" alt="Layout Compact Peacock 2D com a gaveta de visualizações" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Compact Peacock 2D</figcaption></figure>
-          <figure class="nv-shot"><img src="img/novo/05_layout_3d_organico.png" alt="Rede no layout orgânico 3D, girado" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Orgânico 3D, com a rede girada</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="rx-show" id="nv-relatorios">
-      <div class="rx-wrap rx-split">
-        <div class="rx-split-text">
-          <h2 class="rx-h2">Relatórios que contam como os alvos se conectam.</h2>
-          <p class="rx-lead">Do gráfico ao texto, em linguagem corrida, com as ligações entre quem importa para a investigação.</p>
-          <ul class="rx-ul">
-            <li><strong>Narrativo dos selecionados</strong> escreve quem são as pessoas ou empresas escolhidas e como se ligam, para copiar ou baixar em Word.</li>
-            <li><strong>Relatório de alvos</strong> narra como os alvos marcados se conectam, direto ou por intermédio de quem.</li>
-            <li><strong>Relatório por caso</strong> reúne o gráfico, a equipe, as evidências e as atividades da pasta da investigação.</li>
-            <li><strong>Relatório Investigativo</strong> monta o documento completo em PDF ou DOCX, com prévia e proveniência, e confere ou gera pacotes bancários no leiaute SIMBA.</li>
-          </ul>
-        </div>
-        <figure class="nv-shot rx-split-media">
-          <img src="img/novo/17_relatorio_alvos.png" alt="Relatório de alvos no SEEAI EXPLORE: seção Como os alvos se conectam" loading="lazy" decoding="async" width="1600" height="849" />
-          <figcaption>Seção "Como os alvos se conectam" no Relatório Investigativo</figcaption>
-        </figure>
-      </div>
-      <div class="rx-wrap">
-        <div class="nv-duo">
-          <figure class="nv-shot"><img src="img/novo/18_relatorio_narrativo.png" alt="Relatório narrativo de duas pessoas, com opção de copiar, imprimir ou baixar em Word" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Relatório narrativo dos selecionados, pronto para copiar ou baixar em Word</figcaption></figure>
-          <figure class="nv-shot"><img src="img/novo/16_casos_triagem.png" alt="Gestão e triagem de casos, com filtros por status, prioridade e risco" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Gestão e triagem de casos</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="rx-show" id="nv-galeria" style="background:var(--card2)">
-      <div class="rx-wrap">
-        <h2 class="rx-h2">Mais telas da nova versão.</h2>
-        <p class="rx-lead">Todas as telas desta página usam dados de exemplo fictícios.</p>
-        <div class="nv-gal">
-          <figure class="nv-shot"><img src="img/novo/10_matriz_adjacencia.png" alt="Matriz de adjacência com as entidades nas linhas e colunas" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Matriz de adjacência</figcaption></figure>
-          <figure class="nv-shot"><img src="img/novo/11_expansao_facial.png" alt="Expansão por semelhança facial: pessoa de referência e resultados para revisão" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Expansão por semelhança facial: sugestões para o analista revisar</figcaption></figure>
-          <figure class="nv-shot"><img src="img/novo/12_gavetas.png" alt="Gaveta Mais conectados, com o ranking de entidades por critério" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Mais conectados: quem lidera em cada critério</figcaption></figure>
-          <figure class="nv-shot"><img src="img/novo/13_sino_alertas.png" alt="Sino de alertas avisando de arquivo importado fora da custódia" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Sino de alertas da custódia</figcaption></figure>
-          <figure class="nv-shot"><img src="img/novo/31_timeline.png" alt="Timeline no grafo, com eventos por tipo ao longo do tempo" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Timeline no grafo</figcaption></figure>
-          <figure class="nv-shot"><img src="img/novo/32_importacao_dados.png" alt="Estúdio de Importação, Dados estruturados, com mapeamento de colunas" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Estúdio de Importação: dados estruturados</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ═══ CONNECT: enriquecimento como ciclo ═══════════════════════ -->
-    <section class="section-block" id="conectores">
+    <section data-tab="Recursos recentes" class="section-block alt1" id="novidades">
       <div class="section-large">
-        <span class="section-label">Connect · Enriquecimento</span>
-        <h2 class="section-title">Enriqueça a investigação sem sair do contexto</h2>
+        <span class="section-label">Novidades</span>
+        <h2 class="section-title">Novos recursos, já disponíveis na plataforma</h2>
+        <p class="section-sub">Capacidades recentes do SEEAI EXPLORE para acelerar a investigação — da importação de documentos ao monitoramento, dos padrões financeiros à emissão de relatórios com dados protegidos.</p>
+        <div class="ex-features">
+          <div class="ex-feature" id="dashboard" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">01</div>
+            <div class="ex-feat-icon">📊</div>
+            <div class="ex-feat-title">Dashboard analítico sobre o gráfico</div>
+            <div class="ex-feat-desc">Gráficos de pizza, barras, sazonalidade, linha do tempo e mapas de calor, calculados sobre o gráfico aberto. Você escolhe a paleta de cores.</div>
+            <span class="ex-tag">Dashboard sobre o grafo</span>
+          </div>
+          <div class="ex-feature" id="assistente-chat" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">02</div>
+            <div class="ex-feat-icon" aria-hidden="true">IA</div>
+            <div class="ex-feat-title">Assistente SEEAI no chat</div>
+            <div class="ex-feat-desc">Pergunte, por exemplo: <q>Quem são os influenciadores deste gráfico?</q> O Assistente explica o contexto e executa análises usando as funções da plataforma, ao lado do analista.</div>
+            <span class="ex-tag">Perguntas e análises pelo chat</span>
+          </div>
+          <div class="ex-feature" id="banco-integrado" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">03</div>
+            <div class="ex-feat-icon">💾</div>
+            <div class="ex-feat-title">Banco de dados integrado</div>
+            <div class="ex-feat-desc">Os trabalhos ficam salvos e recuperáveis no servidor, prontos para retomar a investigação de onde parou.</div>
+            <span class="ex-tag">Trabalhos no servidor</span>
+          </div>
+          <div class="ex-feature" id="relatorio-investigativo" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">04</div>
+            <div class="ex-feat-icon">📄</div>
+            <div class="ex-feat-title">Relatório Investigativo</div>
+            <div class="ex-feat-desc">Relatório montado a partir do gráfico, com tópicos selecionáveis, exportado em PDF e DOCX.</div>
+            <span class="ex-tag">PDF · DOCX</span>
+          </div>
+          <div class="ex-feature" id="estudio-importacao-cartao" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">05</div>
+            <div class="ex-feat-icon">📎</div>
+            <div class="ex-feat-title">Estúdio de Importação › Documentos</div>
+            <div class="ex-feat-desc">De arquivos e pastas a um gráfico com a origem de cada informação. Confira o Resumo do lote, revise os achados e consulte a origem de entidades e vínculos depois de importar.</div>
+            <a class="ex-update-link" href="#importacao-documentos"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h8l4 4v14H7zM15 3v5h4M3 7v14M10 12h6m-6 4h6"/></svg><span>Conhecer a importação</span></a>
+          </div>
+          <div class="ex-feature" id="monitoramento-alertas" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">06</div>
+            <div class="ex-feat-icon">🔔</div>
+            <div class="ex-feat-title">Suas regras trabalhando enquanto você investiga</div>
+            <div class="ex-feat-desc">Crie consultas salvas uma vez — por exemplo, "endereço com 2 ou mais empresas" ou "telefone usado por 3 ou mais pessoas" — e listas de vigilância de CPF, CNPJ, telefone, placa, e-mail, conta ou chave PIX. As regras ficam no seu perfil e acompanham qualquer estação. Ao abrir um gráfico ou importar dados, o Explore avisa o que encontrou, e "Focar no gráfico" leva direto às entidades envolvidas.</div>
+            <span class="ex-tag">Monitoramento · consultas e vigilância</span>
+          </div>
+          <div class="ex-feature" id="fluxos-financeiros" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">07</div>
+            <div class="ex-feat-icon">💹</div>
+            <div class="ex-feat-title">Padrões financeiros prontos, com explicação</div>
+            <div class="ex-feat-desc">Oito padrões prontos para uso: fracionamento (smurfing), ida e volta, triangulação / fluxo circular, conta de passagem, pico de movimentação, convergência e dispersão, reativação de conta e valor atípico. Cada padrão explica o que é, por que importa e como ler o resultado, com parâmetros ajustáveis. Os resultados são indícios para análise — não detecção automática, prova ou conclusão.</div>
+            <span class="ex-tag">Indícios para análise</span>
+          </div>
+          <div class="ex-feature" id="notas-hipoteses" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">08</div>
+            <div class="ex-feat-icon">📝</div>
+            <div class="ex-feat-title">O raciocínio da investigação, registrado no gráfico</div>
+            <div class="ex-feat-desc">Botão direito em uma entidade ou vínculo para registrar uma nota ou uma hipótese — aberta, sustentada ou refutada — com referências a documentos, links e citações. Um marcador discreto mostra onde há anotações; as notas são salvas junto com o trabalho e podem ir para o relatório.</div>
+            <span class="ex-tag">Notas · Hipóteses</span>
+          </div>
+          <div class="ex-feature" id="busca-rapida" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">09</div>
+            <div class="ex-feat-icon">🔍</div>
+            <div class="ex-feat-title">Busca rápida ampliada</div>
+            <div class="ex-feat-desc">Encontra a entidade por qualquer informação: nome, CPF ou CNPJ com ou sem pontuação, endereço sem acento, valores, propriedades e o texto das notas.</div>
+            <span class="ex-tag">Busca por qualquer dado</span>
+          </div>
+          <div class="ex-feature" id="relatorio-protegido" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">10</div>
+            <div class="ex-feat-icon">🛡</div>
+            <div class="ex-feat-title">Relatório com dados protegidos</div>
+            <div class="ex-feat-desc">Na emissão do relatório, uma opção simples: "Dados expostos" ou "Dados protegidos". No modo protegido, CPF, telefone, e-mail, contas, chaves PIX, placas e datas de nascimento saem mascarados no PDF e no DOCX — por exemplo, ***.111.222-**. O gráfico de trabalho não muda. Apoia o compartilhamento responsável de relatórios e a proteção de dados pessoais.</div>
+            <span class="ex-tag">Mascaramento no relatório</span>
+          </div>
+        </div>
+      </div>
+    </section>
+      </div>
+    </div>
+
+    <div class="cap cap-alt" id="cap-adocao" data-cap>
+      <div class="cap-head">
+        
+        <p class="cap-name" role="heading" aria-level="2">Para quem está avaliando</p>
+        <p class="cap-sub">Segurança, treinamento, evolução do produto e respostas às dúvidas mais comuns.</p>
+      </div>
+      <div class="cap-panels">
+    <section data-tab="Segurança" class="section-block alt1" id="seguranca">
+      <div class="section-large">
+        <span class="section-label">Governança</span>
+        <h2 class="section-title">Segurança e controle para ambientes corporativos</h2>
         <p class="section-sub">
-          O SEEAI EXPLORE pode integrar fontes internas e externas por meio de conectores, permitindo pesquisar
-          e incorporar novas informações à investigação a partir do próprio ambiente visual. A expansão contextual
-          ajuda o analista a sair de uma informação inicial e construir progressivamente uma rede investigativa
-          mais completa.
+          Investigações diferentes podem exigir equipes e níveis de acesso diferentes. Usuários, grupos, permissões
+          e estruturas de dados preservam o isolamento entre clientes, equipes e contextos investigativos — e os
+          <strong style="color:#fff">Casos Investigativos herdam esse modelo</strong>, mantendo cada investigação
+          no escopo correto.
         </p>
-        <div class="cycle-flow">
-          <div class="cycle-node"><div class="cycle-ico">🔍</div><div class="cycle-title">Encontrou uma entidade</div></div>
-          <div class="cycle-node"><div class="cycle-ico">🔌</div><div class="cycle-title">Consulta fonte autorizada</div></div>
-          <div class="cycle-node"><div class="cycle-ico">📥</div><div class="cycle-title">Recebe novos dados</div></div>
-          <div class="cycle-node"><div class="cycle-ico">✔</div><div class="cycle-title">Revisa</div></div>
-          <div class="cycle-node accent"><div class="cycle-ico">🕸</div><div class="cycle-title">Adiciona ao contexto</div></div>
-          <div class="cycle-node"><div class="cycle-ico">➜</div><div class="cycle-title">Continua a investigação</div></div>
+        <div class="ex-security">
+          <div class="ex-sec-item"><h4>Sessão isolada</h4><p>Cada analista opera em sessão completamente isolada. Nenhum dado vaza entre usuários, mesmo em sessões simultâneas.</p></div>
+          <div class="ex-sec-item"><h4>Grupos e permissões</h4><p>Grupos de trabalho para separar clientes, equipes ou áreas. Permissões configuráveis por perfil e schema de dados.</p></div>
+          <div class="ex-sec-item"><h4>Auditoria administrativa</h4><p>O administrador pode conferir quem entrou, quando, em qual conector pesquisou, qual valor consultou, de qual entidade partiu uma expansão e o que foi importado. Cada evento pode ser aberto em detalhe.</p></div>
+          <div class="ex-sec-item"><h4>Sessões, acessos e segundo fator</h4><p>O painel detalha sessões, tentativas recusadas e eventos do segundo fator. O alerta de recusas em várias contas aparece somente ao administrador, respeitando o perfil de acesso.</p></div>
         </div>
-
-        <!-- COINCIDÊNCIAS -->
-        <div id="coincidencias" style="margin-top:3.5rem;padding-top:2.5rem;border-top:1px solid var(--border);">
-          <h3 style="font-size:1.3rem;color:var(--white);font-weight:700;margin-bottom:0.8rem;">Coincidências no diagrama e no banco</h3>
-          <p class="section-sub" style="margin-bottom:1.5rem;">
-            Descubra se um telefone, e-mail ou outro identificador aparece em mais de um registro. Compare os itens
-            do gráfico atual ou procure correspondências em outros trabalhos autorizados. Confira o campo
-            coincidente e escolha o que levar ao gráfico. A coincidência é um apoio à investigação e exige análise de contexto.
-          </p>
-          <div style="display:flex;flex-wrap:wrap;gap:0.7rem;">
-            <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">📞 Telefones</span>
-            <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">🪪 Documentos</span>
-            <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">📍 Endereços</span>
-            <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">💳 Contas</span>
-            <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">🚗 Veículos</span>
-            <span class="ex-tag" style="font-size:0.8rem;padding:0.4rem 0.8rem;">🔗 Outros atributos</span>
-          </div>
-        </div>
-        <div id="coincidencias-midia" class="ex-media-grid" data-media-ready="true">
-<figure class="ex-media-video">
-  <video id="ex-video-04" data-explore-media-video poster="img/20261204/posters/08-coincidencias-no-diagrama.jpg" width="1920" height="1080" autoplay muted loop playsinline controls preload="metadata" aria-label="Conferir coincidências no diagrama" aria-describedby="ex-video-04-caption">
-    <source src="../video/webm/04-conferir-coincidencias.webm" type="video/webm">
-    <source src="../video/explore-20261204/04-conferir-coincidencias.mp4" type="video/mp4">
-    <track kind="captions" src="legendas/20261204/04-conferir-coincidencias.vtt" srclang="pt-BR" label="Português">
-    Seu navegador não suporta vídeos HTML5. <a href="../video/explore-20261204/04-conferir-coincidencias.mp4">Abrir o vídeo</a>.
-  </video>
-  <figcaption id="ex-video-04-caption"><strong>Conferir coincidências no diagrama</strong><span>24s. Interface real com dados fictícios. Narração e legendas em português; ative o som nos controles se desejar.</span></figcaption>
-  <details class="ex-media-transcript"><summary>Ler a narração do vídeo</summary><p>Abra Coincidências no diagrama para examinar registros com dados em comum. Escolha uma sugestão para ver o par. Em Revisar, o painel coloca as duas entidades lado a lado e mostra quais atributos levaram à sugestão. Leia os critérios e confira os dados de cada registro. O grau de semelhança orienta a revisão da identidade.</p></details>
-</figure><div class="ex-screens"><figure class="ex-screen">
-  <a href="img/20261204/08-coincidencias-no-diagrama.png" class="ex-screen-open" data-explore-screen data-screen-title="Coincidências no diagrama" aria-label="Ampliar tela: Coincidências no diagrama" target="_blank" rel="noopener">
-    <img src="img/20261204/08-coincidencias-no-diagrama.png" alt="Abra o par sugerido e revise os atributos que os registros têm em comum." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
+        <div id="auditoria-midia" class="ex-media-grid" data-media-ready="true">
+<figure class="ex-screen ex-screen-featured">
+  <a href="img/20261204/10-auditoria-por-evento.png" class="ex-screen-open" data-explore-screen data-screen-title="Auditoria por evento" aria-label="Ampliar tela: Auditoria por evento" target="_blank" rel="noopener">
+    <img src="img/20261204/10-auditoria-por-evento.png" alt="O administrador confere usuário, data, conector, valor pesquisado e resultado da ação." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
   </a>
-  <figcaption><strong>Coincidências no diagrama</strong><span>Abra o par sugerido e revise os atributos que os registros têm em comum.</span><a href="img/20261204/08-coincidencias-no-diagrama.png" data-explore-screen data-screen-title="Coincidências no diagrama" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
+  <figcaption><strong>Auditoria por evento</strong><span>O administrador confere usuário, data, conector, valor pesquisado e resultado da ação.</span><a href="img/20261204/10-auditoria-por-evento.png" data-explore-screen data-screen-title="Auditoria por evento" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
 </figure>
-<figure class="ex-screen">
-  <a href="img/20261204/09-coincidencias-no-banco.png" class="ex-screen-open" data-explore-screen data-screen-title="Coincidências em outros trabalhos" aria-label="Ampliar tela: Coincidências em outros trabalhos" target="_blank" rel="noopener">
-    <img src="img/20261204/09-coincidencias-no-banco.png" alt="Confira o identificador coincidente e o diagrama de origem, respeitando o acesso da conta." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
-  </a>
-  <figcaption><strong>Coincidências em outros trabalhos</strong><span>Confira o identificador coincidente e o diagrama de origem, respeitando o acesso da conta.</span><a href="img/20261204/09-coincidencias-no-banco.png" data-explore-screen data-screen-title="Coincidências em outros trabalhos" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
-</figure></div>
 </div>
       </div>
     </section>
-
-    <!-- ═══ APLICAÇÕES INVESTIGATIVAS (antes "Casos de uso") ═════════ -->
-    <section class="section-block alt1" id="aplicacoes">
-      <div class="section-large">
-        <span class="section-label">Aplicações investigativas</span>
-        <h2 class="section-title">Onde o SEEAI EXPLORE pode ser aplicado</h2>
-        <p class="section-sub">Da fraude cadastral ao crime organizado — a plataforma se adapta a diferentes domínios investigativos com o mesmo ambiente visual e analítico.</p>
-        <div class="use-cases">
-          <div class="use-case">
-            <span class="use-case-badge">Fraude cadastral</span>
-            <h3>Compartilhamento suspeito de dados</h3>
-            <p>Identifique cadastros que compartilham telefone, e-mail, endereço ou documentos. Visualize redes de vínculos em grafos direcionados e filtre por tipo de relação.</p>
-          </div>
-          <div class="use-case">
-            <span class="use-case-badge">Seguros</span>
-            <h3>Fraude em sinistros e beneficiários</h3>
-            <p>Relacione segurados, terceiros, veículos, oficinas, sinistros e beneficiários. Identifique estruturas suspeitas de uso repetido e relações ocultas entre envolvidos.</p>
-          </div>
-          <div class="use-case">
-            <span class="use-case-badge">PLD / FT</span>
-            <h3>Lavagem de dinheiro e compliance</h3>
-            <p>Explore empresas, sócios, contas, transações e entidades ponte entre clusters. Identifique padrões de movimentação e estruturas de ocultação de recursos.</p>
-          </div>
-          <div class="use-case">
-            <span class="use-case-badge">Telefonia</span>
-            <h3>Análise de comunicações e padrões</h3>
-            <p>Analise chamadas, múltiplos vínculos, direções e padrões de comunicação entre suspeitos. Visualize redes de contato e identifique hubs de comunicação.</p>
-          </div>
-          <div class="use-case">
-            <span class="use-case-badge">OSINT</span>
-            <h3>Inteligência de fontes abertas</h3>
-            <p>Conecte usuários, e-mails, domínios, IPs, perfis digitais e fontes abertas. Enriqueça grafos com dados externos e relacione identidades em múltiplas plataformas.</p>
-          </div>
-          <div class="use-case">
-            <span class="use-case-badge">Segurança pública</span>
-            <h3>Redes criminosas e investigação policial</h3>
-            <p>Apoie investigações com grafos, casos, vínculos, evidências e análise visual. Preserve o trabalho investigativo em casos estruturados com controle de acesso.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ ARTEFATOS ════════════════════════════════════════════════ -->
-    <section class="section-block" id="artefatos">
-      <div class="section-large">
-        <span class="section-label">Exportação</span>
-        <h2 class="section-title">Do grafo ao documento formal</h2>
-        <p class="section-sub">HTML navegável, PDF, Excel e relatórios para compartilhar os resultados da investigação conforme a necessidade.</p>
-        <div class="ex-artifacts">
-          <div class="ex-artifact blue" id="exportar-html" data-explore-destination tabindex="-1">
-            <div class="ex-artifact-bg">HTML</div>
-            <h3>Artefato HTML 3D</h3>
-            <p>Exporte o grafo como arquivo HTML interativo e autônomo. O destinatário abre no browser, navega e explora a rede completa — sem instalar nada, sem login.</p>
-          </div>
-          <div class="ex-artifact red" id="exportar-pdf" data-explore-destination tabindex="-1">
-            <div class="ex-artifact-bg">PDF</div>
-            <h3>Exportação em PDF</h3>
-            <p>Gere PDFs com o grafo como imagem de alta qualidade. Prontos para juntada em processos, apresentações executivas e registros formais de investigação.</p>
-          </div>
-          <div class="ex-artifact purple" id="fichas-investigativas" data-explore-destination tabindex="-1">
-            <div class="ex-artifact-bg">REL</div>
-            <h3>Relatório Investigativo e fichas</h3>
-            <p>Relatórios em PDF e DOCX com entidades, vínculos, achados e narrativa. Entre os modelos, há fichas investigativas de pessoa física e jurídica produzidas a partir do gráfico.</p>
-          </div>
-          <div class="ex-artifact blue" id="exportar-excel" data-explore-destination tabindex="-1">
-            <div class="ex-artifact-bg" aria-hidden="true">XLSX</div>
-            <h3>Exportação em Excel</h3>
-            <p>O Estúdio de Exportação permite conferir as planilhas e colunas antes de gerar o XLSX. Revise a prévia e escolha o conteúdo da entrega.</p>
-          </div>
-        </div>
-        <div id="exportacao-midia" class="ex-media-grid" data-media-ready="true">
-<figure class="ex-media-video">
-  <video id="ex-video-05" data-explore-media-video poster="img/20261204/posters/11-exportacao-excel.jpg" width="1920" height="1080" autoplay muted loop playsinline controls preload="metadata" aria-label="Exportar em HTML, PDF e Excel" aria-describedby="ex-video-05-caption">
-    <source src="../video/webm/05-exportar-html-pdf-excel.webm" type="video/webm">
-    <source src="../video/explore-20261204/05-exportar-html-pdf-excel.mp4" type="video/mp4">
-    <track kind="captions" src="legendas/20261204/05-exportar-html-pdf-excel.vtt" srclang="pt-BR" label="Português">
-    Seu navegador não suporta vídeos HTML5. <a href="../video/explore-20261204/05-exportar-html-pdf-excel.mp4">Abrir o vídeo</a>.
-  </video>
-  <figcaption id="ex-video-05-caption"><strong>Exportar em HTML, PDF e Excel</strong><span>24s. Interface real com dados fictícios. Narração e legendas em português; ative o som nos controles se desejar.</span></figcaption>
-  <details class="ex-media-transcript"><summary>Ler a narração do vídeo</summary><p>Na opção Gráfico HTML, ajuste a apresentação e confira a prévia interativa antes de exportar. No PDF, escolha o papel e a orientação. Atualize a prévia para ver como o gráfico vai ocupar a página. Em Excel, confira quais colunas vão para a planilha. Depois de revisar as opções, use Exportar Excel.</p></details>
-</figure><div class="ex-screens"><figure class="ex-screen">
-  <a href="img/20261204/11-exportacao-excel.png" class="ex-screen-open" data-explore-screen data-screen-title="Confira as colunas antes de exportar" aria-label="Ampliar tela: Confira as colunas antes de exportar" target="_blank" rel="noopener">
-    <img src="img/20261204/11-exportacao-excel.png" alt="A prévia de Excel mostra como os registros do gráfico serão apresentados na planilha." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
-  </a>
-  <figcaption><strong>Confira as colunas antes de exportar</strong><span>A prévia de Excel mostra como os registros do gráfico serão apresentados na planilha.</span><a href="img/20261204/11-exportacao-excel.png" data-explore-screen data-screen-title="Confira as colunas antes de exportar" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
-</figure>
-<figure class="ex-screen">
-  <a href="img/20261204/12-ficha-da-pessoa.png" class="ex-screen-open" data-explore-screen data-screen-title="Do gráfico à ficha da pessoa" aria-label="Ampliar tela: Do gráfico à ficha da pessoa" target="_blank" rel="noopener">
-    <img src="img/20261204/12-ficha-da-pessoa.png" alt="Selecione a entidade e confira o conteúdo da ficha investigativa." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
-  </a>
-  <figcaption><strong>Do gráfico à ficha da pessoa</strong><span>Selecione a entidade e confira o conteúdo da ficha investigativa.</span><a href="img/20261204/12-ficha-da-pessoa.png" data-explore-screen data-screen-title="Do gráfico à ficha da pessoa" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
-</figure></div>
-</div>
-      </div>
-    </section>
-
-    <section class="section-block alt1" id="treinamento" aria-labelledby="treinamento-titulo">
+    <section data-tab="Tour e treinamento" class="section-block alt1" id="treinamento" aria-labelledby="treinamento-titulo">
       <div class="section-large">
         <h2 class="section-title" id="treinamento-titulo">Tour guiado e treinamento</h2>
         <p class="section-sub">Conheça a interface no primeiro acesso e avance por uma trilha básica de 18 aulas, com materiais de prática, retomada do progresso e certificado em PDF após a conclusão.</p>
@@ -3435,9 +3405,7 @@ footer {
 </div>
       </div>
     </section>
-
-    <!-- ═══ ROADMAP ══════════════════════════════════════════════════ -->
-    <section class="section-block alt1" id="roadmap">
+    <section data-tab="Evolução" class="section-block alt1" id="roadmap">
       <div class="section-large">
         <span class="section-label">O que vem a seguir</span>
         <h2 class="section-title">A evolução do ciclo investigativo</h2>
@@ -3501,9 +3469,7 @@ footer {
         </p>
       </div>
     </section>
-
-    <!-- ═══ OBJEÇÕES ════════════════════════════════════════════════ -->
-    <section class="section-block" id="perguntas">
+    <section data-tab="Perguntas frequentes" class="section-block" id="perguntas">
       <div class="section-large">
         <span class="section-label">Dúvidas frequentes</span>
         <h2 class="section-title">Respostas para quem está avaliando</h2>
@@ -3536,34 +3502,221 @@ footer {
         </div>
       </div>
     </section>
+      </div>
+    </div>
+
+    <!-- ═══ PILARES: EXPLORE → CONNECT → ANALYZE → UNDERSTAND → INVESTIGATE → EVIDENCE ═══ -->
+
+    <!-- ═══ SCREENSHOTS ═══════════════════════════════════════════════ -->
+
+    <!-- ═══ DOR ══════════════════════════════════════════════════════ -->
+
+    <!-- ═══ IA ANALÍTICA ═════════════════════════════════════════════ -->
+
+    <!-- Importação e rastreabilidade: conteúdo da R20, governança 06e6c66. -->
+    <style>
+
+    /* Mídias reais da demonstração, 04/12/2026. */
+    .ex-media-grid{margin:2rem 0;min-width:0}
+    .ex-media-grid[hidden]{display:none}
+    .ex-media-video,.ex-screen{margin:0 0 1.5rem;background:var(--card2);color:var(--white);border:1px solid var(--border);border-radius:.9rem;overflow:clip;min-width:0}
+    .ex-media-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:var(--navy);border:0}
+    .ex-media-video video:focus-visible,.ex-screen-open:focus-visible{outline:3px solid var(--blue);outline-offset:-4px}
+    .ex-media-video figcaption,.ex-screen figcaption{display:grid;gap:.5rem;padding:1rem 1.2rem;line-height:1.6;font-size:1rem;color:var(--muted)}
+    .ex-media-video figcaption strong,.ex-screen figcaption strong{color:var(--white);font-weight:600}
+    .ex-screens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem;align-items:start}
+    .ex-screen-open{display:block;transition:opacity .18s ease-out}
+    .ex-screen-open:hover{opacity:.9}
+    .ex-screen img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+    .ex-screen-featured{max-width:100%}
+    .ex-media-extra,.ex-media-transcript{color:var(--muted);border-top:1px solid var(--border);padding:1rem 0;font-size:1rem;line-height:1.7}
+    .ex-media-transcript{padding:1rem 1.2rem}
+    .ex-media-extra>summary,.ex-media-transcript>summary{color:var(--white);font-weight:600;cursor:pointer;padding:.3rem 0}
+    .ex-media-extra>summary:focus-visible,.ex-media-transcript>summary:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+    .ex-media-extra[open]>summary{margin-bottom:1rem}
+    .ex-media-transcript p{margin-top:1rem;max-width:74ch}
+    .ex-screen-dialog{padding:1rem;border:1px solid var(--border);border-radius:.6rem;background:var(--card);color:var(--white);width:min(96%,1600px);max-width:96%;max-height:95dvh;overflow:auto}
+    .ex-screen-dialog::backdrop{background:var(--shadow)}
+    .ex-screen-dialog header{position:static;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 0 1rem;background:var(--card);border:0;backdrop-filter:none}
+    .ex-screen-dialog h2{font-size:1.25rem;line-height:1.4;margin:0;color:var(--white)}
+    .ex-screen-dialog button{font:inherit;font-size:1rem;color:var(--white);background:var(--card2);border:1px solid var(--border);border-radius:.3rem;min-height:44px;padding:.5rem 1rem;cursor:pointer;white-space:nowrap}
+    .ex-screen-dialog button:hover{background:var(--panel-2)}
+    .ex-screen-dialog button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+    .ex-screen-dialog img{display:block;width:100%;height:auto}
+    .ex-screen-dialog footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:1rem 0 0;padding:0;border:0;background:var(--card);font-size:1rem}
+    .ex-screen-dialog footer p{color:var(--muted);margin:0}
+    @media(max-width:720px){.ex-screens{grid-template-columns:minmax(0,1fr)}.ex-media-video figcaption,.ex-screen figcaption{padding:1rem}.ex-screen-dialog header{align-items:flex-start;flex-wrap:wrap}.ex-screen-dialog footer{flex-wrap:wrap}}
+    @media(prefers-reduced-motion:reduce){.ex-screen-open{transition:none}}
+
+    .ex-import-title{max-width:28ch}
+    .ex-import-tagline{font-size:clamp(1.2rem,2.3vw,1.65rem);line-height:1.4;color:var(--white);max-width:46ch;margin:1.1rem 0}
+    .ex-import-copy{font-size:1rem;line-height:1.7;color:var(--muted);max-width:74ch;margin:1.2rem 0}
+    .ex-import-copy strong,.ex-import-copy b{color:var(--white)}
+    .ex-import-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.8rem;list-style:none;padding:0;margin:2.5rem 0}
+    .ex-import-steps li{min-width:0;border-top:2px solid var(--blue);padding-top:1.2rem}
+    .ex-import-steps h3,.ex-origin-example h3,.ex-import-detail h3,.ex-update-feature h3{color:var(--white);font-size:1.25rem;line-height:1.35;margin:0 0 .8rem}
+    .ex-import-steps p,.ex-origin-example dd,.ex-update-feature p{font-size:1rem;line-height:1.65;color:var(--muted)}
+    .ex-origin-example{background:var(--card2);color:var(--white);border:1px solid var(--border);border-radius:1rem;padding:1.8rem;margin:2rem 0}
+    .ex-origin-example dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:1.4rem 0 0}
+    .ex-origin-example dt{font-weight:600;color:var(--white);margin-bottom:.5rem}
+    .ex-origin-example dd{margin:0}
+    .ex-origin-note{color:var(--muted);font-size:.9rem;line-height:1.5;margin:1rem 0 0}
+    .ex-import-detail{border-top:1px solid var(--border);padding:1.3rem 0;color:var(--muted)}
+    .ex-import-detail:last-of-type{border-bottom:1px solid var(--border)}
+    .ex-import-detail summary{font-size:1.1rem;line-height:1.5;font-weight:600;color:var(--white);cursor:pointer;padding:.2rem 0}
+    .ex-import-detail summary:focus-visible{outline:2px solid var(--blue);outline-offset:5px}
+    .ex-import-detail[open] summary{margin-bottom:1rem}
+    .ex-import-detail p{font-size:1rem;line-height:1.7;max-width:74ch;margin:1rem 0}
+    .ex-format-table{width:100%;border-collapse:collapse;table-layout:fixed;margin:1.2rem 0;color:var(--muted);font-size:1rem;line-height:1.6}
+    .ex-format-table caption{text-align:left;color:var(--white);padding-bottom:1rem}
+    .ex-format-table th,.ex-format-table td{text-align:left;vertical-align:top;border-bottom:1px solid var(--border);padding:1rem;overflow-wrap:break-word}
+    .ex-format-table th{color:var(--white);font-weight:600}
+    .ex-format-table th:first-child{width:29%}
+    .ex-format-table td strong{color:var(--white)}
+    .ex-update-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2.4rem;align-items:start}
+    .ex-update-feature{border-top:1px solid var(--border);padding-top:1.5rem}
+    .ex-update-feature p+p{margin-top:1rem}
+    .ex-update-feature ul{padding-left:1.2rem;margin-top:1rem;color:var(--muted);line-height:1.7;font-size:1rem}
+    .ex-assistant-question q{color:var(--white)}
+    .ex-media-grid[hidden]{display:none}
+    #artefatos .ex-artifacts{grid-template-columns:repeat(2,minmax(0,1fr))}
+    @media(max-width:768px){.ex-import-steps,.ex-update-layout,.ex-origin-example dl,#artefatos .ex-artifacts{grid-template-columns:minmax(0,1fr)}.ex-origin-example{padding:1.3rem}.ex-format-table th,.ex-format-table td{padding:.8rem .5rem}.ex-format-table th:first-child{width:34%}}
+    </style>
+
+
+    <!-- ═══ FLUXO: DA VISÃO GERAL À EVIDÊNCIA ════════════════════════ -->
+
+    <!-- ═══ CASOS INVESTIGATIVOS (nova seção principal) ══════════════ -->
+
+    <!-- ═══ PARA QUEM ════════════════════════════════════════════════ -->
+
+    <!-- ═══ FACE EXPAND (recurso novo) ═══════════════════════════════ -->
+    <style>
+    .rx-split{display:grid;grid-template-columns:1fr 1.1fr;gap:2.4rem;align-items:center}
+    .rx-split .rx-lead{margin-bottom:1.3rem}
+    .rx-ul{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+    .rx-ul li{position:relative;padding-left:1.5rem;color:var(--muted);line-height:1.55}
+    .rx-ul li::before{content:"";position:absolute;left:0;top:.52em;width:7px;height:7px;border-radius:50%;background:var(--blue)}
+    .rx-split-media{margin:0}
+    @media(max-width:820px){.rx-split{grid-template-columns:minmax(0,1fr)}}
+    </style>
+<style id="explore-navigation-style">
+/* Navegação de recursos: a mesma paleta e hierarquia da landing page. */
+.ex-header-actions{display:flex;align-items:center;justify-content:flex-end;gap:.85rem;min-width:0}
+.ex-header-resource{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;padding:.6rem .85rem;border:1px solid var(--border);border-radius:8px;color:var(--muted);font-size:.875rem;font-weight:600;transition:background .2s,border-color .2s}
+.ex-header-resource:hover{background:rgba(30,164,255,.12);border-color:var(--blue);color:var(--white)}
+.ex-header-resource:focus-visible{outline:2px solid #95d7ff;outline-offset:4px}
+.ex-hero-chips a{display:inline-flex;align-items:center;min-height:44px;padding:.5rem .85rem;border:1px solid rgba(30,164,255,.22);border-radius:999px;background:rgba(30,164,255,.055);color:var(--white);font-size:.875rem;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
+.ex-hero-chips li{padding:0!important;border:0!important;background:none!important}
+.ex-hero-chips li::before{display:none!important}
+.ex-hero-chips a::before{content:"";width:6px;height:6px;margin-right:.55rem;flex:none;border-radius:50%;background:var(--blue)}
+.ex-hero-chips .is-red a::before{background:var(--red)}
+.ex-hero-chips a:hover{border-color:var(--blue);background:rgba(30,164,255,.15);transform:translateY(-2px)}
+.ex-resource-menu{width:calc(100% - 4rem);max-width:1180px;margin:.5rem auto 1.5rem;border:1px solid var(--border);border-radius:16px;background:linear-gradient(115deg,rgba(30,164,255,.07),transparent 60%),var(--card2);overflow:clip}
+.ex-resource-menu>summary{display:flex;align-items:center;gap:1rem;min-height:92px;padding:1.35rem 1.6rem;cursor:pointer;list-style:none;color:var(--white)}
+.ex-resource-menu>summary::-webkit-details-marker{display:none}
+.ex-resource-menu__icon,.ex-action-icon{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:10px;border:1px solid rgba(30,164,255,.25);background:rgba(30,164,255,.08);color:#73c9ff}
+.ex-icon{width:21px;height:21px;display:block;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ex-resource-menu__heading{display:grid;gap:.3rem;min-width:0;flex:1}
+.ex-resource-menu__heading strong{font-size:1.125rem;font-weight:650;line-height:1.4}
+.ex-resource-menu__heading span{font-size:.875rem;line-height:1.5;color:var(--muted)}
+.ex-resource-menu__toggle{display:grid;place-items:center;min-width:44px;min-height:44px;border:1px solid var(--border);border-radius:50%;color:#73c9ff;transition:background .2s,transform .2s}
+.ex-resource-menu[open]>summary .ex-resource-menu__toggle{transform:rotate(45deg)}
+.ex-resource-menu>summary:hover .ex-resource-menu__toggle{background:rgba(30,164,255,.14)}
+.ex-resource-menu[open]>summary{border-bottom:1px solid var(--border)}
+.ex-resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.75rem 2rem;padding:1.6rem}
+.ex-resource-group{min-width:0}
+.ex-resource-group h3{display:flex;align-items:center;gap:.65rem;margin:0 0 .7rem;color:#73c9ff;font-size:.875rem;line-height:1.5;font-weight:650}
+.ex-resource-group ul{list-style:none;padding:0;margin:0;display:grid;gap:.2rem}
+.ex-resource-group a{display:block;padding:.6rem .7rem;border:1px solid transparent;border-radius:7px;font-size:.9375rem;line-height:1.45;color:var(--muted);text-decoration:none;transition:color .18s,background .18s,border-color .18s}
+.ex-resource-group a:hover{color:var(--white);background:rgba(30,164,255,.1);border-color:rgba(30,164,255,.2)}
+.ex-update-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1.5rem 0 0;padding:1.25rem;border:1px solid var(--border);border-radius:14px;background:var(--card2)}
+.ex-update-nav__title{grid-column:1/-1;font-size:1rem;font-weight:600;color:var(--white);margin:0 0 .25rem}
+.ex-update-nav a{display:flex;align-items:center;gap:.75rem;padding:.9rem 1rem;min-height:64px;min-width:0;border:1px solid var(--border);border-radius:10px;background:rgba(30,164,255,.035);color:var(--white);font-size:.9375rem;font-weight:500;line-height:1.45;text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
+.ex-update-nav a>.ex-icon{color:#73c9ff}
+.ex-update-nav a:hover{border-color:rgba(30,164,255,.65);background:rgba(30,164,255,.1);transform:translateY(-2px)}
+.ex-file-nav{grid-template-columns:repeat(2,minmax(0,1fr));padding:0;border:0;background:none}
+.ex-file-nav a{gap:1rem;padding:1.1rem;background:var(--card2)}
+.ex-file-copy{display:grid;gap:.3rem;flex:1;min-width:0}
+.ex-file-copy strong{font-size:1rem;font-weight:600}
+.ex-file-copy small{font-size:.875rem;font-weight:400;color:var(--muted);line-height:1.5}
+.ex-file-type{font-size:.8125rem;font-weight:650;color:#73c9ff;border:1px solid rgba(30,164,255,.25);border-radius:5px;padding:.25rem .4rem;flex:none}
+.ex-update-link{display:inline-flex;justify-content:center;align-items:center;gap:.5rem;justify-self:start;width:fit-content;max-width:100%;min-height:44px;padding:.6rem .9rem;margin:.45rem 0 0;border:1px solid rgba(30,164,255,.32);border-radius:8px;background:rgba(30,164,255,.065);font-size:.875rem;font-weight:600;line-height:1.45;color:#95d7ff;text-decoration:none;transition:background .2s,border-color .2s,color .2s}
+.ex-update-link .ex-icon{width:18px;height:18px}
+.ex-update-link:hover{color:var(--white);border-color:var(--blue);background:rgba(30,164,255,.16)}
+.ex-screen-open{position:relative;isolation:isolate}
+.ex-screen-open::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(30,164,255,0);background:rgba(5,13,31,0);transition:box-shadow .2s,background .2s}
+.ex-screen-open:hover{opacity:1}
+.ex-screen-open:hover::after,.ex-screen-open:focus-visible::after{box-shadow:inset 0 0 0 2px rgba(30,164,255,.65);background:rgba(5,13,31,.08)}
+.ex-screen-open__hint{position:absolute;right:1rem;bottom:1rem;z-index:1;display:flex;align-items:center;gap:.5rem;min-height:40px;padding:.45rem .7rem;border-radius:8px;background:rgba(5,13,31,.92);border:1px solid rgba(149,215,255,.4);color:var(--white);font-size:.875rem;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s}
+.ex-screen-open:hover .ex-screen-open__hint,.ex-screen-open:focus-visible .ex-screen-open__hint{opacity:1;transform:translateY(0)}
+.ex-media-extra{border:1px solid var(--border);border-radius:12px;padding:0 1.15rem;margin:1rem 0;background:var(--card2)}
+.ex-media-extra>summary,.ex-media-transcript>summary,.ex-import-detail>summary{display:flex;align-items:center;gap:1rem;justify-content:space-between;list-style:none;min-height:56px;padding:.8rem 0;font-size:1rem}
+.ex-media-extra>summary::-webkit-details-marker,.ex-media-transcript>summary::-webkit-details-marker,.ex-import-detail>summary::-webkit-details-marker{display:none}
+.ex-media-extra>summary::after,.ex-media-transcript>summary::after,.ex-import-detail>summary::after{content:"+";flex:none;display:grid;place-items:center;width:30px;height:30px;border:1px solid var(--border);border-radius:50%;color:#73c9ff;font-size:1.2rem;font-weight:400}
+.ex-media-extra[open]>summary::after,.ex-media-transcript[open]>summary::after,.ex-import-detail[open]>summary::after{content:"−"}
+.ex-media-extra>summary:hover,.ex-media-transcript>summary:hover,.ex-import-detail>summary:hover{color:#95d7ff}
+.ex-screen-dialog button:hover{background:rgba(30,164,255,.15);border-color:var(--blue)}
+.ex-resource-menu>summary:focus-visible,.ex-resource-group a:focus-visible,.ex-hero-chips a:focus-visible,.ex-update-link:focus-visible,.ex-update-nav a:focus-visible{outline:2px solid #95d7ff;outline-offset:4px}
+[data-explore-destination]{scroll-margin-top:100px}
+[data-explore-destination]:target{outline:2px solid rgba(30,164,255,.65);outline-offset:8px}
+@media(max-width:900px){.ex-resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ex-update-nav:not(.ex-file-nav){grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.nav-inner{padding:.85rem 1rem;gap:.75rem}.nav-inner .brand{min-width:0}.nav-inner .brand-name{display:none}.ex-header-resource span{display:none}.ex-header-resource{padding:.6rem}.ex-header-actions{gap:.5rem}.nav-inner .explore-cta{font-size:.75rem;padding:.65rem .8rem}}
+@media(max-width:560px){.ex-resource-menu{width:calc(100% - 2rem);margin-top:0}.ex-resource-menu>summary{padding:1rem;gap:.7rem}.ex-resource-menu__heading strong{font-size:1rem}.ex-resource-menu__icon{display:none}.ex-resource-grid{grid-template-columns:minmax(0,1fr);padding:1rem;gap:1.3rem}.ex-file-nav{grid-template-columns:minmax(0,1fr)}.ex-update-nav{padding:1rem}.ex-file-nav{padding:0}.ex-hero-chips{gap:.5rem!important}.ex-hero-chips a{font-size:.875rem;padding:.5rem .7rem}.ex-file-nav a{flex-wrap:wrap}}
+@media(hover:none){.ex-screen-open__hint{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.ex-hero-chips a,.ex-resource-menu__toggle,.ex-resource-group a,.ex-update-nav a,.ex-update-link,.ex-screen-open::after,.ex-screen-open__hint{transition:none}.ex-hero-chips a:hover,.ex-update-nav a:hover{transform:none}}
+
+</style>
+
+    <!-- ═══ FUNCIONALIDADES ══════════════════════════════════════════ -->
+
+    <!-- ═══ DEMO ══════════════════════════════════════════════════════ -->
+
+    <!-- ═══ NOVIDADES (recursos recentes) ═══════════════════════════ -->
+
+    <!-- ═══ NOVA VERSÃO · dezembro de 2026 ═══ -->
+    <style>
+    .nv-shot{position:relative;margin:0;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--card)}
+    .nv-shot img{display:block;width:100%;height:auto;aspect-ratio:1600/849;object-fit:cover;background:linear-gradient(135deg,var(--card) 0%,var(--card2) 100%)}
+    .nv-shot figcaption{display:flex;align-items:center;gap:.55rem;padding:.75rem 1.1rem;color:var(--muted);font-size:.92rem;border-top:1px solid var(--border)}
+    .nv-shot figcaption::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--blue);flex:none}
+    .nv-note{margin:1.1rem 0 0;padding:.85rem 1rem;border-left:3px solid var(--blue);background:var(--card);border-radius:0 10px 10px 0;color:var(--muted);font-size:.95rem;line-height:1.55}
+    .nv-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
+    .nv-gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.8rem}
+    @media(max-width:980px){.nv-gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:620px){.nv-gal,.nv-duo{grid-template-columns:minmax(0,1fr)}}
+    .nv-quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+    @media(max-width:820px){.nv-quad{grid-template-columns:minmax(0,1fr)}}
+    .nv-also{margin-top:2.4rem;padding:1.6rem;border:1px solid var(--border);border-radius:16px;background:var(--card)}
+    .nv-also h3{margin:0 0 1rem;font-size:1.15rem;color:var(--white)}
+    .nv-also ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem 2rem}
+    .nv-also li{position:relative;padding-left:1.3rem;color:var(--muted);line-height:1.5;font-size:.96rem}
+    .nv-also li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+    .nv-also li strong{color:var(--white);font-weight:600}
+    @media(max-width:820px){.nv-also ul{grid-template-columns:minmax(0,1fr)}}
+    </style>
+
+
+
+
+
+
+
+
+
+
+    <!-- ═══ CONNECT: enriquecimento como ciclo ═══════════════════════ -->
+
+    <!-- ═══ APLICAÇÕES INVESTIGATIVAS (antes "Casos de uso") ═════════ -->
+
+    <!-- ═══ ARTEFATOS ════════════════════════════════════════════════ -->
+
+
+    <!-- ═══ ROADMAP ══════════════════════════════════════════════════ -->
+
+    <!-- ═══ OBJEÇÕES ════════════════════════════════════════════════ -->
 
     <!-- ═══ SEGURANÇA ════════════════════════════════════════════════ -->
-    <section class="section-block alt1" id="seguranca">
-      <div class="section-large">
-        <span class="section-label">Governança</span>
-        <h2 class="section-title">Segurança e controle para ambientes corporativos</h2>
-        <p class="section-sub">
-          Investigações diferentes podem exigir equipes e níveis de acesso diferentes. Usuários, grupos, permissões
-          e estruturas de dados preservam o isolamento entre clientes, equipes e contextos investigativos — e os
-          <strong style="color:#fff">Casos Investigativos herdam esse modelo</strong>, mantendo cada investigação
-          no escopo correto.
-        </p>
-        <div class="ex-security">
-          <div class="ex-sec-item"><h4>Sessão isolada</h4><p>Cada analista opera em sessão completamente isolada. Nenhum dado vaza entre usuários, mesmo em sessões simultâneas.</p></div>
-          <div class="ex-sec-item"><h4>Grupos e permissões</h4><p>Grupos de trabalho para separar clientes, equipes ou áreas. Permissões configuráveis por perfil e schema de dados.</p></div>
-          <div class="ex-sec-item"><h4>Auditoria administrativa</h4><p>O administrador pode conferir quem entrou, quando, em qual conector pesquisou, qual valor consultou, de qual entidade partiu uma expansão e o que foi importado. Cada evento pode ser aberto em detalhe.</p></div>
-          <div class="ex-sec-item"><h4>Sessões, acessos e segundo fator</h4><p>O painel detalha sessões, tentativas recusadas e eventos do segundo fator. O alerta de recusas em várias contas aparece somente ao administrador, respeitando o perfil de acesso.</p></div>
-        </div>
-        <div id="auditoria-midia" class="ex-media-grid" data-media-ready="true">
-<figure class="ex-screen ex-screen-featured">
-  <a href="img/20261204/10-auditoria-por-evento.png" class="ex-screen-open" data-explore-screen data-screen-title="Auditoria por evento" aria-label="Ampliar tela: Auditoria por evento" target="_blank" rel="noopener">
-    <img src="img/20261204/10-auditoria-por-evento.png" alt="O administrador confere usuário, data, conector, valor pesquisado e resultado da ação." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Ampliar tela</span>
-  </a>
-  <figcaption><strong>Auditoria por evento</strong><span>O administrador confere usuário, data, conector, valor pesquisado e resultado da ação.</span><a href="img/20261204/10-auditoria-por-evento.png" data-explore-screen data-screen-title="Auditoria por evento" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ampliar tela</span></a></figcaption>
-</figure>
-</div>
-      </div>
-    </section>
 
     <!-- ═══ CTA FINAL ════════════════════════════════════════════════ -->
     <section class="section-block alt3" id="contato">
@@ -3670,6 +3823,63 @@ footer {
 })();
 </script>
 
+<script id="cap-js">
+(() => {
+  const header = document.querySelector('header'), nav = document.querySelector('.cap-nav');
+  const setOffsets = () => { const hh = header ? header.offsetHeight : 0; document.documentElement.style.setProperty('--cap-hh', hh + 'px'); document.documentElement.style.setProperty('--cap-offset', (hh + (nav ? nav.offsetHeight : 0)) + 'px'); };
+  setOffsets(); addEventListener('resize', setOffsets);
+  const caps = [...document.querySelectorAll('[data-cap]')];
+  caps.forEach(cap => {
+    const panels = [...cap.querySelectorAll(':scope > .cap-panels > section')];
+    if (panels.length < 2) return;
+    const list = document.createElement('div'); list.className = 'cap-tabs'; list.setAttribute('role', 'tablist');
+    list.setAttribute('aria-label', cap.querySelector('.cap-name').textContent);
+    const step = document.createElement('div'); step.className = 'cap-step';
+    const prev = document.createElement('button'), next = document.createElement('button'); prev.type = next.type = 'button'; step.append(prev, next);
+    let current = 0;
+    const tabs = panels.map((panel, i) => {
+      const tab = document.createElement('button'); tab.type = 'button'; tab.className = 'cap-tab'; tab.setAttribute('role', 'tab');
+      tab.id = 'tab-' + panel.id; tab.textContent = panel.dataset.tab; tab.setAttribute('aria-controls', panel.id);
+      panel.setAttribute('role', 'tabpanel'); panel.setAttribute('aria-labelledby', tab.id);
+      tab.addEventListener('click', () => select(i, false));
+      tab.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; e.preventDefault(); const n = (i + d + panels.length) % panels.length; select(n, false); tabs[n].focus(); });
+      list.append(tab); return tab;
+    });
+    function select(i, scroll) {
+      current = i;
+      panels.forEach((p, k) => { const on = k === i; p.hidden = !on; tabs[k].setAttribute('aria-selected', on); tabs[k].tabIndex = on ? 0 : -1; if (!on) p.querySelectorAll('video').forEach(v => v.pause()); });
+      prev.disabled = i === 0; next.disabled = i === panels.length - 1;
+      prev.textContent = i > 0 ? '← ' + panels[i - 1].dataset.tab : ''; next.textContent = i < panels.length - 1 ? panels[i + 1].dataset.tab + ' →' : '';
+      if (scroll) cap.scrollIntoView({ block: 'start' });
+    }
+    prev.addEventListener('click', () => select(current - 1, true)); next.addEventListener('click', () => select(current + 1, true));
+    cap.querySelector('.cap-head').after(list); cap.append(step); cap.classList.add('is-tabbed'); cap._select = select; cap._panels = panels; select(0, false);
+  });
+  function collapse(container, itemSel, titleSel, cls) {
+    container.classList.add(cls);
+    const items = [...container.querySelectorAll(itemSel)];
+    items.forEach(item => { const t = item.querySelector(titleSel); if (!t) return; const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-expanded', 'false'); b.textContent = t.textContent; t.textContent = ''; t.append(b);
+      b.addEventListener('click', () => { const on = item.classList.toggle('is-open'); b.setAttribute('aria-expanded', on); }); });
+    const all = document.createElement('button'); all.type = 'button'; all.className = 'ex-all'; all.textContent = 'Abrir todos';
+    all.addEventListener('click', () => { const open = all.textContent === 'Abrir todos'; items.forEach(it => { it.classList.toggle('is-open', open); const b = it.querySelector(titleSel + ' button'); if (b) b.setAttribute('aria-expanded', open); }); all.textContent = open ? 'Fechar todos' : 'Abrir todos'; });
+    container.before(all);
+  }
+  document.querySelectorAll('#nova-versao .ex-features, #novidades .ex-features, #funcionalidades .ex-features').forEach(el => collapse(el, '.ex-feature', '.ex-feat-title', 'ex-compact'));
+  document.querySelectorAll('#perguntas .objections-grid').forEach(el => collapse(el, '.objection', '.objection-q', 'obj-compact'));
+  window.__capReveal = dest => {
+    const panel = dest.closest('.cap-panels > section'); const cap = dest.closest('[data-cap]');
+    if (panel && cap && cap._select) { const i = cap._panels.indexOf(panel); if (i >= 0 && panel.hidden) cap._select(i, false); }
+    const item = dest.closest('.ex-compact .ex-feature, .obj-compact .objection');
+    if (item && !item.classList.contains('is-open')) { item.classList.add('is-open'); const b = item.querySelector('button[aria-expanded]'); if (b) b.setAttribute('aria-expanded', 'true'); }
+  };
+  if (nav && 'IntersectionObserver' in window) {
+    const links = new Map([...nav.querySelectorAll('a')].map(a => [a.getAttribute('href').slice(1), a]));
+    const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; links.forEach(a => a.classList.remove('is-current')); const a = links.get(e.target.id); if (a) { a.classList.add('is-current'); const box = nav.firstElementChild; box.scrollLeft = a.offsetLeft - (box.clientWidth - a.offsetWidth) / 2; } }), { rootMargin: '-30% 0px -60% 0px' });
+    [...caps, document.getElementById('contato')].forEach(el => el && io.observe(el));
+  }
+})();
+
+</script>
 <script id="explore-resource-navigation">
 (() => {
   const menu = document.getElementById('ex-resource-menu');
@@ -3678,6 +3888,7 @@ footer {
     let destination;
     try { destination = document.getElementById(decodeURIComponent(hash.slice(1))); } catch { return; }
     if (!destination) return;
+    if (window.__capReveal) window.__capReveal(destination);
     if (destination instanceof HTMLDetailsElement) destination.open = true;
     for (let node = destination.parentElement; node; node = node.parentElement) {
       if (node instanceof HTMLDetailsElement) node.open = true;
