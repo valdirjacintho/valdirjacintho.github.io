@@ -7,16 +7,24 @@
   <meta name="description" content="Specialized consulting in IBM i2 solutions, support, training and integration for investigation, intelligence and fraud prevention operations." />
   <meta name="keywords" content="i2 consulting, i2 support, i2 training, IBM i2, Analyst’s Notebook, Analysis Hub, Analysis Studio, iBase, TextChart, investigative intelligence, fraud prevention" />
 
-  <!-- Google Analytics GA4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27"></script>
+  <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-8H4KREJX27');
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    try { if (localStorage.getItem('cookieConsent') === 'accepted') window.seeaiLoadGA(); } catch (e) {}
   </script>
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="style.css" />
 
   <!-- Canonical -->
@@ -51,6 +59,17 @@
 </head>
 
 <body>
+<!-- Cookie Consent -->
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Cookie notice">
+  <p>
+    We use cookies to improve your experience and analyze site traffic.
+    <a href="politica-de-privacidade.html">Learn more</a>.
+  </p>
+  <div class="cookie-actions">
+    <button id="cookie-accept" class="btn btn-primary small-btn">Accept</button>
+    <button id="cookie-decline" class="btn btn-secondary small-btn">Decline</button>
+  </div>
+</div>
   <!-- Fundo animado -->
   <canvas id="network-bg"></canvas>
 
@@ -61,7 +80,7 @@
       <div class="nav-inner">
 
         <a href="index-en.html#top" class="brand">
-          <img src="img/seeai-logo.png" alt="Logotipo SEEAI" class="logo-small" />
+          <img src="img/seeai-logo-128.webp" alt="" width="26" height="26" class="logo-small" />
           <span class="brand-name">SEEAI</span>
         </a>
 
@@ -74,7 +93,6 @@
 			<li><a href="index-en.html#analise-3d">3D View Analysis</a></li>
             <li><a href="datahub-en.html">SEEAI Data Hub</a></li>
             <li><a href="produtos-i2-en.html">i2 Products</a></li>
-            <li><a href="index-en.html#blog">Blog</a></li>
             <li><a href="index-en.html#contato">Contact</a></li>
           </ul>
         </nav>
@@ -97,7 +115,7 @@
       </div>
 
       <!-- NAV MOBILE (drawer) -->
-      <div id="mobile-nav" class="nav-mobile" aria-hidden="true">
+      <div id="mobile-nav" class="nav-mobile" aria-hidden="true" inert>
         <div class="nav-mobile-inner">
           <div class="nav-mobile-top">
             <span class="nav-mobile-title">Menu</span>
@@ -112,7 +130,6 @@
 		  <a href="index-en.html#analise-3d" class="nav-mobile-link">3D View Analysis</a>
           <a href="datahub-en.html" class="nav-mobile-link">SEEAI Data Hub</a>
           <a href="produtos-i2-en.html" class="nav-mobile-link">i2 Products</a>
-          <a href="index-en.html#blog" class="nav-mobile-link">Blog</a>
           <a href="index-en.html#contato" class="nav-mobile-link">Contact</a>
 
           <div class="nav-mobile-section">
@@ -388,16 +405,21 @@
         root.classList.add("nav-open");
         toggle.setAttribute("aria-expanded", "true");
         drawer.setAttribute("aria-hidden", "false");
+        drawer.inert = false;
+        closeBtn.focus();
         overlay.setAttribute("aria-hidden", "false");
         document.body.style.overflow = "hidden";
       }
 
       function closeNav() {
+        var wasOpen = root.classList.contains("nav-open");
         root.classList.remove("nav-open");
         toggle.setAttribute("aria-expanded", "false");
         drawer.setAttribute("aria-hidden", "true");
+        drawer.inert = true;
         overlay.setAttribute("aria-hidden", "true");
         document.body.style.overflow = "";
+        if (wasOpen) toggle.focus();
       }
 
       toggle.addEventListener("click", () => {
@@ -415,5 +437,21 @@
     })();
   </script>
 
+<script>
+  (function () {
+    var banner = document.getElementById("cookie-banner");
+    if (!banner) return;
+    var consent = null; try { consent = localStorage.getItem("cookieConsent"); } catch (e) {}
+    if (consent) { banner.style.display = "none"; return; }
+    document.getElementById("cookie-accept").addEventListener("click", function () {
+      try { localStorage.setItem("cookieConsent", "accepted"); } catch (e) {}
+      banner.style.display = "none"; if (window.seeaiLoadGA) window.seeaiLoadGA();
+    });
+    document.getElementById("cookie-decline").addEventListener("click", function () {
+      try { localStorage.setItem("cookieConsent", "declined"); } catch (e) {}
+      banner.style.display = "none";
+    });
+  })();
+  </script>
 </body>
 </html>

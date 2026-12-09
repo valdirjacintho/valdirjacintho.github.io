@@ -8,29 +8,37 @@
   <meta name="description" content="A SEEAI é especializada em consultoria i2, inteligência investigativa e Data Hub. Integração i2 Analyst’s Notebook, Analysis Hub/Studio, iBase, TextChart, treinamento, suporte e antifraude." />
   <meta name="keywords" content="inteligência, investigação, consultoria i2, software i2, i2 Analyst’s Notebook, Analysis Studio, Analysis Hub, iBase, antifraude, investigação e prevenção a crimes, inteligência analítica, solução antifraude, data hub, conectores de dados, dados de pessoas físicas e jurídicas, fontes OSINT" />
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
-  <link rel="canonical" href="https://seeaidata.com.br/index.html" />
+  <link rel="canonical" href="https://seeaidata.com.br/" />
 
-  <!-- Google Analytics GA4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27"></script>
+  <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-8H4KREJX27');
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    try { if (localStorage.getItem('cookieConsent') === 'accepted') window.seeaiLoadGA(); } catch (e) {}
   </script>
 
   <!-- Open Graph / LinkedIn -->
   <meta property="og:title" content="SEEAI | Consultoria i2, Inteligência Investigativa e Data Hub" />
   <meta property="og:description" content="Consultoria i2, integração, treinamento e Data Hub para investigação analítica, vínculos e antifraude. Ecossistema i2 Analyst’s Notebook, Hub/Studio, iBase e TextChart." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://seeaidata.com.br/index.html" />
+  <meta property="og:url" content="https://seeaidata.com.br/" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="style.css" />
-    <link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/index.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/" />
   <link rel="alternate" hreflang="en" href="https://seeaidata.com.br/index-en.html" />
   <link rel="alternate" hreflang="es" href="https://seeaidata.com.br/index-es.html" />
-  <link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/index.html" />
+  <link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/" />
 
   <!-- Favicon SEEAI -->
   <link rel="icon" href="/favicon.ico" sizes="any">
@@ -50,8 +58,14 @@
 
 
 
+
+
+
+
+
+<body>
 <!-- Cookie Consent -->
-<div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite">
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies">
   <p>
     Utilizamos cookies para melhorar sua experiência e analisar o tráfego do site.
     <a href="politica-de-privacidade.html">Saiba mais</a>.
@@ -61,12 +75,6 @@
     <button id="cookie-decline" class="btn btn-secondary small-btn">Recusar</button>
   </div>
 </div>
-
-
-
-
-
-<body>
   <!-- Fundo animado -->
 
   <div class="content-wrapper">
@@ -76,7 +84,7 @@
       <div class="nav-inner">
 
         <a href="index.html#top" class="brand">
-          <img src="img/seeai-logo.png" alt="Logotipo SEEAI" class="logo-small" />
+          <img src="img/seeai-logo-128.webp" alt="" width="26" height="26" class="logo-small" />
           <span class="brand-name">SEEAI</span>
         </a>
 
@@ -89,7 +97,6 @@
 			<li><a href="index.html#analise-3d">Análise 3D View</a></li>
             <li><a href="datahub.html">SEEAI Data Hub</a></li>
             <li><a href="produtos-i2.html">Produtos i2</a></li>
-            <li><a href="index.html#blog">Blog</a></li>
             <li><a href="index.html#contato">Contato</a></li>
           </ul>
         </nav>
@@ -124,7 +131,7 @@
       </div>
 
       <!-- NAV MOBILE (drawer) -->
-      <div id="mobile-nav" class="nav-mobile" aria-hidden="true">
+      <div id="mobile-nav" class="nav-mobile" aria-hidden="true" inert>
         <div class="nav-mobile-inner">
           <div class="nav-mobile-top">
             <span class="nav-mobile-title">Menu</span>
@@ -139,7 +146,6 @@
 		  <a href="index.html#analise-3d" class="nav-mobile-link">Análise 3D View</a>
           <a href="datahub.html" class="nav-mobile-link">SEEAI Data Hub</a>
           <a href="produtos-i2.html" class="nav-mobile-link">Produtos i2</a>
-          <a href="index.html#blog" class="nav-mobile-link">Blog</a>
           <a href="index.html#contato" class="nav-mobile-link">Contato</a>
 
           <!-- ATALHOS SEEAI DATA HUB / SEEAI EXPLORE (mobile) -->
@@ -166,13 +172,14 @@
       <div class="nav-overlay" aria-hidden="true"></div>
     </header>
 
+    <main id="conteudo">
     <!-- HERO -->
     <section class="hero" id="top">
       <div class="hero-bg" aria-hidden="true"><svg id="graph3d" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g id="g3d-links"></g><g id="g3d-nodes"></g></svg></div>
       <div class="hero-scrim" aria-hidden="true"></div>
       <div class="hero-left">
 
-        <img src="img/seeai-logo.png" class="logo-hero" alt="SEEAI Logo">
+        <img src="img/seeai-logo-128.webp" class="logo-hero" alt="SEEAI" width="44" height="44">
 
         <h1 class="hero-title">
           Inteligência investigativa & Data Hub<br>
@@ -212,18 +219,19 @@
         <div class="vision-wrapper">
           <video
             class="vision-video"
-            src="img/novo 2.mp4"
+            src="img/seeai-visao.mp4"
             autoplay
             muted
             loop
             playsinline
             preload="metadata"
-            poster="img/seeai-logo.png"
+            poster="img/seeai-visao-poster.jpg"
+            width="960" height="540"
             aria-label="Visão SEEAI – Investigação analítica"
           >
             <!-- Fallback -->
             <img
-              src="img/seeai-logo.png"
+              src="img/seeai-visao-poster.jpg"
               alt="SEEAI - Inteligência Investigativa"
               class="vision-fallback"
             />
@@ -232,7 +240,6 @@
       </aside>
 
     </section>
-    <!-- ✅ FECHAMENTO DO HERO (ESTAVA FALTANDO) -->
 
     <!-- BLOCO 1 - QUEM SOMOS -->
     <section id="quem-somos" class="section-large section-block alt1">
@@ -321,23 +328,8 @@
 		reduzem o tempo de análise e aceleram decisões.
 	  </p>
 
-	  <div style="
-		width: 100%;
-		height: 600px;
-		margin-top: 32px;
-		border: 1px solid rgba(255,255,255,0.08);
-		overflow: hidden;
-	  ">
-		<iframe
-		  src="https://seeaidata.com.br/new"
-		  title="Análise 3D de Vínculos"
-		  width="100%"
-		  height="100%"
-		  frameborder="0"
-		  loading="lazy"
-		  referrerpolicy="no-referrer"
-		  style="background: #050d1f;"
-		></iframe>
+	  <div class="viz-3d">
+		<iframe src="https://seeaidata.com.br/new" title="Análise 3D de Vínculos" loading="lazy" referrerpolicy="no-referrer"></iframe>
 	  </div>
 	</section>
 
@@ -347,29 +339,21 @@
       <div class="partners-track-wrapper" id="partnersWrapper">
         <div class="partners-inner" id="partnersInner">
         <div class="partners-track" id="partnersTrack">
-          <div class="partner-logo"><a href="#" target="_blank" rel="noopener" aria-label="Novavida TI"><img src="img/NOVAVIDA_TI.png" alt="Novavida TI"></a></div>
-          <div class="partner-logo"><a href="#" target="_blank" rel="noopener" aria-label="PH3A"><img src="img/PH3A.png" alt="PH3A"></a></div>
-          <div class="partner-logo"><a href="#" target="_blank" rel="noopener" aria-label="BigDataCorp"><img src="img/BIGDATA_CORP.png" alt="BigDataCorp"></a></div>
-          <div class="partner-logo"><a href="#" target="_blank" rel="noopener" aria-label="Credilink"><img src="img/Aimart-Credilink-logo-transparente.png" alt="Credilink"></a></div>
-          <div class="partner-logo"><a href="#" target="_blank" rel="noopener" aria-label="Sherlockeye"><img src="img/Sherlockeye.png" alt="Sherlockeye"></a></div>
-          <div class="partner-logo"><a href="#" target="_blank" rel="noopener" aria-label="ShadowDragon"><img src="img/SHADOWDRAGON.png" alt="ShadowDragon"></a></div>
-          <div class="partner-logo"><a href="#" target="_blank" rel="noopener" aria-label="ALAI"><img src="img/Logo_OALAI_bom.png" alt="ALAI"></a></div>
-          <div class="partner-logo"><a href="#" target="_blank" rel="noopener" aria-label="Hexcov"><img src="img/HEXCOV.png" alt="Hexcov"></a></div>
-          <div class="partner-logo"><a href="#" target="_blank" rel="noopener" aria-label="i2"><img src="img/Logoi2_2024_invertifo.png" alt="IBM i2"></a></div>
+          <div class="partner-logo"><img src="img/NOVAVIDA_TI.png" alt="Novavida TI" width="300" height="120" loading="lazy" decoding="async"></div>
+          <div class="partner-logo"><img src="img/PH3A.png" alt="PH3A" width="300" height="120" loading="lazy" decoding="async"></div>
+          <div class="partner-logo"><img src="img/BIGDATA_CORP.png" alt="BigDataCorp" width="300" height="120" loading="lazy" decoding="async"></div>
+          <div class="partner-logo"><img src="img/Aimart-Credilink-logo-transparente.png" alt="Credilink" width="300" height="120" loading="lazy" decoding="async"></div>
+          <div class="partner-logo"><img src="img/Sherlockeye.png" alt="Sherlockeye" width="300" height="120" loading="lazy" decoding="async"></div>
+          <div class="partner-logo"><img src="img/SHADOWDRAGON.png" alt="ShadowDragon" width="300" height="120" loading="lazy" decoding="async"></div>
+          <div class="partner-logo"><img src="img/Logo_OALAI_bom.png" alt="ALAI" width="300" height="120" loading="lazy" decoding="async"></div>
+          <div class="partner-logo"><img src="img/HEXCOV.png" alt="Hexcov" width="300" height="120" loading="lazy" decoding="async"></div>
+          <div class="partner-logo"><img src="img/Logoi2_2024_invertifo.png" alt="IBM i2" width="300" height="120" loading="lazy" decoding="async"></div>
         </div>
         </div><!-- /partners-inner -->
       </div>
     </section>
     
 
-    <!-- BLOCO 3 - BLOG -->
-    <section id="blog" class="section-large section-block alt2">
-      <h2 class="section-title">Blog & Conteúdo</h2>
-      <p class="section-sub">
-        Em breve: artigos, análises, demonstrações e insights sobre inteligência,
-        Data Hub, comportamento e investigação digital.
-      </p>
-    </section>
 
     <!-- BLOCO 4 - CONTATO -->
     <section id="contato" class="section-large section-block alt3">
@@ -497,13 +481,15 @@
       </div>
     </section>
 
+    </main>
+
     <!-- RODAPÉ -->
     <footer>
       <div class="footer-inner">
         <span class="footer-copyright">© <span id="year"></span> SEEAI · Inteligência investigativa & Data Hub.</span>
       </div>
       <div class="footer-partner">
-        <img src="img/Logoi2_2024_invertifo.png" alt="IBM i2" class="footer-i2-logo">
+        <img src="img/Logoi2_2024_invertifo.png" alt="IBM i2" class="footer-i2-logo" width="75" height="30" loading="lazy">
         <span class="footer-partner-label">Parceiro Oficial</span>
       </div>
     </footer>
@@ -542,6 +528,7 @@
     accept.addEventListener("click", () => {
       localStorage.setItem("cookieConsent", "accepted");
       banner.style.display = "none";
+      if (window.seeaiLoadGA) window.seeaiLoadGA();
     });
 
     decline.addEventListener("click", () => {
@@ -586,6 +573,8 @@
       g.innerHTML='<g transform="translate(-12,-12)">'+IC[nd.type]+'</g>';gN.appendChild(g);return g;});
     var cx=600,cy=310,cam=3.2,xspread=300,yspread=215,tilt=0.42,ct=Math.cos(tilt),st=Math.sin(tilt),t0=0;
     function cl(v,a,b){return v<a?a:(v>b?b:v);}
+    var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches, onScreen=true;
+    if("IntersectionObserver" in window){ new IntersectionObserver(function(es){ var v=es[0].isIntersecting; if(v&&!onScreen&&!reduce){onScreen=true;requestAnimationFrame(frame);} onScreen=v; }).observe(svg); }
     function frame(now){
       if(!t0)t0=now; var t=(now-t0)/1000, ang=t*0.2, ca=Math.cos(ang),sa=Math.sin(ang), P=[], i, order=[];
       for(i=0;i<n;i++){var o=N[i];
@@ -605,9 +594,11 @@
         g.setAttribute("opacity",cl((p[2]-0.6)*1.3,0.2,1).toFixed(3));
         gN.appendChild(g);
       }
-      requestAnimationFrame(frame);
+      if(!reduce && onScreen && !document.hidden) requestAnimationFrame(frame); else if(!reduce) onScreen=false;
     }
     requestAnimationFrame(frame);
+    document.addEventListener("visibilitychange",function(){ if(!document.hidden&&!onScreen&&!reduce){onScreen=true;requestAnimationFrame(frame);} });
+    var vid=document.querySelector(".vision-video"); if(vid&&reduce){ vid.removeAttribute("autoplay"); vid.pause(); }
   })();
 
     /* ===== Mobile nav (drawer) ===== */
@@ -625,16 +616,21 @@
         root.classList.add("nav-open");
         toggle.setAttribute("aria-expanded", "true");
         drawer.setAttribute("aria-hidden", "false");
+        drawer.inert = false;
+        closeBtn.focus();
         overlay.setAttribute("aria-hidden", "false");
         document.body.style.overflow = "hidden";
       }
 
       function closeNav() {
+        var wasOpen = root.classList.contains("nav-open");
         root.classList.remove("nav-open");
         toggle.setAttribute("aria-expanded", "false");
         drawer.setAttribute("aria-hidden", "true");
+        drawer.inert = true;
         overlay.setAttribute("aria-hidden", "true");
         document.body.style.overflow = "";
+        if (wasOpen) toggle.focus();
       }
 
       toggle.addEventListener("click", () => {
