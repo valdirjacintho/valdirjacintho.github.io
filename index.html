@@ -382,6 +382,13 @@
           <label for="msg">Mensagem*</label>
           <textarea id="msg" name="message" rows="6" required></textarea>
 
+          <!-- proteção anti-spam: campo-isca (invisível) + marcas do navegador -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="website">Website</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          <input type="hidden" name="form_js" value="" />
+
           <button type="submit" class="btn btn-primary full-btn">
             Enviar mensagem
           </button>
@@ -647,6 +654,18 @@
         if (e.key === "Escape") closeNav();
       });
     })();
+  </script>
+<script>
+  /* proteção do formulário de contato: marca de navegador + tempo de preenchimento */
+  (function () {
+    var t0 = Date.now();
+    document.querySelectorAll('form.contact-form').forEach(function (f) {
+      f.addEventListener('submit', function () {
+        var m = f.querySelector('input[name="form_js"]');
+        if (m) m.value = 'v1:' + (Date.now() - t0);
+      });
+    });
+  })();
   </script>
 </body>
 </html>

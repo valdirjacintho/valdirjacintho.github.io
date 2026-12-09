@@ -420,3 +420,6 @@ footer { padding:1.8rem 1.4rem; border-top:1px solid var(--line); background:tra
   .vision-video { display:none; }
   .vision-wrapper { background:url('img/seeai-visao-poster.jpg') center/cover no-repeat; }
 }
+
+/* campo-isca do formulário (anti-spam): fora da tela, invisível para pessoas */
+.hp-field { position:absolute !important; left:-10000px !important; width:1px; height:1px; overflow:hidden; }
