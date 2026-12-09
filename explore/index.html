@@ -2023,6 +2023,131 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
 @media(max-width:820px){.cap{padding:3rem 0 2.5rem}.cap-head,.cap-tabs,.cap-step{padding:0 1.15rem}.cap-nav-in{padding:0 .6rem}.ex-compact{grid-template-columns:minmax(0,1fr)!important}.cap-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.3rem}.cap-tab{flex:none}}
 @media(prefers-reduced-motion:reduce){.cap-tab{transition:none}}
 
+/* ===== v2: camada visual ===== */
+::selection{background:rgba(30,164,255,.35);color:#fff}
+html{scrollbar-color:#22365c var(--navy)}
+:focus-visible{outline:2px solid #8dd3ff;outline-offset:3px}
+.hero-stage{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.06)}
+.hero-stage::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(60% 70% at 78% 30%,rgba(30,164,255,.16),transparent 70%),radial-gradient(40% 50% at 8% 90%,rgba(230,50,58,.07),transparent 70%)}
+.hero-stage::after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(75% 85% at 70% 35%,#000 0%,transparent 75%);-webkit-mask-image:radial-gradient(75% 85% at 70% 35%,#000 0%,transparent 75%)}
+.intro-explore{padding:88px 0 56px!important}
+.intro-explore h1{font-size:clamp(40px,4.2vw,66px)!important;line-height:1.03!important}
+.intro-explore .intro-description{font-size:1.2rem!important;line-height:1.55!important;max-width:34ch}
+.intro-evidence{border-radius:14px!important;border:1px solid rgba(255,255,255,.1)!important;box-shadow:0 40px 90px -50px rgba(30,164,255,.55),0 24px 50px -30px rgba(0,0,0,.7)!important;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.intro-evidence:hover{transform:translateY(-4px)}
+@media(prefers-reduced-motion:no-preference){.intro-copy>*{animation:heroUp .9s cubic-bezier(.16,1,.3,1) both}.intro-copy>:nth-child(2){animation-delay:.08s}.intro-copy>:nth-child(3){animation-delay:.16s}.intro-copy>:nth-child(4){animation-delay:.24s}.intro-evidence{animation:heroShot 1.2s cubic-bezier(.16,1,.3,1) .15s both}}
+@keyframes heroUp{from{opacity:0;transform:translateY(18px)}}
+@keyframes heroShot{from{opacity:0;transform:translateY(28px) scale(.985);filter:blur(6px)}}
+/* navegação de capítulos */
+.cap-nav{background:rgba(5,13,31,.86)!important;border-bottom:1px solid rgba(255,255,255,.06)!important}
+.cap-nav-in{justify-content:center;gap:.15rem;padding-block:.45rem}
+.cap-nav a{padding:.42rem .8rem;border:0;border-radius:999px;font-size:.86rem;font-weight:550;transition:background .2s,color .2s}
+.cap-nav a.is-current{background:rgba(30,164,255,.14);color:#cfeaff;border:0}
+@media(max-width:1100px){.cap-nav-in{justify-content:flex-start}}
+/* capítulos */
+.cap,.cap-alt{background:transparent!important;border-top:1px solid rgba(255,255,255,.06);padding:7rem 0 5.5rem}
+.cap-name{font-size:clamp(2.2rem,4.6vw,3.7rem);font-weight:750;letter-spacing:-.035em;line-height:1.02}
+.cap-sub{font-size:1.18rem;max-width:52ch;margin-top:1.1rem}
+.cap .section-label{display:none!important}
+.cap-panels>section{backdrop-filter:none!important}
+.cap-panels>section>.section-large{padding-top:0!important;padding-bottom:0!important;max-width:1180px!important}
+.cap-panels>section{padding-top:2.8rem!important;padding-inline:0!important}
+.cap-panels .section-title,.cap-panels .rx-h2{font-size:clamp(1.45rem,2.1vw,1.9rem)!important;font-weight:700!important;letter-spacing:-.02em!important;line-height:1.15!important;text-wrap:balance}
+.cap-panels .section-sub,.cap-panels .rx-lead{font-size:1.05rem!important;max-width:64ch}
+.cap-tabs{margin-top:2.4rem;gap:.25rem;width:fit-content;max-width:calc(100% - 4rem);margin-left:max(2rem,calc((100% - 1180px)/2 + 2rem));padding:.3rem;border:1px solid rgba(255,255,255,.08);border-radius:999px;background:rgba(255,255,255,.03)}
+.cap-tab{border:0;padding:.55rem 1.05rem;font-size:.92rem}
+.cap-tab[aria-selected="true"]{background:#fff;color:#06142b}
+.cap-tab:hover{border:0}
+@media(max-width:820px){.cap{padding:4.5rem 0 3.5rem}.cap-tabs{margin-left:1.15rem;max-width:calc(100% - 2.3rem);border-radius:16px}}
+@media(prefers-reduced-motion:no-preference){.cap-enter{animation:capEnter .55s cubic-bezier(.16,1,.3,1) both}}
+@keyframes capEnter{from{opacity:0;transform:translateY(14px);filter:blur(5px)}}
+.cap-step{margin-top:3rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.06)}
+/* telas */
+.cap-panels .nv-shot,.cap-panels .rx-shot{border:1px solid rgba(255,255,255,.09)!important;border-radius:12px!important;background:#071226!important}
+.cap-panels .rx-split-media{box-shadow:0 40px 80px -50px rgba(30,164,255,.5)}
+.cap-panels figure img{transition:transform .7s cubic-bezier(.16,1,.3,1)}
+.cap-panels figure:hover img{transform:scale(1.015)}
+.nv-shot figcaption,.rx-shot figcaption{font-size:.86rem!important;border-top-color:rgba(255,255,255,.07)!important}
+.nv-shot figcaption::before{display:none!important}
+.nv-note{border-left:0!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:10px!important;background:rgba(255,255,255,.03)!important}
+/* ícones em emoji saem; o título sustenta o cartão */
+.pain-icon,.cycle-ico,.case-cap-ico,.case-node-ico,.ex-feat-icon,.ex-target-icon{display:none!important}
+.pain-item,.use-case,.ex-target,.ex-ia-item,.ex-sec-item,.ex-update-feature,.roadmap-item,.pillar{background:rgba(255,255,255,.025)!important;border:1px solid rgba(255,255,255,.07)!important;border-radius:12px!important;box-shadow:none!important;transition:border-color .25s,background .25s}
+.pain-item:hover,.use-case:hover,.ex-target:hover,.pillar:hover{border-color:rgba(30,164,255,.45)!important;background:rgba(30,164,255,.05)!important;transform:none!important}
+/* ciclo: o visitante escolhe o movimento */
+.ciclo{border-top:1px solid rgba(255,255,255,.06);padding:7rem 0 5.5rem;position:relative}
+.ciclo-head{max-width:1180px;margin:0 auto;padding:0 2rem}
+.ciclo-rail{max-width:1180px;margin:2.6rem auto 0;padding:0 2rem;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative}
+.ciclo-rail::before{content:"";position:absolute;left:2rem;right:2rem;top:0;height:1px;background:rgba(255,255,255,.12)}
+.ciclo-ind{position:absolute;top:-1px;left:2rem;height:3px;width:calc((100% - 4rem)/6);background:var(--blue);border-radius:2px;transition:transform .6s cubic-bezier(.16,1,.3,1);box-shadow:0 0 18px rgba(30,164,255,.7)}
+.ciclo-btn{appearance:none;font:inherit;cursor:pointer;background:none;border:0;text-align:left;padding:1.3rem 1rem 1.2rem 0;color:var(--muted);display:grid;gap:.3rem;opacity:.62;transition:opacity .3s}
+.ciclo-btn:hover,.ciclo-btn[aria-selected="true"]{opacity:1}
+.ciclo-btn b{font-size:.8rem;font-weight:600;font-variant-numeric:tabular-nums;color:var(--blue);letter-spacing:.04em}
+.ciclo-btn strong{font-size:1.3rem;font-weight:700;color:var(--white);letter-spacing:-.02em}
+.ciclo-btn span{font-size:.92rem;line-height:1.35}
+.ciclo .cap{border-top:0;padding:3.2rem 0 0}
+.ciclo .cap[hidden]{display:none}
+.ciclo .cap-name{font-size:clamp(1.7rem,2.8vw,2.4rem)}
+@media(max-width:900px){.ciclo{padding:4.5rem 0 3.5rem}.ciclo-head{padding:0 1.15rem}.ciclo-rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 1.15rem;gap:.5rem}.ciclo-rail::before,.ciclo-ind{display:none}.ciclo-btn{flex:none;width:9.5rem;scroll-snap-align:start;padding:.9rem .9rem;border:1px solid rgba(255,255,255,.1);border-radius:12px;opacity:1}.ciclo-btn[aria-selected="true"]{border-color:var(--blue);background:rgba(30,164,255,.1)}}
+#contato{background:radial-gradient(50% 90% at 50% 100%,rgba(30,164,255,.14),transparent 70%)!important}
+.cap .section-title::before,.cap .section-title::after,.cap .section-large::before,.cap .section-label::before,.cap .section-label::after{display:none!important;content:none!important}
+.cap-panels>section>.section-large,.cap-panels>section>.rx-wrap{padding-inline:2rem!important;margin-inline:auto!important;width:100%!important;box-sizing:border-box}
+@media(max-width:820px){.cap-panels>section>.section-large,.cap-panels>section>.rx-wrap{padding-inline:1.15rem!important}}
+.ciclo-btn{align-content:start}
+.ciclo-rail{scroll-padding-left:1.15rem}
+/* hero com a rede de 50 mil entidades */
+.hero-stage{min-height:min(92vh,880px);display:grid;align-items:center}
+.hero-stage::before{background:radial-gradient(40% 50% at 8% 90%,rgba(230,50,58,.07),transparent 70%)}
+.hero-video{position:absolute;inset:0 0 0 30%;z-index:-2;overflow:hidden;mask-image:radial-gradient(62% 68% at 58% 48%,#000 35%,transparent 100%);-webkit-mask-image:radial-gradient(62% 68% at 58% 48%,#000 35%,transparent 100%)}
+.hero-video video{width:100%;height:100%;object-fit:cover;object-position:68% 55%;transform:scale(1.32);transform-origin:62% 55%;opacity:.92}
+.hero-video-cap{position:absolute;right:max(2rem,calc((100% - 1220px)/2));top:1.4rem;margin:0;font-size:.82rem;color:#9fb6d6;display:flex;align-items:center;gap:.5rem}
+.hero-video-cap::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(230,50,58,.2)}
+.intro-explore{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)!important;align-items:end!important}
+.intro-explore h1{font-size:clamp(38px,4vw,62px)!important;max-width:14ch}
+.intro-explore .intro-description{max-width:44ch!important;font-size:1.12rem!important;color:#d5e0f0!important}
+.intro-explore .intro-copy{background:radial-gradient(90% 80% at 30% 50%,rgba(5,13,31,.82),transparent 75%)}
+.intro-evidence{justify-self:end;max-width:400px;background:rgba(7,18,38,.92)!important}
+.intro-evidence .intro-caption strong{font-size:1rem!important}.intro-evidence .intro-caption div>span{font-size:.86rem!important}
+@media(max-width:850px){.hero-video{inset:0;opacity:.45}.hero-video-cap{position:static;padding:1rem 1.25rem 0}.hero-stage{display:block;min-height:0}.intro-evidence{justify-self:stretch;max-width:none}.intro-explore{grid-template-columns:minmax(0,1fr)!important}}
+@media(prefers-reduced-motion:reduce){.hero-video video{display:none}.hero-video{background:url(img/novo/hero-50k.jpg) 68% 55%/cover}}
+.intro-explore h1{max-width:none!important;font-size:clamp(34px,3.5vw,54px)!important}
+.intro-explore h1 span{display:block}.intro-explore h1 span+span{color:#8fd0ff}
+.hero-video video{transform:scale(1.1)!important;object-position:60% 50%!important}
+/* hero sem o cartão: a rede ocupa o lado direito */
+.hero-video{inset:0 0 0 34%!important}
+.intro-explore{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)!important}
+/* destaque do Assistente */
+.ass-stage{padding:7rem 0 6rem;border-top:1px solid rgba(255,255,255,.06);background:radial-gradient(55% 60% at 80% 40%,rgba(30,164,255,.1),transparent 70%)}
+.ass-in{max-width:1380px;margin:0 auto;padding:0 2rem;display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:3.5rem;align-items:center}
+.ass-ask{margin-top:2rem;display:flex;align-items:center;gap:.8rem;padding:.85rem .9rem .85rem 1.1rem;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:#071226;box-shadow:0 20px 50px -30px rgba(30,164,255,.6)}
+.ass-ask-ico{flex:none;width:10px;height:10px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px rgba(30,164,255,.18)}
+.ass-ask-txt{flex:1;min-width:0;color:#eaf2fc;font-size:1.02rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ass-ask-txt::after{content:"";display:inline-block;width:2px;height:1.1em;margin-left:2px;vertical-align:-.2em;background:var(--blue);animation:assBlink 1s steps(2) infinite}
+@keyframes assBlink{50%{opacity:0}}
+.ass-ask-send{flex:none;padding:.45rem .9rem;border-radius:9px;background:var(--blue);color:#04101f;font-weight:700;font-size:.88rem}
+.ass-more{display:inline-block;margin-top:1.4rem;color:var(--blue);font-weight:600;text-decoration:none}
+.ass-more:hover{text-decoration:underline}
+.ass-video{margin:0;border:1px solid rgba(255,255,255,.12);border-radius:14px;overflow:hidden;background:#071226;box-shadow:0 50px 100px -60px rgba(30,164,255,.7),0 30px 60px -40px rgba(0,0,0,.8)}
+.ass-video video{display:block;width:100%;height:auto;aspect-ratio:1372/708}
+.ass-video figcaption{padding:.7rem 1rem;font-size:.86rem;color:var(--muted);border-top:1px solid rgba(255,255,255,.07)}
+@media(max-width:980px){.ass-stage{padding:4.5rem 0 3.5rem}.ass-in{grid-template-columns:minmax(0,1fr);gap:2rem;padding:0 1.15rem}}
+@media(prefers-reduced-motion:reduce){.ass-ask-txt::after{animation:none}}
+.intro-explore{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)!important}
+.ass-copy .cap-name{font-size:clamp(1.9rem,3vw,2.8rem)}
+.hero-card{justify-self:end;align-self:end;width:min(100%,440px);display:block;text-decoration:none;border:1px solid rgba(255,255,255,.16);border-radius:14px;overflow:hidden;background:#071226;box-shadow:0 40px 90px -40px rgba(0,0,0,.9),0 30px 70px -45px rgba(30,164,255,.8);transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.hero-card:hover{transform:translateY(-4px)}
+.hero-card video{display:block;width:100%;aspect-ratio:848/526;object-fit:cover}
+.hero-card span{display:block;padding:.8rem 1rem .9rem;color:var(--muted);font-size:.86rem;line-height:1.45;border-top:1px solid rgba(255,255,255,.08)}
+.hero-card strong{display:block;color:#fff;font-size:.98rem;margin-bottom:.15rem}
+@media(prefers-reduced-motion:no-preference){.hero-card{animation:heroShot 1.2s cubic-bezier(.16,1,.3,1) .25s both}}
+@media(max-width:850px){.hero-card{justify-self:stretch;width:100%}}
+/* rede de ponta a ponta */
+.hero-video{inset:0!important;mask-image:linear-gradient(90deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,.5) 34%,#000 62%),linear-gradient(#000 78%,transparent 100%)!important;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,.5) 34%,#000 62%),linear-gradient(#000 78%,transparent 100%)!important;mask-composite:intersect;-webkit-mask-composite:source-in}
+.hero-video video{transform:none!important;object-position:50% 50%!important;opacity:1!important}
+.intro-explore .intro-copy{background:none!important}
+.intro-explore h1,.intro-explore .intro-description{text-shadow:0 2px 24px rgba(5,13,31,.95),0 0 60px rgba(5,13,31,.9)}
+@media(max-width:850px){.hero-video{opacity:.5}}
+
 </style>
 </head>
 
@@ -2058,7 +2183,7 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
     </header>
     <nav class="cap-nav" aria-label="Capítulos da página"><div class="cap-nav-in"><a href="#cap-visao">Visão geral</a><a href="#cap-contexto">Contexto</a><a href="#cap-explore">Explorar</a><a href="#cap-connect">Conectar</a><a href="#cap-analyze">Analisar</a><a href="#cap-understand">Entender</a><a href="#cap-investigate">Investigar</a><a href="#cap-evidence">Evidência</a><a href="#cap-novidades-cap">Novidades</a><a href="#cap-adocao">Adoção</a><a href="#contato">Contato</a></div></nav>
 
-    <section id="top" class="intro-explore" aria-labelledby="intro-title">
+    <div class="hero-stage"><div class="hero-video" aria-hidden="true"><video src="../video/sx-hero-50k-20261209.mp4" poster="img/novo/hero-50k.jpg" autoplay muted loop playsinline preload="metadata"></video></div><p class="hero-video-cap">Tela real do SEEAI EXPLORE: milhares de entidades em 3D</p><section id="top" class="intro-explore" aria-labelledby="intro-title">
   <div class="intro-copy">
     <div class="ex-logo-animado">
       <div class="logo-lockup">
@@ -2078,14 +2203,11 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
         </div>
       </div>
     </div>
-    <h1 id="intro-title">Investigue vínculos entre pessoas, empresas e transações</h1>
-    <p class="intro-description">Reúna documentos e bases em um grafo e confira a origem de cada vínculo.</p>
+    <h1 id="intro-title"><span>Entre milhares de conexões, uma muda tudo.</span> <span>Encontre-a.</span></h1>
+    <p class="intro-description">O SEEAI EXPLORE transforma seus dados dispersos em uma rede viva e leva você do todo ao vínculo que importa, com mapa, linha do tempo e a prova de onde veio cada dado.</p>
     <a href="#demo" class="watch-demo"><span aria-hidden="true">▶</span> Assistir à demonstração <small>4min43s</small></a>
   </div>
-  <a class="intro-evidence" href="#importacao-documentos" aria-label="De onde veio este vínculo? Conhecer o Estúdio de Importação">
-    <div class="intro-image"><img src="img/20261204/01-origem-do-vinculo.png" alt="Diagrama importado ao lado dos detalhes da chamada e da linha da planilha de telefonia"></div>
-    <div class="intro-caption"><div><strong>De onde veio este vínculo?</strong><span>Uma chamada de 42 segundos leva à linha 2 da planilha.</span></div><span aria-hidden="true">↗</span></div>
-  </a>
+  <a class="hero-card" href="#vitrine" aria-label="Ver o SEEAI EXPLORE em ação"><video src="../video/sx-hero-rede-20261209.mp4" poster="img/novo/hero-rede-poster.jpg" autoplay muted loop playsinline preload="metadata"></video><span><strong>A rede sendo trabalhada</strong>Pessoas, registros e vínculos navegados na tela real, com fotos fictícias.</span></a>
   <ul class="ex-hero-chips">
           <li><a href="#grafos-2d-3d">Análise de vínculos</a></li>
           <li class="is-red"><a href="#fluxos-financeiros">Fluxos financeiros</a></li>
@@ -2093,7 +2215,7 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
           <li><a href="#mapas-linha-tempo">Mapas e linha do tempo</a></li>
           <li class="is-red"><a href="#casos-investigativos">Casos e evidências</a></li>
         </ul>
-</section>
+</section></div>
 <details class="ex-resource-menu" id="ex-resource-menu">
 <summary><span class="ex-resource-menu__icon"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="ex-resource-menu__heading"><strong>Veja todos os recursos</strong><span>34 atalhos organizados por etapa da investigação</span></span><span class="ex-resource-menu__toggle"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary>
 <nav class="ex-resource-grid" aria-label="Todas as funcionalidades do SEEAI EXPLORE">
@@ -2130,9 +2252,19 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
     .section-title{text-transform:none!important;letter-spacing:-.01em;line-height:1.14}
     .section-label{text-transform:none!important;letter-spacing:normal!important;font-size:.95rem!important;color:var(--muted)!important;opacity:1!important;font-weight:600}
     </style>
+    <div class="ass-stage" id="assistente-destaque">
+      <div class="ass-in">
+        <div class="ass-copy">
+          <p class="cap-name" role="heading" aria-level="2">Pergunte. O Assistente SEEAI investiga com você.</p>
+          <p class="cap-sub">Ele entende seus dados, sugere o próximo passo e executa as análises no gráfico a seu pedido, em linguagem natural. O assistente acelera o trabalho; a decisão permanece humana.</p>
+          <div class="ass-ask" aria-hidden="true"><span class="ass-ask-ico"></span><span class="ass-ask-txt" data-phrases="Quem são os influenciadores deste gráfico?|Colorir as comunidades|Mostre as pontes da rede|Quais são os grupos mais conectados?|Ver na linha do tempo">Quem são os influenciadores deste gráfico?</span><span class="ass-ask-send">Enviar</span></div>
+          <a class="ass-more" href="#ia">Tudo o que o Assistente faz <span aria-hidden="true">→</span></a>
+        </div>
+        <figure class="ass-video"><video src="../video/sx-assistente-20261209.mp4" poster="img/novo/assistente-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Assistente SEEAI respondendo e destacando resultados no gráfico"></video><figcaption>Tela real: o Assistente SEEAI lê a rede, lista os achados e oferece os próximos passos</figcaption></figure>
+      </div>
+    </div>
     <div class="cap" id="cap-visao" data-cap>
       <div class="cap-head">
-        
         <p class="cap-name" role="heading" aria-level="2">O SEEAI EXPLORE em três olhares</p>
         <p class="cap-sub">Veja a plataforma em uso, assista à demonstração completa ou entenda o ciclo investigativo que organiza esta página.</p>
       </div>
@@ -2241,9 +2373,8 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
       </div>
     </div>
 
-    <div class="cap cap-alt" id="cap-contexto" data-cap>
+    <div class="cap" id="cap-contexto" data-cap>
       <div class="cap-head">
-        
         <p class="cap-name" role="heading" aria-level="2">Para quem é e onde se aplica</p>
         <p class="cap-sub">O problema que a plataforma resolve, quem usa e em que tipo de investigação.</p>
       </div>
@@ -2415,9 +2546,8 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
       </div>
     </div>
 
-    <div class="cap" id="cap-explore" data-cap>
+    <div class="cap" id="cap-explore" data-cap data-step="01" data-en="Explore">
       <div class="cap-head">
-        <p class="cap-kicker">01 · Explore</p>
         <p class="cap-name" role="heading" aria-level="2">Veja a rede</p>
         <p class="cap-sub">A interface de trabalho, os layouts, a pesquisa por padrão e as capacidades de exploração.</p>
       </div>
@@ -2572,9 +2702,8 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
       </div>
     </div>
 
-    <div class="cap cap-alt" id="cap-connect" data-cap>
+    <div class="cap" id="cap-connect" data-cap data-step="02" data-en="Connect">
       <div class="cap-head">
-        <p class="cap-kicker">02 · Connect</p>
         <p class="cap-name" role="heading" aria-level="2">Amplie o contexto</p>
         <p class="cap-sub">Traga documentos, planilhas e bases para o mesmo gráfico e enriqueça com conectores.</p>
       </div>
@@ -2755,9 +2884,8 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
       </div>
     </div>
 
-    <div class="cap" id="cap-analyze" data-cap>
+    <div class="cap" id="cap-analyze" data-cap data-step="03" data-en="Analyze">
       <div class="cap-head">
-        <p class="cap-kicker">03 · Analyze</p>
         <p class="cap-name" role="heading" aria-level="2">Descubra a estrutura</p>
         <p class="cap-sub">Sugestões de vínculos, telefonia e antenas, tempo e lugar, semelhança facial e outras análises.</p>
       </div>
@@ -2868,9 +2996,8 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
       </div>
     </div>
 
-    <div class="cap cap-alt" id="cap-understand" data-cap>
+    <div class="cap" id="cap-understand" data-cap data-step="04" data-en="Understand">
       <div class="cap-head">
-        <p class="cap-kicker">04 · Understand</p>
         <p class="cap-name" role="heading" aria-level="2">Entenda o que os dados revelam</p>
         <p class="cap-sub">O Assistente SEEAI explica, sugere e executa análises no gráfico a seu pedido.</p>
       </div>
@@ -2945,9 +3072,8 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
       </div>
     </div>
 
-    <div class="cap" id="cap-investigate" data-cap>
+    <div class="cap" id="cap-investigate" data-cap data-step="05" data-en="Investigate">
       <div class="cap-head">
-        <p class="cap-kicker">05 · Investigate</p>
         <p class="cap-name" role="heading" aria-level="2">Conduza a investigação em casos</p>
         <p class="cap-sub">Casos persistentes, equipe, atividades e evidências no mesmo lugar.</p>
       </div>
@@ -3033,9 +3159,8 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
       </div>
     </div>
 
-    <div class="cap cap-alt" id="cap-evidence" data-cap>
+    <div class="cap" id="cap-evidence" data-cap data-step="06" data-en="Evidence">
       <div class="cap-head">
-        <p class="cap-kicker">06 · Evidence</p>
         <p class="cap-name" role="heading" aria-level="2">Sustente cada conclusão</p>
         <p class="cap-sub">Da guarda do arquivo com hash ao relatório e à exportação formal.</p>
       </div>
@@ -3144,7 +3269,6 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
 
     <div class="cap" id="cap-novidades-cap" data-cap>
       <div class="cap-head">
-        
         <p class="cap-name" role="heading" aria-level="2">O que mudou na plataforma</p>
         <p class="cap-sub">A lista completa do que entrou na nova versão e dos recursos recentes. Clique em um item para ler os detalhes.</p>
       </div>
@@ -3348,9 +3472,8 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
       </div>
     </div>
 
-    <div class="cap cap-alt" id="cap-adocao" data-cap>
+    <div class="cap" id="cap-adocao" data-cap>
       <div class="cap-head">
-        
         <p class="cap-name" role="heading" aria-level="2">Para quem está avaliando</p>
         <p class="cap-sub">Segurança, treinamento, evolução do produto e respostas às dúvidas mais comuns.</p>
       </div>
@@ -3878,6 +4001,43 @@ html{scroll-padding-top:calc(var(--cap-offset,120px) + 12px)}
     [...caps, document.getElementById('contato')].forEach(el => el && io.observe(el));
   }
 })();
+
+(() => {
+  const ids = ['explore','connect','analyze','understand','investigate','evidence'].map(k => document.getElementById('cap-' + k)).filter(Boolean);
+  if (ids.length < 6) return;
+  const wrap = document.createElement('div'); wrap.className = 'ciclo'; wrap.id = 'ciclo';
+  wrap.innerHTML = '<div class="ciclo-head"><p class="cap-name" role="heading" aria-level="2">Seis movimentos, dos dados à decisão</p><p class="cap-sub">Escolha um movimento para ver o que a plataforma faz em cada etapa da investigação.</p></div>';
+  const rail = document.createElement('div'); rail.className = 'ciclo-rail'; rail.setAttribute('role', 'tablist'); rail.setAttribute('aria-label', 'Movimentos do ciclo investigativo');
+  const ind = document.createElement('span'); ind.className = 'ciclo-ind'; rail.append(ind);
+  ids[0].before(wrap); wrap.append(rail);
+  let cur = 0;
+  const btns = ids.map((cap, i) => {
+    wrap.append(cap);
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'ciclo-btn'; b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', cap.id);
+    b.innerHTML = '<b>' + cap.dataset.step + '</b><strong>' + cap.dataset.en + '</strong><span>' + cap.querySelector('.cap-name').textContent + '</span>';
+    b.addEventListener('click', () => pick(i));
+    b.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; e.preventDefault(); const n = (i + d + 6) % 6; pick(n); btns[n].focus(); });
+    rail.append(b); return b;
+  });
+  function pick(i) {
+    cur = i;
+    ids.forEach((c, k) => { const on = k === i; c.hidden = !on; btns[k].setAttribute('aria-selected', on); btns[k].tabIndex = on ? 0 : -1; if (!on) c.querySelectorAll('video').forEach(v => v.pause()); });
+    ind.style.transform = 'translateX(' + (i * 100) + '%)';
+    ids[i].classList.remove('cap-enter'); void ids[i].offsetWidth; ids[i].classList.add('cap-enter');
+    document.querySelectorAll('.cap-nav a').forEach(a => { if (/^#cap-(explore|connect|analyze|understand|investigate|evidence)$/.test(a.getAttribute('href'))) a.classList.toggle('is-current', a.getAttribute('href') === '#' + ids[i].id && wrap.getBoundingClientRect().top < innerHeight * .6 && wrap.getBoundingClientRect().bottom > innerHeight * .3); });
+  }
+  pick(0);
+  const old = window.__capReveal;
+  window.__capReveal = dest => { const cap = dest.closest('.ciclo > [data-cap]'); if (cap) { const i = ids.indexOf(cap); if (i !== cur) pick(i); } if (old) old(dest); };
+  document.querySelectorAll('[data-cap]').forEach(cap => { if (!cap._select) return; const sel = cap._select; cap._select = (i, s) => { sel(i, s); const p = cap._panels[i]; p.classList.remove('cap-enter'); void p.offsetWidth; p.classList.add('cap-enter'); }; });
+  document.querySelectorAll('.cap-tab').forEach(t => t.addEventListener('click', () => { const p = document.getElementById(t.getAttribute('aria-controls')); p.classList.remove('cap-enter'); void p.offsetWidth; p.classList.add('cap-enter'); }));
+  const nav = document.querySelector('.cap-nav');
+  if (nav && 'IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; nav.querySelectorAll('a').forEach(a => a.classList.toggle('is-current', a.getAttribute('href') === '#' + ids[cur].id)); }), { rootMargin: '-30% 0px -60% 0px' }).observe(wrap);
+})();
+(() => { const v = document.querySelector('.hero-video video'); if (!v) return; if (matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); return; } v.playbackRate = 1; })();
+(() => { const el = document.querySelector('.ass-ask-txt'); if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return; const ph = el.dataset.phrases.split('|'); let i = 0, n = ph[0].length, dir = -1, wait = 40;
+  setInterval(() => { if (wait > 0) { wait--; return; } n += dir; el.textContent = ph[i].slice(0, n); if (n === 0) { i = (i + 1) % ph.length; dir = 1; } else if (n === ph[i].length && dir === 1) { dir = -1; wait = 45; } }, 45);
+  const v = document.querySelector('.ass-video video'); if (v && 'IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? v.play().catch(() => {}) : v.pause()), { threshold: .25 }).observe(v); })();
 
 </script>
 <script id="explore-resource-navigation">
