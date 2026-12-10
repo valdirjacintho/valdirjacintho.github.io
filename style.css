@@ -98,11 +98,11 @@ header {
 }
 .nav-inner .app-cta:hover, header .app-cta:hover { border-color:var(--accent); transform:none; }
 .app-cta__dot { width:6px; height:6px; border-radius:0; flex:none; }
-.app-cta--hub .app-cta__dot { background:var(--accent); box-shadow:0 0 8px var(--accent); }
-.app-cta--explore .app-cta__dot { background:var(--alert); box-shadow:0 0 8px var(--alert); }
+.app-cta--hub .app-cta__dot { background:var(--accent); }
+.app-cta--explore .app-cta__dot { background:var(--alert); }
 
 .lang-switch { display:flex; align-items:center; gap:2px; padding:3px; border:1px solid var(--line); border-radius:0; background:transparent; backdrop-filter:none; margin-left:auto; }
-.lang-switch a { display:inline-flex; align-items:center; justify-content:center; min-width:28px; height:26px; padding:0 8px; border-radius:0; font-family:var(--fm); font-weight:500; font-size:10px; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); border:1px solid transparent; }
+.lang-switch a { display:inline-flex; align-items:center; justify-content:center; min-width:28px; height:26px; padding:0 8px; border-radius:0; font-family:var(--fm); font-weight:500; font-size:11px; letter-spacing:.04em; text-transform:uppercase; color:var(--muted); border:1px solid transparent; }
 .lang-switch a:hover { border-color:var(--accent); background:transparent; color:var(--fg); }
 .lang-switch a.is-active { background:var(--accent); border-color:var(--accent); color:var(--accent-ink); }
 
@@ -188,7 +188,7 @@ header {
 .hero-panel p { margin-top:.7rem; color:var(--muted); line-height:1.65; }
 
 .badge { display:inline-flex; align-items:center; gap:.45rem; padding:.3rem .7rem; border-radius:0; background:transparent; border:1px solid var(--line-2); color:var(--accent); font-family:var(--fm); font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; font-weight:500; }
-.badge::before { content:""; width:6px; height:6px; border-radius:50%; background:var(--alert); box-shadow:0 0 7px rgba(230,50,58,.8); flex-shrink:0; }
+.badge::before { content:""; width:6px; height:6px; border-radius:50%; background:var(--alert); flex-shrink:0; }
 
 /* painel "network/vision" interno (vídeo Visão SEEAI) */
 .network, .vision-wrapper { margin-top:1.1rem; width:100%; border-radius:0; background:var(--bg-2); border:1px solid var(--line); overflow:hidden; position:relative; min-height:200px; aspect-ratio:16/10; }
@@ -332,7 +332,7 @@ header {
 .contact-item:hover .icon-wrap { border-color:var(--accent); background:transparent; }
 .contact-text { display:flex; flex-direction:column; gap:.1rem; min-width:0; }
 .contact-label { font-family:var(--fm); font-size:.66rem; letter-spacing:.08em; text-transform:uppercase; color:var(--faint); font-weight:500; }
-.contact-value { font-size:.98rem; color:var(--fg); font-weight:500; line-height:1.25; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.contact-value { font-size:.95rem; color:var(--fg); font-weight:500; line-height:1.3; overflow-wrap:anywhere; word-break:break-word; }
 
 /* ===================== PARCEIROS (marquee) ===================== */
 .partners-section { padding:clamp(40px,5vw,58px) 1.4rem clamp(44px,5vw,62px); background:var(--band); border-top:1px solid var(--line); border-bottom:1px solid var(--line); position:relative; }
@@ -411,8 +411,10 @@ footer { padding:1.8rem 1.4rem; border-top:1px solid var(--line); background:tra
 .partner-logo img { height:auto; }
 
 /* seção 3D: altura no CSS (antes inline) */
-.viz-3d { width:100%; height:clamp(360px,55vw,600px); margin-top:32px; border:1px solid rgba(255,255,255,.08); overflow:hidden; background:#050d1f; }
-.viz-3d iframe { width:100%; height:100%; border:0; display:block; }
+.viz-3d { position:relative; width:100%; height:clamp(360px,55vw,600px); margin-top:32px; border:1px solid rgba(255,255,255,.08); overflow:hidden; background:#050d1f; }
+.viz-3d::before { content:"\2022 \2022 \2022"; position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:1.3rem; letter-spacing:.35em; color:var(--faint); pointer-events:none; animation:viz3dPulse 1.4s ease-in-out infinite; }
+@keyframes viz3dPulse { 0%,100%{opacity:.25} 50%{opacity:.65} }
+.viz-3d iframe { position:relative; width:100%; height:100%; border:0; display:block; }
 
 /* menos movimento: para tudo que se mexe, não só o anel do WhatsApp */
 @media (prefers-reduced-motion: reduce){
