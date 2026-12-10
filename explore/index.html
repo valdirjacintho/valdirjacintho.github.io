@@ -2702,6 +2702,44 @@ html{scrollbar-color:#22365c var(--navy)}
       </div>
     </div>
 
+    <!-- ═══ ARQUITETURA (bloco interativo) ═══════════════════════════ -->
+    <style>
+      #arquitetura{background:#050d1f}
+      #arquitetura .section-large{padding-bottom:0}
+      .arqx-frame-wrap{max-width:1200px;margin:.2rem auto 0;padding:0 1.25rem}
+      #arqx-frame{width:100%;border:0;display:block;min-height:520px;overflow:hidden;background:#050d1f}
+    </style>
+    <section class="section-block" id="arquitetura" aria-labelledby="arquitetura-titulo">
+      <div class="section-large">
+        <span class="section-label">Arquitetura</span>
+        <h2 class="section-title" id="arquitetura-titulo">Um núcleo. Da coleta à prova, num só lugar.</h2>
+        <p class="section-sub">Tudo converge para o núcleo de análise: as fontes entram, viram vínculos e evidência no centro, e saem como caso, relatório e custódia — com o Assistente de IA e a segurança em cada etapa. Passe o mouse ou toque em um módulo para ver o que ele faz.</p>
+      </div>
+      <div class="arqx-frame-wrap">
+        <iframe id="arqx-frame" title="Arquitetura interativa do SEEAI EXPLORE" src="arquitetura.html" loading="lazy" scrolling="no"></iframe>
+      </div>
+    </section>
+    <script>
+      (function(){
+        var f=document.getElementById('arqx-frame');
+        if(!f) return;
+        var t;
+        function sizeFrame(){
+          try{
+            var d=f.contentWindow.document;
+            var h=Math.max(d.documentElement.scrollHeight, d.body.scrollHeight);
+            if(h>200){ f.style.height=h+'px'; }
+          }catch(e){}
+        }
+        f.addEventListener('load',function(){ sizeFrame(); setTimeout(sizeFrame,400); setTimeout(sizeFrame,1200); });
+        window.addEventListener('resize',function(){ clearTimeout(t); t=setTimeout(sizeFrame,250); });
+        window.addEventListener('message',function(e){
+          if(e&&e.data&&typeof e.data.arqxHeight==='number'&&e.data.arqxHeight>200){ f.style.height=e.data.arqxHeight+'px'; }
+        });
+        setTimeout(sizeFrame,1500);
+      })();
+    </script>
+
     <div class="cap" id="cap-connect" data-cap data-step="02" data-en="Connect">
       <div class="cap-head">
         <p class="cap-name" role="heading" aria-level="2">Amplie o contexto</p>

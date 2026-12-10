@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arquitetura SEEAI EXPLORE</title>
+<style>
+  :root{
+    --navy:#050d1f; --bg2:#081426;
+    --panel:#0b1a33; --panel2:#0e2140;
+    --border:#1c3153; --border2:#2a4166;
+    --ink:#eaf1fb; --muted:#aebbd4; --dim:#8a99b5;
+    --blue:#1ea4ff; --blue-soft:#63bbff; --blue-deep:#0d6fb8;
+    --red:#e6323a; --amber:#f5b740;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    background:#050d1f;
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.5;
+  }
+  .wrap{max-width:1200px;margin:0 auto;padding:10px 20px 24px}
+
+  /* ---------- heading ---------- */
+  .head{max-width:760px}
+  .head .lede{
+    display:inline-block;font-size:.82rem;color:var(--blue);
+    font-weight:600;letter-spacing:.01em;margin:0 0 .5rem;
+  }
+  .head h1{
+    margin:0 0 .6rem;font-size:clamp(1.7rem,4.2vw,2.7rem);
+    font-weight:800;letter-spacing:-.02em;line-height:1.08;color:var(--ink);
+  }
+  .head p{margin:0;color:var(--muted);font-size:clamp(1rem,1.6vw,1.12rem);max-width:60ch}
+
+  /* ---------- stage ---------- */
+  .stage-outer{position:relative;margin-top:30px}
+  .legend{
+    display:flex;gap:18px;flex-wrap:wrap;align-items:center;
+    margin:0 0 14px;color:var(--dim);font-size:.82rem
+  }
+  .legend b{color:var(--muted);font-weight:600}
+  .legend .k{display:inline-flex;align-items:center;gap:7px}
+  .legend .dot{width:9px;height:9px;border-radius:50%}
+  .legend .dot.in{background:var(--blue)}
+  .legend .dot.out{background:var(--blue-soft);box-shadow:0 0 0 2px rgba(99,187,255,.18)}
+
+  .layout{display:grid;grid-template-columns:1fr 340px;gap:22px;align-items:stretch}
+  @media (max-width:900px){ .layout{grid-template-columns:1fr} }
+
+  .stage{
+    position:relative;width:100%;aspect-ratio:1120/720;min-height:600px;
+    background:
+      radial-gradient(60% 60% at 50% 50%, rgba(13,42,74,.55) 0%, rgba(8,20,38,.2) 60%, rgba(8,20,38,0) 100%),
+      linear-gradient(180deg,#07132550,#06101f00);
+    border:1px solid var(--border);border-radius:20px;overflow:hidden;
+  }
+  @media (max-width:900px){ .stage{aspect-ratio:auto;min-height:0;padding:0} }
+
+  canvas#wire{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  /* security ring label */
+  .ring-label{
+    position:absolute;left:50%;top:14px;transform:translateX(-50%);
+    display:inline-flex;align-items:center;gap:8px;
+    padding:6px 14px;border-radius:999px;z-index:4;
+    background:rgba(8,20,38,.72);border:1px solid var(--border2);
+    color:var(--muted);font-size:.78rem;font-weight:600;white-space:nowrap;
+    backdrop-filter:blur(3px);
+  }
+  .ring-label svg{width:14px;height:14px;flex:0 0 auto;color:var(--blue)}
+
+  .side-label{
+    position:absolute;top:15px;z-index:3;
+    font-size:.74rem;color:var(--dim);font-weight:600;letter-spacing:.02em;
+  }
+  .side-label.in{left:18px} .side-label.out{right:18px}
+
+  /* nodes */
+  .node{
+    position:absolute;z-index:5;transform:translate(-50%,-50%);
+    width:158px;text-align:left;cursor:pointer;
+    background:linear-gradient(180deg,rgba(14,33,64,.94),rgba(11,26,51,.94));
+    border:1px solid var(--border2);border-radius:13px;
+    padding:11px 13px;color:var(--ink);
+    font:inherit;transition:border-color .18s,transform .18s,box-shadow .18s,background .18s;
+  }
+  .node:hover,.node:focus-visible{border-color:var(--blue);outline:none;box-shadow:0 10px 30px rgba(0,0,0,.42)}
+  .node.sel{border-color:var(--blue);background:linear-gradient(180deg,rgba(18,47,86,.98),rgba(12,30,58,.98));box-shadow:0 12px 34px rgba(0,0,0,.5)}
+  .node .nt{display:flex;align-items:center;gap:8px;font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.2}
+  .node .ns{margin-top:3px;color:var(--dim);font-size:.74rem;line-height:1.35}
+  .node .ico{width:17px;height:17px;flex:0 0 auto;color:var(--blue)}
+  .node.dock{width:172px;background:linear-gradient(180deg,rgba(13,36,66,.96),rgba(10,27,52,.96));border-color:#2f4a73}
+  .badge{
+    margin-left:auto;font-size:.6rem;font-weight:800;letter-spacing:.06em;
+    padding:2px 7px;border-radius:999px;background:var(--amber);color:#241700;
+  }
+
+  /* core */
+  .core{
+    position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:6;
+    width:210px;height:210px;border-radius:50%;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    background:
+      radial-gradient(circle at 50% 42%, rgba(30,164,255,.26), rgba(10,27,52,0) 62%),
+      radial-gradient(circle at 50% 54%, #10294a 0%, #0a1f3c 72%);
+    border:none;padding:0;color:var(--ink);font:inherit;
+  }
+  .core-ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(30,164,255,.5)}
+  .core-ring.r2{inset:14px;border-color:rgba(30,164,255,.22)}
+  .core-ring.pulse{animation:pulse 3.4s ease-out infinite}
+  @keyframes pulse{0%{transform:scale(1);opacity:.65}70%{opacity:0}100%{transform:scale(1.28);opacity:0}}
+  .core-emblem{position:relative;z-index:3;width:74%;height:74%;display:flex;align-items:center;justify-content:center}
+  .core-emblem svg{width:100%;height:100%;display:block;filter:drop-shadow(0 0 12px rgba(30,164,255,.28))}
+  .core.sel .core-ring,.core:hover .core-ring,.core:focus-visible .core-ring{border-color:var(--blue)}
+  .core:focus-visible{outline:none}
+
+  /* detail panel */
+  .panel{
+    background:linear-gradient(180deg,var(--panel2),var(--panel));
+    border:1px solid var(--border);border-radius:18px;padding:20px 20px 22px;
+    display:flex;flex-direction:column;min-height:100%;
+  }
+  .panel .pk{font-size:.74rem;font-weight:700;letter-spacing:.02em;color:var(--blue);display:flex;align-items:center;gap:8px}
+  .panel .pk .pico{width:16px;height:16px}
+  .panel h2{margin:.5rem 0 .1rem;font-size:1.32rem;font-weight:800;letter-spacing:-.01em;color:var(--ink);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .panel .psub{margin:.15rem 0 .9rem;color:var(--dim);font-size:.86rem}
+  .panel ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+  .panel li{position:relative;padding-left:20px;color:var(--muted);font-size:.92rem;line-height:1.4}
+  .panel li::before{content:"";position:absolute;left:3px;top:.52em;width:6px;height:6px;border-radius:50%;background:var(--blue);opacity:.9}
+  .panel li b{color:var(--ink);font-weight:600}
+  .panel .phint{margin-top:auto;padding-top:16px;color:var(--dim);font-size:.78rem;border-top:1px solid var(--border)}
+  .panel h2 .badge{font-size:.58rem}
+
+  .foot{margin-top:16px;color:var(--dim);font-size:.82rem;max-width:80ch}
+  .foot b{color:var(--muted);font-weight:600}
+
+  /* stacked (mobile) */
+  .stack{display:none}
+  .stage-outer.stacked .stage{display:none}
+  .stage-outer.stacked .legend{display:none}
+  .stage-outer.stacked .stack{display:block}
+  @media (max-width:640px){ .layout{gap:16px} }
+  .stack-core{
+    position:relative;display:flex;gap:13px;align-items:center;
+    background:linear-gradient(180deg,#10294a,#0a1f3c);
+    border:1px solid var(--blue);border-radius:16px;padding:15px 16px;margin-bottom:8px
+  }
+  .stack-core .se{position:relative;width:42px;height:42px;flex:0 0 auto;border-radius:50%;
+    border:1px solid rgba(30,164,255,.5);display:flex;align-items:center;justify-content:center}
+  .stack-core .se i{width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 12px 2px rgba(230,50,58,.5)}
+  .stack-core .ct{font-size:1.02rem;font-weight:800}.stack-core .ct b{color:var(--blue)}
+  .stack-core .cs{font-size:.76rem;color:var(--muted)}
+  .grp{margin:14px 0 6px;font-size:.76rem;font-weight:700;color:var(--dim);letter-spacing:.02em}
+  .chip{
+    width:100%;text-align:left;display:flex;align-items:center;gap:10px;
+    background:var(--panel);border:1px solid var(--border2);border-radius:12px;
+    padding:12px 13px;margin-bottom:8px;color:var(--ink);font:inherit;cursor:pointer
+  }
+  .chip:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+  .chip .ico{width:18px;height:18px;color:var(--blue);flex:0 0 auto}
+  .chip .ct2{font-weight:700;font-size:.94rem}
+  .chip .cs2{font-size:.76rem;color:var(--dim)}
+  .chip .badge{margin-left:auto}
+
+  @media (prefers-reduced-motion:reduce){
+    .core-ring.pulse{animation:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="stage-outer">
+    <div class="legend">
+      <span class="k"><span class="dot in"></span> <b>Entrada</b> flui para o núcleo</span>
+      <span class="k"><span class="dot out"></span> o núcleo entrega <b>prova e saída</b></span>
+      <span class="k">Passe o mouse ou toque em um módulo para ver o que ele faz</span>
+    </div>
+
+    <div class="layout">
+      <!-- ===== radial stage (desktop) ===== -->
+      <div class="stage" id="stage" aria-label="Diagrama interativo da arquitetura do SEEAI EXPLORE">
+        <canvas id="wire" aria-hidden="true"></canvas>
+
+        <div class="ring-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6l7-3z"/></svg>
+          Segurança em todas as camadas
+        </div>
+        <span class="side-label in">Entrada de dados</span>
+        <span class="side-label out">Prova e entrega</span>
+
+        <!-- core -->
+        <button class="core" id="core" aria-label="Núcleo SEEAI EXPLORE — área de análise investigativa">
+          <span class="core-ring pulse"></span>
+          <span class="core-ring"></span>
+          <span class="core-emblem">
+            <svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="256" cy="256" r="186" fill="none" stroke="#1ea4ff" stroke-width="0.8" stroke-dasharray="3.5 9" opacity="0.18"/>
+              <circle cx="256" cy="256" r="134" fill="none" stroke="#1ea4ff" stroke-width="0.6" stroke-dasharray="1.5 5" opacity="0.28"/>
+              <line x1="256" y1="256" x2="161.25" y2="161.25" stroke="#1ea4ff" stroke-width="3.2" opacity="0.5"/>
+              <line x1="256" y1="256" x2="256" y2="122" stroke="#1ea4ff" stroke-width="3.2" opacity="0.5"/>
+              <line x1="256" y1="256" x2="350.75" y2="161.25" stroke="#1ea4ff" stroke-width="3.2" opacity="0.45"/>
+              <line x1="256" y1="256" x2="390" y2="256" stroke="#1ea4ff" stroke-width="3.2" opacity="0.45"/>
+              <line x1="256" y1="256" x2="350.75" y2="350.75" stroke="#1ea4ff" stroke-width="3.2" opacity="0.38"/>
+              <line x1="256" y1="256" x2="256" y2="390" stroke="#e6323a" stroke-width="3.2" opacity="0.6"/>
+              <line x1="256" y1="256" x2="161.25" y2="350.75" stroke="#e6323a" stroke-width="3.2" opacity="0.5"/>
+              <line x1="256" y1="256" x2="122" y2="256" stroke="#1ea4ff" stroke-width="3.2" opacity="0.42"/>
+              <circle cx="161.25" cy="161.25" r="23" fill="#1ea4ff" opacity="0.7"/>
+              <circle cx="256" cy="122" r="23" fill="#1ea4ff" opacity="0.7"/>
+              <circle cx="350.75" cy="161.25" r="23" fill="#1ea4ff" opacity="0.7"/>
+              <circle cx="390" cy="256" r="23" fill="#1ea4ff" opacity="0.7"/>
+              <circle cx="350.75" cy="350.75" r="23" fill="#1ea4ff" opacity="0.7"/>
+              <circle cx="256" cy="390" r="23" fill="#e6323a" opacity="0.8"/>
+              <circle cx="161.25" cy="350.75" r="23" fill="#e6323a" opacity="0.8"/>
+              <circle cx="122" cy="256" r="23" fill="#1ea4ff" opacity="0.7"/>
+              <circle cx="256" cy="256" r="76" fill="#0a1628" stroke="#1ea4ff" stroke-width="5.2"/>
+              <circle cx="256" cy="256" r="52" fill="#050d1f" stroke="#1ea4ff" stroke-width="2.6" opacity="0.55"/>
+              <circle cx="256" cy="256" r="25.6" fill="#e6323a"/>
+              <circle cx="267" cy="245" r="8.8" fill="#ffffff" opacity="0.45"/>
+            </svg>
+          </span>
+        </button>
+        <!-- nodes injected by JS -->
+      </div>
+
+      <!-- ===== stacked (mobile) ===== -->
+      <div class="stack" id="stack" aria-hidden="false">
+        <div class="stack-core" id="stackCore" role="button" tabindex="0">
+          <span class="se"><i></i></span>
+          <span><span class="ct">SEEAI <b>EXPLORE</b></span><br><span class="cs">núcleo de análise investigativa</span></span>
+        </div>
+        <div id="stackGroups"></div>
+      </div>
+
+      <!-- ===== detail panel ===== -->
+      <aside class="panel" id="panel" aria-live="polite">
+        <!-- filled by JS -->
+      </aside>
+    </div>
+
+    <p class="foot"><b>Por baixo de tudo:</b> administração de usuários, grupos e permissões por modelo de dados · central de ajuda em cada tela, tour guiado e treinamento com certificado.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  // ---- icons (inline stroke svg) ----
+  var I = {
+    plug:'<path d="M9 2v6M15 2v6M7 8h10v3a5 5 0 0 1-10 0z"/><path d="M12 16v6"/>',
+    import:'<path d="M12 3v12"/><path d="M8 11l4 4 4-4"/><path d="M4 21h16"/>',
+    geo:'<path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+    phone:'<path d="M4 5c0 8 7 15 15 15l0-3.5-4-1.5-2 2a12 12 0 0 1-6-6l2-2-1.5-4H4z"/>',
+    folder:'<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+    doc:'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 13h6M10 17h6"/>',
+    shield:'<path d="M12 3l7 3v5c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/>',
+    bot:'<rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M8 13h.01M16 13h.01M9 17h6"/>',
+    db:'<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/>',
+    link:'<path d="M9 15l6-6"/><path d="M8.5 11.5l-2 2a3.5 3.5 0 0 0 5 5l2-2"/><path d="M15.5 12.5l2-2a3.5 3.5 0 0 0-5-5l-2 2"/>'
+  };
+  function svg(p,cls){return '<svg class="'+(cls||'ico')+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>';}
+
+  // ---- data ----
+  var CORE = {
+    title:'Núcleo de análise', sub:'Gráfico de vínculos 2D e 3D',
+    bullets:[
+      '<b>Gráfico de vínculos 2D e 3D</b> — grupos, ícones, halos e filtros',
+      'Layouts: orgânico, hierárquico, compacto e globo 3D',
+      'Análise de redes: mais conectados, caminhos, comunidades, Sankey e ego',
+      'Coincidências e vínculos prováveis, com o porquê de cada um',
+      'Score de risco determinístico e explicável',
+      'Linha do tempo e "Tempo e lugar": a rede no tempo e no espaço',
+      'Expansão por semelhança facial',
+      'Monitoramento, formatação condicional, notas e hipóteses'
+    ],
+    hint:'O núcleo é onde os dados viram vínculos, hipóteses e evidência.'
+  };
+  // angle in degrees (0=right, CCW). rx/ry ellipse factors.
+  var NODES = [
+    // inputs (left)
+    {id:'con', g:'in', ico:I.plug, a:150, title:'Conectores e pesquisa', tag:'Bases e fontes externas',
+      sub:'Consulta a bases', bullets:[
+      'Banco SEEAI e conectores para bases cadastrais e fontes externas',
+      'Expandir a seleção pelo conector',
+      'Fila de consultas longas, com cancelar e repetir',
+      'Histórico das consultas da sessão']},
+    {id:'imp', g:'in', ico:I.import, a:178, title:'Importação', tag:'Material para o gráfico',
+      sub:'Entrada revisada', bullets:[
+      'Planilhas com mapeamento de colunas salvo',
+      'Documentos, e-mails, fotos (OCR), áudio e vídeo (transcrição)',
+      'Pacotes e extrações forenses, arquivo por arquivo',
+      'Importadores SIMBA, CDR, SITTEL, RIF e UFDR',
+      'Pendências tratadas antes de entrar no gráfico']},
+    {id:'geo', g:'in', ico:I.geo, a:202, title:'Mapa e GEO', tag:'Território e proximidade',
+      sub:'Espaço', bullets:[
+      'Mapa 2D e globo 3D, com camadas, raio e proximidade',
+      'Pesquisa de estabelecimentos por região',
+      'Resolução de endereços, aplicando sozinho os que conferem',
+      'Leva o gráfico ao mapa e o mapa ao gráfico']},
+    {id:'tel', g:'in', ico:I.phone, a:237, title:'Telefonia e ERBs', tag:'Bilhetagem e antenas',
+      sub:'Comunicações', bullets:[
+      'Bilhetagem por interlocutor, horário e antena',
+      'Contatos, horários, chamadas e trajeto',
+      'Provável residência e provável trabalho',
+      'Encontros entre telefones na mesma antena']},
+    // outputs (right)
+    {id:'cas', g:'out', ico:I.folder, a:30, title:'Casos', tag:'Gestão e triagem',
+      sub:'Operação', bullets:[
+      'Triagem, equipe, comentários, evidências e atividades',
+      'Gráfico de qualquer dia anterior, só para consulta',
+      'Relatório de alvos',
+      'Gravar, restaurar e fechar com histórico']},
+    {id:'rel', g:'out', ico:I.doc, a:3, title:'Relatórios e exportação', tag:'Do gráfico ao documento',
+      sub:'Entrega', bullets:[
+      'Relatório investigativo com modelos e narrativa automática',
+      'HTML independente, PDF e Excel',
+      'Estúdios de COAF e SIMBA',
+      'Compartilhar o gráfico por link']},
+    {id:'cus', g:'out', ico:I.shield, a:343, title:'Custódia de evidências', tag:'Cadeia de custódia',
+      sub:'Prova', bullets:[
+      'Hash SHA-256 de cada arquivo guardado',
+      'Diário de eventos que não aceita alteração nem exclusão',
+      'Termo, pacote com originais e verificador próprio',
+      'Prazo de retenção, com descarte bloqueado até a data',
+      'Lacre lógico: pacote cifrado e assinado digitalmente']},
+    {id:'mcp', g:'out', ico:I.link, a:303, title:'MCP — IA nas duas vias', tag:'Integração aberta (MCP)',
+      sub:'Interoperar com IAs', bullets:[
+      'Padrão aberto MCP (Model Context Protocol)',
+      '<b>Via 1:</b> a IA da organização consulta o Explore (chave pessoal, só leitura)',
+      '<b>Via 2:</b> o Explore consulta IAs e serviços da organização',
+      'Tudo começa desligado; o administrador escolhe fontes e o que pode sair',
+      'O analista vê o que vai sair; a resposta volta como sugestão']},
+    // docks (intrinsic)
+    {id:'ia', g:'dock', ico:I.bot, a:90, r:0.80, title:'Assistente de IA', tag:'Pergunta em português',
+      sub:'Acoplado ao núcleo', bullets:[
+      'Perguntas em linguagem natural, conferidas nos painéis',
+      'Panorama, sugestões do próximo passo e avisos do que mudou',
+      'Conversa por voz e busca por sentido',
+      'Roda no servidor, sem enviar os dados do caso para IAs de terceiros']},
+    {id:'db', g:'dock', ico:I.db, a:270, r:0.80, title:'Banco de dados e modelos', tag:'Persistência',
+      sub:'Acoplado ao núcleo', bullets:[
+      'Gráficos e casos salvos com versão e histórico',
+      'Recuperar trabalhos e gráfico de qualquer dia anterior',
+      'Modelos de dados por cliente',
+      'Pesquisa e coincidências direto no banco']}
+  ];
+
+  var stage=document.getElementById('stage');
+  var cv=document.getElementById('wire'), ctx=cv.getContext('2d');
+  var panel=document.getElementById('panel'), coreEl=document.getElementById('core');
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var anchors={}, nodeEls={}, selected='core';
+
+  // build nodes
+  NODES.forEach(function(n){
+    var b=document.createElement('button');
+    b.className='node'+(n.g==='dock'?' dock':'');
+    b.setAttribute('data-id',n.id);
+    b.setAttribute('aria-label',n.title+' — '+n.tag);
+    b.innerHTML='<span class="nt">'+svg(n.ico)+'<span>'+n.title+'</span>'+(n.badge?'<span class="badge">'+n.badge+'</span>':'')+'</span><span class="ns">'+n.tag+'</span>';
+    b.addEventListener('click',function(){select(n.id)});
+    b.addEventListener('mouseenter',function(){select(n.id)});
+    b.addEventListener('focus',function(){select(n.id)});
+    stage.appendChild(b); nodeEls[n.id]=b;
+  });
+  coreEl.addEventListener('click',function(){select('core')});
+  coreEl.addEventListener('mouseenter',function(){select('core')});
+  coreEl.addEventListener('focus',function(){select('core')});
+  stage.addEventListener('mouseleave',function(){select('core')});
+
+  function setPos(id,x,y){ var el=nodeEls[id]; if(!el)return; el.style.left=x+'px'; el.style.top=y+'px'; anchors[id]={x:x,y:y}; }
+  function layout(){
+    var w=stage.clientWidth, h=stage.clientHeight; if(w<10) return;
+    var cx=w/2, cy=h/2, coreR=104;
+    anchors={core:{x:cx,y:cy}};
+    var m=38, top=m, bot=h-m, usable=bot-top;
+    var maxColX=cx-129, colX=Math.min(300,maxColX); if(colX<191)colX=191;
+    var curve=Math.max(0,Math.min(42,maxColX-colX+18));
+    function place(list,side){
+      list.forEach(function(n,i){
+        var t=(i+0.5)/list.length, arc=Math.sin(Math.PI*t)*curve;
+        setPos(n.id, cx+side*(colX+arc), top+usable*t);
+      });
+    }
+    place(NODES.filter(function(n){return n.g==='in';}),-1);
+    place(NODES.filter(function(n){return n.g==='out';}),1);
+    // docks centered on the core axis, aligned with the top and bottom rows
+    setPos('ia', cx, top+usable*0.125);
+    setPos('db', cx, top+usable*0.875);
+    var dpr=Math.min(window.devicePixelRatio||1,2);
+    cv.width=w*dpr; cv.height=h*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+
+  // particles
+  var parts=[];
+  function seed(){
+    parts=[];
+    NODES.forEach(function(n){
+      var into=(n.g!=='out'); // in + docks flow toward core; out flows outward
+      var count=(n.g==='dock')?2:3;
+      for(var i=0;i<count;i++) parts.push({id:n.id,t:Math.random(),sp:0.0016+Math.random()*0.0014,into:into});
+    });
+  }
+  seed();
+
+  function draw(){
+    var w=stage.clientWidth,h=stage.clientHeight;
+    ctx.clearRect(0,0,w,h);
+    var core=anchors.core;
+    // links
+    NODES.forEach(function(n){
+      var p=anchors[n.id]; if(!p)return;
+      var on=(selected===n.id);
+      ctx.beginPath();
+      ctx.moveTo(p.x,p.y); ctx.lineTo(core.x,core.y);
+      ctx.strokeStyle=on?'rgba(30,164,255,.85)':'rgba(43,74,110,.55)';
+      ctx.lineWidth=on?1.8:1;
+      ctx.stroke();
+    });
+    // particles
+    parts.forEach(function(pt){
+      var p=anchors[pt.id]; if(!p)return;
+      if(!reduce){ pt.t+=pt.sp; if(pt.t>1)pt.t-=1; }
+      var a=pt.into?p:core, b=pt.into?core:p;
+      var t=pt.t, x=a.x+(b.x-a.x)*t, y=a.y+(b.y-a.y)*t;
+      var on=(selected===pt.id||selected==='core');
+      var col=pt.into?'30,164,255':'99,187,255';
+      ctx.beginPath(); ctx.arc(x,y,on?2.6:2,0,6.2832);
+      ctx.fillStyle='rgba('+col+','+(on?0.95:0.5)+')'; ctx.fill();
+    });
+    raf=requestAnimationFrame(draw);
+  }
+
+  // selection + panel
+  function dataById(id){ if(id==='core')return CORE; for(var i=0;i<NODES.length;i++)if(NODES[i].id===id)return NODES[i]; }
+  function select(id){
+    selected=id;
+    Object.keys(nodeEls).forEach(function(k){nodeEls[k].classList.toggle('sel',k===id);});
+    coreEl.classList.toggle('sel',id==='core');
+    renderPanel(dataById(id),id);
+    // sync stack chips
+    var chips=document.querySelectorAll('.chip');
+    chips.forEach(function(c){c.classList.toggle('sel',c.getAttribute('data-id')===id);});
+  }
+  function renderPanel(d,id){
+    var kicker = id==='core' ? 'O centro de tudo'
+      : (dataById(id).g==='in'?'Entrada de dados':(dataById(id).g==='out'?'Prova e entrega':'Acoplado ao núcleo'));
+    var ico = id==='core'? I.shield : dataById(id).ico;
+    var badge = (id!=='core' && dataById(id).badge)?' <span class="badge">'+dataById(id).badge+'</span>':'';
+    var sub = d.sub?('<p class="psub">'+d.sub+'</p>'):'';
+    var lis=d.bullets.map(function(b){return '<li>'+b+'</li>';}).join('');
+    panel.innerHTML=
+      '<div class="pk">'+svg(ico,'pico')+'<span>'+kicker+'</span></div>'+
+      '<h2>'+d.title+badge+'</h2>'+ sub +
+      '<ul>'+lis+'</ul>'+
+      '<div class="phint">'+(d.hint||'Clique no núcleo para ver a visão geral.')+'</div>';
+  }
+
+  // ---- stacked (mobile) ----
+  function buildStack(){
+    var host=document.getElementById('stackGroups');
+    var groups=[['Entrada de dados','in'],['Acoplado ao núcleo','dock'],['Prova e entrega','out']];
+    var html='';
+    groups.forEach(function(gr){
+      html+='<div class="grp">'+gr[0]+'</div>';
+      NODES.filter(function(n){return n.g===gr[1];}).forEach(function(n){
+        html+='<button class="chip" data-id="'+n.id+'">'+svg(n.ico)+
+          '<span><span class="ct2">'+n.title+'</span><br><span class="cs2">'+n.tag+'</span></span>'+
+          (n.badge?'<span class="badge">'+n.badge+'</span>':'')+'</button>';
+      });
+    });
+    host.innerHTML=html;
+    host.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){select(c.getAttribute('data-id'));c.scrollIntoView({block:'nearest'});});});
+    var sc=document.getElementById('stackCore');
+    sc.addEventListener('click',function(){select('core');});
+    sc.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();select('core');}});
+  }
+
+  // init + responsive mode
+  var raf=null, outer=document.querySelector('.stage-outer'), layoutEl=document.querySelector('.layout');
+  function stageAreaW(){
+    var twoCol=window.matchMedia('(min-width:901px)').matches;
+    var lw=layoutEl.clientWidth;
+    return twoCol ? (lw-362) : lw;
+  }
+  function setMode(){
+    var stacked = stageAreaW() < 720;
+    outer.classList.toggle('stacked',stacked);
+    if(stacked){ if(raf){cancelAnimationFrame(raf);raf=null;} }
+    else { layout(); if(!raf) draw(); }
+  }
+  buildStack();
+  select('core');
+  setMode();
+  var rt;
+  window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(setMode,150);});
+  requestAnimationFrame(setMode);
+})();
+</script>
+<script>
+(function(){
+  function postH(){ try{ parent.postMessage({arqxHeight: Math.ceil(document.documentElement.getBoundingClientRect().height)}, '*'); }catch(e){} }
+  window.addEventListener('load', function(){ postH(); setTimeout(postH,350); setTimeout(postH,1000); });
+  var rt; window.addEventListener('resize', function(){ clearTimeout(rt); rt=setTimeout(postH,250); });
+})();
+</script>
+</body>
+</html>
