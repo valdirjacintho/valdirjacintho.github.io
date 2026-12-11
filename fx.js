@@ -8,7 +8,7 @@
     var label={en:'Back to top',es:'Volver arriba'}[lang]||'Voltar ao topo';
 
     /* tilt 3D + spotlight */
-    document.querySelectorAll('.card').forEach(function(c){
+    document.querySelectorAll('.card, .product-card, .pain-item, .ex-target, .ex-feature, .roadmap-item, .objection, .ex-sec-item, .ex-artifact').forEach(function(c){
       c.classList.add('fx-card');
       if(reduce || !fine) return;
       var raf=null, lx=50, ly=50, rx=0, ry=0;
@@ -30,7 +30,7 @@
 
     /* scroll reveal: entra ao rolar, reanima ao voltar */
     if(!reduce && 'IntersectionObserver' in window){
-      var sel='.section-title, .section-sub, .two-column > *, .card, .viz-3d, .partners-title, .partners-track-wrapper, .contact-item, .contact-form, .institutional-panel';
+      var sel='.section-label, .section-title, .section-sub, .two-column > *, .card, .product-card, .pain-item, .ex-target, .ex-feature, .roadmap-item, .objection, .ex-sec-item, .ex-artifact, .media-slot, .viz-3d, .partners-title, .partners-track-wrapper, .contact-item, .contact-form, .institutional-panel';
       var all=[].slice.call(document.querySelectorAll(sel));
       var els=all.filter(function(el){ if(el.closest('.hero, header, footer, #cookie-banner')) return false; var p=el.parentElement; while(p){ if(all.indexOf(p)>-1) return false; p=p.parentElement; } return true; });
       els.forEach(function(el){
@@ -41,7 +41,7 @@
       var io=new IntersectionObserver(function(es){ es.forEach(function(en){
         if(en.isIntersecting) en.target.classList.add('fx-in');
         else if(en.boundingClientRect.top>0) en.target.classList.remove('fx-in');
-      }); }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+      }); }, {rootMargin:'0px 0px -6% 0px', threshold:0});
       els.forEach(function(el){ io.observe(el); });
     }
 

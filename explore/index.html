@@ -4299,7 +4299,7 @@ html{scrollbar-color:#22365c var(--navy)}
       var io=new IntersectionObserver(function(es){ es.forEach(function(en){
         if(en.isIntersecting) en.target.classList.add('fx-in');
         else if(en.boundingClientRect.top>0) en.target.classList.remove('fx-in');
-      }); }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+      }); }, {rootMargin:'0px 0px -6% 0px', threshold:0});
       els.forEach(function(el){ io.observe(el); });
     }
 

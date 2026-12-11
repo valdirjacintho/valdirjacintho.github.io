@@ -1675,6 +1675,8 @@ footer {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="fx.css" />
+  <script src="fx.js" defer></script>
   <style>
   /* ===== EXPLORE: alinhar ao padrao visual do site ===== */
   /* cantos retos nos componentes proprios do EXPLORE */
@@ -2281,9 +2283,11 @@ footer {
   (function(){
     const b=document.getElementById("cookie-banner"),a=document.getElementById("cookie-accept"),d=document.getElementById("cookie-decline");
     if(!b)return;
-    if(localStorage.getItem("cookieConsent")){b.style.display="none";return;}
-    a.addEventListener("click",()=>{localStorage.setItem("cookieConsent","accepted");b.style.display="none";});
-    d.addEventListener("click",()=>{localStorage.setItem("cookieConsent","declined");b.style.display="none";});
+    var c0=null; try{ c0=localStorage.getItem("cookieConsent"); }catch(e){}
+    if(c0){b.style.display="none";return;}
+    function save(v){ b.style.display="none"; try{ localStorage.setItem("cookieConsent",v); }catch(e){} }
+    if(a)a.addEventListener("click",function(){save("accepted");});
+    if(d)d.addEventListener("click",function(){save("declined");});
   })();
 
   document.getElementById("year").textContent=new Date().getFullYear();
