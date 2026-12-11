@@ -130,65 +130,52 @@
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
 
-    const canvas = document.getElementById("network-bg");
-    const ctx = canvas.getContext("2d");
 
-    function resize() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-    }
+    /* ===== Mobile nav (drawer) ===== */
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.querySelector(".nav-toggle");
+      const drawer = document.getElementById("mobile-nav");
+      const overlay = document.querySelector(".nav-overlay");
+      const closeBtn = document.querySelector(".nav-close");
+      const links = document.querySelectorAll(".nav-mobile-link, .nav-mobile-sublink");
 
-    resize();
-    window.addEventListener("resize", resize);
+      if (!toggle || !drawer || !overlay || !closeBtn) return;
 
-    let nodes = [];
-    const NODE_COUNT = 70;
-    const MAX_DISTANCE = 140;
-
-    function initNodes() {
-      nodes = [];
-      for (let i = 0; i < NODE_COUNT; i++) {
-        nodes.push({
-          x: Math.random() * canvas.width,
-          y: Math.random() * canvas.height,
-          vx: (Math.random() - 0.5) * 0.5,
-          vy: (Math.random() - 0.5) * 0.5
-        });
+      function openNav() {
+        root.classList.add("nav-open");
+        toggle.setAttribute("aria-expanded", "true");
+        drawer.setAttribute("aria-hidden", "false");
+        drawer.inert = false;
+        closeBtn.focus();
+        overlay.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
       }
-    }
 
-    initNodes();
+      function closeNav() {
+        var wasOpen = root.classList.contains("nav-open");
+        root.classList.remove("nav-open");
+        toggle.setAttribute("aria-expanded", "false");
+        drawer.setAttribute("aria-hidden", "true");
+        drawer.inert = true;
+        overlay.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        if (wasOpen) toggle.focus();
+      }
 
-    function animate() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      ctx.fillStyle = "rgba(5, 13, 31, 1)";
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-      nodes.forEach(node => {
-        node.x += node.vx;
-        node.y += node.vy;
-
-        if (node.x < 0 || node.x > canvas.width) node.vx *= -1;
-        if (node.y < 0 || node.y > canvas.height) node.vy *= -1;
-
-        ctx.beginPath();
-        ctx.arc(node.x, node.y, 3, 0, Math.PI * 2);
-        ctx.fillStyle = "#1ea4ff";
-        ctx.fill();
-
-        if (Math.random() < 0.002) {
-          ctx.beginPath();
-          ctx.arc(node.x, node.y, 4, 0, Math.PI * 2);
-          ctx.fillStyle = "#e6323a";
-          ctx.fill();
-        }
+      toggle.addEventListener("click", () => {
+        const isOpen = root.classList.contains("nav-open");
+        isOpen ? closeNav() : openNav();
       });
 
-      for (let a = 0; a < NODE_COUNT; a++) {
-        for (let b = a + 1; b < NODE_COUNT; b++) {
-          const dx = nodes[a].x - nodes[b].x;
-          const dy = nodes[a].y - nodes[b].y;
-          const dist = Math.sqrt(dx * dx + dy * dy);
+      closeBtn.addEventListener("click", closeNav);
+      overlay.addEventListener("click", closeNav);
+      links.forEach(a => a.addEventListener("click", closeNav));
 
-          if (dist < MAX_DISTANCE) {
-            ctx.strokeStyle = "rgba(30, 164, 255," + (1 - dist / MAX_DISTANCE) +
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeNav();
+      });
+    })();
+  </script>
+</body>
+</html>
