@@ -3914,9 +3914,11 @@ html{scrollbar-color:#22365c var(--navy)}
   (function(){
     const b=document.getElementById("cookie-banner"),a=document.getElementById("cookie-accept"),d=document.getElementById("cookie-decline");
     if(!b)return;
-    if(localStorage.getItem("cookieConsent")){b.style.display="none";return;}
-    a.addEventListener("click",()=>{localStorage.setItem("cookieConsent","accepted");b.style.display="none";});
-    d.addEventListener("click",()=>{localStorage.setItem("cookieConsent","declined");b.style.display="none";});
+    function get(){try{return localStorage.getItem("cookieConsent");}catch(e){try{return sessionStorage.getItem("cookieConsent");}catch(e2){return null;}}}
+    function save(v){b.style.display="none";try{localStorage.setItem("cookieConsent",v);}catch(e){try{sessionStorage.setItem("cookieConsent",v);}catch(e2){}}}
+    if(get()){b.style.display="none";return;}
+    if(a)a.addEventListener("click",function(){save("accepted");});
+    if(d)d.addEventListener("click",function(){save("declined");});
   })();
 
   document.getElementById("year").textContent=new Date().getFullYear();
