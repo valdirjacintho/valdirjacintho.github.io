@@ -35,6 +35,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="fx.css" />
     <link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/" />
   <link rel="alternate" hreflang="en" href="https://seeaidata.com.br/index-en.html" />
   <link rel="alternate" hreflang="es" href="https://seeaidata.com.br/index-es.html" />
@@ -525,7 +526,7 @@
 
     if (!banner) return;
 
-    const consent = localStorage.getItem("cookieConsent");
+    let consent = null; try { consent = localStorage.getItem("cookieConsent"); } catch (e) {}
 
     if (consent) {
       banner.style.display = "none";
@@ -533,14 +534,14 @@
     }
 
     accept.addEventListener("click", () => {
-      localStorage.setItem("cookieConsent", "accepted");
       banner.style.display = "none";
+      try { localStorage.setItem("cookieConsent", "accepted"); } catch (e) {}
       if (window.seeaiLoadGA) window.seeaiLoadGA();
     });
 
     decline.addEventListener("click", () => {
-      localStorage.setItem("cookieConsent", "declined");
       banner.style.display = "none";
+      try { localStorage.setItem("cookieConsent", "declined"); } catch (e) {}
     });
   })();
   
@@ -667,5 +668,6 @@
     });
   })();
   </script>
+<script src="fx.js" defer></script>
 </body>
 </html>

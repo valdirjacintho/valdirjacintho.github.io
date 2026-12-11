@@ -1,0 +1,29 @@
+/* Efeitos de interação do site SEEAI: menu de vidro, tilt 3D + spotlight, scroll reveal, voltar ao topo */
+header.fx-hd{ transition:background .35s ease, border-color .35s ease, box-shadow .35s ease, -webkit-backdrop-filter .35s ease, backdrop-filter .35s ease; }
+header.fx-hd .nav-inner{ transition:padding .35s ease; }
+header.fx-hd.fx-glass{ background:rgba(8,13,24,.38)!important; -webkit-backdrop-filter:blur(18px) saturate(160%); backdrop-filter:blur(18px) saturate(160%); border-bottom-color:rgba(255,255,255,.08)!important; box-shadow:0 10px 28px rgba(0,0,0,.25); }
+header.fx-hd.fx-glass .nav-inner{ padding-top:.45rem; padding-bottom:.45rem; }
+
+.fx-card{ position:relative; will-change:transform; transition:transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, background .3s ease; }
+.fx-card.fx-moving{ transition:transform .08s linear, box-shadow .3s ease, background .3s ease; }
+.fx-card::after{ content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; opacity:0; transition:opacity .3s ease; z-index:2; mix-blend-mode:screen;
+  background:radial-gradient(260px circle at var(--fx-x,50%) var(--fx-y,50%), rgba(90,190,255,.32), rgba(30,164,255,.12) 35%, transparent 65%); }
+.fx-card.fx-on{ z-index:3; outline:1px solid rgba(90,190,255,.75); box-shadow:0 22px 48px rgba(0,0,0,.55), 0 0 34px rgba(30,164,255,.22); }
+.fx-card.fx-on::after{ opacity:1; }
+
+.fx-reveal{ opacity:0; transform:translateY(46px) scale(.97); transition:opacity .75s cubic-bezier(.2,.7,.2,1), transform .75s cubic-bezier(.2,.7,.2,1); transition-delay:var(--fx-d,0ms); }
+.fx-reveal.fx-in{ opacity:1; transform:none; }
+.fx-card.fx-reveal.fx-in.fx-on{ transition-delay:0ms; }
+
+#fx-top{ position:fixed; left:18px; bottom:20px; z-index:45; width:46px; height:46px; border-radius:50%;
+  border:1px solid rgba(90,190,255,.45); background:rgba(12,17,32,.75); color:#e6eaf2; cursor:pointer;
+  display:flex; align-items:center; justify-content:center; opacity:0; transform:translateY(12px); pointer-events:none;
+  transition:opacity .3s ease, transform .3s ease, border-color .2s ease, box-shadow .2s ease; -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px); }
+#fx-top.fx-show{ opacity:1; transform:none; pointer-events:auto; }
+#fx-top:hover{ border-color:#5abeff; box-shadow:0 0 22px rgba(30,164,255,.4); }
+#fx-top svg{ width:20px; height:20px; }
+
+@media (prefers-reduced-motion:reduce){
+  .fx-card,.fx-card::after,.fx-reveal,#fx-top{ transition:none!important; }
+  .fx-reveal{ opacity:1!important; transform:none!important; }
+}
