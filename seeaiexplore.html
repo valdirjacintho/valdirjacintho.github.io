@@ -13,12 +13,18 @@
   <meta property="og:url" content="https://www.seeaidata.com.br/seeaiexplore" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27"></script>
+  <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-8H4KREJX27');
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    try { if (localStorage.getItem('cookieConsent') === 'accepted') window.seeaiLoadGA(); } catch (e) {}
   </script>
 
   <style>
@@ -1705,6 +1711,7 @@ footer {
   <meta property="og:site_name" content="SEEAI">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <script defer src="/analytics.js"></script>
 </head>
 
 <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite">
@@ -2286,7 +2293,7 @@ footer {
     var c0=null; try{ c0=localStorage.getItem("cookieConsent"); }catch(e){}
     if(c0){b.style.display="none";return;}
     function save(v){ b.style.display="none"; try{ localStorage.setItem("cookieConsent",v); }catch(e){} }
-    if(a)a.addEventListener("click",function(){save("accepted");});
+    if(a)a.addEventListener("click",function(){save("accepted"); if(window.seeaiLoadGA) window.seeaiLoadGA();});
     if(d)d.addEventListener("click",function(){save("declined");});
   })();
 

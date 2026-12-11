@@ -13,12 +13,18 @@
   <meta property="og:url" content="https://seeaidata.com.br/explore/" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27"></script>
+  <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-8H4KREJX27');
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    try { if (localStorage.getItem('cookieConsent') === 'accepted') window.seeaiLoadGA(); } catch (e) {}
   </script>
 
   <style>
@@ -2149,6 +2155,7 @@ html{scrollbar-color:#22365c var(--navy)}
 @media(max-width:850px){.hero-video{opacity:.5}}
 
 </style>
+  <script defer src="/analytics.js"></script>
 </head>
 
 <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite">
@@ -3917,7 +3924,7 @@ html{scrollbar-color:#22365c var(--navy)}
     function get(){try{return localStorage.getItem("cookieConsent");}catch(e){try{return sessionStorage.getItem("cookieConsent");}catch(e2){return null;}}}
     function save(v){b.style.display="none";try{localStorage.setItem("cookieConsent",v);}catch(e){try{sessionStorage.setItem("cookieConsent",v);}catch(e2){}}}
     if(get()){b.style.display="none";return;}
-    if(a)a.addEventListener("click",function(){save("accepted");});
+    if(a)a.addEventListener("click",function(){save("accepted"); if(window.seeaiLoadGA) window.seeaiLoadGA();});
     if(d)d.addEventListener("click",function(){save("declined");});
   })();
 

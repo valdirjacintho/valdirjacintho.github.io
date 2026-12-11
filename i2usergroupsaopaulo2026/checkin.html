@@ -165,6 +165,20 @@
   .sync button{background:var(--amber);color:#0b1220;border:none;border-radius:7px;
     padding:.35rem .7rem;font-family:inherit;font-weight:700;font-size:.76rem;cursor:pointer}
 </style>
+  <script defer src="/analytics.js"></script>
+  <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
+  <script>
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    try { if (localStorage.getItem('cookieConsent') === 'accepted') window.seeaiLoadGA(); } catch (e) {}
+  </script>
 </head>
 <body>
 

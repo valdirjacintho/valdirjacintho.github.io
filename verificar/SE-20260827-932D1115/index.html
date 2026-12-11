@@ -14,7 +14,21 @@ h1{margin:0;color:#163f56;font-size:25px} .sub{color:#71899a;font-size:12px;marg
 .primary{background:#163f56;color:#fff} .secondary{background:#fff;color:#163f56}
 .note{font-size:11px;line-height:16px;color:#71899a;margin-top:20px}
 @media(max-width:600px){.grid{grid-template-columns:1fr;gap:4px}}
-</style></head><body><div class="wrap"><div class="card">
+</style>  <script defer src="/analytics.js"></script>
+  <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
+  <script>
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    try { if (localStorage.getItem('cookieConsent') === 'accepted') window.seeaiLoadGA(); } catch (e) {}
+  </script>
+</head><body><div class="wrap"><div class="card">
 <div class="brand"><img src="https://seeaidata.com.br/img/seeai-logo.png" alt="SEEAI">
 <div><h1>Integridade SEEAI</h1><div class="sub">Registro de integridade e existência temporal</div></div></div>
 <div class="ok">✓ Registro íntegro e validado</div><hr class="line">
