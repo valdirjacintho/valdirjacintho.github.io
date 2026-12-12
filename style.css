@@ -442,3 +442,9 @@ footer { padding:1.8rem 1.4rem; border-top:1px solid var(--line); background:tra
 
 /* enquadramento parceiros */
 .partners-section{ max-width:var(--maxw); margin:0 auto; }
+
+/* Link do canal no YouTube no rodapé */
+.footer-yt{ display:inline-flex; align-items:center; gap:6px; margin-left:12px; color:var(--muted,#9aa3b2); text-decoration:none; font-family:var(--fm); font-size:.78rem; vertical-align:middle; transition:color .2s ease; }
+.footer-yt svg{ width:18px; height:18px; fill:currentColor; }
+.footer-yt:hover, .footer-yt:focus-visible{ color:#fff; }
+@media (max-width:600px){ .footer-yt{ display:flex; justify-content:center; margin:8px 0 0; } }

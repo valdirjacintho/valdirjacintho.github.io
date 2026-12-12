@@ -36,6 +36,7 @@
       if (/explore\.seeaidata\.com\.br/i.test(href)) return track('Acessar SEEAI Explore', data);
       if (/i2\.seeaidata\.com\.br/i.test(href)) return track('Acessar SEEAI Data Hub i2', data);
       if (/linkedin\.com/i.test(href)) return track('LinkedIn', data);
+      if (/youtube\.com|youtu\.be/i.test(href)) return track('YouTube', data);
       if (/instagram\.com/i.test(href)) return track('Instagram', data);
       if (el.matches('.watch-demo, .menu-demo, [data-video], .media-video, .media-video *') || /demonstra|demo/i.test(label)) return track('Demonstração', data);
       if (/(^|\/)index-(en|es)\.html|-(en|es)\.html$/.test(href) && el.closest('.lang-switch, .lang, [class*="lang"]')) return track('Idioma', { idioma: href, pagina: path });
