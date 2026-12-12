@@ -2165,6 +2165,88 @@ html{scrollbar-color:#22365c var(--navy)}
 
 </style>
   <script defer src="/analytics.js"></script>
+<style id="hlx-css">
+/* ===== figuras interativas (hairline) ===== */
+.hl-stage{ position:relative; width:100%; aspect-ratio:5/4;
+  --hl-plate:#081329; --hl-mid:#5d6b82; --hl-edge:#c4d1e6; --hl-hi:#1ea4ff; --hl-lo:#2c3850; --hairline-stroke:1.1; }
+#arquitetura .hl-stage{ --hl-plate:#050d1f; }
+.hlx-fig{ margin:0; min-width:0; }
+.hlx-crop{ position:relative; overflow:hidden; }
+.hlx-crop .hl-stage{ max-width:none !important; width:100% !important; margin-left:0 !important; margin-right:0 !important; }
+.hlx-crop--arq{ aspect-ratio:400/236; }
+.hlx-crop--arq .hl-stage{ margin-top:-9%; }
+.hlx-crop--olho{ aspect-ratio:400/210; }
+.hlx-crop--olho .hl-stage{ margin-top:-14%; }
+.hlx-crop--doc{ aspect-ratio:400/236; }
+.hlx-crop--doc .hl-stage{ margin-top:-7%; }
+.hlx-read{ position:absolute; top:6px; right:8px; z-index:2; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.76rem; color:#1ea4ff; letter-spacing:.01em; font-variant-numeric:tabular-nums; pointer-events:none; }
+.hlx-zone{ position:absolute; bottom:6px; z-index:2; font-size:.74rem; color:#8597b3; letter-spacing:.01em; pointer-events:none; }
+.hlx-zone--in{ left:8px; } .hlx-zone--out{ right:8px; }
+.hl-cap{ font-family:inherit; text-align:center; font-size:.8rem; color:#8597b3; letter-spacing:.01em; margin-top:.5rem; line-height:1.45; }
+
+/* arquitetura: figura + painel */
+.hlx-arq{ max-width:1200px; margin:1.6rem auto 0; padding:0 1.25rem; }
+.hlx-arq-grid{ display:grid; grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr); gap:1.6rem; align-items:center; }
+.hlx-panel{ background:#0a1830; border:1px solid rgba(255,255,255,.08); border-radius:16px; padding:1.5rem 1.5rem 1.3rem; min-height:380px; box-shadow:inset 0 1px 0 rgba(255,255,255,.04); }
+.hlx-panel-kicker{ font-size:.78rem; color:#1ea4ff; letter-spacing:.01em; margin:0 0 .45rem; }
+.hlx-panel-title{ font-size:1.45rem; line-height:1.2; letter-spacing:-.015em; margin:0 0 .3rem; color:#fff; }
+.hlx-panel-sub{ color:#9fb0c9; margin:0 0 1rem; font-size:.95rem; }
+.hlx-panel-list{ margin:0; padding-left:1.1rem; display:grid; gap:.55rem; }
+.hlx-panel-list li{ color:#c4d1e6; line-height:1.45; font-size:.95rem; }
+.hlx-panel-list li::marker{ color:#1ea4ff; }
+.hlx-panel-list b{ color:#fff; font-weight:600; }
+.hlx-panel-hint{ margin:1.1rem 0 0; padding-top:.9rem; border-top:1px solid rgba(255,255,255,.07); color:#8597b3; font-size:.85rem; }
+.hlx-panel-hint:empty{ display:none; }
+.hlx-panel.hlx-swap > *{ animation:hlx-in .42s cubic-bezier(.32,.72,0,1) both; }
+.hlx-panel.hlx-swap > :nth-child(2){ animation-delay:25ms; } .hlx-panel.hlx-swap > :nth-child(3){ animation-delay:50ms; } .hlx-panel.hlx-swap > :nth-child(4){ animation-delay:75ms; }
+@keyframes hlx-in{ from{ opacity:0; transform:translateY(6px); } to{ opacity:1; transform:none; } }
+.hlx-chips{ display:flex; flex-wrap:wrap; gap:.45rem; justify-content:center; margin:1.3rem 0 0; }
+.hlx-chip{ font:inherit; font-size:.82rem; color:#c4d1e6; background:transparent; border:1px solid rgba(255,255,255,.12); border-radius:999px; padding:.38rem .8rem; cursor:pointer; transition:border-color .2s ease, color .2s ease, background .2s ease; }
+.hlx-chip:hover{ border-color:rgba(255,255,255,.28); color:#fff; }
+.hlx-chip[aria-pressed="true"]{ border-color:#1ea4ff; color:#fff; background:rgba(30,164,255,.08); }
+.hlx-chip:active{ transform:scale(.97); transition:transform 100ms ease-out; }
+.hlx-chip:focus-visible{ outline:2px solid #1ea4ff; outline-offset:2px; }
+.hlx-foot{ max-width:820px; margin:1.2rem auto 0; text-align:center; color:#8597b3; font-size:.88rem; line-height:1.55; }
+.hlx-foot strong{ color:#c4d1e6; font-weight:600; }
+
+/* figura ao lado do texto */
+.hlx-split{ display:grid; gap:2rem; align-items:center; margin:1.4rem 0 1.6rem; }
+.hlx-split--left{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+.hlx-split--right{ grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); }
+.hlx-split .hlx-stack{ grid-template-columns:1fr !important; display:grid; gap:1rem; margin:0 !important; }
+.hlx-split-text .section-sub{ margin-bottom:0; }
+.hlx-doc-note{ margin:1rem 0 0; color:#8597b3; font-size:.92rem; }
+.hlx-fig--side{ max-width:560px; width:100%; justify-self:center; }
+
+@media (max-width:980px){
+  .hlx-arq-grid, .hlx-split--left, .hlx-split--right{ grid-template-columns:1fr; }
+  .hlx-panel{ min-height:0; }
+  .hlx-fig--side{ max-width:480px; }
+}
+@media (max-width:560px){ .hlx-zone{ display:none; } }
+
+/* ===== apple-design na landing ===== */
+.explore-cta, .ex-header-resource, .cap-nav a, #fx-top, .ex-cta-btns a{ transition-property:filter, border-color, background, color, box-shadow, opacity, transform; }
+.explore-cta:active, .ex-header-resource:active, .ex-cta-btns a:active{ transform:scale(.97); transition:transform 100ms ease-out; }
+#fx-top.fx-show:active{ transform:scale(.92); transition:transform 100ms ease-out; }
+header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.06); }
+.section-title, .rx-h2, h2{ letter-spacing:-.015em; }
+#intro-title, h1{ letter-spacing:-.02em; }
+.section-label, .hero-video-cap, .cap-sub{ letter-spacing:.01em; }
+@media (prefers-reduced-transparency: reduce){
+  header.fx-hd.fx-glass, .cap-nav.fx-glass{ background:rgba(5,13,31,.97)!important; -webkit-backdrop-filter:none; backdrop-filter:none; }
+  #fx-top{ background:#0a1830; -webkit-backdrop-filter:none; backdrop-filter:none; }
+}
+@media (prefers-contrast: more){
+  header.fx-hd.fx-glass, .cap-nav.fx-glass{ background:#050d1f!important; border-bottom:1px solid rgba(255,255,255,.4)!important; }
+  .hlx-panel, .hlx-chip{ border-color:rgba(255,255,255,.45); }
+}
+@media (prefers-reduced-motion:reduce){
+  .hlx-panel.hlx-swap > *{ animation:none; }
+  .explore-cta:active, .ex-header-resource:active, .hlx-chip:active, #fx-top.fx-show:active{ transform:none; }
+}
+
+</style>
 </head>
 
 <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite">
@@ -2613,9 +2695,18 @@ html{scrollbar-color:#22365c var(--navy)}
       <div class="section-large">
         <h2 class="section-title" id="pesquisa-visual-titulo">Pesquisa visual no banco</h2>
         <p class="section-sub">Desenhe o que deseja encontrar. O Explore procura o padrão nos casos e diagramas que o usuário pode consultar.</p>
-        <div class="ex-update-layout">
+        <div class="hlx-split hlx-split--left">
+          <figure class="hlx-fig hlx-fig--side">
+            <div class="hlx-crop hlx-crop--olho">
+              <span class="hl-read hlx-read" aria-hidden="true"></span>
+              <div class="hl-stage" data-hl="olho" data-label="O olho da SEEAI: a íris segue o ponteiro e a rede dentro dela gira; dentro do olho, a pupila se abre"></div>
+            </div>
+            <figcaption class="hl-cap">O olho da SEEAI procura o padrão que você desenhou</figcaption>
+          </figure>
+          <div class="ex-update-layout hlx-stack">
           <article class="ex-update-feature"><h3>Uma pergunta feita com relações</h3><p>Por exemplo: uma pessoa ligada a um endereço cuja cidade contém <q>São Paulo</q>. Monte o padrão com entidades, vínculos e condições, execute a pesquisa e leve uma ocorrência encontrada ao gráfico.</p></article>
           <article class="ex-update-feature"><h3>Resultados dentro do seu acesso</h3><p>A consulta respeita os casos, diagramas e registros autorizados para aquela conta. O padrão desenhado ajuda o analista a conferir por que uma ocorrência foi encontrada.</p></article>
+        </div>
         </div>
         <!-- Captura do padrão e ocorrência lado a lado; vídeo real de 30 a 45 segundos. -->
         <div id="pesquisa-visual-midia" class="ex-media-grid" data-media-ready="true">
@@ -2724,29 +2815,143 @@ html{scrollbar-color:#22365c var(--navy)}
         <h2 class="section-title" id="arquitetura-titulo">Um núcleo. Da coleta à prova, num só lugar.</h2>
         <p class="section-sub">Tudo converge para o núcleo de análise: as fontes entram, viram vínculos e evidência no centro, e saem como caso, relatório e custódia, com o Assistente de IA e a segurança em cada etapa. Passe o mouse ou toque em um módulo para ver o que ele faz.</p>
       </div>
-      <div class="arqx-frame-wrap">
-        <iframe id="arqx-frame" title="Arquitetura interativa do SEEAI EXPLORE" src="arquitetura.html" loading="lazy" scrolling="no"></iframe>
+      <div class="hlx-arq">
+        <div class="hlx-arq-grid">
+          <figure class="hlx-fig">
+            <div class="hlx-crop hlx-crop--arq">
+              <span class="hl-read hlx-read" aria-hidden="true"></span>
+              <span class="hlx-zone hlx-zone--in" aria-hidden="true">Entrada de dados</span>
+              <span class="hlx-zone hlx-zone--out" aria-hidden="true">Prova e entrega</span>
+              <div class="hl-stage" data-hl="nucleo" data-label="Arquitetura do SEEAI EXPLORE: o núcleo de análise no centro, as entradas à esquerda, as entregas à direita, o Assistente de IA e o banco acoplados ao núcleo"></div>
+            </div>
+            <figcaption class="hl-cap">Passe o mouse ou toque em um bloco. O ponto mostra o caminho do dado: das fontes para o núcleo, do núcleo para a entrega.</figcaption>
+          </figure>
+          <aside class="hlx-panel" id="hlx-panel" aria-live="polite">
+            <p class="hlx-panel-kicker" id="hlx-kicker">O centro de tudo</p>
+            <h3 class="hlx-panel-title" id="hlx-title">Núcleo de análise</h3>
+            <p class="hlx-panel-sub" id="hlx-sub">Gráfico de vínculos 2D e 3D</p>
+            <ul class="hlx-panel-list" id="hlx-list"></ul>
+            <p class="hlx-panel-hint" id="hlx-hint"></p>
+          </aside>
+        </div>
+        <div class="hlx-chips" id="hlx-chips" aria-label="Módulos da arquitetura"></div>
+        <p class="hlx-foot"><strong>Segurança em todas as camadas.</strong> Por baixo de tudo: administração de usuários, grupos e permissões por modelo de dados, central de ajuda em cada tela, tour guiado e treinamento com certificado.</p>
       </div>
     </section>
     <script>
-      (function(){
-        var f=document.getElementById('arqx-frame');
-        if(!f) return;
-        var t;
-        function sizeFrame(){
-          try{
-            var d=f.contentWindow.document;
-            var h=Math.max(d.documentElement.scrollHeight, d.body.scrollHeight);
-            if(h>200){ f.style.height=h+'px'; }
-          }catch(e){}
-        }
-        f.addEventListener('load',function(){ sizeFrame(); setTimeout(sizeFrame,400); setTimeout(sizeFrame,1200); });
-        window.addEventListener('resize',function(){ clearTimeout(t); t=setTimeout(sizeFrame,250); });
-        window.addEventListener('message',function(e){
-          if(e&&e.data&&typeof e.data.arqxHeight==='number'&&e.data.arqxHeight>200){ f.style.height=e.data.arqxHeight+'px'; }
-        });
-        setTimeout(sizeFrame,1500);
-      })();
+    (function(){
+      var CORE = {
+    title:'Núcleo de análise', sub:'Gráfico de vínculos 2D e 3D',
+    bullets:[
+      '<b>Gráfico de vínculos 2D e 3D</b> — grupos, ícones, halos e filtros',
+      'Layouts: orgânico, hierárquico, compacto e globo 3D',
+      'Análise de redes: mais conectados, caminhos, comunidades, Sankey e ego',
+      'Coincidências e vínculos prováveis, com o porquê de cada um',
+      'Score de risco determinístico e explicável',
+      'Linha do tempo e "Tempo e lugar": a rede no tempo e no espaço',
+      'Expansão por semelhança facial',
+      'Monitoramento, formatação condicional, notas e hipóteses'
+    ],
+    hint:'O núcleo é onde os dados viram vínculos, hipóteses e evidência.'
+  };
+      var NODES = [
+    // inputs (left)
+    {id:'con', g:'in', a:150, title:'Conectores e pesquisa', tag:'Bases e fontes externas',
+      sub:'Consulta a bases', bullets:[
+      'Banco SEEAI e conectores para bases cadastrais e fontes externas',
+      'Expandir a seleção pelo conector',
+      'Fila de consultas longas, com cancelar e repetir',
+      'Histórico das consultas da sessão']},
+    {id:'imp', g:'in', a:178, title:'Importação', tag:'Material para o gráfico',
+      sub:'Entrada revisada', bullets:[
+      'Planilhas com mapeamento de colunas salvo',
+      'Documentos, e-mails, fotos (OCR), áudio e vídeo (transcrição)',
+      'Pacotes e extrações forenses, arquivo por arquivo',
+      'Importadores SIMBA, CDR, SITTEL, RIF e UFDR',
+      'Pendências tratadas antes de entrar no gráfico']},
+    {id:'geo', g:'in', a:202, title:'Mapa e GEO', tag:'Território e proximidade',
+      sub:'Espaço', bullets:[
+      'Mapa 2D e globo 3D, com camadas, raio e proximidade',
+      'Pesquisa de estabelecimentos por região',
+      'Resolução de endereços, aplicando sozinho os que conferem',
+      'Leva o gráfico ao mapa e o mapa ao gráfico']},
+    {id:'tel', g:'in', a:237, title:'Telefonia e ERBs', tag:'Bilhetagem e antenas',
+      sub:'Comunicações', bullets:[
+      'Bilhetagem por interlocutor, horário e antena',
+      'Contatos, horários, chamadas e trajeto',
+      'Provável residência e provável trabalho',
+      'Encontros entre telefones na mesma antena']},
+    // outputs (right)
+    {id:'cas', g:'out', a:30, title:'Casos', tag:'Gestão e triagem',
+      sub:'Operação', bullets:[
+      'Triagem, equipe, comentários, evidências e atividades',
+      'Gráfico de qualquer dia anterior, só para consulta',
+      'Relatório de alvos',
+      'Gravar, restaurar e fechar com histórico']},
+    {id:'rel', g:'out', a:3, title:'Relatórios e exportação', tag:'Do gráfico ao documento',
+      sub:'Entrega', bullets:[
+      'Relatório investigativo com modelos e narrativa automática',
+      'HTML independente, PDF e Excel',
+      'Estúdios de COAF e SIMBA',
+      'Compartilhar o gráfico por link']},
+    {id:'cus', g:'out', a:343, title:'Custódia de evidências', tag:'Cadeia de custódia',
+      sub:'Prova', bullets:[
+      'Hash SHA-256 de cada arquivo guardado',
+      'Diário de eventos que não aceita alteração nem exclusão',
+      'Termo, pacote com originais e verificador próprio',
+      'Prazo de retenção, com descarte bloqueado até a data',
+      'Lacre lógico: pacote cifrado e assinado digitalmente']},
+    {id:'mcp', g:'out', a:303, title:'MCP — IA nas duas vias', tag:'Integração aberta (MCP)',
+      sub:'Interoperar com IAs', bullets:[
+      'Padrão aberto MCP (Model Context Protocol)',
+      '<b>Via 1:</b> a IA da organização consulta o Explore (chave pessoal, só leitura)',
+      '<b>Via 2:</b> o Explore consulta IAs e serviços da organização',
+      'Tudo começa desligado; o administrador escolhe fontes e o que pode sair',
+      'O analista vê o que vai sair; a resposta volta como sugestão']},
+    // docks (intrinsic)
+    {id:'ia', g:'dock', a:90, r:0.80, title:'Assistente de IA', tag:'Pergunta em português',
+      sub:'Acoplado ao núcleo', bullets:[
+      'Perguntas em linguagem natural, conferidas nos painéis',
+      'Panorama, sugestões do próximo passo e avisos do que mudou',
+      'Conversa por voz e busca por sentido',
+      'Roda no servidor, sem enviar os dados do caso para IAs de terceiros']},
+    {id:'db', g:'dock', a:270, r:0.80, title:'Banco de dados e modelos', tag:'Persistência',
+      sub:'Acoplado ao núcleo', bullets:[
+      'Gráficos e casos salvos com versão e histórico',
+      'Recuperar trabalhos e gráfico de qualquer dia anterior',
+      'Modelos de dados por cliente',
+      'Pesquisa e coincidências direto no banco']}
+  ];
+      var G={in:'Entrada de dados', out:'Prova e entrega', dock:'Acoplado ao núcleo'};
+      var by={}; NODES.forEach(function(n){ by[n.id]=n; });
+      window.HL_LABEL=window.HL_LABEL||{};
+      window.HL_LABEL.olho=function(v){ return v==='foco'?'em foco':v==='olhar'?'procurando':''; };
+      window.HL_LABEL.documento=function(v){ return v==='rest'?'':v.replace('p. ','página '); };
+      window.HL_LABEL.nucleo=function(v){ return v==='rest'?'':v==='core'?CORE.title:(by[v]?by[v].title:v); };
+      var $=function(id){ return document.getElementById(id); };
+      var cur='core';
+      function show(id){
+        if(id===cur) return; cur=id;
+        var n=id==='core'?null:by[id];
+        $('hlx-kicker').textContent=n?G[n.g]:'O centro de tudo';
+        $('hlx-title').textContent=n?n.title:CORE.title;
+        $('hlx-sub').textContent=n?n.tag:CORE.sub;
+        $('hlx-list').innerHTML=(n?n.bullets:CORE.bullets).map(function(b){ return '<li>'+b+'</li>'; }).join('');
+        $('hlx-hint').textContent=n?'':CORE.hint;
+        [].forEach.call(document.querySelectorAll('.hlx-chip'),function(c){ c.setAttribute('aria-pressed', c.dataset.id===id?'true':'false'); });
+        var p=$('hlx-panel'); p.classList.remove('hlx-swap'); void p.offsetWidth; p.classList.add('hlx-swap');
+      }
+      var chips=$('hlx-chips');
+      [{id:'core',title:CORE.title}].concat(NODES).forEach(function(n){
+        var b=document.createElement('button'); b.type='button'; b.className='hlx-chip'; b.dataset.id=n.id; b.textContent=n.title.replace(/ — .*/,'');
+        b.setAttribute('aria-pressed', n.id==='core'?'true':'false');
+        b.addEventListener('click',function(){ show(n.id); });
+        chips.appendChild(b);
+      });
+      cur=''; show('core');
+      var st=document.querySelector('[data-hl="nucleo"]');
+      st.addEventListener('hl-read',function(e){ var v=e.detail; if(v==='rest') return; show(v); });
+    })();
     </script>
 
     <div class="cap" id="cap-connect" data-cap data-step="02" data-en="Connect">
@@ -2758,8 +2963,19 @@ html{scrollbar-color:#22365c var(--navy)}
     <section data-tab="Importação de documentos" class="section-block" id="importacao-documentos" aria-labelledby="importacao-documentos-titulo">
       <div class="section-large">
         <h2 class="section-title ex-import-title" id="importacao-documentos-titulo">Estúdio de Importação: Documentos</h2>
-        <p class="ex-import-tagline">De arquivos e pastas a um gráfico com a origem de cada informação.</p>
+        <div class="hlx-split hlx-split--right">
+          <div class="hlx-split-text"><p class="ex-import-tagline">De arquivos e pastas a um gráfico com a origem de cada informação.</p>
         <p class="section-sub">Transforme documentos, planilhas e imagens em um gráfico investigativo. Confira a origem de cada entidade e de cada vínculo.</p>
+            <p class="hlx-doc-note">Cada vínculo guarda o arquivo e a página de onde veio.</p>
+          </div>
+          <figure class="hlx-fig hlx-fig--side">
+            <div class="hlx-crop hlx-crop--doc">
+              <span class="hl-read hlx-read" aria-hidden="true"></span>
+              <div class="hl-stage" data-hl="documento" data-label="Do documento ao vínculo: a página sob o ponteiro sai da pilha e mostra a ligação que estava no papel"></div>
+            </div>
+            <figcaption class="hl-cap">Do documento ao vínculo: passe o mouse pelas páginas</figcaption>
+          </figure>
+        </div>
 <div id="importacao-midia" class="ex-media-grid" data-media-ready="true">
 <figure class="ex-media-video">
   <video id="ex-video-01" data-explore-media-video poster="img/20261204/posters/01-origem-do-vinculo.jpg" width="1920" height="1080" autoplay muted loop playsinline controls preload="metadata" aria-label="De onde veio este vínculo?" aria-describedby="ex-video-01-caption">
@@ -4237,7 +4453,7 @@ html{scrollbar-color:#22365c var(--navy)}
   .cap-nav.fx-glass{ background:rgba(5,13,31,.32)!important; -webkit-backdrop-filter:blur(18px) saturate(160%); backdrop-filter:blur(18px) saturate(160%); box-shadow:0 10px 28px rgba(0,0,0,.25); border-bottom-color:rgba(255,255,255,.08)!important; }
 
   /* cards: tilt 3D + spotlight luminoso */
-  .fx-card{ position:relative; transform-style:preserve-3d; will-change:transform; transition:transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, border-color .3s ease, background .3s ease; }
+  .fx-card{ position:relative; transform-style:preserve-3d; transition:box-shadow .3s ease, border-color .3s ease, background .3s ease; }
   .fx-card.fx-moving{ transition:transform .08s linear, box-shadow .3s ease, border-color .3s ease, background .3s ease; }
   .fx-card::after{ content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; opacity:0; transition:opacity .3s ease; z-index:2; mix-blend-mode:screen;
     background:radial-gradient(260px circle at var(--fx-x,50%) var(--fx-y,50%), rgba(255,255,255,.07), rgba(255,255,255,.03) 35%, transparent 65%); }
@@ -4245,7 +4461,7 @@ html{scrollbar-color:#22365c var(--navy)}
   .fx-card.fx-on::after{ opacity:1; }
 
   /* scroll reveal: sempre que entra na tela */
-  .fx-reveal{ opacity:0; transform:translateY(46px) scale(.97); transition:opacity .75s cubic-bezier(.2,.7,.2,1), transform .75s cubic-bezier(.2,.7,.2,1); transition-delay:var(--fx-d,0ms); }
+  .fx-reveal{ opacity:0; transform:translateY(28px) scale(.985); transition:opacity .75s cubic-bezier(.2,.7,.2,1), transform .75s cubic-bezier(.2,.7,.2,1); transition-delay:var(--fx-d,0ms); }
   .fx-reveal.fx-in{ opacity:1; transform:none; }
   .fx-card.fx-reveal.fx-in.fx-on{ transition-delay:0ms; }
 
@@ -4271,31 +4487,43 @@ html{scrollbar-color:#22365c var(--navy)}
     var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
     var MAX=10;
 
-    /* tilt + spotlight */
-    var cards=document.querySelectorAll('.pain-item, .ex-sec-item, .use-case, .ex-target, .ex-ia-item, .ex-update-feature, .roadmap-item, .pillar');
-    cards.forEach(function(c){
+    /* tilt 3D + spotlight com molas (apple-design: interrompível, parte do valor atual, sem quique) */
+    var TAU=Math.PI*2;
+    function spring(resp, zeta){ var k=Math.pow(TAU/resp,2), c=2*TAU*zeta/resp; return {k:k,c:c}; }
+    var SP=spring(0.35,1.0);
+    document.querySelectorAll('.pain-item, .ex-sec-item, .use-case, .ex-target, .ex-ia-item, .ex-update-feature, .roadmap-item, .pillar').forEach(function(c){
       c.classList.add('fx-card');
       if(reduce || !fine) return;
-      var raf=null, lx=50, ly=50, rx=0, ry=0;
+      var st={rx:0,ry:0,s:1}, vel={rx:0,ry:0,s:0}, tg={rx:0,ry:0,s:1}, raf=null, last=0, hover=false, down=false;
+      function tick(t){
+        var dt=Math.min(0.064,(t-(last||t))/1000)||0.016; last=t;
+        var steps=Math.ceil(dt/0.008), h=dt/steps, moving=false;
+        for(var i=0;i<steps;i++){ for(var key in st){ var a=-SP.k*(st[key]-tg[key])-SP.c*vel[key]; vel[key]+=a*h; st[key]+=vel[key]*h; } }
+        for(var k2 in st){ if(Math.abs(st[k2]-tg[k2])>0.0005||Math.abs(vel[k2])>0.001) moving=true; }
+        if(moving || hover){
+          c.style.setProperty('transform','perspective(700px) rotateX('+st.rx.toFixed(3)+'deg) rotateY('+st.ry.toFixed(3)+'deg) scale('+st.s.toFixed(4)+')','important');
+        }
+        if(moving){ raf=requestAnimationFrame(tick); }
+        else { raf=null; last=0; if(!hover) c.style.removeProperty('transform'); }
+      }
+      function kick(){ if(!raf){ last=0; raf=requestAnimationFrame(tick); } }
       c.addEventListener('pointermove', function(e){
         var r=c.getBoundingClientRect(); if(!r.width) return;
         var px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
-        lx=px*100; ly=py*100; rx=(0.5-py)*MAX*2; ry=(px-0.5)*MAX*2;
-        if(raf) return;
-        raf=requestAnimationFrame(function(){
-          c.style.setProperty('--fx-x', lx.toFixed(1)+'%');
-          c.style.setProperty('--fx-y', ly.toFixed(1)+'%');
-          c.style.setProperty('transform','perspective(700px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg)','important');
-          raf=null;
-        });
+        c.style.setProperty('--fx-x', (px*100).toFixed(1)+'%');
+        c.style.setProperty('--fx-y', (py*100).toFixed(1)+'%');
+        tg.rx=(0.5-py)*MAX*2; tg.ry=(px-0.5)*MAX*2; tg.s=down?1.005:1.035; kick();
       });
-      c.addEventListener('pointerenter', function(){ c.classList.add('fx-on','fx-moving'); });
-      c.addEventListener('pointerleave', function(){ c.classList.remove('fx-on','fx-moving'); c.style.removeProperty('transform'); });
+      c.addEventListener('pointerenter', function(){ hover=true; c.classList.add('fx-on'); tg.s=1.035; kick(); });
+      c.addEventListener('pointerleave', function(){ hover=false; down=false; c.classList.remove('fx-on'); tg.rx=0; tg.ry=0; tg.s=1; kick(); });
+      /* resposta no pointer-down, não no clique */
+      c.addEventListener('pointerdown', function(){ down=true; tg.s=1.005; kick(); });
+      c.addEventListener('pointerup', function(){ down=false; tg.s=hover?1.035:1; kick(); });
     });
 
     /* scroll reveal: entra ao rolar, reanima ao voltar */
     if(!reduce && 'IntersectionObserver' in window){
-      var sel='.section-label, .section-title, .section-sub, .cap-head, .pain-item, .ex-sec-item, .use-case, .ex-target, .ex-ia-item, .ex-update-feature, .roadmap-item, .pillar, .ex-feature, .media-video, .ex-screen, .rx-shot, .arqx-frame-wrap';
+      var sel='.section-label, .section-title, .section-sub, .cap-head, .pain-item, .ex-sec-item, .use-case, .ex-target, .ex-ia-item, .ex-update-feature, .roadmap-item, .pillar, .ex-feature, .media-video, .ex-screen, .rx-shot, .hlx-arq-grid';
       var all=[].slice.call(document.querySelectorAll(sel));
       var els=all.filter(function(el){ if(el.closest('.hero-stage, header, .cap-nav, .ex-screen-dialog, #cookie-banner')) return false; var p=el.parentElement; while(p){ if(all.indexOf(p)>-1) return false; p=p.parentElement; } return true; });
       els.forEach(function(el){
@@ -4340,6 +4568,7 @@ html{scrollbar-color:#22365c var(--navy)}
 footer, footer *, .section-label{ text-transform:none !important; letter-spacing:0 !important; }
 </style>
 <style id="fix-hero-mobile">@media(max-width:850px){.intro-explore{grid-template-columns:minmax(0,1fr)!important}}</style>
+<script src="hairline/figuras.js?v=1" defer></script>
 </body>
 </html>
 
