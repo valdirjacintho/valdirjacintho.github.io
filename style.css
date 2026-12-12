@@ -439,3 +439,6 @@ footer { padding:1.8rem 1.4rem; border-top:1px solid var(--line); background:tra
 .pill, .link-pill, .ghost-pill, .mini-pill{ font-family:var(--fb) !important; font-size:.82rem !important; letter-spacing:0 !important; border-radius:6px !important; }
 .contact-form label, .contact-label{ font-family:var(--fb) !important; font-size:.8rem !important; letter-spacing:0 !important; }
 .badge{ font-family:var(--fb) !important; letter-spacing:0 !important; border-radius:6px !important; }
+
+/* enquadramento parceiros */
+.partners-section{ max-width:var(--maxw); margin:0 auto; }

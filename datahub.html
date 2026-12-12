@@ -12,6 +12,15 @@
 
   <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
   <script>
+    window.seeaiConsentGet = function () {
+      var v = null; try { v = localStorage.getItem('cookieConsent'); } catch (e) {}
+      if (!v) { var m = document.cookie.match(/(?:^|; )cookieConsent=([^;]+)/); if (m) v = decodeURIComponent(m[1]); }
+      return v;
+    };
+    window.seeaiConsentSet = function (v) {
+      try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+      try { document.cookie = 'cookieConsent=' + encodeURIComponent(v) + '; max-age=31536000; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : ''); } catch (e) {}
+    };
     window.seeaiLoadGA = function () {
       if (window.__gaLoaded) return; window.__gaLoaded = true;
       window.dataLayer = window.dataLayer || [];
@@ -21,7 +30,7 @@
       s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
       document.head.appendChild(s);
     };
-    try { if (localStorage.getItem('cookieConsent') === 'accepted') window.seeaiLoadGA(); } catch (e) {}
+    if (window.seeaiConsentGet() === 'accepted') window.seeaiLoadGA();
   </script>
   
   <!-- Open Graph / LinkedIn -->
@@ -720,14 +729,14 @@
   (function () {
     var banner = document.getElementById("cookie-banner");
     if (!banner) return;
-    var consent = null; try { consent = localStorage.getItem("cookieConsent"); } catch (e) {}
+    var consent = window.seeaiConsentGet();
     if (consent) { banner.style.display = "none"; return; }
     document.getElementById("cookie-accept").addEventListener("click", function () {
-      try { localStorage.setItem("cookieConsent", "accepted"); } catch (e) {}
+      window.seeaiConsentSet("accepted");
       banner.style.display = "none"; if (window.seeaiLoadGA) window.seeaiLoadGA();
     });
     document.getElementById("cookie-decline").addEventListener("click", function () {
-      try { localStorage.setItem("cookieConsent", "declined"); } catch (e) {}
+      window.seeaiConsentSet("declined");
       banner.style.display = "none";
     });
   })();

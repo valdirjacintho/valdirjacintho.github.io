@@ -12,6 +12,15 @@
 
   <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
   <script>
+    window.seeaiConsentGet = function () {
+      var v = null; try { v = localStorage.getItem('cookieConsent'); } catch (e) {}
+      if (!v) { var m = document.cookie.match(/(?:^|; )cookieConsent=([^;]+)/); if (m) v = decodeURIComponent(m[1]); }
+      return v;
+    };
+    window.seeaiConsentSet = function (v) {
+      try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+      try { document.cookie = 'cookieConsent=' + encodeURIComponent(v) + '; max-age=31536000; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : ''); } catch (e) {}
+    };
     window.seeaiLoadGA = function () {
       if (window.__gaLoaded) return; window.__gaLoaded = true;
       window.dataLayer = window.dataLayer || [];
@@ -21,7 +30,7 @@
       s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
       document.head.appendChild(s);
     };
-    try { if (localStorage.getItem('cookieConsent') === 'accepted') window.seeaiLoadGA(); } catch (e) {}
+    if (window.seeaiConsentGet() === 'accepted') window.seeaiLoadGA();
   </script>
 
   <!-- Open Graph / LinkedIn -->
@@ -59,10 +68,10 @@
 <style id="vinculos-css">
 .vision-wrapper:has(.vision-canvas){ aspect-ratio:16/9 !important; min-height:0 !important; background:#0b1322 !important; }
 .vision-canvas, .atuacao-canvas{ display:block; width:100%; height:auto; }
-.atuacao-hero{ position:relative; background:#0b1322; border-top:1px solid var(--line); border-bottom:1px solid var(--line); overflow:hidden; }
+.atuacao-hero{ position:relative; background:#0b1322; border-top:1px solid var(--line); border-bottom:1px solid var(--line); overflow:hidden; max-width:var(--maxw); margin:0 auto; }
 .atuacao-hero{ padding:40px 0 16px; }
-.atuacao-hero .atuacao-canvas{ max-width:1600px; margin:0 auto; }
-.atuacao-copy{ position:absolute; left:max(24px, calc((100% - 1240px) / 2)); top:50%; transform:translateY(-50%); width:min(34%, 440px); }
+.atuacao-hero .atuacao-canvas{ margin:0; }
+.atuacao-copy{ position:absolute; left:1.4rem; top:50%; transform:translateY(-50%); width:min(36%, 420px); }
 .atuacao-copy .section-sub{ margin-bottom:1rem; }
 @media (max-width:900px){
   .atuacao-hero{ display:flex; flex-direction:column-reverse; padding:0 0 8px; }
@@ -536,7 +545,7 @@
 
     if (!banner) return;
 
-    let consent = null; try { consent = localStorage.getItem("cookieConsent"); } catch (e) {}
+    let consent = window.seeaiConsentGet();
 
     if (consent) {
       banner.style.display = "none";
@@ -545,13 +554,13 @@
 
     accept.addEventListener("click", () => {
       banner.style.display = "none";
-      try { localStorage.setItem("cookieConsent", "accepted"); } catch (e) {}
+      window.seeaiConsentSet("accepted");
       if (window.seeaiLoadGA) window.seeaiLoadGA();
     });
 
     decline.addEventListener("click", () => {
       banner.style.display = "none";
-      try { localStorage.setItem("cookieConsent", "declined"); } catch (e) {}
+      window.seeaiConsentSet("declined");
     });
   })();
   

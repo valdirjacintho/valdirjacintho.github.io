@@ -402,6 +402,7 @@
 
     var consent = null;
     try { consent = localStorage.getItem("cookieConsent"); } catch (e) {}
+    if (!consent) { var cm = document.cookie.match(/(?:^|; )cookieConsent=([^;]+)/); if (cm) consent = cm[1]; }
 
     if (consent === "accepted") { loadGA(); hide(); }
     else if (consent === "declined") { disableGA(); hide(); }
@@ -409,10 +410,12 @@
 
     if (accept) accept.addEventListener("click", function () {
       try { localStorage.setItem("cookieConsent", "accepted"); } catch (e) {}
+      try { document.cookie = "cookieConsent=accepted; max-age=31536000; path=/; SameSite=Lax" + (location.protocol === "https:" ? "; Secure" : ""); } catch (e) {}
       loadGA(); hide();
     });
     if (decline) decline.addEventListener("click", function () {
       try { localStorage.setItem("cookieConsent", "declined"); } catch (e) {}
+      try { document.cookie = "cookieConsent=declined; max-age=31536000; path=/; SameSite=Lax" + (location.protocol === "https:" ? "; Secure" : ""); } catch (e) {}
       disableGA(); hide();
     });
     if (prefs) prefs.addEventListener("click", function (ev) {
