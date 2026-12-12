@@ -62,7 +62,7 @@
     ARCS.forEach(function (l, i) { arc(K[l[0]], K[l[1]], ease(seg(t, 3 + i * .12, 4 + i * .12)), C.arc, u(1.2)); });
     ARCS.forEach(function (l, i) {
       var st = 4.2 + i * .12; if (t < st || t > 9.6) return;
-      var u = ((t - st) * .45 + i * .37) % 1, a = K[l[0]], b = K[l[1]], q = qp(a, ctrl(a, b), b, u);
+      var fr = ((t - st) * .45 + i * .37) % 1, a = K[l[0]], b = K[l[1]], q = qp(a, ctrl(a, b), b, fr);
       ctx.globalAlpha = fade * .8; ctx.fillStyle = C.dot; ctx.beginPath(); ctx.arc(q.x, q.y, u(1.6), 0, 6.283); ctx.fill();
     });
     ctx.globalAlpha = fade;
