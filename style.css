@@ -489,3 +489,12 @@ footer { padding:1.8rem 1.4rem; border-top:1px solid var(--line); background:tra
   .seg-col + .seg-col{ border-left:0; border-top:1px solid var(--line); }
   .seg-col{ padding:22px; }
 }
+
+/* ===== Ilustração interativa (hairline) no Quem somos ===== */
+.hl-figure{ margin:0; align-self:center; }
+.hl-stage{ position:relative; width:100%; max-width:520px; margin-inline:auto; aspect-ratio:5/4;
+  --hl-plate:var(--band); --hl-mid:#5d6b82; --hl-edge:#c4d1e6; --hl-hi:#1ea4ff; --hl-lo:#2c3850; --hairline-stroke:1.1; }
+.hl-read{ position:absolute; top:4px; right:6px; z-index:1; font-family:var(--fm); font-size:.74rem; color:var(--accent); letter-spacing:.01em; font-variant-numeric:tabular-nums; pointer-events:none; }
+.hl-cap{ text-align:center; font-family:var(--fm); font-size:.72rem; color:var(--faint); letter-spacing:.01em; margin-top:.4rem; }
+@media (max-width:1024px){ .hl-stage{ max-width:420px; } }
+#quem-somos .section-title.small{ margin-top:2rem; }

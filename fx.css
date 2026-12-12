@@ -4,14 +4,13 @@ header.fx-hd .nav-inner{ transition:padding .35s ease; }
 header.fx-hd.fx-glass{ background:rgba(8,13,24,.38)!important; -webkit-backdrop-filter:blur(18px) saturate(160%); backdrop-filter:blur(18px) saturate(160%); border-bottom-color:rgba(255,255,255,.08)!important; box-shadow:0 10px 28px rgba(0,0,0,.25); }
 header.fx-hd.fx-glass .nav-inner{ padding-top:.45rem; padding-bottom:.45rem; }
 
-.fx-card{ position:relative; will-change:transform; transition:transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, background .3s ease; }
-.fx-card.fx-moving{ transition:transform .08s linear, box-shadow .3s ease, background .3s ease; }
+.fx-card{ position:relative; transition:box-shadow .3s ease, background .3s ease, outline-color .3s ease; } /* transform fica com as molas do fx.js */
 .fx-card::after{ content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; opacity:0; transition:opacity .3s ease; z-index:2; mix-blend-mode:screen;
   background:radial-gradient(260px circle at var(--fx-x,50%) var(--fx-y,50%), rgba(90,190,255,.32), rgba(30,164,255,.12) 35%, transparent 65%); }
 .fx-card.fx-on{ z-index:3; outline:1px solid rgba(90,190,255,.75); box-shadow:0 22px 48px rgba(0,0,0,.55), 0 0 34px rgba(30,164,255,.22); }
 .fx-card.fx-on::after{ opacity:1; }
 
-.fx-reveal{ opacity:0; transform:translateY(46px) scale(.97); transition:opacity .75s cubic-bezier(.2,.7,.2,1), transform .75s cubic-bezier(.2,.7,.2,1); transition-delay:var(--fx-d,0ms); }
+.fx-reveal{ opacity:0; transform:translateY(28px) scale(.985); transition:opacity .75s cubic-bezier(.2,.7,.2,1), transform .75s cubic-bezier(.2,.7,.2,1); transition-delay:var(--fx-d,0ms); }
 .fx-reveal.fx-in{ opacity:1; transform:none; }
 .fx-card.fx-reveal.fx-in.fx-on{ transition-delay:0ms; }
 
@@ -23,7 +22,39 @@ header.fx-hd.fx-glass .nav-inner{ padding-top:.45rem; padding-bottom:.45rem; }
 #fx-top:hover{ border-color:#5abeff; box-shadow:0 0 22px rgba(30,164,255,.4); }
 #fx-top svg{ width:20px; height:20px; }
 
+/* ===== apple-design ===== */
+/* resposta no instante do toque (pointer-down), não no clique */
+.btn, .app-cta, #fx-top, .lang-switch a, .nav-close, .nav-toggle, .yt-card, .contact-item { transition-property:filter, border-color, background, color, box-shadow, opacity, transform; }
+.btn:active, .app-cta:active, .lang-switch a:active, .nav-close:active, .nav-toggle:active, .contact-item:active { transform:scale(.97); transition:transform 100ms ease-out; }
+.yt-card:active { transform:scale(.99); transition:transform 100ms ease-out; }
+#fx-top.fx-show:active { transform:scale(.92); transition:transform 100ms ease-out; }
+/* material: borda superior clara = luz batendo no vidro */
+header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.06); }
+/* gaveta mobile: entra e sai pelo mesmo caminho (direita), com curva de mola do iOS */
+.nav-mobile{ transition:transform .42s cubic-bezier(.32,.72,0,1), visibility 0s linear .42s; }
+.nav-open .nav-mobile{ transition:transform .42s cubic-bezier(.32,.72,0,1), visibility 0s; }
+.nav-overlay{ transition:opacity .3s ease; }
+/* tracking por tamanho: títulos grandes mais fechados, corpo neutro, texto pequeno levemente aberto */
+.hero-title, .product-hero-title, .product-title, h1{ letter-spacing:-.02em; }
+.section-title, h2{ letter-spacing:-.015em; }
+.stat dd{ letter-spacing:-.02em; }
+.yt-card__title{ letter-spacing:-.015em; }
+.card h3, h3{ letter-spacing:-.005em; }
+.contact-label, .partners-title, .hero-meta, .badge, .form-note, .bases-caption, .yt-card__kicker{ letter-spacing:.01em; }
+/* menos transparência / mais contraste quando o sistema pedir */
+@media (prefers-reduced-transparency: reduce){
+  header.fx-hd.fx-glass{ background:rgba(8,13,24,.97)!important; -webkit-backdrop-filter:none; backdrop-filter:none; }
+  #fx-top{ background:#0c1120; -webkit-backdrop-filter:none; backdrop-filter:none; }
+}
+@media (prefers-contrast: more){
+  header.fx-hd.fx-glass{ background:#080d18!important; border-bottom:1px solid rgba(255,255,255,.4)!important; }
+  #fx-top{ background:#0c1120; border-color:#fff; }
+  .fx-card.fx-on{ outline-color:#fff; }
+}
+
 @media (prefers-reduced-motion:reduce){
+  .nav-mobile, .nav-open .nav-mobile{ transition:opacity .2s ease, visibility 0s!important; }
+  .btn:active, .app-cta:active, .yt-card:active, #fx-top.fx-show:active{ transform:none; }
   .fx-card,.fx-card::after,.fx-reveal,#fx-top{ transition:none!important; }
   .fx-reveal{ opacity:1!important; transform:none!important; }
 }
