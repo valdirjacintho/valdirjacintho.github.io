@@ -448,3 +448,29 @@ footer { padding:1.8rem 1.4rem; border-top:1px solid var(--line); background:tra
 .footer-yt svg{ width:18px; height:18px; fill:currentColor; }
 .footer-yt:hover, .footer-yt:focus-visible{ color:#fff; }
 @media (max-width:600px){ .footer-yt{ display:flex; justify-content:center; margin:8px 0 0; } }
+
+/* ===== A SEEAI em números + cartão do canal ===== */
+.stats-grid{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0; margin:28px 0 0; border:1px solid var(--line); }
+.stat{ padding:28px 24px; border-left:1px solid var(--line); display:flex; flex-direction:column; justify-content:flex-start; gap:10px; }
+.stat dd{ order:-1; }
+.stat:first-child{ border-left:0; }
+.stat dt{ color:var(--faint); font-size:.92rem; line-height:1.4; }
+.stat dd{ margin:0; font-family:var(--fd); font-weight:600; font-size:clamp(2.6rem,5vw,3.6rem); line-height:1; color:var(--fg); font-variant-numeric:tabular-nums; }
+.stat-unit{ font-size:.5em; margin-left:.2em; color:var(--accent); }
+.yt-card{ display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:0; margin-top:28px; border:1px solid var(--line); background:var(--card); color:inherit; text-decoration:none; transition:border-color .2s ease; }
+.yt-card:hover, .yt-card:focus-visible{ border-color:var(--accent); }
+.yt-card__img{ width:100%; height:100%; object-fit:cover; display:block; aspect-ratio:16/9; }
+.yt-card__body{ display:flex; flex-direction:column; justify-content:center; gap:12px; padding:28px 32px; }
+.yt-card__kicker{ display:inline-flex; align-items:center; gap:8px; color:var(--faint); font-family:var(--fm); font-size:.78rem; }
+.yt-card__kicker svg{ width:18px; height:18px; fill:#e6323a; }
+.yt-card__title{ font-family:var(--fd); font-weight:600; font-size:clamp(1.6rem,3vw,2.2rem); line-height:1.05; }
+.yt-card__text{ color:var(--muted,#9aa5ba); line-height:1.55; max-width:44ch; }
+.yt-card__btn{ align-self:flex-start; margin-top:6px; }
+@media (max-width:850px){
+  .stats-grid{ grid-template-columns:1fr; }
+  .stat{ border-left:0; flex-direction:row; align-items:center; gap:18px; padding:20px 22px; }
+  .stat + .stat{ border-top:1px solid var(--line); }
+  .stat dd{ min-width:4.2ch; font-size:2.6rem; }
+  .yt-card{ grid-template-columns:1fr; }
+  .yt-card__body{ padding:22px; }
+}

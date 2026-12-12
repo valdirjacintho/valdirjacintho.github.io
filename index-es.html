@@ -121,7 +121,6 @@
             <li><a href="index-es.html#quem-somos" class="is-active">Quiénes somos</a></li>
             <li><a href="index-es.html#servicos">Servicios</a></li>
             <li><a href="consultoria-i2-es.html">Consultoría i2</a></li>
-			<li><a href="index-es.html#analise-3d">Análisis 3D View</a></li>
             <li><a href="datahub-es.html">SEEAI Data Hub</a></li>
             <li><a href="produtos-i2-es.html">Productos i2</a></li>
             <li><a href="index-es.html#contato">Contacto</a></li>
@@ -170,7 +169,6 @@
           <a href="index-es.html#quem-somos" class="nav-mobile-link is-active">Quiénes somos</a>
           <a href="index-es.html#servicos" class="nav-mobile-link">Servicios</a>
           <a href="consultoria-i2-es.html" class="nav-mobile-link">Consultoría i2</a>
-		  <a href="index-es.html#analise-3d" class="nav-mobile-link">Análisis 3D View</a>
           <a href="datahub-es.html" class="nav-mobile-link">SEEAI Data Hub</a>
           <a href="produtos-i2-es.html" class="nav-mobile-link">Productos i2</a>
           <a href="index-es.html#contato" class="nav-mobile-link">Contacto</a>
@@ -337,21 +335,34 @@
       </div>
     </section>
 	
-	<!-- ANÁLISE 3D VIEW -->
-	<section class="section-large section-block section-accent" id="analise-3d">
-	  <h2 class="section-title">Análisis 3D View</h2>
+	<!-- NÚMEROS + CANAL NO YOUTUBE -->
+	<section class="section-large section-block alt1" id="numeros" aria-labelledby="numeros-titulo">
+	  <h2 class="section-title" id="numeros-titulo">SEEAI en números</h2>
+	  <dl class="stats-grid">
+	    <div class="stat"><dt>Proyectos ejecutados</dt><dd><span class="stat-num" data-to="42">42</span></dd></div>
+	    <div class="stat"><dt>Clientes atendidos</dt><dd><span class="stat-num" data-to="35">35</span></dd></div>
+	    <div class="stat"><dt>Horas de consultoría, capacitación y soporte</dt><dd><span class="stat-num" data-to="15000" data-fmt="mil">15</span><span class="stat-unit">mil</span></dd></div>
+	  </dl>
 
-	  <p class="section-sub">
-		La visualización tridimensional de datos investigativos permite identificar vínculos,
-		patrones y estructuras complejas con mucha más rapidez.
-		En escenarios de alta complejidad, los grafos 3D amplían la percepción espacial,
-		reducen el tiempo de análisis y aceleran las decisiones.
-	  </p>
-
-	  <div class="viz-3d">
-		<iframe src="https://seeaidata.com.br/new" title="Análisis 3D de Vínculos" loading="lazy" referrerpolicy="no-referrer"></iframe>
-	  </div>
+	  <a class="yt-card" href="https://www.youtube.com/@seeaidata" target="_blank" rel="noopener noreferrer">
+	    <img class="yt-card__img" src="img/youtube/seeai-banner-card.jpg" alt="" width="1280" height="720" loading="lazy">
+	    <span class="yt-card__body">
+	      <span class="yt-card__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>YouTube @seeaidata</span>
+	      <span class="yt-card__title">Conozca nuestro canal</span>
+	      <span class="yt-card__text">Tutoriales, demostraciones y buenas prácticas de análisis de vínculos e inteligencia investigativa.</span>
+	      <span class="btn btn-primary yt-card__btn">Visitar el canal</span>
+	    </span>
+	  </a>
 	</section>
+	<script>
+	(function(){var els=document.querySelectorAll('#numeros .stat-num[data-to]'); if(!els.length||!('IntersectionObserver' in window)) return;
+	 if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+	 function fmt(el,v){ el.textContent = el.dataset.fmt==='mil' ? Math.round(v/1000) : Math.round(v); }
+	 els.forEach(function(el){ fmt(el,0); });
+	 var io=new IntersectionObserver(function(es){es.forEach(function(e){ if(!e.isIntersecting) return; io.unobserve(e.target); var el=e.target,to=+el.dataset.to,t0=null,D=2400;
+	   function step(t){ if(!t0) t0=t; var k=Math.min(1,(t-t0)/D); fmt(el,to*(1-Math.pow(1-k,2))); if(k<1) requestAnimationFrame(step); } requestAnimationFrame(step); });},{threshold:.5});
+	 els.forEach(function(el){io.observe(el);});})();
+	</script>
 
     <!-- SOCIOS -->
     <section class="partners-section" id="parceiros">

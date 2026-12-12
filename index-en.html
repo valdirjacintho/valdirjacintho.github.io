@@ -121,7 +121,6 @@
             <li><a href="index-en.html#quem-somos" class="is-active">About us</a></li>
             <li><a href="index-en.html#servicos">Services</a></li>
             <li><a href="consultoria-i2-en.html">i2 Consulting</a></li>
-			<li><a href="index-en.html#analise-3d">3D View Analysis</a></li>
             <li><a href="datahub-en.html">SEEAI Data Hub</a></li>
             <li><a href="produtos-i2-en.html">i2 Products</a></li>
             <li><a href="index-en.html#contato">Contact</a></li>
@@ -170,7 +169,6 @@
           <a href="index-en.html#quem-somos" class="nav-mobile-link is-active">About us</a>
           <a href="index-en.html#servicos" class="nav-mobile-link">Services</a>
           <a href="consultoria-i2-en.html" class="nav-mobile-link">i2 Consulting</a>
-		  <a href="index-en.html#analise-3d" class="nav-mobile-link">3D View Analysis</a>
           <a href="datahub-en.html" class="nav-mobile-link">SEEAI Data Hub</a>
           <a href="produtos-i2-en.html" class="nav-mobile-link">i2 Products</a>
           <a href="index-en.html#contato" class="nav-mobile-link">Contact</a>
@@ -337,21 +335,34 @@
       </div>
     </section>
 	
-	<!-- ANÁLISE 3D VIEW -->
-	<section class="section-large section-block section-accent" id="analise-3d">
-	  <h2 class="section-title">3D View Analysis</h2>
+	<!-- NÚMEROS + CANAL NO YOUTUBE -->
+	<section class="section-large section-block alt1" id="numeros" aria-labelledby="numeros-titulo">
+	  <h2 class="section-title" id="numeros-titulo">SEEAI in numbers</h2>
+	  <dl class="stats-grid">
+	    <div class="stat"><dt>Projects delivered</dt><dd><span class="stat-num" data-to="42">42</span></dd></div>
+	    <div class="stat"><dt>Clients served</dt><dd><span class="stat-num" data-to="35">35</span></dd></div>
+	    <div class="stat"><dt>Hours of consulting, training and support</dt><dd><span class="stat-num" data-to="15000" data-fmt="mil">15</span><span class="stat-unit">k</span></dd></div>
+	  </dl>
 
-	  <p class="section-sub">
-		Three-dimensional visualization of investigative data enables identifying links,
-		patterns and complex structures much faster.
-		In high-complexity scenarios, 3D graphs expand spatial perception,
-		reduce analysis time and accelerate decisions.
-	  </p>
-
-	  <div class="viz-3d">
-		<iframe src="https://seeaidata.com.br/new" title="3D Link Analysis" loading="lazy" referrerpolicy="no-referrer"></iframe>
-	  </div>
+	  <a class="yt-card" href="https://www.youtube.com/@seeaidata" target="_blank" rel="noopener noreferrer">
+	    <img class="yt-card__img" src="img/youtube/seeai-banner-card.jpg" alt="" width="1280" height="720" loading="lazy">
+	    <span class="yt-card__body">
+	      <span class="yt-card__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>YouTube @seeaidata</span>
+	      <span class="yt-card__title">Discover our channel</span>
+	      <span class="yt-card__text">Tutorials, demos and best practices in link analysis and investigative intelligence.</span>
+	      <span class="btn btn-primary yt-card__btn">Visit the channel</span>
+	    </span>
+	  </a>
 	</section>
+	<script>
+	(function(){var els=document.querySelectorAll('#numeros .stat-num[data-to]'); if(!els.length||!('IntersectionObserver' in window)) return;
+	 if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+	 function fmt(el,v){ el.textContent = el.dataset.fmt==='mil' ? Math.round(v/1000) : Math.round(v); }
+	 els.forEach(function(el){ fmt(el,0); });
+	 var io=new IntersectionObserver(function(es){es.forEach(function(e){ if(!e.isIntersecting) return; io.unobserve(e.target); var el=e.target,to=+el.dataset.to,t0=null,D=2400;
+	   function step(t){ if(!t0) t0=t; var k=Math.min(1,(t-t0)/D); fmt(el,to*(1-Math.pow(1-k,2))); if(k<1) requestAnimationFrame(step); } requestAnimationFrame(step); });},{threshold:.5});
+	 els.forEach(function(el){io.observe(el);});})();
+	</script>
 
     <!-- PARTNERS -->
     <section class="partners-section" id="parceiros">
