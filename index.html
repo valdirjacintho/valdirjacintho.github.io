@@ -56,6 +56,22 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://seeaidata.com.br/img/og-seeai.png">
   <script defer src="/analytics.js"></script>
+<style id="vinculos-css">
+.vision-wrapper:has(.vision-canvas){ aspect-ratio:16/9 !important; min-height:0 !important; background:#0b1322 !important; }
+.vision-canvas, .atuacao-canvas{ display:block; width:100%; height:auto; }
+.atuacao-hero{ position:relative; background:#0b1322; border-top:1px solid var(--line); border-bottom:1px solid var(--line); overflow:hidden; }
+.atuacao-hero{ padding:40px 0 16px; }
+.atuacao-hero .atuacao-canvas{ max-width:1600px; margin:0 auto; }
+.atuacao-copy{ position:absolute; left:max(24px, calc((100% - 1240px) / 2)); top:50%; transform:translateY(-50%); width:min(34%, 440px); }
+.atuacao-copy .section-sub{ margin-bottom:1rem; }
+@media (max-width:900px){
+  .atuacao-hero{ display:flex; flex-direction:column-reverse; padding:0 0 8px; }
+  .atuacao-copy{ position:static; transform:none; width:auto; padding:3rem 1.4rem .5rem; }
+  .atuacao-hero .atuacao-canvas{ width:165%; max-width:none; margin-left:-60%; }
+}
+</style>
+  <script defer src="vinculos.js"></script>
+  <script defer src="mapa-latam.js"></script>
 </head>
 
 
@@ -217,25 +233,7 @@
 
         <!-- VISÃO SEEAI | VÍDEO -->
         <div class="vision-wrapper">
-          <video
-            class="vision-video"
-            src="img/seeai-visao.mp4"
-            autoplay
-            muted
-            loop
-            playsinline
-            preload="metadata"
-            poster="img/seeai-visao-poster.jpg"
-            width="960" height="540"
-            aria-label="Visão SEEAI – Investigação analítica"
-          >
-            <!-- Fallback -->
-            <img
-              src="img/seeai-visao-poster.jpg"
-              alt="SEEAI - Inteligência Investigativa"
-              class="vision-fallback"
-            />
-          </video>
+          <canvas class="vision-canvas" width="960" height="540" role="img" aria-label="Animação: dados de fontes diferentes se conectam em uma rede de vínculos e um vínculo se destaca em vermelho"></canvas>
         </div>
       </aside>
 
@@ -267,6 +265,19 @@
             <li><strong>Valores:</strong> ética, precisão, transparência e impacto operacional.</li>
           </ul>
         </div>
+      </div>
+    </section>
+
+    <!-- ATUAÇÃO -->
+    <section id="atuacao" class="atuacao-hero" aria-labelledby="atuacao-titulo">
+      <canvas class="atuacao-canvas" width="960" height="540" role="img" aria-label="Mapa do Brasil e da América Latina com cidades conectadas"></canvas>
+      <div class="atuacao-copy">
+        <h2 class="section-title" id="atuacao-titulo">Atuação</h2>
+        <p class="section-sub">Atendimento para Brasil e América Latina, em projetos governamentais, corporativos e de compliance.</p>
+        <ul class="list">
+          <li>Consultoria especializada em ecossistema i2.</li>
+          <li>Integração com nuvem ou infraestrutura própria.</li>
+        </ul>
       </div>
     </section>
 
