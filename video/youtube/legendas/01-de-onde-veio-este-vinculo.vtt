@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:08.880
+Este telefone aparece em um cadastro digitalizado. Como conferir a origem
+de uma chamada de quarenta e dois segundos?
+
+00:00:09.100 --> 00:00:18.922
+Abra Documentos no Estúdio de Importação. Neste exemplo, a pasta Horizonte
+reúne um cadastro em PDF e uma planilha de chamadas.
+
+00:00:19.142 --> 00:00:27.922
+Ao escolher a pasta, o Explore também lê as subpastas. Os dois arquivos
+aparecem no mesmo lote.
+
+00:00:28.142 --> 00:00:37.922
+O lote propõe cinco entidades e cinco vínculos. A planilha foi reconhecida
+como registro de chamadas e contém três ligações.
+
+00:00:38.142 --> 00:00:46.922
+O cadastro é um PDF digitalizado. O reconhecimento de texto em português
+encontrou o telefone na segunda página.
+
+00:00:47.142 --> 00:00:56.922
+Depois de conferir a prévia, confirme a importação. Os documentos e os
+telefones passam a fazer parte do mesmo gráfico.
+
+00:00:57.142 --> 00:01:06.922
+Ao selecionar o telefone, abra Origem dos dados em Detalhes. A referência
+identifica o cadastro, a página e o método de leitura.
+
+00:01:07.142 --> 00:01:16.922
+Agora selecione a chamada de quarenta e dois segundos. O vínculo aponta
+para a linha dois do arquivo de telefonia.
+
+00:01:17.142 --> 00:01:26.922
+Na linha dois de Chamadas Horizonte, confira os dois números e a duração.
+Assim você pode voltar do gráfico ao registro original.
