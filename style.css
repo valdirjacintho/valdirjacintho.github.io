@@ -474,3 +474,18 @@ footer { padding:1.8rem 1.4rem; border-top:1px solid var(--line); background:tra
   .yt-card{ grid-template-columns:1fr; }
   .yt-card__body{ padding:22px; }
 }
+
+/* ===== Segmentos atendidos ===== */
+.seg-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0; margin-top:28px; border:1px solid var(--line); }
+.seg-col{ padding:28px 28px 20px; }
+.seg-col + .seg-col{ border-left:1px solid var(--line); }
+.seg-col h3{ font-size:1.35rem; margin:0 0 14px; color:var(--fg); }
+.seg-list{ list-style:none; margin:0; padding:0; }
+.seg-list li{ position:relative; padding:12px 0 12px 22px; border-top:1px solid var(--line); color:var(--muted,#9aa5ba); line-height:1.4; }
+.seg-list li::before{ content:""; position:absolute; left:2px; top:50%; width:8px; height:8px; margin-top:-4px; border-radius:50%; border:1.5px solid var(--accent); }
+#canal .yt-card{ margin-top:0; }
+@media (max-width:850px){
+  .seg-grid{ grid-template-columns:1fr; }
+  .seg-col + .seg-col{ border-left:0; border-top:1px solid var(--line); }
+  .seg-col{ padding:22px; }
+}

@@ -275,19 +275,6 @@
       </div>
     </section>
 
-    <!-- ATUAÇÃO -->
-    <section id="atuacao" class="atuacao-hero" aria-labelledby="atuacao-titulo">
-      <canvas class="atuacao-canvas" width="960" height="540" role="img" aria-label="Map of Brazil and Latin America with connected cities"></canvas>
-      <div class="atuacao-copy">
-        <h2 class="section-title" id="atuacao-titulo">Where we work</h2>
-        <p class="section-sub">Service coverage across Brazil and Latin America, in government, corporate and compliance projects.</p>
-        <ul class="list">
-          <li>Specialized consulting in the i2 ecosystem.</li>
-          <li>Integration with cloud or on-premises infrastructure.</li>
-        </ul>
-      </div>
-    </section>
-
     <!-- BLOCO 2 - SERVIÇOS -->
     <section id="servicos" class="section-large section-block alt2">
       <h2 class="section-title">Services</h2>
@@ -335,7 +322,20 @@
       </div>
     </section>
 	
-	<!-- NÚMEROS + CANAL NO YOUTUBE -->
+    <!-- ATUAÇÃO -->
+    <section id="atuacao" class="atuacao-hero" aria-labelledby="atuacao-titulo">
+      <canvas class="atuacao-canvas" width="960" height="540" role="img" aria-label="Map of Brazil and Latin America with connected cities"></canvas>
+      <div class="atuacao-copy">
+        <h2 class="section-title" id="atuacao-titulo">Where we work</h2>
+        <p class="section-sub">Service coverage across Brazil and Latin America, in government, corporate and compliance projects.</p>
+        <ul class="list">
+          <li>Specialized consulting in the i2 ecosystem.</li>
+          <li>Integration with cloud or on-premises infrastructure.</li>
+        </ul>
+      </div>
+    </section>
+
+	<!-- NÚMEROS -->
 	<section class="section-large section-block alt1" id="numeros" aria-labelledby="numeros-titulo">
 	  <h2 class="section-title" id="numeros-titulo">SEEAI in numbers</h2>
 	  <dl class="stats-grid">
@@ -343,16 +343,6 @@
 	    <div class="stat"><dt>Clients served</dt><dd><span class="stat-num" data-to="35">35</span></dd></div>
 	    <div class="stat"><dt>Hours of consulting, training and support</dt><dd><span class="stat-num" data-to="15000" data-fmt="mil">15</span><span class="stat-unit">k</span></dd></div>
 	  </dl>
-
-	  <a class="yt-card" href="https://www.youtube.com/@seeaidata" target="_blank" rel="noopener noreferrer">
-	    <img class="yt-card__img" src="img/youtube/seeai-banner-card.jpg" alt="" width="1280" height="720" loading="lazy">
-	    <span class="yt-card__body">
-	      <span class="yt-card__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>YouTube @seeaidata</span>
-	      <span class="yt-card__title">Discover our channel</span>
-	      <span class="yt-card__text">Tutorials, demos and best practices in link analysis and investigative intelligence.</span>
-	      <span class="btn btn-primary yt-card__btn">Visit the channel</span>
-	    </span>
-	  </a>
 	</section>
 	<script>
 	(function(){var els=document.querySelectorAll('#numeros .stat-num[data-to]'); if(!els.length||!('IntersectionObserver' in window)) return;
@@ -363,6 +353,33 @@
 	   function step(t){ if(!t0) t0=t; var k=Math.min(1,(t-t0)/D); fmt(el,to*(1-Math.pow(1-k,2))); if(k<1) requestAnimationFrame(step); } requestAnimationFrame(step); });},{threshold:.5});
 	 els.forEach(function(el){io.observe(el);});})();
 	</script>
+
+	<!-- SEGMENTOS ATENDIDOS -->
+	<section class="section-large section-block alt2" id="segmentos" aria-labelledby="segmentos-titulo">
+	  <h2 class="section-title" id="segmentos-titulo">Industries we serve</h2>
+	  <p class="section-sub">Public agencies and private companies in Brazil and Latin America.</p>
+	  <div class="seg-grid">
+	    <div class="seg-col"><h3>Public sector</h3><ul class="seg-list">
+		<li>Public security and police</li>
+		<li>Public Prosecutor’s Offices</li>
+		<li>State intelligence</li>
+		<li>Finance and treasury</li>
+		<li>Pension funds and social security</li>
+		<li>Government agencies in Latin America</li>
+	    </ul></div>
+	    <div class="seg-col"><h3>Private sector</h3><ul class="seg-list">
+		<li>Banks</li>
+		<li>Fintechs and payments</li>
+		<li>Insurance</li>
+		<li>Retail, e-commerce and marketplaces</li>
+		<li>Telecommunications</li>
+		<li>Energy, fuel and mobility</li>
+		<li>Industry and defense</li>
+		<li>Corporate security and cash logistics</li>
+		<li>Risk and investigation consultancies</li>
+	    </ul></div>
+	  </div>
+	</section>
 
     <!-- PARTNERS -->
     <section class="partners-section" id="parceiros">
@@ -385,6 +402,19 @@
     </section>
     
 
+
+    <!-- CANAL NO YOUTUBE -->
+    <section class="section-large section-block alt2" id="canal" aria-label="YouTube">
+	  <a class="yt-card" href="https://www.youtube.com/@seeaidata" target="_blank" rel="noopener noreferrer">
+	    <img class="yt-card__img" src="img/youtube/seeai-banner-card.jpg" alt="" width="1280" height="720" loading="lazy">
+	    <span class="yt-card__body">
+	      <span class="yt-card__kicker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>YouTube @seeaidata</span>
+	      <span class="yt-card__title">Discover our channel</span>
+	      <span class="yt-card__text">Tutorials, demos and best practices in link analysis and investigative intelligence.</span>
+	      <span class="btn btn-primary yt-card__btn">Visit the channel</span>
+	    </span>
+	  </a>
+	</section>
 
     <!-- BLOCO 4 - CONTATO -->
     <section id="contato" class="section-large section-block alt3">
