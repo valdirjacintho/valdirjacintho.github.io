@@ -2330,6 +2330,12 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
 }
 @media (prefers-reduced-motion:reduce){ .hero-lgpd:active{ transform:none; } }
 
+.cus-adv{ margin-top:1.4rem; padding:1rem 1.1rem; border:1px solid rgba(30,164,255,.3); border-radius:12px; background:rgba(30,164,255,.05); }
+.cus-adv-head{ display:flex; align-items:center; gap:.6rem; margin:0 0 .5rem; color:#fff; }
+.cus-adv-tag{ font-size:.74rem; color:#1ea4ff; border:1px solid rgba(30,164,255,.5); border-radius:999px; padding:.12rem .55rem; }
+.cus-adv ul{ margin:0; padding-left:1.1rem; color:#c4d1e6; font-size:.92rem; line-height:1.6; }
+.cus-adv ul strong{ color:#fff; font-weight:600; }
+.cus-adv-note{ margin:.5rem 0 0; font-size:.8rem; color:var(--muted,#8597b3); }
 </style>
 </head>
 
@@ -3030,7 +3036,8 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
       'Diário de eventos que não aceita alteração nem exclusão',
       'Termo, pacote com originais e verificador próprio',
       'Prazo de retenção, com descarte bloqueado até a data',
-      'Lacre lógico: pacote cifrado e assinado digitalmente']},
+      'Lacre lógico: pacote cifrado e assinado digitalmente',
+      'Custódia avançada sob demanda: posse, vestígio físico e carimbo de tempo']},
     {id:'mcp', g:'out', a:303, title:'MCP — IA nas duas vias', tag:'Integração aberta (MCP)',
       sub:'Interoperar com IAs', bullets:[
       'Padrão aberto MCP (Model Context Protocol)',
@@ -3602,6 +3609,15 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
             <li>A conferência responde "conferido" ou "divergente", e o pacote de entrega traz um verificador que responde "PACOTE ÍNTEGRO".</li>
             <li>Defina o prazo de retenção: o descarte é recusado dentro do prazo.</li>
           </ul>
+          <div class="cus-adv" id="custodia-avancada">
+            <p class="cus-adv-head"><strong>Custódia avançada</strong><span class="cus-adv-tag">Sob demanda</span></p>
+            <ul>
+              <li><strong>Posse:</strong> quem está com cada evidência e cada passagem de mão.</li>
+              <li><strong>Vestígio físico:</strong> além dos arquivos, os objetos apreendidos entram na cadeia.</li>
+              <li><strong>Carimbo de tempo:</strong> data e hora comprovadas para cada registro.</li>
+            </ul>
+            <p class="cus-adv-note">Ativada para quem contratar.</p>
+          </div>
         </div>
         <figure class="nv-shot rx-split-media">
           <img src="img/novo/14_custodia.png" alt="Cadeia de custódia no SEEAI EXPLORE: dossiê com arquivos, hash SHA-256 e selo Diário íntegro" loading="lazy" decoding="async" width="1600" height="849" />
@@ -3852,6 +3868,12 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
             <div class="ex-feat-desc">O caso fica aberto para uma pessoa da equipe por vez; o colega pede a liberação e é avisado quando o caso fica livre.</div>
             <a class="ex-update-link" href="#caso-uma-pessoa"><span>Ver os casos</span></a>
           </div>
+          <div class="ex-feature" id="nv-custodia-avancada" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">26</div>
+            <div class="ex-feat-title">Custódia avançada (sob demanda)</div>
+            <div class="ex-feat-desc">Registro de posse de cada evidência, vestígios físicos na mesma cadeia dos arquivos e carimbo de tempo em cada registro. Ativada para quem contratar.</div>
+            <a class="ex-update-link" href="#custodia-avancada"><span>Ver a custódia avançada</span></a>
+          </div>
         </div>
 
         <div class="nv-also">
@@ -4043,7 +4065,7 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
             <span class="roadmap-dot"></span>
             <div>
               <h4>Evidências e custódia</h4>
-              <p>Arquivos guardados com hash SHA-256, diário que não aceita alteração nem exclusão, termo e pacote com os originais, e lacre lógico cifrado e assinado.</p>
+              <p>Arquivos guardados com hash SHA-256, diário que não aceita alteração nem exclusão, termo e pacote com os originais, e lacre lógico cifrado e assinado. Sob demanda: posse, vestígio físico e carimbo de tempo.</p>
             </div>
           </div>
           <div class="roadmap-item">
