@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <title>SEEAI EXPLORE | Inteligência Investigativa para Compreender Relações e Apoiar Decisões</title>
   <meta name="description" content="Importe documentos, planilhas e imagens para um gráfico investigativo. Confira a origem de entidades e vínculos, pesquise relações e organize casos no SEEAI EXPLORE." />
-  <meta name="keywords" content="inteligência investigativa, análise de vínculos, contexto investigativo, grafo 3D investigativo, analytics de grafo, prevenção a fraudes, investigação de lavagem de dinheiro, PLD FT, OSINT e análise de redes, link analysis, fraude em seguros, crimes financeiros, evidência visual, IA investigativa explicável, SEEAI EXPLORE" />
+  <meta name="keywords" content="LGPD, registro de tratamento, inteligência investigativa, análise de vínculos, contexto investigativo, grafo 3D investigativo, analytics de grafo, prevenção a fraudes, investigação de lavagem de dinheiro, PLD FT, OSINT e análise de redes, link analysis, fraude em seguros, crimes financeiros, evidência visual, IA investigativa explicável, SEEAI EXPLORE" />
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
   <link rel="canonical" href="https://seeaidata.com.br/explore/" />
   <meta property="og:title" content="SEEAI EXPLORE | Inteligência investigativa para compreender relações e apoiar decisões" />
@@ -2247,6 +2247,90 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
 }
 
 </style>
+<style id="modulos-css">
+/* ===== LGPD, acesso por contexto, estúdio de integração ===== */
+.hero-lgpd{ display:inline-flex; align-items:center; gap:.55rem; margin-top:.9rem; margin-left:.6rem; padding:.45rem .85rem .45rem .6rem; border:1px solid rgba(30,164,255,.35); border-radius:999px; color:#c4d1e6; font-size:.86rem; text-decoration:none; background:rgba(30,164,255,.06); transition:border-color .2s ease, background .2s ease, transform .1s ease-out; }
+.hero-lgpd .ex-icon{ width:18px; height:18px; stroke:#1ea4ff; fill:none; stroke-width:1.6; flex:none; }
+.hero-lgpd strong{ color:#fff; font-weight:600; }
+.hero-lgpd:hover{ border-color:#1ea4ff; background:rgba(30,164,255,.12); }
+.hero-lgpd:active{ transform:scale(.97); }
+
+.lgpd-band{ background:linear-gradient(180deg, rgba(30,164,255,.05), rgba(30,164,255,0) 70%), var(--bg, #050d1f); border-top:1px solid rgba(30,164,255,.18); }
+.lgpd-grid{ display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:3rem; align-items:center; }
+.lgpd-lead{ font-size:1.25rem; line-height:1.45; color:#fff; letter-spacing:-.01em; margin:.2rem 0 1rem; max-width:34em; }
+.lgpd-steps{ list-style:none; counter-reset:lg; padding:0; margin:1.4rem 0 0; display:grid; gap:.8rem; }
+.lgpd-steps li{ counter-increment:lg; display:grid; grid-template-columns:2rem 1fr; column-gap:.8rem; align-items:baseline; }
+.lgpd-steps li::before{ content:counter(lg); grid-row:span 2; width:1.75rem; height:1.75rem; border-radius:50%; border:1px solid rgba(30,164,255,.5); color:#1ea4ff; font-size:.85rem; display:grid; place-items:center; align-self:start; }
+.lgpd-steps strong{ color:#fff; font-weight:600; }
+.lgpd-steps span{ color:var(--muted, #8597b3); font-size:.93rem; line-height:1.5; }
+.lgpd-notes{ margin:1.3rem 0 0; padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:.5rem; }
+.lgpd-notes li{ font-size:.82rem; color:#c4d1e6; border:1px solid rgba(255,255,255,.1); border-radius:999px; padding:.3rem .75rem; }
+
+.lgpd-doc{ margin:0; }
+.lgpd-doc-sheet{ background:#0b1a33; border:1px solid rgba(255,255,255,.1); border-radius:14px; padding:1.4rem 1.4rem 1.1rem; box-shadow:0 30px 60px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.05); transform:rotate(-1.2deg); }
+.lgpd-doc-head{ display:flex; gap:.8rem; align-items:center; padding-bottom:1rem; border-bottom:1px solid rgba(255,255,255,.08); }
+.lgpd-doc-seal{ width:42px; height:42px; border-radius:10px; display:grid; place-items:center; background:rgba(30,164,255,.12); flex:none; }
+.lgpd-doc-seal .ex-icon{ width:24px; height:24px; stroke:#1ea4ff; fill:none; stroke-width:1.6; }
+.lgpd-doc-title{ margin:0; color:#fff; font-weight:600; font-size:.98rem; line-height:1.3; }
+.lgpd-doc-sub{ margin:.15rem 0 0; color:var(--muted, #8597b3); font-size:.8rem; }
+.lgpd-doc-rows{ list-style:none; margin:.9rem 0; padding:0; display:grid; gap:.62rem; }
+.lgpd-doc-rows li{ display:grid; grid-template-columns:9.5rem 1fr; gap:.8rem; align-items:center; }
+.lgpd-doc-k{ font-size:.8rem; color:#9fb0c9; }
+.lgpd-doc-v{ height:7px; border-radius:4px; width:var(--w); background:linear-gradient(90deg, rgba(196,209,230,.28), rgba(196,209,230,.12)); }
+.lgpd-doc-foot{ display:flex; justify-content:space-between; align-items:center; padding-top:.9rem; border-top:1px solid rgba(255,255,255,.08); font-size:.8rem; }
+.lgpd-doc-ok{ color:#53d6a0; }
+.lgpd-doc-pdf{ color:#fff; font-weight:600; border:1px solid rgba(255,255,255,.2); border-radius:6px; padding:.15rem .5rem; letter-spacing:.02em; }
+.lgpd-doc figcaption{ display:none; }
+.lgpd-pillars-title{ margin:3rem 0 1rem; color:#c4d1e6; font-size:1rem; }
+.lgpd-pillars{ display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:1rem; }
+.lgpd-pillar{ display:block; text-decoration:none; padding:1.1rem 1.1rem 1.15rem; border:1px solid rgba(255,255,255,.08); border-radius:12px; background:rgba(255,255,255,.025); transition:border-color .2s ease, background .2s ease; }
+.lgpd-pillar strong{ display:block; color:#fff; font-weight:600; margin-bottom:.35rem; font-size:.95rem; }
+.lgpd-pillar span{ color:var(--muted, #8597b3); font-size:.86rem; line-height:1.5; }
+.lgpd-pillar:hover{ border-color:rgba(30,164,255,.5); background:rgba(30,164,255,.05); }
+.lgpd-pillar:focus-visible{ outline:2px solid #1ea4ff; outline-offset:2px; }
+.lgpd-disclaimer{ margin:1.2rem 0 0; font-size:.78rem; color:var(--muted, #8597b3); opacity:.85; }
+
+.ctx-block{ display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:2rem; align-items:center; margin:2rem 0 2.2rem; padding:1.6rem; border:1px solid rgba(30,164,255,.22); border-radius:16px; background:rgba(30,164,255,.04); }
+.ctx-text h3{ margin:0 0 .6rem; color:#fff; font-size:1.3rem; letter-spacing:-.015em; }
+.ctx-text p{ color:#c4d1e6; line-height:1.6; margin:0 0 .8rem; font-size:.95rem; }
+.ctx-text ul{ margin:0; padding-left:1.1rem; color:#9fb0c9; font-size:.9rem; line-height:1.6; }
+.ctx-text li::marker{ color:#1ea4ff; }
+.ctx-compare{ display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+.ctx-case{ background:#0b1a33; border:1px solid rgba(255,255,255,.09); border-radius:12px; padding:1rem 1rem 1.1rem; }
+.ctx-when{ margin:0 0 .4rem; font-size:.8rem; color:#9fb0c9; display:flex; align-items:center; gap:.45rem; }
+.ctx-dot{ width:8px; height:8px; border-radius:50%; flex:none; }
+.ctx-ok .ctx-dot{ background:#53d6a0; } .ctx-warn .ctx-dot{ background:#f2b84b; }
+.ctx-what{ margin:0 0 .9rem; color:#fff; font-size:.92rem; line-height:1.45; min-height:2.7em; }
+.ctx-fields{ display:grid; gap:.55rem; }
+.ctx-fields div{ display:grid; grid-template-columns:5.6rem 1fr; gap:.6rem; align-items:center; font-size:.78rem; color:#9fb0c9; }
+.ctx-fields i{ display:block; height:7px; border-radius:4px; width:var(--w); background:rgba(196,209,230,.25); }
+.ctx-fields b{ font-weight:500; color:#f2b84b; letter-spacing:.02em; }
+.ctx-code{ grid-template-columns:1fr !important; margin-top:.2rem; padding:.55rem .6rem; border:1px dashed rgba(242,184,75,.45); border-radius:8px; }
+.ctx-code b{ color:#fff !important; letter-spacing:.3em; }
+.ex-sec-link{ text-decoration:none; border-color:rgba(30,164,255,.35) !important; }
+.ex-sec-link h4{ color:#1ea4ff !important; }
+
+.int-sources{ list-style:none; padding:0; margin:1.4rem 0 0; display:flex; flex-wrap:wrap; gap:.5rem; }
+.int-sources li{ font-size:.85rem; color:#fff; border:1px solid rgba(255,255,255,.14); border-radius:8px; padding:.4rem .8rem; background:rgba(255,255,255,.03); }
+.int-steps{ list-style:none; counter-reset:it; padding:0; margin:1.8rem 0 1.6rem; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:1rem; }
+.int-steps li{ counter-increment:it; position:relative; padding:1.1rem 1rem 1.1rem; border-top:2px solid rgba(30,164,255,.55); background:rgba(255,255,255,.02); border-radius:0 0 10px 10px; }
+.int-steps li::before{ content:counter(it); display:block; color:#1ea4ff; font-size:.85rem; margin-bottom:.4rem; font-variant-numeric:tabular-nums; }
+.int-steps strong{ display:block; color:#fff; font-weight:600; font-size:.95rem; line-height:1.35; margin-bottom:.35rem; }
+.int-steps span{ color:var(--muted, #8597b3); font-size:.86rem; line-height:1.5; }
+
+@media (max-width:980px){
+  .lgpd-grid, .ctx-block{ grid-template-columns:1fr; }
+  .lgpd-pillars, .int-steps{ grid-template-columns:repeat(2, minmax(0,1fr)); }
+  .lgpd-doc-sheet{ transform:none; }
+}
+@media (max-width:560px){
+  .lgpd-pillars, .int-steps, .ctx-compare{ grid-template-columns:1fr; }
+  .lgpd-doc-rows li{ grid-template-columns:7.5rem 1fr; }
+  .hero-lgpd{ margin-left:0; }
+}
+@media (prefers-reduced-motion:reduce){ .hero-lgpd:active{ transform:none; } }
+
+</style>
 </head>
 
 <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite">
@@ -2304,6 +2388,7 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
     <h1 id="intro-title"><span>Entre milhares de conexões, uma muda tudo.</span> <span>Encontre-a.</span></h1>
     <p class="intro-description">O SEEAI EXPLORE transforma seus dados dispersos em uma rede viva e leva você do todo ao vínculo que importa, com mapa, linha do tempo e a prova de onde veio cada dado.</p>
     <a href="#demo" class="watch-demo"><span aria-hidden="true">▶</span> Assistir à demonstração <small>4min43s</small></a>
+    <a href="#lgpd" class="hero-lgpd"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4.4 3.4 8.3 8 9 4.6-.7 8-4.6 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>Atende à LGPD</strong> com o registro do tratamento</span></a>
   </div>
   <a class="hero-card" href="#vitrine" aria-label="Ver o SEEAI EXPLORE em ação"><video src="../video/sx-hero-rede-20261209.mp4" poster="img/novo/hero-rede-poster.jpg" autoplay muted loop playsinline preload="metadata"></video><span><strong>A análise em ação</strong>Pessoas, registros e vínculos navegados na tela real, com fotos fictícias.</span></a>
 </section></div>
@@ -2312,12 +2397,12 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
 <nav class="ex-resource-grid" aria-label="Todas as funcionalidades do SEEAI EXPLORE">
 <a class="menu-demo" href="#nova-versao"><span aria-hidden="true">★</span> O que há na plataforma</a>
 <a class="menu-demo" href="#demo"><span aria-hidden="true">▶</span> Assistir à demonstração · 4min43s</a>
-<div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h8l4 4v14H7zM15 3v5h4M3 7v14M10 12h6m-6 4h6"/></svg>Importar e conectar</h3><ul><li><a href="#importacao-documentos">Documentos, imagens e pastas</a></li><li><a href="#importar-excel">Importação de Excel</a></li><li><a href="#importacao-ocr">OCR e página de origem</a></li><li><a href="#importacao-telefonia">Telefonia, SITTEL e RIF</a></li><li><a href="#importacao-capturas">Origem de entidades e vínculos</a></li><li><a href="#conectores">Conectores e fontes externas</a></li></ul></div>
+<div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h8l4 4v14H7zM15 3v5h4M3 7v14M10 12h6m-6 4h6"/></svg>Importar e conectar</h3><ul><li><a href="#importacao-documentos">Documentos, imagens e pastas</a></li><li><a href="#importar-excel">Importação de Excel</a></li><li><a href="#importacao-ocr">OCR e página de origem</a></li><li><a href="#importacao-telefonia">Telefonia, SITTEL e RIF</a></li><li><a href="#importacao-capturas">Origem de entidades e vínculos</a></li><li><a href="#conectores">Conectores e fontes externas</a></li><li><a href="#estudio-integracao">Estúdio de integração</a></li></ul></div>
 <div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="m7.5 6 8-1M6 8l5 8m6-9-4 9"/></svg>Explorar e encontrar</h3><ul><li><a href="#grafos-2d-3d">Análise de vínculos em 2D e 3D</a></li><li><a href="#pesquisa-visual">Pesquisa visual no banco</a></li><li><a href="#busca-rapida">Busca rápida por qualquer dado</a></li><li><a href="#coincidencias">Coincidências no diagrama e no banco</a></li><li><a href="#comunidades-caminhos">Comunidades e caminhos</a></li><li><a href="#face-expand">Expansão por semelhança facial</a></li></ul></div>
 <div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 3v17h17M8 15v-4m5 4V6m5 9V9"/></svg>Analisar relações e padrões</h3><ul><li><a href="#analise-redes">Redes sociais, centralidade e conexões</a></li><li><a href="#fluxos-financeiros">Fluxos e padrões financeiros</a></li><li><a href="#mapas-linha-tempo">Mapas e linha do tempo</a></li><li><a href="#dashboard">Dashboard analítico</a></li><li><a href="#ia">Assistente SEEAI no chat</a></li><li><a href="#formatacao-condicional">Formatação condicional</a></li></ul></div>
 <div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h7l2-3h7a2 2 0 0 1 2 2v14H3zM3 10h18"/></svg>Organizar a investigação</h3><ul><li><a href="#casos-investigativos">Casos e evidências</a></li><li><a href="#notas-hipoteses">Notas e hipóteses</a></li><li><a href="#monitoramento-alertas">Monitoramento e alertas</a></li><li><a href="#banco-integrado">Banco de dados integrado</a></li><li><a href="#permissoes-dados">Acesso por grupos e schemas</a></li><li><a href="#fidelidade-evidencia">Fidelidade entre análise e evidência</a></li></ul></div>
-<div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-3m-6 7 6 3"/></svg>Exportar e compartilhar</h3><ul><li><a href="#exportar-html">Grafo HTML navegável</a></li><li><a href="#exportar-pdf">Exportação em PDF</a></li><li><a href="#exportar-excel">Prévia e exportação em Excel</a></li><li><a href="#relatorio-investigativo">Relatório Investigativo</a></li><li><a href="#fichas-investigativas">Fichas de pessoa física e jurídica</a></li><li><a href="#relatorio-protegido">Relatórios com dados protegidos</a></li></ul></div>
-<div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5zM6 12v6c4 3 8 3 12 0v-6M22 9v8"/></svg>Aprender e administrar</h3><ul><li><a href="#treinamento">Tour guiado e curso de 18 aulas</a></li><li><a href="#auditoria-midia">Auditoria administrativa</a></li><li><a href="#seguranca">Segurança e controle de acesso</a></li></ul></div>
+<div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-3m-6 7 6 3"/></svg>Exportar e compartilhar</h3><ul><li><a href="#exportar-html">Grafo HTML navegável</a></li><li><a href="#exportar-pdf">Exportação em PDF</a></li><li><a href="#exportar-excel">Prévia e exportação em Excel</a></li><li><a href="#integracao-bi">Integração com BI</a></li><li><a href="#relatorio-investigativo">Relatório Investigativo</a></li><li><a href="#fichas-investigativas">Fichas de pessoa física e jurídica</a></li><li><a href="#relatorio-protegido">Relatórios com dados protegidos</a></li></ul></div>
+<div class="ex-resource-group"><h3><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5zM6 12v6c4 3 8 3 12 0v-6M22 9v8"/></svg>Aprender e administrar</h3><ul><li><a href="#treinamento">Tour guiado e curso de 18 aulas</a></li><li><a href="#auditoria-midia">Auditoria administrativa</a></li><li><a href="#lgpd">LGPD: registro do tratamento</a></li><li><a href="#seguranca">Segurança e controle de acesso</a></li><li><a href="#acesso-contexto">Acesso por contexto</a></li><li><a href="#auditoria-assinada">Auditoria assinada</a></li><li><a href="#siem">Envio ao SIEM</a></li></ul></div>
 </nav>
 </details>
 
@@ -2354,6 +2439,48 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
         <figure class="ass-video"><video src="../video/sx-assistente-20261209.mp4" poster="img/novo/assistente-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Assistente SEEAI respondendo e destacando resultados no gráfico"></video><figcaption>Tela real: o Assistente SEEAI lê a rede, lista os achados e oferece os próximos passos</figcaption></figure>
       </div>
     </div>
+
+    <section class="section-block lgpd-band" id="lgpd" aria-labelledby="lgpd-titulo">
+      <div class="section-large">
+        <div class="lgpd-grid">
+          <div class="lgpd-text">
+            <span class="section-label">LGPD</span>
+            <h2 class="section-title" id="lgpd-titulo">O SEEAI EXPLORE atende à LGPD.</h2>
+            <p class="lgpd-lead">O registro de tratamento que a LGPD exige, montado a partir da própria configuração do Explore.</p>
+            <p class="section-sub">Para cada cliente, o Explore monta o registro das operações de tratamento que o art. 37 exige do controlador: finalidade, base legal, titulares, origem, compartilhamento, retenção e medidas de segurança.</p>
+            <ol class="lgpd-steps">
+              <li><strong>O Explore sugere</strong><span>As sugestões saem da própria configuração: modelos de dados, fontes, permissões e prazos.</span></li>
+              <li><strong>O encarregado revisa</strong><span>O DPO confere e ajusta cada operação de tratamento.</span></li>
+              <li><strong>O documento sai em PDF</strong><span>Pronto para auditorias e para a ANPD.</span></li>
+            </ol>
+            <ul class="lgpd-notes">
+              <li>Dado sensível só entra com base do art. 11.</li>
+              <li>Segurança pública e investigação penal têm opção própria (art. 4º, III).</li>
+            </ul>
+          </div>
+          <figure class="lgpd-doc" aria-label="Ilustração do registro das operações de tratamento gerado pelo Explore">
+            <div class="lgpd-doc-sheet">
+              <div class="lgpd-doc-head">
+                <span class="lgpd-doc-seal"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4.4 3.4 8.3 8 9 4.6-.7 8-4.6 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+                <div><p class="lgpd-doc-title">Registro das operações de tratamento</p><p class="lgpd-doc-sub">LGPD, art. 37 · por cliente</p></div>
+              </div>
+              <ul class="lgpd-doc-rows"><li><span class="lgpd-doc-k">Finalidade</span><span class="lgpd-doc-v" style="--w:78%"></span></li><li><span class="lgpd-doc-k">Base legal</span><span class="lgpd-doc-v" style="--w:54%"></span></li><li><span class="lgpd-doc-k">Titulares</span><span class="lgpd-doc-v" style="--w:66%"></span></li><li><span class="lgpd-doc-k">Origem dos dados</span><span class="lgpd-doc-v" style="--w:72%"></span></li><li><span class="lgpd-doc-k">Compartilhamento</span><span class="lgpd-doc-v" style="--w:48%"></span></li><li><span class="lgpd-doc-k">Retenção</span><span class="lgpd-doc-v" style="--w:58%"></span></li><li><span class="lgpd-doc-k">Medidas de segurança</span><span class="lgpd-doc-v" style="--w:84%"></span></li></ul>
+              <div class="lgpd-doc-foot"><span class="lgpd-doc-ok">✓ Revisado pelo encarregado (DPO)</span><span class="lgpd-doc-pdf">PDF</span></div>
+            </div>
+            <figcaption>O documento apoia a conformidade, mas não substitui o encarregado nem parecer jurídico.</figcaption>
+          </figure>
+        </div>
+        <p class="lgpd-pillars-title">Somado aos controles da plataforma, o registro cobre necessidade, segurança e prestação de contas.</p>
+        <div class="lgpd-pillars">
+          <a class="lgpd-pillar" href="#visibilidade-atributos"><strong>Visibilidade por tipo e atributo</strong><span>Cada grupo vê só os dados e os campos de que precisa.</span></a>
+          <a class="lgpd-pillar" href="#acesso-contexto"><strong>Acesso por contexto</strong><span>Horário e rede definem o que aparece e quando pedir o código do celular.</span></a>
+          <a class="lgpd-pillar" href="#auditoria-assinada"><strong>Auditoria assinada</strong><span>Corrente de hashes e selos com assinatura digital, conferíveis por terceiros.</span></a>
+          <a class="lgpd-pillar" href="#seguranca"><strong>Separação por cliente</strong><span>Os dados de cada cliente ficam isolados, com modelos e permissões próprios.</span></a>
+        </div>
+        <p class="lgpd-disclaimer">O documento apoia a conformidade, mas não substitui o encarregado nem parecer jurídico.</p>
+      </div>
+    </section>
+
     <div class="cap" id="cap-visao" data-cap>
       <div class="cap-head">
         <p class="cap-name" role="heading" aria-level="2">O SEEAI EXPLORE em três olhares</p>
@@ -2737,7 +2864,7 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
     <section data-tab="Capacidades" class="section-block alt1" id="funcionalidades">
       <div class="section-large">
         <span class="section-label">Capacidades</span>
-        <h2 class="section-title">O que o SEEAI EXPLORE entrega hoje</h2>
+        <h2 class="section-title">O que o SEEAI EXPLORE entrega</h2>
         <p class="section-sub">Capacidades disponíveis na plataforma para apoiar investigações reais, da exploração visual às análises sobre o grafo e às evidências que sustentam cada resultado.</p>
         <div class="ex-features">
           <div class="ex-feature" id="grafos-2d-3d" data-explore-destination tabindex="-1">
@@ -2835,7 +2962,7 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
           </aside>
         </div>
         <div class="hlx-chips" id="hlx-chips" aria-label="Módulos da arquitetura"></div>
-        <p class="hlx-foot"><strong>Segurança em todas as camadas.</strong> Por baixo de tudo: administração de usuários, grupos e permissões por modelo de dados, central de ajuda em cada tela, tour guiado e treinamento com certificado.</p>
+        <p class="hlx-foot"><strong>Segurança em todas as camadas.</strong> Por baixo de tudo: grupos e permissões por modelo de dados, visibilidade por tipo e atributo, acesso por contexto, SSO, auditoria assinada com envio ao SIEM e o registro de tratamento da <a href="#lgpd">LGPD</a>.</p>
       </div>
     </section>
     <script>
@@ -2861,7 +2988,8 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
       'Banco SEEAI e conectores para bases cadastrais e fontes externas',
       'Expandir a seleção pelo conector',
       'Fila de consultas longas, com cancelar e repetir',
-      'Histórico das consultas da sessão']},
+      'Histórico das consultas da sessão',
+      'Estúdio de integração: bancos, APIs e planilhas do cliente, sem programação']},
     {id:'imp', g:'in', a:178, title:'Importação', tag:'Material para o gráfico',
       sub:'Entrada revisada', bullets:[
       'Planilhas com mapeamento de colunas salvo',
@@ -2887,13 +3015,15 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
       'Triagem, equipe, comentários, evidências e atividades',
       'Gráfico de qualquer dia anterior, só para consulta',
       'Relatório de alvos',
-      'Gravar, restaurar e fechar com histórico']},
+      'Gravar, restaurar e fechar com histórico',
+      'Uma pessoa por vez no caso, com pedido de liberação']},
     {id:'rel', g:'out', a:3, title:'Relatórios e exportação', tag:'Do gráfico ao documento',
       sub:'Entrega', bullets:[
       'Relatório investigativo com modelos e narrativa automática',
       'HTML independente, PDF e Excel',
       'Estúdios de COAF e SIMBA',
-      'Compartilhar o gráfico por link']},
+      'Compartilhar o gráfico por link',
+      'Tabelas em Parquet e CSV para ferramentas de BI']},
     {id:'cus', g:'out', a:343, title:'Custódia de evidências', tag:'Cadeia de custódia',
       sub:'Prova', bullets:[
       'Hash SHA-256 de cada arquivo guardado',
@@ -2914,6 +3044,7 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
       'Perguntas em linguagem natural, conferidas nos painéis',
       'Panorama, sugestões do próximo passo e avisos do que mudou',
       'Conversa por voz e busca por sentido',
+      'Compara de dois a cinco gráficos e copia o que têm em comum',
       'Roda no servidor, sem enviar os dados do caso para IAs de terceiros']},
     {id:'db', g:'dock', a:270, r:0.80, title:'Banco de dados e modelos', tag:'Persistência',
       sub:'Acoplado ao núcleo', bullets:[
@@ -3144,6 +3275,28 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
 </div>
       </div>
     </section>
+
+    <section data-tab="Estúdio de integração" class="section-block alt1" id="estudio-integracao" aria-labelledby="estudio-integracao-titulo">
+      <div class="section-large">
+        <span class="section-label">Bases do cliente</span>
+        <h2 class="section-title" id="estudio-integracao-titulo">Estúdio de integração: o Explore ligado às bases da sua organização, sem programação.</h2>
+        <p class="section-sub">O administrador escolhe tabelas e campos de PostgreSQL, MySQL, SQL Server ou Oracle, ou uma API ou planilha, liga as tabelas e diz que entidade cada coluna vira, sem escrever SQL. Também define quem pode usar cada consulta.</p>
+        <ul class="int-sources" aria-label="Fontes aceitas">
+          <li>PostgreSQL</li><li>MySQL</li><li>SQL Server</li><li>Oracle</li><li>API</li><li>Planilha</li>
+        </ul>
+        <ol class="int-steps">
+          <li><strong>Escolha as tabelas e os campos</strong><span>Só o que a investigação precisa, nada além disso.</span></li>
+          <li><strong>Ligue as tabelas</strong><span>Diga como uma tabela se relaciona com a outra.</span></li>
+          <li><strong>Diga que entidade cada coluna vira</strong><span>Pessoa, empresa, telefone, endereço, conta e o que mais o modelo tiver.</span></li>
+          <li><strong>Defina quem pode usar</strong><span>Cada consulta tem os seus grupos autorizados.</span></li>
+        </ol>
+        <div class="ex-update-layout">
+          <article class="ex-update-feature"><h3>No gráfico, para o analista</h3><p>O analista expande uma entidade pela base do cliente ou digita um valor para consultar. O resultado entra como entidades e vínculos, ligados ao que já estava no gráfico.</p></article>
+          <article class="ex-update-feature"><h3>Só leitura, com a origem registrada</h3><p>O Explore só lê as bases do cliente, nunca grava nelas. Cada dado trazido guarda de onde veio.</p></article>
+        </div>
+      </div>
+    </section>
+
       </div>
     </div>
 
@@ -3290,6 +3443,11 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
               <div><h4>Entidades ponte</h4>
               <p>Localiza os nós que ligam grupos distintos, frequentemente as peças mais importantes em esquemas de fraude, lavagem e corrupção.</p></div>
             </li>
+            <li class="ex-ia-item" id="comparar-graficos">
+              <span class="ex-ia-dot"></span>
+              <div><h4>Comparação de dois a cinco gráficos</h4>
+              <p>O assistente compara de dois a cinco gráficos e copia o que eles têm em comum para um gráfico novo.</p></div>
+            </li>
             <li class="ex-ia-item">
               <span class="ex-ia-dot"></span>
               <div><h4>Achados, hipóteses e contexto</h4>
@@ -3411,6 +3569,11 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
             <h4>Evidências e anotações</h4>
             <p>Registre elementos relevantes encontrados durante a investigação e preserve o contexto necessário para análise posterior.</p>
           </div>
+          <div class="case-cap" id="caso-uma-pessoa">
+            <div class="case-cap-ico">🔒</div>
+            <h4>Um analista por vez no caso</h4>
+            <p>O caso fica aberto para uma pessoa da equipe por vez. O colega pede a liberação e é avisado quando o caso fica livre.</p>
+          </div>
           <div class="case-cap">
             <div class="case-cap-ico">🔄</div>
             <h4>Continuidade investigativa</h4>
@@ -3479,7 +3642,7 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
       <div class="section-large">
         <span class="section-label">Exportação</span>
         <h2 class="section-title">Do grafo ao documento formal</h2>
-        <p class="section-sub">HTML navegável, PDF, Excel e relatórios para compartilhar os resultados da investigação conforme a necessidade.</p>
+        <p class="section-sub">HTML navegável, PDF, Excel, relatórios e tabelas para ferramentas de BI, para compartilhar os resultados da investigação conforme a necessidade.</p>
         <div class="ex-artifacts">
           <div class="ex-artifact blue" id="exportar-html" data-explore-destination tabindex="-1">
             <div class="ex-artifact-bg">HTML</div>
@@ -3500,6 +3663,11 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
             <div class="ex-artifact-bg" aria-hidden="true">XLSX</div>
             <h3>Exportação em Excel</h3>
             <p>O Estúdio de Exportação permite conferir as planilhas e colunas antes de gerar o XLSX. Revise a prévia e escolha o conteúdo da entrega.</p>
+          </div>
+          <div class="ex-artifact purple" id="integracao-bi" data-explore-destination tabindex="-1">
+            <div class="ex-artifact-bg" aria-hidden="true">BI</div>
+            <h3>Integração com BI</h3>
+            <p>No Estúdio de Exportação, as planilhas escolhidas viram tabelas em Parquet, com tipos, e CSV, num .zip, para Power BI, Tableau, Qlik e similares. Respeita a visibilidade de quem exporta e fica registrado na auditoria.</p>
           </div>
         </div>
         <div id="exportacao-midia" class="ex-media-grid" data-media-ready="true">
@@ -3533,7 +3701,7 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
     <div class="cap" id="cap-novidades-cap" data-cap>
       <div class="cap-head">
         <p class="cap-name" role="heading" aria-level="2">O que há na plataforma</p>
-        <p class="cap-sub">Tudo o que o SEEAI EXPLORE faz hoje. Clique em um item para ler os detalhes.</p>
+        <p class="cap-sub">Tudo o que o SEEAI EXPLORE faz. Clique em um item para ler os detalhes.</p>
       </div>
       <div class="cap-panels">
     <section data-tab="Da prova ao relatório" class="section-block" id="nova-versao" aria-labelledby="nova-versao-titulo">
@@ -3628,13 +3796,61 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
           </div>
           <div class="ex-feature" id="nv-ldap" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">16</div>
-            <div class="ex-feat-title">Diretório AD/LDAP</div>
-            <div class="ex-feat-desc">Entrada com o login da rede e acesso definido pelos grupos do diretório, por Active Directory ou OpenLDAP, com conexão segura e conta de serviço só de consulta.</div>
+            <div class="ex-feat-title">Login corporativo: AD/LDAP e SSO</div>
+            <div class="ex-feat-desc">Entrada com o login da rede e acesso definido pelos grupos do diretório, por Active Directory ou OpenLDAP, ou por SSO com OpenID Connect e SAML. Segundo fator por aplicativo no celular.</div>
           </div>
           <div class="ex-feature" id="nv-expansao" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">17</div>
             <div class="ex-feat-title">Expansão suave e dinâmica</div>
             <div class="ex-feat-desc">A suave acomoda os vizinhos sem desmontar o que você arrumou; a dinâmica redistribui a rede para abrir espaço. Abra outro diagrama em paralelo, com caso e trabalho próprios.</div>
+          </div>
+          <div class="ex-feature" id="nv-lgpd" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">18</div>
+            <div class="ex-feat-title">LGPD: registro do tratamento</div>
+            <div class="ex-feat-desc">O registro das operações de tratamento que o art. 37 exige, montado por cliente a partir da configuração do Explore. O encarregado revisa e gera o PDF para auditorias e para a ANPD.</div>
+            <a class="ex-update-link" href="#lgpd"><span>Ver a LGPD</span></a>
+          </div>
+          <div class="ex-feature" id="nv-integracao" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">19</div>
+            <div class="ex-feat-title">Estúdio de integração</div>
+            <div class="ex-feat-desc">Liga o Explore aos bancos PostgreSQL, MySQL, SQL Server e Oracle, a APIs e a planilhas do cliente, sem programação. Só leitura, com a origem registrada.</div>
+            <a class="ex-update-link" href="#estudio-integracao"><span>Ver o estúdio</span></a>
+          </div>
+          <div class="ex-feature" id="nv-contexto" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">20</div>
+            <div class="ex-feat-title">Acesso por contexto</div>
+            <div class="ex-feat-desc">Horário e rede definem o acesso: fora do normal, a regra recusa a entrada, esconde o sigiloso ou pede o código do celular. Vale também para a IA e o MCP.</div>
+            <a class="ex-update-link" href="#acesso-contexto"><span>Ver o exemplo</span></a>
+          </div>
+          <div class="ex-feature" id="nv-auditoria" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">21</div>
+            <div class="ex-feat-title">Auditoria assinada</div>
+            <div class="ex-feat-desc">Corrente de hashes SHA-256 e selos Ed25519. "Verificar agora" mostra a integridade, e o pacote verificável vai para o auditor ou perito.</div>
+            <a class="ex-update-link" href="#auditoria-assinada"><span>Ver a auditoria</span></a>
+          </div>
+          <div class="ex-feature" id="nv-bi" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">22</div>
+            <div class="ex-feat-title">Integração com BI</div>
+            <div class="ex-feat-desc">Planilhas viram tabelas em Parquet, com tipos, e CSV para Power BI, Tableau, Qlik e similares, respeitando a visibilidade de quem exporta.</div>
+            <a class="ex-update-link" href="#integracao-bi"><span>Ver a exportação</span></a>
+          </div>
+          <div class="ex-feature" id="nv-siem" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">23</div>
+            <div class="ex-feat-title">Envio ao SIEM</div>
+            <div class="ex-feat-desc">A auditoria segue continuamente por syslog, Elastic/OpenSearch ou HTTP, em JSON ou CEF. Se o SIEM cair, o Explore guarda os eventos e reenvia.</div>
+            <a class="ex-update-link" href="#siem"><span>Ver o SIEM</span></a>
+          </div>
+          <div class="ex-feature" id="nv-comparar" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">24</div>
+            <div class="ex-feat-title">Comparar gráficos</div>
+            <div class="ex-feat-desc">O assistente compara de dois a cinco gráficos e copia o que eles têm em comum para um gráfico novo.</div>
+            <a class="ex-update-link" href="#comparar-graficos"><span>Ver o assistente</span></a>
+          </div>
+          <div class="ex-feature" id="nv-caso-vez" data-explore-destination tabindex="-1">
+            <div class="ex-feat-num">25</div>
+            <div class="ex-feat-title">Um analista por vez no caso</div>
+            <div class="ex-feat-desc">O caso fica aberto para uma pessoa da equipe por vez; o colega pede a liberação e é avisado quando o caso fica livre.</div>
+            <a class="ex-update-link" href="#caso-uma-pessoa"><span>Ver os casos</span></a>
           </div>
         </div>
 
@@ -3738,7 +3954,7 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
     <div class="cap" id="cap-adocao" data-cap>
       <div class="cap-head">
         <p class="cap-name" role="heading" aria-level="2">Para quem está avaliando</p>
-        <p class="cap-sub">Segurança, treinamento, evolução do produto e respostas às dúvidas mais comuns.</p>
+        <p class="cap-sub">Segurança, LGPD, treinamento, o ciclo completo do caso e respostas às dúvidas mais comuns.</p>
       </div>
       <div class="cap-panels">
     <section data-tab="Segurança" class="section-block alt1" id="seguranca">
@@ -3751,11 +3967,37 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
           <strong style="color:#fff">Casos Investigativos herdam esse modelo</strong>, mantendo cada investigação
           no escopo correto.
         </p>
+        <div class="ctx-block" id="acesso-contexto" tabindex="-1">
+          <div class="ctx-text">
+            <h3>Acesso por contexto</h3>
+            <p>Além de quem é a pessoa, o Explore verifica quando e de onde ela entra. O administrador define o horário e as redes normais. Fora deles, a regra recusa a entrada, esconde o que é sigiloso ou pede o código do celular. Vale também para o Assistente de IA e para o MCP.</p>
+            <ul>
+              <li>Liberações com prazo, de até 90 dias</li>
+              <li>"Simular" mostra o efeito da regra antes de ativar</li>
+            </ul>
+          </div>
+          <div class="ctx-compare" aria-label="Exemplo: o mesmo login em dois contextos">
+            <div class="ctx-case ctx-ok">
+              <p class="ctx-when"><span class="ctx-dot"></span>Na rede do órgão · no expediente</p>
+              <p class="ctx-what">O analista vê tudo.</p>
+              <div class="ctx-fields"><div><span>Documento</span><i style="--w:70%"></i></div><div><span>Telefone</span><i style="--w:56%"></i></div><div><span>Endereço</span><i style="--w:82%"></i></div></div>
+            </div>
+            <div class="ctx-case ctx-warn">
+              <p class="ctx-when"><span class="ctx-dot"></span>Em casa · à noite</p>
+              <p class="ctx-what">O mesmo login pede o código do celular, ou mostra o dado como restrito.</p>
+              <div class="ctx-fields"><div><span>Documento</span><b>••• restrito</b></div><div><span>Telefone</span><b>••• restrito</b></div><div class="ctx-code"><span>Código do celular</span><b>_ _ _ _ _ _</b></div></div>
+            </div>
+          </div>
+        </div>
         <div class="ex-security">
-          <div class="ex-sec-item"><h4>Sessão isolada</h4><p>Cada analista opera em sessão completamente isolada. Nenhum dado vaza entre usuários, mesmo em sessões simultâneas.</p></div>
-          <div class="ex-sec-item"><h4>Grupos e permissões</h4><p>Grupos de trabalho para separar clientes, equipes ou áreas. Permissões configuráveis por perfil e schema de dados.</p></div>
-          <div class="ex-sec-item"><h4>Auditoria administrativa</h4><p>O administrador pode conferir quem entrou, quando, em qual conector pesquisou, qual valor consultou, de qual entidade partiu uma expansão e o que foi importado. Cada evento pode ser aberto em detalhe.</p></div>
-          <div class="ex-sec-item"><h4>Sessões, acessos e segundo fator</h4><p>O painel detalha sessões, tentativas recusadas e eventos do segundo fator. O alerta de recusas em várias contas aparece somente ao administrador, respeitando o perfil de acesso.</p></div>
+          <div class="ex-sec-item" id="visibilidade-atributos"><h4>Visibilidade por tipo e atributo</h4><p>Cada grupo vê só os tipos de entidade e os campos liberados para ele. O restante aparece como restrito, no gráfico, nas pesquisas, nos relatórios e no assistente.</p></div>
+          <div class="ex-sec-item" id="auditoria-assinada"><h4>Auditoria assinada</h4><p>Corrente de hashes (SHA-256) e selos com assinatura digital (Ed25519). "Verificar agora" mostra na tela se a auditoria está íntegra, e um pacote verificável vai para o auditor ou perito, que confere sem depender do Explore.</p></div>
+          <div class="ex-sec-item" id="siem"><h4>Envio ao SIEM</h4><p>Envio contínuo da auditoria por syslog (RFC 5424, com TLS opcional), Elastic/OpenSearch ou HTTP, em JSON ou CEF. Se o SIEM cair, o Explore guarda os eventos e reenvia depois. Compatível, por exemplo, com Splunk, QRadar, Sentinel e Elastic.</p></div>
+          <div class="ex-sec-item" id="sso"><h4>Login corporativo e SSO</h4><p>Entrada com o login da organização: Active Directory ou OpenLDAP, e SSO por OpenID Connect e SAML, com o acesso definido pelos grupos do diretório.</p></div>
+          <div class="ex-sec-item"><h4>Segundo fator por aplicativo</h4><p>Código gerado por aplicativo no celular. O painel detalha sessões, tentativas recusadas e eventos do segundo fator, e o alerta de recusas em várias contas aparece só ao administrador.</p></div>
+          <div class="ex-sec-item"><h4>Política de segurança do navegador</h4><p>A aplicação limita o que o navegador pode carregar e executar, o que reduz o risco de código injetado na página.</p></div>
+          <div class="ex-sec-item"><h4>Auditoria administrativa</h4><p>O administrador confere quem entrou, quando, em qual conector pesquisou, qual valor consultou, de qual entidade partiu uma expansão e o que foi importado. Cada evento pode ser aberto em detalhe.</p></div>
+          <div class="ex-sec-item"><h4>Grupos, permissões e separação por cliente</h4><p>Grupos de trabalho separam clientes, equipes ou áreas, com permissões por perfil e por modelo de dados. Cada analista opera em sessão isolada.</p></div>
         </div>
         <div id="auditoria-midia" class="ex-media-grid" data-media-ready="true">
 <figure class="ex-screen ex-screen-featured">
@@ -3791,68 +4033,55 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
 </div>
       </div>
     </section>
-    <section data-tab="Evolução" class="section-block alt1" id="roadmap">
+    <section data-tab="Ciclo do caso" class="section-block alt1" id="ciclo-do-caso">
       <div class="section-large">
-        <span class="section-label">O que vem a seguir</span>
-        <h2 class="section-title">A evolução do ciclo investigativo</h2>
-        <p class="section-sub">
-          O núcleo de Casos Investigativos já faz parte do produto. A evolução planejada aprofunda a gestão do
-          ciclo do caso, comunicada como roadmap, não como disponível hoje.
-        </p>
+        <span class="section-label">Casos</span>
+        <h2 class="section-title">O ciclo completo do caso</h2>
+        <p class="section-sub">Da evidência ao relatório, com a equipe, as versões e a auditoria no mesmo lugar.</p>
         <div class="roadmap-grid">
           <div class="roadmap-item">
             <span class="roadmap-dot"></span>
             <div>
-              <h4>Evidências e anotações avançadas</h4>
-              <p>Registro estruturado de evidências e anotações mais rico, com evidência visual anexável diretamente ao caso.</p>
-              <span class="roadmap-badge">Em desenvolvimento</span>
+              <h4>Evidências e custódia</h4>
+              <p>Arquivos guardados com hash SHA-256, diário que não aceita alteração nem exclusão, termo e pacote com os originais, e lacre lógico cifrado e assinado.</p>
             </div>
           </div>
           <div class="roadmap-item">
             <span class="roadmap-dot"></span>
             <div>
-              <h4>Versionamento do caso</h4>
-              <p>Histórico de evolução da investigação, permitindo acompanhar como o contexto e as evidências mudaram ao longo do tempo.</p>
-              <span class="roadmap-badge">Planejado</span>
+              <h4>Versões e histórico</h4>
+              <p>Gráficos e casos salvos com versão. Abra o gráfico de qualquer dia anterior, só para consulta, e restaure quando precisar.</p>
             </div>
           </div>
           <div class="roadmap-item">
             <span class="roadmap-dot"></span>
             <div>
-              <h4>Comparação entre casos</h4>
-              <p>Identificação de entidades, vínculos e padrões comuns entre investigações distintas, revelando conexões entre casos.</p>
-              <span class="roadmap-badge">Planejado</span>
+              <h4>Comparação entre gráficos</h4>
+              <p>O assistente compara de dois a cinco gráficos e copia o que eles têm em comum para um gráfico novo.</p>
             </div>
           </div>
           <div class="roadmap-item">
             <span class="roadmap-dot"></span>
             <div>
-              <h4>Auditoria e ciclo de vida do caso</h4>
-              <p>Gestão avançada do ciclo do caso, com trilha de auditoria detalhada sobre ações, mudanças e responsáveis.</p>
-              <span class="roadmap-badge">Planejado</span>
+              <h4>Auditoria assinada</h4>
+              <p>Cada ação fica numa corrente de hashes com selos assinados. "Verificar agora" mostra se tudo está íntegro, e o auditor confere por conta própria.</p>
             </div>
           </div>
           <div class="roadmap-item">
             <span class="roadmap-dot"></span>
             <div>
-              <h4>Relatórios associados ao caso</h4>
-              <p>Geração de relatórios investigativos vinculados diretamente ao caso, consolidando achados, evidências e narrativa.</p>
-              <span class="roadmap-badge">Em desenvolvimento</span>
+              <h4>Relatórios do caso</h4>
+              <p>Relatório de alvos e relatório investigativo, com modelos e narrativa automática, em PDF, Word e Excel.</p>
             </div>
           </div>
           <div class="roadmap-item">
             <span class="roadmap-dot"></span>
             <div>
-              <h4>Colaboração investigativa</h4>
-              <p>Trabalho conjunto de múltiplos analistas sobre o mesmo caso, com coordenação de atividades e contribuições.</p>
-              <span class="roadmap-badge">Planejado</span>
+              <h4>Equipe no caso</h4>
+              <p>Triagem, comentários e atividades da equipe. O caso fica aberto para uma pessoa por vez; o colega pede a liberação e é avisado quando fica livre.</p>
             </div>
           </div>
         </div>
-        <p style="margin-top:2rem;font-size:0.85rem;color:var(--muted);opacity:0.7;line-height:1.6;font-style:italic;">
-          Recursos de próxima geração, como resolução de identidade, watchlists e busca federada, fazem parte
-          da visão do SEEAI EXPLORE 2.0 e serão comunicados no momento apropriado.
-        </p>
       </div>
     </section>
     <section data-tab="Perguntas frequentes" class="section-block" id="perguntas">
@@ -3868,6 +4097,14 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
           <div class="objection">
             <div class="objection-q">Nossos dados vêm de várias fontes diferentes.</div>
             <div class="objection-a">O SEEAI EXPLORE foi desenhado para trabalhar com conectores, importações, banco e schemas diferentes, reunindo tudo em um único ambiente visual e analítico.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">Precisamos atender à LGPD.</div>
+            <div class="objection-a">O Explore monta o registro das operações de tratamento que o art. 37 exige, a partir da própria configuração. O encarregado revisa e gera o PDF para auditorias e para a ANPD. O documento apoia a conformidade, mas não substitui o encarregado nem parecer jurídico.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">Nossos dados estão nos nossos próprios bancos.</div>
+            <div class="objection-a">O Estúdio de integração liga o Explore a PostgreSQL, MySQL, SQL Server, Oracle, APIs e planilhas sem programação. A leitura é feita direto na base, só para consulta, com a origem registrada.</div>
           </div>
           <div class="objection">
             <div class="objection-q">Precisamos controlar acesso por equipe e cliente.</div>
