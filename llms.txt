@@ -1,0 +1,18 @@
+# SEEAI DATA
+
+> SEEAI DATA é uma empresa brasileira, parceira oficial i2, especializada em inteligência investigativa: consultoria, implantação, treinamento e suporte das soluções i2 (Analyst's Notebook, iBase, Analysis Hub, Analysis Studio, TextChart), o SEEAI Data Hub e a plataforma própria SEEAI EXPLORE.
+
+## Produtos e serviços
+- [SEEAI EXPLORE](https://seeaidata.com.br/explore/): plataforma brasileira de IA investigativa para análise de vínculos em 2D e 3D, importação de documentos, conectores, casos, cadeia de custódia, relatórios e registro de tratamento da LGPD. O assistente de IA roda no servidor do próprio Explore.
+- [Consultoria i2](https://seeaidata.com.br/consultoria-i2.html): implantação, integração, treinamento e sustentação do ecossistema i2.
+- [Produtos i2](https://seeaidata.com.br/produtos-i2.html): Analyst's Notebook, iBase, Analysis Hub, Analysis Studio e TextChart.
+- [SEEAI Data Hub](https://seeaidata.com.br/datahub.html): ingestão contínua, conectores e padronização de entidades para investigação e antifraude.
+
+## Outras línguas
+- [English](https://seeaidata.com.br/index-en.html)
+- [Español](https://seeaidata.com.br/index-es.html)
+
+## Contato e canais
+- Site: https://seeaidata.com.br/
+- YouTube: https://www.youtube.com/@seeaidata
+- LinkedIn: https://www.linkedin.com/company/seeai-data
