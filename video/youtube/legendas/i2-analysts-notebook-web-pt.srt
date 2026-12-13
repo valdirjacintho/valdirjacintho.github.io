@@ -1,0 +1,521 @@
+1
+00:00:04,730 --> 00:00:11,420
+Olá, meu nome é Valdir Jacintho, sou da SEEAI,
+e hoje eu vou apresentar um
+
+2
+00:00:11,470 --> 00:00:18,280
+pouco das novidades do i2 Analyst's Notebook
+Web, a versão
+
+3
+00:00:18,330 --> 00:00:22,770
+mais recente, rodando no i2 Analyze.
+
+4
+00:00:23,610 --> 00:00:28,940
+Vamos lá ver um pouquinho das novidades do
+Analyst's Notebook Web.
+
+5
+00:00:28,990 --> 00:00:34,870
+Então, estou com o ambiente de demonstração.
+Vou fazer o login.
+
+6
+00:00:35,830 --> 00:00:42,420
+Essa plataforma do i2 Analyst's Notebook Web
+está
+
+7
+00:00:42,470 --> 00:00:48,860
+sendo bem desenvolvida e avançando muito. A i2
+Group está desenvolvendo cada vez mais
+
+8
+00:00:48,910 --> 00:00:55,070
+novas funcionalidades. Hoje vamos ver aqui já
+algumas funcionalidades.
+
+9
+00:00:56,030 --> 00:01:02,230
+Como já aconteceu nas últimas duas versões,
+hoje nós já temos alguns menus a mais.
+
+10
+00:01:03,070 --> 00:01:08,230
+Temos o Início, com algumas opções aqui de
+renomear o diagrama,
+
+11
+00:01:08,310 --> 00:01:14,260
+compartilhar, preferências, onde você pode
+fazer algumas configurações de mostrar as
+
+12
+00:01:14,310 --> 00:01:21,270
+imagens das entidades, formatos, agrupamentos,
+seleção,
+
+13
+00:01:21,410 --> 00:01:27,960
+estilo. Vou passar um pouquinho aqui pela
+parte de estilo. Aqui em Coletar nós temos
+
+14
+00:01:28,010 --> 00:01:33,300
+as opções de procurar no armazenamento de
+informações, procuras externas, que seriam os
+
+15
+00:01:33,350 --> 00:01:40,100
+conectores, e o importador. Já nas últimas
+duas versões o
+
+16
+00:01:40,150 --> 00:01:43,190
+importador está incorporado. Eu posso fazer
+importação de arquivos
+
+17
+00:01:44,330 --> 00:01:50,980
+CSV ou de texto. Isso é muito importante para
+quem
+
+18
+00:01:51,030 --> 00:01:57,480
+trabalha na web e precisa fazer importação.
+Estilo, a paleta,
+
+19
+00:01:57,530 --> 00:02:03,590
+os modelos que tem aqui, lembrando que eu
+estou usando o modelo padrão do i2,
+
+20
+00:02:03,830 --> 00:02:10,600
+que pode ser customizado, dependendo do
+projeto. E Analisar: cada vez mais a i2
+
+21
+00:02:10,650 --> 00:02:14,750
+Group está incorporando novos elementos de
+análise.
+
+22
+00:02:15,230 --> 00:02:17,910
+Isso é muito importante para essa interface
+web.
+
+23
+00:02:18,670 --> 00:02:24,840
+Eu acredito que, pouco a pouco, ela vai
+incorporar muitas das funcionalidades
+
+24
+00:02:24,890 --> 00:02:28,510
+que existem hoje no Analyst's Notebook
+Desktop.
+
+25
+00:02:30,070 --> 00:02:31,270
+Bem, vamos.
+
+26
+00:02:31,990 --> 00:02:36,360
+E também a parte de distribuição: você pode
+compartilhar por link ou exportar o
+
+27
+00:02:36,410 --> 00:02:43,300
+PDF. Vou usar aqui a procura rápida. Estou
+aqui com os
+
+28
+00:02:43,350 --> 00:02:49,000
+resultados do Gene. Vou selecionar o Gene e
+vou aqui em cima para
+
+29
+00:02:49,050 --> 00:02:54,550
+copiar no diagrama. Como já é de outras
+versões,
+
+30
+00:02:55,650 --> 00:02:57,370
+eu posso aproximar aqui o Gene,
+
+31
+00:02:58,350 --> 00:03:03,690
+clicar duas vezes, e vou ter o inspetor de
+registros, onde eu posso ver as informações,
+
+32
+00:03:04,270 --> 00:03:10,660
+notas e detalhes. E o botão direito vai
+habilitar outras funções
+
+33
+00:03:10,710 --> 00:03:17,620
+importantes. Eu vou usar aqui Expandir, e ele
+vai fazer a consulta no banco de
+
+34
+00:03:17,670 --> 00:03:22,860
+dados do i2, que é o Information Store, e vai
+trazer as informações. Então eu tenho
+
+35
+00:03:22,910 --> 00:03:29,640
+aqui já a parte de mapa, porque nós temos um
+endereço. O i2 já vem com esse suporte
+
+36
+00:03:29,690 --> 00:03:32,330
+de mapa nativo, certo?
+
+37
+00:03:33,770 --> 00:03:37,690
+Então eu vou fechar aqui um pouco, também vou
+fechar a parte de registros,
+
+38
+00:03:38,190 --> 00:03:44,860
+vou dar o Ctrl+A e vou expandir. Eu posso
+tanto expandir por aqui ou Ctrl+A,
+
+39
+00:03:44,910 --> 00:03:50,390
+e tem a opção de expansão completa ou expansão
+por condições,
+
+40
+00:03:50,910 --> 00:03:55,970
+que vai exibir dos elementos selecionados aqui
+o que eu quero selecionar,
+
+41
+00:03:56,390 --> 00:04:00,990
+se são só contas, endereços, dispositivos de
+comunicação, eventos,
+
+42
+00:04:01,110 --> 00:04:02,970
+organizações, pessoas, veículos.
+
+43
+00:04:03,590 --> 00:04:09,440
+Posso optar por todos aqui. Eu vou botar
+todos, posso fechar e clicar aqui em
+
+44
+00:04:09,490 --> 00:04:13,850
+Expandir, ou usar o botão direito na seleção,
+como vocês preferirem.
+
+45
+00:04:14,450 --> 00:04:16,470
+Então, Expandir aqui.
+
+46
+00:04:18,870 --> 00:04:21,910
+E ele já vai trazendo mais elementos para o
+gráfico.
+
+47
+00:04:22,810 --> 00:04:29,720
+Eu vou fazer uma nova expansão para termos
+mais elementos. Com os resultados aqui, eu
+
+48
+00:04:29,770 --> 00:04:34,450
+posso vir aqui em Analisar,
+
+49
+00:04:36,230 --> 00:04:42,170
+vou aplicar um layout, aproximar, ver os
+detalhes aqui.
+
+50
+00:04:42,950 --> 00:04:44,150
+Certo?
+
+51
+00:04:45,230 --> 00:04:50,430
+Posso colocar algum outro tipo de layout:
+
+52
+00:04:52,030 --> 00:04:54,230
+agrupado,
+
+53
+00:04:55,470 --> 00:05:02,270
+circular, ou minimizar vínculos cruzados,
+
+54
+00:05:02,970 --> 00:05:07,620
+e o software, o i2, tenta minimizar.
+
+55
+00:05:07,670 --> 00:05:12,750
+Vou botar no leque compacto. Vou voltar aqui.
+
+56
+00:05:14,090 --> 00:05:19,250
+Então, eu tenho a parte de Explorar. Eu posso
+ver elementos,
+
+57
+00:05:19,530 --> 00:05:25,330
+posso verificar aqui: ele me traz o conjunto
+de elementos que está na tela,
+
+58
+00:05:26,430 --> 00:05:33,260
+ele vai dando destaque ali. Roda do tempo: se
+eu tiver elementos de
+
+59
+00:05:33,310 --> 00:05:39,470
+tempo, eu posso pegar aqui uma propriedade.
+Vou colocar transações,
+
+60
+00:05:40,570 --> 00:05:47,280
+mês do ano e, no anel, dia do mês. Então eu
+consigo fazer
+
+61
+00:05:47,330 --> 00:05:53,670
+esses ajustes, e ele seleciona ali. Ajuda
+muito na parte de análise.
+
+62
+00:05:54,910 --> 00:06:00,980
+Listas: eu consigo ter uma consulta rápida dos
+elementos que estão
+
+63
+00:06:01,030 --> 00:06:07,900
+no gráfico, das entidades. Vejam que ele vai
+navegando sobre
+
+64
+00:06:07,950 --> 00:06:11,590
+os elementos. Pessoas: eu posso também fazer
+uma procura.
+
+65
+00:06:12,910 --> 00:06:16,630
+Posso filtrar aqui. Vou buscar o Gene.
+
+66
+00:06:17,670 --> 00:06:22,230
+Achamos o Gene. Está lá o Gene, nosso amigo
+aqui.
+
+67
+00:06:23,730 --> 00:06:24,930
+Certo?
+
+68
+00:06:25,130 --> 00:06:27,450
+Isso também ajuda muito na navegação.
+
+69
+00:06:28,890 --> 00:06:31,990
+Os mais conectados: essa é uma novidade dessa
+versão,
+
+70
+00:06:32,610 --> 00:06:38,290
+uma característica que existe na versão
+desktop.
+
+71
+00:06:39,090 --> 00:06:45,980
+Eu posso optar aqui pelos elementos mais
+conectados. Então ele sempre vai me
+
+72
+00:06:46,030 --> 00:06:51,730
+trazer aqui o ranqueamento, entradas e saídas.
+
+73
+00:06:52,130 --> 00:06:55,610
+Se tiver valores, ele já vai trabalhar com
+valores também.
+
+74
+00:06:57,030 --> 00:07:03,590
+Então consigo ver as top movimentações de
+transações, os mais conectados.
+
+75
+00:07:04,230 --> 00:07:09,370
+Isso ajuda muito também na parte de análise.
+
+76
+00:07:10,160 --> 00:07:15,390
+A análise de rede social: essa aqui é uma
+funcionalidade que existe
+
+77
+00:07:16,230 --> 00:07:22,100
+hoje no Analyst's Notebook Desktop e veio para
+a web. Então eu tenho aqui os tipos de
+
+78
+00:07:22,150 --> 00:07:23,350
+análise:
+
+79
+00:07:24,190 --> 00:07:30,660
+intermediação, proximidade, e eu vou ter os
+insights analíticos de cada
+
+80
+00:07:30,710 --> 00:07:35,560
+recurso aqui, e posso fazer os ajustes
+
+81
+00:07:35,610 --> 00:07:38,010
+necessários.
+
+82
+00:07:38,930 --> 00:07:41,510
+É também um apoio muito grande para os
+investigadores.
+
+83
+00:07:45,490 --> 00:07:52,290
+Localizar redes conectadas: eu posso fazer
+algumas configurações,
+
+84
+00:07:53,590 --> 00:07:56,850
+tipos de entidades, endereços,
+
+85
+00:07:58,490 --> 00:08:05,230
+Vou fazer aqui uma seleção e adicionar os
+selecionados.
+
+86
+00:08:06,570 --> 00:08:10,810
+Vou adicionar aqui, tem um limite ali.
+
+87
+00:08:12,910 --> 00:08:18,760
+Então, adicionei esses elementos. Isso aqui é
+uma questão visual do
+
+88
+00:08:18,810 --> 00:08:24,900
+browser, mas ele selecionou aqui, e eu posso
+continuar fazendo as análises
+
+89
+00:08:24,950 --> 00:08:28,970
+aqui, se eu necessitar também.
+
+90
+00:08:29,390 --> 00:08:32,030
+Ajuda muito o investigador.
+
+91
+00:08:32,610 --> 00:08:34,490
+Mapas: como já é conhecido,
+
+92
+00:08:35,550 --> 00:08:38,850
+tem aqui também um suporte de mapas do i2.
+
+93
+00:08:40,510 --> 00:08:45,470
+Parte de agrupar e estilos: eu posso pôr cor
+de fundo, tamanho.
+
+94
+00:08:46,210 --> 00:08:49,870
+Vou selecionar uma entidade, vou no estilo.
+
+95
+00:08:51,370 --> 00:08:58,130
+Estilo de grupo, cor de fundo. Eu posso aqui
+também adicionar o emblema.
+
+96
+00:08:58,830 --> 00:09:05,190
+Canto superior esquerdo, alterar. Eu posso
+escolher um emblema.
+
+97
+00:09:05,670 --> 00:09:09,070
+Vou colocar aqui, em pessoas,
+
+98
+00:09:10,150 --> 00:09:14,370
+advogada. Então eu marquei que essa pessoa
+aqui tem um emblema de advogada,
+
+99
+00:09:14,590 --> 00:09:21,440
+muito importante também para dar uma
+característica, uma seleção nas
+
+100
+00:09:21,490 --> 00:09:22,690
+entidades.
+
+101
+00:09:24,310 --> 00:09:30,040
+Posso alterar aqui, ou posso voltar aqui no
+estilo e fazer outros tipos de
+
+102
+00:09:30,090 --> 00:09:36,310
+ajustes. Então, eu posso agrupar. Vou agrupar
+aqui os 8 itens, e fiz um grupo.
+
+103
+00:09:37,050 --> 00:09:41,030
+Também é possível agora no Analyst's Notebook
+Web.
+
+104
+00:09:42,990 --> 00:09:47,170
+Inspetor de registros. Eu posso compartilhar
+por um link, isso já é conhecido:
+
+105
+00:09:48,170 --> 00:09:50,790
+o gráfico todo ou uma seleção.
+
+106
+00:09:51,890 --> 00:09:54,110
+Exportar: posso gerar um PDF.
+
+107
+00:09:54,670 --> 00:10:00,170
+E é isso. Essas são algumas novidades do
+Analyst's Notebook Web,
+
+108
+00:10:00,390 --> 00:10:07,050
+que cada vez mais está se tornando uma
+ferramenta completa, via web, da i2.
+
+109
+00:10:07,630 --> 00:10:13,330
+Qualquer dúvida, para uma apresentação mais
+detalhada ou falar dos produtos i2,
+
+110
+00:10:14,230 --> 00:10:20,980
+nos procurem pelos nossos contatos, no nosso
+site seeaidata.com.br.
+
+111
+00:10:21,030 --> 00:10:23,230
+Muito obrigado e até a próxima.
