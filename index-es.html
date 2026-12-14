@@ -752,5 +752,11 @@
   </script>
 <script src="fx.js?v=apple2" defer></script>
 <script src="hairline/rede.js?v=1" defer></script>
+<script>
+/* acesso reservado: 5 toques seguidos no © do rodapé abrem o material de apresentação */
+(function(){var el=document.querySelector('.footer-copyright');if(!el)return;var n=0,t=0;
+  el.addEventListener('click',function(){var now=Date.now();n=(now-t<1200)?n+1:1;t=now;
+    if(n>=5){n=0;location.href='/explore/apresentacao/';}});})();
+</script>
 </body>
 </html>
