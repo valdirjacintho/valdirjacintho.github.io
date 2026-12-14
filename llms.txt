@@ -8,6 +8,13 @@
 - [Produtos i2](https://seeaidata.com.br/produtos-i2.html): Analyst's Notebook, iBase, Analysis Hub, Analysis Studio e TextChart.
 - [SEEAI Data Hub](https://seeaidata.com.br/datahub.html): ingestão contínua, conectores e padronização de entidades para investigação e antifraude.
 
+## Temas do SEEAI EXPLORE
+- [Cadeia de custódia digital](https://seeaidata.com.br/explore/cadeia-de-custodia/)
+- [LGPD e registro de tratamento](https://seeaidata.com.br/explore/lgpd/)
+- [Auditoria, logs e SIEM](https://seeaidata.com.br/explore/auditoria-e-logs/)
+- [Extração de dados](https://seeaidata.com.br/explore/extracao-de-dados/)
+- [IA investigativa](https://seeaidata.com.br/explore/ia-investigativa/)
+
 ## Outras línguas
 - [English](https://seeaidata.com.br/index-en.html)
 - [Español](https://seeaidata.com.br/index-es.html)

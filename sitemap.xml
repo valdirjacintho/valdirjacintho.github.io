@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://seeaidata.com.br/explore/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
   </url>
@@ -84,5 +84,30 @@
     <lastmod>2026-12-13</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/cadeia-de-custodia/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/lgpd/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/auditoria-e-logs/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/extracao-de-dados/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/ia-investigativa/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>

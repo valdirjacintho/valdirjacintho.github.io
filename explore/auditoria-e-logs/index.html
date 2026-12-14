@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logs de auditoria assinados e envio ao SIEM | SEEAI EXPLORE</title>
+<meta name="description" content="Trilha de auditoria com corrente de hashes e selos assinados, envio de logs ao SIEM (syslog, CEF, JSON), acesso por contexto, SSO e segundo fator.">
+<meta name="keywords" content="logs de auditoria, trilha de auditoria, auditoria assinada, SIEM, syslog RFC 5424, CEF, Splunk, QRadar, Sentinel, acesso por contexto, SSO SAML OpenID Connect">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="canonical" href="https://seeaidata.com.br/explore/auditoria-e-logs/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Logs de auditoria assinados e envio ao SIEM | SEEAI EXPLORE">
+<meta property="og:description" content="Trilha de auditoria com corrente de hashes e selos assinados, envio de logs ao SIEM (syslog, CEF, JSON), acesso por contexto, SSO e segundo fator.">
+<meta property="og:url" content="https://seeaidata.com.br/explore/auditoria-e-logs/">
+<meta property="og:image" content="https://seeaidata.com.br/explore/img/og-explore.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/seeai-logo-128.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<style>
+:root{--bg:#050d1f;--card:#0a1830;--line:rgba(255,255,255,.09);--txt:#c4d1e6;--muted:#8597b3;--accent:#1ea4ff;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.65 "IBM Plex Sans",system-ui,sans-serif;}
+a{color:var(--accent)}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 1.25rem;background:rgba(5,13,31,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:.55rem;color:#fff;text-decoration:none;font-weight:600;letter-spacing:.02em}
+.brand img{width:28px;height:28px}
+.cta{display:inline-block;background:var(--accent);color:#04121f;text-decoration:none;font-weight:600;padding:.55rem 1rem;border-radius:10px;font-size:.92rem;transition:transform .1s ease-out}
+.cta:active{transform:scale(.97)}
+main{max-width:860px;margin:0 auto;padding:2.2rem 1.25rem 3rem}
+.crumbs{font-size:.84rem;color:var(--muted);margin:0 0 1.2rem}
+.crumbs a{color:var(--muted)}
+h1{font-family:Oswald,"IBM Plex Sans",sans-serif;font-weight:600;color:#fff;font-size:clamp(2rem,4.6vw,3rem);line-height:1.12;letter-spacing:-.01em;margin:0 0 1rem}
+.lead{font-size:1.18rem;color:#dbe5f3;margin:0 0 1.6rem}
+h2{color:#fff;font-size:1.45rem;line-height:1.25;letter-spacing:-.015em;margin:2.4rem 0 .7rem}
+ul,ol{padding-left:1.25rem} li{margin:.35rem 0} li::marker{color:var(--accent)}
+strong{color:#fff;font-weight:600}
+figure{margin:1.6rem 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-size:.85rem;color:var(--muted);padding:.6rem .9rem}
+.note{font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.8rem;margin-top:1.6rem}
+.faq details{border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;margin:.6rem 0;background:var(--card)}
+.faq summary{cursor:pointer;color:#fff;font-weight:600}
+.faq details p{margin:.6rem 0 0}
+.box{margin:2.6rem 0 0;padding:1.4rem;border:1px solid rgba(30,164,255,.35);border-radius:14px;background:rgba(30,164,255,.05)}
+.box h2{margin-top:0}
+.related{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0 0;padding:0;list-style:none}
+.related a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;color:var(--txt);text-decoration:none;font-size:.9rem}
+.related a:hover{border-color:var(--accent);color:#fff}
+footer{border-top:1px solid var(--line);padding:1.4rem 1.25rem;text-align:center;font-size:.85rem;color:var(--muted)}
+footer a{color:var(--muted)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.cta:active{transform:none}}
+@media (prefers-reduced-transparency:reduce){.top{background:#050d1f;-webkit-backdrop-filter:none;backdrop-filter:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://seeaidata.com.br/explore/auditoria-e-logs/", "url": "https://seeaidata.com.br/explore/auditoria-e-logs/", "name": "Logs de auditoria assinados e envio ao SIEM | SEEAI EXPLORE", "description": "Trilha de auditoria com corrente de hashes e selos assinados, envio de logs ao SIEM (syslog, CEF, JSON), acesso por contexto, SSO e segundo fator.", "inLanguage": "pt-BR", "isPartOf": {"@type": "WebSite", "name": "SEEAI", "url": "https://seeaidata.com.br/"}, "about": {"@type": "SoftwareApplication", "name": "SEEAI EXPLORE", "url": "https://seeaidata.com.br/explore/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SEEAI", "item": "https://seeaidata.com.br/"}, {"@type": "ListItem", "position": 2, "name": "SEEAI EXPLORE", "item": "https://seeaidata.com.br/explore/"}, {"@type": "ListItem", "position": 3, "name": "Auditoria, logs e SIEM", "item": "https://seeaidata.com.br/explore/auditoria-e-logs/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que é auditoria assinada?", "acceptedAnswer": {"@type": "Answer", "text": "É uma trilha de auditoria em que cada registro entra numa corrente de hashes e recebe selos com assinatura digital, o que permite detectar qualquer alteração."}}, {"@type": "Question", "name": "Quais formatos o Explore envia ao SIEM?", "acceptedAnswer": {"@type": "Answer", "text": "Syslog (RFC 5424, com TLS opcional), Elastic/OpenSearch ou HTTP, em JSON ou CEF."}}, {"@type": "Question", "name": "E se o SIEM ficar fora do ar?", "acceptedAnswer": {"@type": "Answer", "text": "O Explore guarda os eventos e reenvia quando o SIEM voltar."}}]}]}</script>
+<script defer src="/analytics.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="/explore/"><img src="/img/seeai-logo-128.webp" alt="" width="28" height="28">SEEAI EXPLORE</a><a class="cta" href="/explore/#contato">Agendar demonstração</a></header>
+<main>
+<p class="crumbs"><a href="/">SEEAI</a> › <a href="/explore/">SEEAI EXPLORE</a> › Auditoria, logs e SIEM</p>
+<h1>Auditoria assinada e logs no seu SIEM</h1>
+<p class="lead">Toda ação no SEEAI EXPLORE fica registrada numa trilha de auditoria assinada, que pode seguir em tempo real para o SIEM da sua organização.</p>
+
+<h2>Auditoria assinada</h2><p>Corrente de hashes (SHA-256) e selos com assinatura digital (Ed25519). "Verificar agora" mostra na tela se a auditoria está íntegra, e um pacote verificável vai para o auditor ou perito, que confere sem depender do Explore.</p><h2>Logs no SIEM</h2><p>Envio contínuo da auditoria por syslog (RFC 5424, com TLS opcional), Elastic/OpenSearch ou HTTP, em JSON ou CEF. Se o SIEM cair, o Explore guarda os eventos e reenvia depois. Compatível, por exemplo, com Splunk, QRadar, Sentinel e Elastic.</p><h2>O que o administrador consulta</h2><p>Quem entrou e quando, em qual conector pesquisou, qual valor consultou, de qual entidade partiu uma expansão e o que foi importado. Cada evento pode ser aberto em detalhe.</p><h2>Acesso por contexto</h2><p>Além de quem é a pessoa, o Explore verifica quando e de onde ela entra. Fora do horário e das redes normais, a regra recusa a entrada, esconde o que é sigiloso ("••• restrito") ou pede o código do celular. Vale também para o assistente de IA e para o MCP, com liberações de até 90 dias e "Simular" antes de ativar.</p><h2>Login e sessão</h2><p>Login corporativo por Active Directory ou OpenLDAP, SSO por OpenID Connect e SAML, segundo fator por aplicativo no celular e política de segurança do navegador.</p>
+
+<section class="faq" aria-labelledby="faq-t"><h2 id="faq-t">Perguntas frequentes</h2><details><summary>O que é auditoria assinada?</summary><p>É uma trilha de auditoria em que cada registro entra numa corrente de hashes e recebe selos com assinatura digital, o que permite detectar qualquer alteração.</p></details><details><summary>Quais formatos o Explore envia ao SIEM?</summary><p>Syslog (RFC 5424, com TLS opcional), Elastic/OpenSearch ou HTTP, em JSON ou CEF.</p></details><details><summary>E se o SIEM ficar fora do ar?</summary><p>O Explore guarda os eventos e reenvia quando o SIEM voltar.</p></details></section>
+<section class="box"><h2>Veja o SEEAI EXPLORE funcionando</h2><p>Assista à demonstração completa ou fale com a equipe para ver a plataforma com o seu cenário.</p><p><a class="cta" href="/explore/#demo">Assistir à demonstração</a> &nbsp; <a href="/explore/#contato">Falar com a equipe</a></p></section>
+<h2>Outros temas do SEEAI EXPLORE</h2><ul class="related"><li><a href="/explore/cadeia-de-custodia/">Cadeia de custódia digital</a></li><li><a href="/explore/lgpd/">LGPD e registro de tratamento</a></li><li><a href="/explore/extracao-de-dados/">Extração de dados</a></li><li><a href="/explore/ia-investigativa/">IA investigativa</a></li></ul>
+</main>
+<footer><a href="/explore/">SEEAI EXPLORE</a> · <a href="/">SEEAI DATA</a> · <a href="https://www.youtube.com/@seeaidata">YouTube</a></footer>
+</body>
+</html>
