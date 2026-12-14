@@ -1,5 +1,5 @@
 /* Mensagem de fim de ano da SEEAI.
-   - Só aparece entre 15/12 e 06/01, uma vez por visitante (fecha no X, no Esc ou clicando fora).
+   - Só aparece entre 10/12 e 06/01, uma vez por visitante (fecha no X, no Esc ou clicando fora).
    - Não altera o layout: fica por cima, sem empurrar nada.
    - Estilo: data-estilo="faixa" | "cartao" | "abertura" na tag <script>. "abertura" vira "cartao" no celular.
    - Prévia fora da data: ?festas=faixa|cartao|abertura */
@@ -7,7 +7,7 @@
   var s = document.currentScript, q = location.search.match(/[?&]festas=(\w+)/);
   var estilo = q ? q[1] : (s && s.getAttribute('data-estilo')) || 'cartao';
   var hoje = new Date(), m = hoje.getMonth(), d = hoje.getDate();
-  var temporada = (m === 11 && d >= 15) || (m === 0 && d <= 6);
+  var temporada = (m === 11 && d >= 10) || (m === 0 && d <= 6);
   var ano = m === 11 ? hoje.getFullYear() : hoje.getFullYear() - 1, chave = 'seeaiFestas' + ano;
   if (!q) { if (!temporada) return; try { if (localStorage.getItem(chave)) return; } catch (e) {} }
   if (estilo === 'abertura' && matchMedia('(max-width:760px)').matches) estilo = 'cartao';
