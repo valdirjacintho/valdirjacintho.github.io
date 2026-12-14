@@ -38,6 +38,9 @@ strong{color:#fff;font-weight:600}
 figure{margin:1.6rem 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
 figure img{display:block;width:100%;height:auto}
 figcaption{font-size:.85rem;color:var(--muted);padding:.6rem .9rem}
+.part{display:flex;align-items:center;justify-content:space-between;gap:1rem 1.4rem;flex-wrap:wrap;margin:0 0 1.6rem;padding:1rem 1.2rem;border:1px solid rgba(30,164,255,.4);border-radius:14px;background:rgba(30,164,255,.07)}
+.part p{margin:0;flex:1 1 320px;font-size:.98rem}
+.part .cta{white-space:nowrap}
 .note{font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.8rem;margin-top:1.6rem}
 .faq details{border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;margin:.6rem 0;background:var(--card)}
 .faq summary{cursor:pointer;color:#fff;font-weight:600}
@@ -62,6 +65,7 @@ footer a{color:var(--muted)}
 <p class="crumbs"><a href="/">SEEAI</a> › <a href="/explore/">SEEAI EXPLORE</a> › Extração de dados</p>
 <h1>Extração de dados para investigação, com a origem de cada informação</h1>
 <p class="lead">O Estúdio de Importação do SEEAI EXPLORE lê pastas inteiras de documentos, planilhas, imagens, e-mails e extrações, propõe entidades e vínculos e guarda de onde saiu cada um: o arquivo, a página e o método de leitura.</p>
+<aside class="part"><p>Este recurso faz parte do <strong>SEEAI EXPLORE</strong>, a plataforma de inteligência investigativa. Conheça a plataforma completa e veja este recurso funcionando.</p><a class="cta" href="/explore/#importacao-documentos">Ver na plataforma completa</a></aside>
 <figure><img src="/explore/img/20261204/04-ocr-pagina-do-documento.png" alt="Do telefone à página do PDF: a referência identifica a página e a leitura por OCR" loading="lazy" width="1920" height="1080"><figcaption>Do telefone à página do PDF: a referência identifica a página e a leitura por OCR. Tela real com dados fictícios.</figcaption></figure>
 <h2>O que o Explore lê</h2><ul><li><strong>Documentos</strong>: PDF, Word, ODT, RTF, PowerPoint, HTML e textos.</li><li><strong>Imagens e digitalizações</strong> com OCR em português, inclusive TIFF de várias páginas.</li><li><strong>E-mails, conversas e contatos</strong>: EML, MSG, conversas exportadas do WhatsApp e vCard.</li><li><strong>Planilhas e bases</strong>: Excel, ODS, CSV, JSON, XML tabular e SQLite, com mapeamento salvo.</li><li><strong>Áudio e vídeo</strong> com transcrição.</li><li><strong>Lotes ZIP</strong> e extrações forenses, arquivo por arquivo.</li></ul><h2>O que é extraído</h2><p>O Estúdio identifica CPF, CNPJ, telefone, e-mail, placa e outras ocorrências, conforme o conteúdo e os tipos do gráfico. Registros de telefonia (CDR e exportações tipo SITTEL), RIF e extrações em UFDR são reconhecidos pelo leiaute, com prévia antes de entrar no gráfico.</p><h2>Origem de cada dado</h2><p>Cada entidade e cada vínculo guardam o arquivo e a página de onde vieram, e se a leitura foi por OCR. Do gráfico, o analista volta à linha da planilha ou à página do PDF. O reconhecimento acontece no próprio ambiente do Explore, e o servidor descarta as cópias temporárias ao fim da leitura.</p><h2>Também das bases da organização</h2><p>O Estúdio de integração liga o Explore a PostgreSQL, MySQL, SQL Server, Oracle, APIs e planilhas, sem programação. Só leitura, com a origem registrada.</p>
 

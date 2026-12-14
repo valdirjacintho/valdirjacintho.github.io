@@ -38,6 +38,9 @@ strong{color:#fff;font-weight:600}
 figure{margin:1.6rem 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
 figure img{display:block;width:100%;height:auto}
 figcaption{font-size:.85rem;color:var(--muted);padding:.6rem .9rem}
+.part{display:flex;align-items:center;justify-content:space-between;gap:1rem 1.4rem;flex-wrap:wrap;margin:0 0 1.6rem;padding:1rem 1.2rem;border:1px solid rgba(30,164,255,.4);border-radius:14px;background:rgba(30,164,255,.07)}
+.part p{margin:0;flex:1 1 320px;font-size:.98rem}
+.part .cta{white-space:nowrap}
 .note{font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.8rem;margin-top:1.6rem}
 .faq details{border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;margin:.6rem 0;background:var(--card)}
 .faq summary{cursor:pointer;color:#fff;font-weight:600}
@@ -62,6 +65,7 @@ footer a{color:var(--muted)}
 <p class="crumbs"><a href="/">SEEAI</a> › <a href="/explore/">SEEAI EXPLORE</a> › Auditoria, logs e SIEM</p>
 <h1>Auditoria assinada e logs no seu SIEM</h1>
 <p class="lead">Toda ação no SEEAI EXPLORE fica registrada numa trilha de auditoria assinada, que pode seguir em tempo real para o SIEM da sua organização.</p>
+<aside class="part"><p>Este recurso faz parte do <strong>SEEAI EXPLORE</strong>, a plataforma de inteligência investigativa. Conheça a plataforma completa e veja este recurso funcionando.</p><a class="cta" href="/explore/#seguranca">Ver na plataforma completa</a></aside>
 
 <h2>Auditoria assinada</h2><p>Corrente de hashes (SHA-256) e selos com assinatura digital (Ed25519). "Verificar agora" mostra na tela se a auditoria está íntegra, e um pacote verificável vai para o auditor ou perito, que confere sem depender do Explore.</p><h2>Logs no SIEM</h2><p>Envio contínuo da auditoria por syslog (RFC 5424, com TLS opcional), Elastic/OpenSearch ou HTTP, em JSON ou CEF. Se o SIEM cair, o Explore guarda os eventos e reenvia depois. Compatível, por exemplo, com Splunk, QRadar, Sentinel e Elastic.</p><h2>O que o administrador consulta</h2><p>Quem entrou e quando, em qual conector pesquisou, qual valor consultou, de qual entidade partiu uma expansão e o que foi importado. Cada evento pode ser aberto em detalhe.</p><h2>Acesso por contexto</h2><p>Além de quem é a pessoa, o Explore verifica quando e de onde ela entra. Fora do horário e das redes normais, a regra recusa a entrada, esconde o que é sigiloso ("••• restrito") ou pede o código do celular. Vale também para o assistente de IA e para o MCP, com liberações de até 90 dias e "Simular" antes de ativar.</p><h2>Login e sessão</h2><p>Login corporativo por Active Directory ou OpenLDAP, SSO por OpenID Connect e SAML, segundo fator por aplicativo no celular e política de segurança do navegador.</p>
 

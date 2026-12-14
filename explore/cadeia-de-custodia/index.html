@@ -38,6 +38,9 @@ strong{color:#fff;font-weight:600}
 figure{margin:1.6rem 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
 figure img{display:block;width:100%;height:auto}
 figcaption{font-size:.85rem;color:var(--muted);padding:.6rem .9rem}
+.part{display:flex;align-items:center;justify-content:space-between;gap:1rem 1.4rem;flex-wrap:wrap;margin:0 0 1.6rem;padding:1rem 1.2rem;border:1px solid rgba(30,164,255,.4);border-radius:14px;background:rgba(30,164,255,.07)}
+.part p{margin:0;flex:1 1 320px;font-size:.98rem}
+.part .cta{white-space:nowrap}
 .note{font-size:.84rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.8rem;margin-top:1.6rem}
 .faq details{border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;margin:.6rem 0;background:var(--card)}
 .faq summary{cursor:pointer;color:#fff;font-weight:600}
@@ -62,6 +65,7 @@ footer a{color:var(--muted)}
 <p class="crumbs"><a href="/">SEEAI</a> › <a href="/explore/">SEEAI EXPLORE</a> › Cadeia de custódia digital</p>
 <h1>Cadeia de custódia digital: prove que a evidência não mudou</h1>
 <p class="lead">O SEEAI EXPLORE guarda cada arquivo recebido como prova com hash SHA-256, num dossiê com diário encadeado. Você mostra de onde veio cada dado, quem mexeu e quando, do recebimento ao relatório.</p>
+<aside class="part"><p>Este recurso faz parte do <strong>SEEAI EXPLORE</strong>, a plataforma de inteligência investigativa. Conheça a plataforma completa e veja este recurso funcionando.</p><a class="cta" href="/explore/#nv-custodia-detalhe">Ver na plataforma completa</a></aside>
 <figure><img src="/explore/img/novo/14_custodia.png" alt="Dossiê de custódia do SEEAI EXPLORE com hash por arquivo e diário íntegro" loading="lazy" width="1600" height="849"><figcaption>Dossiê de custódia do SEEAI EXPLORE com hash por arquivo e diário íntegro. Tela real com dados fictícios.</figcaption></figure>
 <h2>Por que a cadeia de custódia digital importa</h2><p>A cadeia de custódia foi disciplinada no Código de Processo Penal pela Lei 13.964/2019 (arts. 158-A a 158-F). Para vestígios digitais, documentar cada etapa e conferir a integridade do arquivo é o que sustenta a prova diante de questionamentos.</p><p>No Explore, essa documentação nasce junto com a análise: o mesmo arquivo que alimenta o gráfico é o que fica guardado e conferível.</p><h2>O que o Explore registra</h2><ul><li><strong>Hash SHA-256 por arquivo</strong>, calculado ao guardar a prova no servidor.</li><li><strong>Dossiê por caso ou número de processo</strong>, com o selo "Diário íntegro".</li><li><strong>Diário encadeado</strong> que não aceita alteração nem exclusão: cada abertura, importação e processamento fica registrado.</li><li><strong>Conferência</strong> que responde "conferido" ou "divergente" para qualquer arquivo.</li><li><strong>Termo e pacote de entrega</strong> com os originais e um verificador que responde "PACOTE ÍNTEGRO".</li><li><strong>Prazo de retenção</strong>: o descarte é recusado dentro do prazo.</li></ul><h2>Lacre lógico</h2><p>O pacote pode ser cifrado (AES-256) e assinado digitalmente (Ed25519). Um verificador independente confere a assinatura, o pacote só abre no servidor que o emitiu e um único byte alterado já aparece como violação.</p><h2>Custódia avançada, sob demanda</h2><p>Para quem contratar: registro de <strong>posse</strong> (quem está com cada evidência e cada passagem de mão), <strong>vestígios físicos</strong> na mesma cadeia dos arquivos e <strong>carimbo de tempo</strong> em cada registro.</p>
 
