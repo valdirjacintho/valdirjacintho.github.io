@@ -22,10 +22,11 @@
 
   /* árvore feita de vínculos (os nós acendem uma vez, em sequência) */
   function arvore(w, h) {
-    var rows = 6, N = [], E = [], i, j, r, k;
+    var rows = 8, N = [], E = [], i, j, r, k, seed = 7;
+    function rnd() { seed = (seed * 9301 + 49297) % 233280; return seed / 233280 - 0.5; }
     for (r = 0; r < rows; r++) {
-      var t = (r + 1) / rows, y = h * (0.14 + 0.72 * t), half = w * 0.38 * t, n = r + 1;
-      for (k = 0; k < n; k++) N.push([w / 2 + (n > 1 ? -half + 2 * half * k / (n - 1) : 0), y]);
+      var t = (r + 1) / rows, y = h * (0.12 + 0.74 * t), half = h * 0.40 * t, n = r + 1;
+      for (k = 0; k < n; k++) N.push([w / 2 + (n > 1 ? -half + 2 * half * k / (n - 1) : 0) + (r ? rnd() * h * 0.05 : 0), y + (r ? rnd() * h * 0.03 : 0)]);
     }
     for (i = 1; i < N.length; i++) {
       var best = [], dd;
@@ -34,9 +35,10 @@
       E.push([i, best[0][1]]); if (best[1]) E.push([i, best[1][1]]);
     }
     var o = '<svg class="sf-tree" viewBox="0 0 ' + w + ' ' + h + '" aria-hidden="true">';
-    E.forEach(function (e, n) { var a = N[e[0]], b = N[e[1]]; o += '<line class="fl" style="animation-delay:' + (0.15 + n * 0.025).toFixed(2) + 's" x1="' + a[0].toFixed(1) + '" y1="' + a[1].toFixed(1) + '" x2="' + b[0].toFixed(1) + '" y2="' + b[1].toFixed(1) + '"/>'; });
-    var reds = { 4: 1, 8: 1, 13: 1, 17: 1 };
-    N.forEach(function (p, n) { if (n) o += '<circle class="fn' + (reds[n] ? ' r' : '') + '" style="animation-delay:' + (0.3 + n * 0.05).toFixed(2) + 's" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="' + (reds[n] ? 3.4 : 2.8) + '"/>'; });
+    E.forEach(function (e, n) { var a = N[e[0]], b = N[e[1]]; o += '<line class="fl" style="animation-delay:' + (0.15 + n * 0.012).toFixed(2) + 's" x1="' + a[0].toFixed(1) + '" y1="' + a[1].toFixed(1) + '" x2="' + b[0].toFixed(1) + '" y2="' + b[1].toFixed(1) + '"/>'; });
+    var reds = { 4: 1, 9: 1, 14: 1, 22: 1, 31: 1 };
+    o += '<line class="fl" style="animation-delay:.1s" x1="' + w / 2 + '" y1="' + (h * 0.87).toFixed(1) + '" x2="' + w / 2 + '" y2="' + (h * 0.97).toFixed(1) + '"/>';
+    N.forEach(function (p, n) { if (n) o += '<circle class="fn' + (reds[n] ? ' r' : '') + '" style="animation-delay:' + (0.3 + n * 0.028).toFixed(2) + 's" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="' + (reds[n] ? 3.2 : 2.6) + '"/>'; });
     var x = N[0][0], y = N[0][1], R = 9, pts = [];
     for (k = 0; k < 10; k++) { var rr = k % 2 ? R * 0.42 : R; pts.push((x + rr * Math.sin(k * Math.PI / 5)).toFixed(1) + ',' + (y - rr * Math.cos(k * Math.PI / 5)).toFixed(1)); }
     o += '<polygon class="fs" points="' + pts.join(' ') + '"/>';
@@ -62,12 +64,12 @@
     '.sf-faixa .sf-x{top:50%;transform:translateY(-50%);width:28px;height:28px}.sf-faixa .sf-x:active{transform:translateY(-50%) scale(.94)}' +
     /* cartão */
     '.sf-cartao{position:fixed;right:22px;bottom:calc(22px + var(--sf-b,0px));z-index:9990;width:min(360px,calc(100vw - 28px));background:radial-gradient(ellipse 90% 70% at 70% 20%,var(--n2),var(--n));border:1px solid rgba(30,164,255,.22);border-radius:18px;padding:18px 22px 22px;box-shadow:0 24px 70px rgba(0,0,0,.55);animation:sfRise .6s cubic-bezier(.2,.8,.2,1) both}' +
-    '.sf-cartao .sf-tree{display:block;width:100%;height:150px;margin:0 0 8px}' +
-    '@media (max-width:760px){.sf-faixa{flex-wrap:wrap;gap:4px 10px;padding:10px 48px 10px 16px;justify-content:flex-start;font-size:13px}.sf-cartao{right:14px;left:14px;bottom:calc(14px + var(--sf-b,0px));width:auto}.sf-cartao .sf-tree{height:86px}.sf-cartao{padding:14px 18px 16px}.sf-cartao .sf-h{font-size:24px}.sf-cartao .sf-p{font-size:14px}}' +
+    '.sf-cartao .sf-tree{display:block;width:100%;height:210px;margin:0 0 6px}' +
+    '@media (max-width:760px){.sf-faixa{flex-wrap:wrap;gap:4px 10px;padding:10px 48px 10px 16px;justify-content:flex-start;font-size:13px}.sf-cartao{right:14px;left:14px;bottom:calc(14px + var(--sf-b,0px));width:auto}.sf-cartao .sf-tree{height:130px}.sf-cartao{padding:14px 18px 16px}.sf-cartao .sf-h{font-size:24px}.sf-cartao .sf-p{font-size:14px}}' +
     /* abertura */
     '.sf-veu{position:fixed;inset:0;z-index:9991;background:rgba(3,7,15,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);display:grid;place-items:center;padding:20px;animation:sfIn .4s ease both}' +
     '.sf-ab{position:relative;width:min(560px,100%);background:radial-gradient(ellipse 80% 60% at 50% 20%,#10264a,var(--n));border:1px solid rgba(30,164,255,.24);border-radius:22px;padding:28px 40px 34px;text-align:center;box-shadow:0 40px 120px rgba(0,0,0,.6);animation:sfRise .6s cubic-bezier(.2,.8,.2,1) .05s both}' +
-    '.sf-ab .sf-tree{display:block;width:100%;height:230px;margin:0 auto 6px}.sf-ab .sf-h{font-size:44px}.sf-ab .sf-p{font-size:17px;max-width:30em;margin-inline:auto}' +
+    '.sf-ab .sf-tree{display:block;width:100%;height:260px;margin:0 auto 6px}.sf-ab .sf-h{font-size:44px}.sf-ab .sf-p{font-size:17px;max-width:30em;margin-inline:auto}' +
     '.sf-ent{margin-top:22px;display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;border:1px solid var(--a);background:var(--a);color:#04121f;font:600 14px "IBM Plex Sans",sans-serif;cursor:pointer;transition:filter .15s,transform .1s}' +
     '.sf-ent:hover{filter:brightness(1.08)}.sf-ent:active{transform:scale(.97)}.sf-ent:focus-visible{outline:2px solid #fff;outline-offset:3px}' +
     '.sf-sai{animation:sfOut .28s ease forwards!important}@keyframes sfOut{to{opacity:0;transform:translateY(10px)}}' +
@@ -87,7 +89,7 @@
         '<button type="button" class="sf-ent">' + T.b + '</button></div></div>';
       box = wrap.firstChild;
     } else {
-      wrap.innerHTML = '<div class="sf-cartao">' + xbtn + arvore(320, 150) + '<p class="sf-k">' + T.k + '</p><h2 class="sf-h">' + T.h + '</h2><p class="sf-p">' + T.p + '</p><p class="sf-a">' + T.a + '</p></div>';
+      wrap.innerHTML = '<div class="sf-cartao">' + xbtn + arvore(320, 230) + '<p class="sf-k">' + T.k + '</p><h2 class="sf-h">' + T.h + '</h2><p class="sf-p">' + T.p + '</p><p class="sf-a">' + T.a + '</p></div>';
       box = wrap.firstChild;
     }
     document.body.appendChild(wrap);
