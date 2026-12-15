@@ -2314,6 +2314,15 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
 
 .int-sources{ list-style:none; padding:0; margin:1.4rem 0 0; display:flex; flex-wrap:wrap; gap:.5rem; }
 .int-sources li{ font-size:.85rem; color:#fff; border:1px solid rgba(255,255,255,.14); border-radius:8px; padding:.4rem .8rem; background:rgba(255,255,255,.03); }
+.int-cargas{ margin:2.4rem 0 0; padding:1.6rem 1.8rem; border:1px solid rgba(30,164,255,.28); border-radius:14px; background:rgba(30,164,255,.05); }
+.int-cargas h3{ margin:0 0 .5rem; font-size:1.25rem; }
+.int-cargas>p{ margin:0; max-width:62ch; }
+.int-cargas ul{ list-style:none; padding:0; margin:1.2rem 0 1rem; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:1rem; }
+.int-cargas li strong{ display:block; margin-bottom:.25rem; color:#1ea4ff; font-weight:600; }
+.int-cargas li span{ font-size:.92rem; opacity:.85; }
+.int-cargas .int-cargas-note{ font-size:.9rem; opacity:.75; }
+@media (max-width: 900px){ .int-cargas ul{ grid-template-columns:repeat(2, minmax(0,1fr)); } }
+@media (max-width: 560px){ .int-cargas ul{ grid-template-columns:1fr; } }
 .int-steps{ list-style:none; counter-reset:it; padding:0; margin:1.8rem 0 1.6rem; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:1rem; }
 .int-steps li{ counter-increment:it; position:relative; padding:1.1rem 1rem 1.1rem; border-top:2px solid rgba(30,164,255,.55); background:rgba(255,255,255,.02); border-radius:0 0 10px 10px; }
 .int-steps li::before{ content:counter(it); display:block; color:#1ea4ff; font-size:.85rem; margin-bottom:.4rem; font-variant-numeric:tabular-nums; }
@@ -3305,6 +3314,17 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
           <article class="ex-update-feature"><h3>No gráfico, para o analista</h3><p>O analista expande uma entidade pelas bases da organização ou digita um valor para consultar. O resultado entra como entidades e vínculos, ligados ao que já estava no gráfico.</p></article>
           <article class="ex-update-feature"><h3>Só leitura, com a origem registrada</h3><p>O Explore só lê as suas bases, nunca grava nelas. Cada dado trazido guarda de onde veio.</p></article>
         </div>
+        <div class="int-cargas" id="cargas-agendadas">
+          <h3>Cargas agendadas: as bases da organização dentro do Explore</h3>
+          <p>Em horário marcado, o Explore traz para a base da organização tudo o que uma consulta devolve. O analista pesquisa e expande sem consultar o sistema de origem a cada clique.</p>
+          <ul>
+            <li><strong>Só o que mudou</strong><span>Depois da primeira carga, as seguintes leem a partir do ponto em que a anterior parou.</span></li>
+            <li><strong>Sem duplicar</strong><span>A mesma pessoa, pelo CPF, é atualizada, não repetida; o valor anterior fica no histórico.</span></li>
+            <li><strong>Tudo ou nada</strong><span>Se a carga falhar, nada é gravado e a próxima recomeça do mesmo ponto.</span></li>
+            <li><strong>Simulação e registro</strong><span>Dá para rodar sem gravar e conferir; cada execução entra na auditoria.</span></li>
+          </ul>
+          <p class="int-cargas-note">Cada entidade e cada vínculo guarda quando foi criado, quando mudou pela última vez e qual carga o alterou.</p>
+        </div>
       </div>
     </section>
 
@@ -4172,6 +4192,10 @@ header.fx-hd.fx-glass{ box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 1px 0 rgb
           <div class="objection">
             <div class="objection-q">Conseguimos rastrear transações com criptoativos?</div>
             <div class="objection-a">Sim. O painel Criptoanálise segue o valor de uma carteira salto a salto, agrupa carteiras com provável mesmo dono e aponta padrões como descascamento, passagem rápida e fluxo circular, sobre as transações que estão no gráfico.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">O analista precisa consultar os nossos sistemas a cada clique?</div>
+            <div class="objection-a">Não. Com as cargas agendadas, o Explore traz em horário marcado o que uma consulta às bases da organização devolve, só lendo a origem. Depois disso, o analista pesquisa e expande dentro do Explore, e cada carga fica registrada na auditoria.</div>
           </div>
           <div class="objection">
             <div class="objection-q">Isso substitui as plataformas que já usamos?</div>
