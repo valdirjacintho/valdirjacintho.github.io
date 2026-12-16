@@ -130,7 +130,7 @@
      "name": "Quanto tempo leva uma implantação i2?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Um projeto de referência, com duas bases de dados, um conector i2 Connect e um modelo investigativo, leva cerca de 16 semanas. O cronograma final sai do levantamento."
+      "text": "Depende do escopo. O prazo é definido em reuniões com a organização e no levantamento: quantas bases serão integradas, o tamanho do modelo de dados (entidades, vínculos e propriedades), os conectores e integrações e o número de usuários."
      }
     },
     {
@@ -170,7 +170,7 @@
  ]
 }
   </script>
-  <link rel="stylesheet" href="implantacao-i2.css?v=1" />
+  <link rel="stylesheet" href="implantacao-i2.css?v=2" />
 </head>
 
 <body>
@@ -280,22 +280,18 @@
       <ol class="im-steps">
         <li class="im-step">
           <h3>Levantamento das bases</h3>
-          <p class="im-dur">4 semanas</p>
           <p class="text-body">Os consultores acessam as bases indicadas e mapeiam a estrutura, as entidades que entram nas investigações, o volume e as chaves de relacionamento. As áreas usuárias dizem o que precisam encontrar.</p>
         </li>
         <li class="im-step">
           <h3>Instalação dos produtos</h3>
-          <p class="im-dur">1 semana</p>
           <p class="text-body">Instalação dos componentes i2 na infraestrutura da organização, com testes de funcionalidade e de conectividade.</p>
         </li>
         <li class="im-step">
           <h3>Modelagem e desenvolvimento</h3>
-          <p class="im-dur">8 semanas</p>
           <p class="text-body">Desenho do modelo investigativo, processo de seleção e carga dos dados no i2, desenvolvimento dos conectores i2 Connect e das integrações com as bases mapeadas.</p>
         </li>
         <li class="im-step">
           <h3>Implantação e repasse</h3>
-          <p class="im-dur">3 semanas</p>
           <p class="text-body">Entrada em produção das cargas e conectores, testes de investigação e de relacionamento com os analistas e repasse técnico para a equipe fazer outras cargas.</p>
         </li>
       </ol>
@@ -303,15 +299,21 @@
 
     <!-- CRONOGRAMA -->
     <section class="section-large section-block alt1" id="cronograma">
-      <h2 class="section-title">Cronograma de referência</h2>
-      <p class="section-sub">16 semanas para um escopo de duas bases de dados, um conector i2 Connect e um modelo investigativo com 10 entidades e 7 vínculos. O cronograma de cada projeto sai do levantamento.</p>
-      <div class="im-gantt" role="img" aria-label="Cronograma de 16 semanas: levantamento nas semanas 1 a 4, instalação na 5, modelagem e desenvolvimento da 6 à 13, implantação da 14 à 16">
-        <div class="im-g-row im-g-head"><span class="im-g-lab">Semana</span><span class="im-g-track im-g-ticks"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span></span></div>
-          <div class="im-g-row"><span class="im-g-lab">Levantamento das bases</span><span class="im-g-track"><span class="im-g-bar" style="--s:1;--d:4" title="Semanas 1 a 4"></span></span></div>
-          <div class="im-g-row"><span class="im-g-lab">Instalação dos produtos</span><span class="im-g-track"><span class="im-g-bar" style="--s:5;--d:1" title="Semanas 5 a 5"></span></span></div>
-          <div class="im-g-row"><span class="im-g-lab">Modelagem e desenvolvimento</span><span class="im-g-track"><span class="im-g-bar" style="--s:6;--d:8" title="Semanas 6 a 13"></span></span></div>
-          <div class="im-g-row"><span class="im-g-lab">Implantação e repasse</span><span class="im-g-track"><span class="im-g-bar" style="--s:14;--d:3" title="Semanas 14 a 16"></span></span></div>
+      <h2 class="section-title">Cronograma do projeto</h2>
+      <p class="section-sub">Ilustração da sequência das fases. O prazo de cada projeto é definido em reuniões com a organização e no levantamento das bases, conforme o escopo.</p>
+      <div class="im-gantt" role="img" aria-label="Ilustração da sequência das fases: levantamento, instalação, modelagem e desenvolvimento, implantação e repasse">
+          <div class="im-g-row"><span class="im-g-lab">Levantamento das bases</span><span class="im-g-track"><span class="im-g-bar" style="--s:1;--d:4"></span></span></div>
+          <div class="im-g-row"><span class="im-g-lab">Instalação dos produtos</span><span class="im-g-track"><span class="im-g-bar" style="--s:5;--d:1"></span></span></div>
+          <div class="im-g-row"><span class="im-g-lab">Modelagem e desenvolvimento</span><span class="im-g-track"><span class="im-g-bar" style="--s:6;--d:8"></span></span></div>
+          <div class="im-g-row"><span class="im-g-lab">Implantação e repasse</span><span class="im-g-track"><span class="im-g-bar" style="--s:14;--d:3"></span></span></div>
       </div>
+      <h3 class="section-title small im-prazo-t">O que define o prazo</h3>
+      <ul class="list im-team">
+        <li>Quantidade de bases de dados a integrar</li>
+        <li>Tamanho do modelo de dados: entidades, vínculos e propriedades</li>
+        <li>Conectores i2 Connect e integrações com outros sistemas</li>
+        <li>Número de usuários e de áreas envolvidas</li>
+      </ul>
     </section>
 
     <!-- MODELO -->
@@ -385,7 +387,7 @@
       <div class="tr-faqs">
         <details class="tr-faq">
           <summary>Quanto tempo leva uma implantação i2?</summary>
-          <p class="text-body">Um projeto de referência, com duas bases de dados, um conector i2 Connect e um modelo investigativo, leva cerca de 16 semanas. O cronograma final sai do levantamento.</p>
+          <p class="text-body">Depende do escopo. O prazo é definido em reuniões com a organização e no levantamento: quantas bases serão integradas, o tamanho do modelo de dados (entidades, vínculos e propriedades), os conectores e integrações e o número de usuários.</p>
         </details>
         <details class="tr-faq">
           <summary>A equipe da organização consegue fazer outras cargas depois?</summary>

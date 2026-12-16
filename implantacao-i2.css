@@ -25,3 +25,4 @@
 .im-team{max-width:880px}
 @media (max-width:1024px){.im-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.im-steps{grid-template-columns:1fr}.im-g-row{grid-template-columns:1fr;gap:.35rem}.im-g-head .im-g-lab{display:none}}
+.im-prazo-t{margin-top:2.2rem}
