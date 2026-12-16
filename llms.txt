@@ -10,6 +10,10 @@
 - [Produtos i2](https://seeaidata.com.br/produtos-i2.html): Analyst's Notebook, iBase, Analysis Hub, Analysis Studio e TextChart.
 - [SEEAI Data Hub](https://seeaidata.com.br/datahub.html): ingestão contínua, conectores e padronização de entidades para investigação e antifraude.
 
+## Perfis externos
+- [SEEAI EXPLORE no G2](https://www.g2.com/products/seeai-explore/reviews): perfil e avaliações do SEEAI EXPLORE.
+- [YouTube @seeaidata](https://www.youtube.com/@seeaidata): vídeos do SEEAI EXPLORE e das soluções i2.
+
 ## Guias
 - [Análise de vínculos: o que é, como funciona e ferramentas](https://seeaidata.com.br/analise-de-vinculos.html): definição de análise de vínculos (link analysis), usos em fraude, PLD/FT, investigação criminal e compliance, etapas, técnicas, exemplo e ferramentas.
 
