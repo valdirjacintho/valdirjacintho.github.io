@@ -300,10 +300,11 @@
  ]
 }
   </script>
-  <link rel="stylesheet" href="treinamento-i2.css?v=1" />
+  <link rel="stylesheet" href="treinamento-i2.css?v=3" />
 </head>
 
 <body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <!-- Cookie Consent -->
 <div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies">
   <p>
@@ -316,7 +317,7 @@
   </div>
 </div>
   <!-- Fundo animado -->
-  <canvas id="network-bg"></canvas>
+  <canvas id="network-bg" aria-hidden="true"></canvas>
 
   <div class="content-wrapper">
 
@@ -391,8 +392,9 @@
     </header>
 
     <!-- HERO -->
+    <main id="conteudo">
     <section class="section-large section-block alt1" id="top">
-      <h1 class="section-title">Treinamento i2: Analyst's Notebook, iBase e Analysis Hub</h1>
+      <h1 class="section-title">Treinamento i2: Analyst’s Notebook, iBase e Analysis Hub</h1>
       <p class="section-sub">
         Cursos em português para analistas, investigadores e equipes de TI, conduzidos pelos consultores
         da SEEAI, parceira oficial i2 Group. Do primeiro diagrama à implantação do i2 Analyze e de conectores.
@@ -432,11 +434,11 @@
     <!-- CURSOS -->
     <section class="section-large section-block alt1" id="cursos">
       <h2 class="section-title">Cursos</h2>
-      <p class="section-sub">Escolha pelo papel na equipe. Analistas começam pelo Analyst's Notebook; quem administra bases faz o iBase; TI e arquitetura seguem pelo Analysis Hub e pelo i2 Connect.</p>
+      <p class="section-sub">Escolha pelo papel na equipe. Analistas começam pelo Analyst’s Notebook; quem administra bases faz o iBase; TI e arquitetura seguem pelo Analysis Hub e pelo i2 Connect.</p>
       <div class="tr-courses">
       <article class="tr-course" id="analysts-notebook">
         <div class="tr-course-head">
-          <h3>i2 Analyst&#x27;s Notebook</h3>
+          <h3>i2 Analyst’s Notebook</h3>
           <span class="tr-hours">20 horas</span>
         </div>
         <p class="tr-for">Analistas e investigadores</p>
@@ -453,15 +455,15 @@
       </article>
       <article class="tr-course" id="analysis-studio">
         <div class="tr-course-head">
-          <h3>Analysis Studio (Analyst&#x27;s Notebook Premium)</h3>
+          <h3>Analysis Studio (Analyst’s Notebook Premium)</h3>
           <span class="tr-hours">25 horas</span>
         </div>
         <p class="tr-for">Analistas que trabalham com repositório compartilhado</p>
-        <p class="text-body">Todo o conteúdo do Analyst&#x27;s Notebook, mais o trabalho conectado ao repositório do i2 Analyze e a fontes externas.</p>
+        <p class="text-body">Todo o conteúdo do Analyst’s Notebook, mais o trabalho conectado ao repositório do i2 Analyze e a fontes externas.</p>
         <details class="tr-details">
           <summary>Conteúdo do curso</summary>
           <ul class="list">
-          <li><strong>Base do Analyst&#x27;s Notebook.</strong> Diagramas, linha do tempo e importação de dados, como no curso de 20 horas.</li>
+          <li><strong>Base do Analyst’s Notebook.</strong> Diagramas, linha do tempo e importação de dados, como no curso de 20 horas.</li>
           <li><strong>Repositório i2 Analyze.</strong> Conexão ao Local Information Store, procura rápida, pesquisa visual, expansão e atualização de dados.</li>
           <li><strong>Pesquisas externas.</strong> Uso de conectores do i2 Connect e expansão de informações a partir deles.</li>
           <li><strong>Colaboração.</strong> Compartilhamento de diagramas pelo i2 Share e uso do i2 Chart Store.</li>
@@ -479,7 +481,7 @@
           <summary>Conteúdo do curso</summary>
           <ul class="list">
           <li><strong>Usuário.</strong> Registros de entidade e ligação, folhas de dados, listas de códigos, importação, edição em série e união de entidades.</li>
-          <li><strong>Pesquisa e análise.</strong> Pesquisa de texto, pesquisas parametrizadas e com contagens, conjuntos, caminho entre entidades e diagramas no Analyst&#x27;s Notebook.</li>
+          <li><strong>Pesquisa e análise.</strong> Pesquisa de texto, pesquisas parametrizadas e com contagens, conjuntos, caminho entre entidades e diagramas no Analyst’s Notebook.</li>
           <li><strong>Designer.</strong> Criação da base, entidades, campos padrão e calculados, esquemas de nomenclatura, índices de pesquisa e templates.</li>
           <li><strong>Segurança e auditoria.</strong> Grupos, controle de acesso a dados e comandos, usuários administradores, auditoria e manutenção em SQL Server.</li>
           </ul>
@@ -514,7 +516,7 @@
           <ul class="list">
           <li><strong>Arquitetura.</strong> O i2 Analyze, o componente i2 Connect e os tipos de conectores.</li>
           <li><strong>Configuração e implantação.</strong> Configuração, modelo de dados do conector, etapas e pré-requisitos da implantação.</li>
-          <li><strong>Uso na investigação.</strong> Pesquisas externas no Analyst&#x27;s Notebook e complemento da análise com dados do conector.</li>
+          <li><strong>Uso na investigação.</strong> Pesquisas externas no Analyst’s Notebook e complemento da análise com dados do conector.</li>
           </ul>
         </details>
       </article>
@@ -550,8 +552,8 @@
       <h2 class="section-title">Perguntas frequentes</h2>
       <div class="tr-faqs">
         <details class="tr-faq">
-          <summary>Quanto tempo dura o curso de i2 Analyst&#x27;s Notebook?</summary>
-          <p class="text-body">O curso de i2 Analyst&#x27;s Notebook tem 20 horas. O Analysis Studio tem 25, o iBase 20, o Analysis Hub 30 e o i2 Connect 10 horas.</p>
+          <summary>Quanto tempo dura o curso de i2 Analyst’s Notebook?</summary>
+          <p class="text-body">O curso de i2 Analyst’s Notebook tem 20 horas. O Analysis Studio tem 25, o iBase 20, o Analysis Hub 30 e o i2 Connect 10 horas.</p>
         </details>
         <details class="tr-faq">
           <summary>O treinamento i2 é presencial ou online?</summary>
@@ -586,13 +588,15 @@
       </div>
     </section>
 
+    </main>
+
     <footer>
       <div class="footer-inner">
         <span class="footer-copyright">© <span id="year"></span> SEEAI · Consultoria & Inteligência Investigativa</span>
         <a class="footer-yt" href="https://www.youtube.com/@seeaidata" target="_blank" rel="noopener noreferrer" aria-label="Canal SEEAI no YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg><span>YouTube</span></a>
       </div>
       <div class="footer-partner">
-        <img src="img/Logoi2_2024_invertifo.png" alt="i2 Group" class="footer-i2-logo">
+        <img src="img/Logoi2_2024_invertifo.png" alt="i2 Group" class="footer-i2-logo" width="300" height="120" loading="lazy">
         <span class="footer-partner-label">Parceiro Oficial</span>
       </div>
     </footer>
@@ -688,7 +692,7 @@
 
       requestAnimationFrame(animate);
     }
-    animate();
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { ctx.fillStyle = "rgba(5, 13, 31, 1)"; ctx.fillRect(0, 0, canvas.width, canvas.height); } else { animate(); }
 
     /* ===== Mobile nav (drawer) ===== */
     (function () {

@@ -24,3 +24,6 @@
 @media (max-width:900px){.tr-courses{grid-template-columns:1fr}.tr-course:last-child:nth-child(odd){grid-column:auto}.tr-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.tr-details summary::after,.tr-faq summary::after{transition:none}}
 #requisitos .two-column h3.section-title.small{margin-top:.6rem}
+:root{color-scheme:dark}
+.skip-link{position:absolute;left:1rem;top:-100px;z-index:1000;background:var(--accent);color:var(--accent-ink);padding:.6rem 1rem;font-weight:600;border-radius:6px}
+.skip-link:focus{top:1rem}
