@@ -5,6 +5,7 @@
 ## Produtos e serviços
 - [SEEAI EXPLORE](https://seeaidata.com.br/explore/): plataforma brasileira de IA investigativa para análise de vínculos em 2D e 3D, importação de documentos e tabelas (inclusive Parquet), conectores, integração com as bases da organização (com cargas agendadas), criptoanálise (seguir o dinheiro entre carteiras), casos, cadeia de custódia, relatórios e registro de tratamento da LGPD. O assistente de IA roda no servidor do próprio Explore.
 - [Consultoria i2](https://seeaidata.com.br/consultoria-i2.html): implantação, integração, treinamento e sustentação do ecossistema i2.
+- [Treinamento i2](https://seeaidata.com.br/treinamento-i2.html): cursos em português de i2 Analyst's Notebook (20 h), Analysis Studio (25 h), iBase (20 h), Analysis Hub (30 h) e i2 Connect (10 h), presenciais ou online.
 - [Produtos i2](https://seeaidata.com.br/produtos-i2.html): Analyst's Notebook, iBase, Analysis Hub, Analysis Studio e TextChart.
 - [SEEAI Data Hub](https://seeaidata.com.br/datahub.html): ingestão contínua, conectores e padronização de entidades para investigação e antifraude.
 

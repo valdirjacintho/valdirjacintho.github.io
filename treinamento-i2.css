@@ -1,0 +1,26 @@
+/* Página Treinamento i2 */
+.tr-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:0 0 1.8rem;max-width:880px}
+.tr-facts div{background:var(--bg-2);padding:.9rem 1.1rem}
+.tr-facts dt{font-size:.82rem;color:var(--faint)}
+.tr-facts dd{font-family:var(--fd);font-size:1.2rem;line-height:1.25;color:var(--fg);margin-top:.15rem;font-variant-numeric:tabular-nums}
+.tr-courses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.tr-course{background:var(--card);padding:1.6rem 1.7rem 1.4rem;scroll-margin-top:90px}
+.tr-course:last-child:nth-child(odd){grid-column:1/-1}
+.tr-course-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem}
+.tr-course-head h3{font-size:1.35rem}
+.tr-hours{flex:none;font-family:var(--fm);font-size:.85rem;color:var(--accent);border:1px solid var(--line-2);padding:.15rem .55rem;font-variant-numeric:tabular-nums}
+.tr-for{font-size:.9rem;color:var(--faint);margin-top:.35rem}
+.tr-course .text-body{margin-top:.6rem}
+.tr-details,.tr-faq{margin-top:1rem;border-top:1px solid var(--line)}
+.tr-details summary,.tr-faq summary{cursor:pointer;list-style:none;padding:.8rem 0;color:var(--fg);font-weight:500;display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:44px}
+.tr-details summary::-webkit-details-marker,.tr-faq summary::-webkit-details-marker{display:none}
+.tr-details summary::after,.tr-faq summary::after{content:"";flex:none;width:8px;height:8px;border-right:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);transform:rotate(45deg) translateY(-2px);transition:transform .2s ease}
+.tr-details[open] summary::after,.tr-faq[open] summary::after{transform:rotate(225deg) translateY(-2px)}
+.tr-details summary:hover,.tr-faq summary:hover{color:var(--accent)}
+.tr-details .list{margin-top:0}
+.tr-faqs{max-width:880px;border-bottom:1px solid var(--line)}
+.tr-faq{margin-top:0}
+.tr-faq .text-body{margin:0 0 1rem}
+@media (max-width:900px){.tr-courses{grid-template-columns:1fr}.tr-course:last-child:nth-child(odd){grid-column:auto}.tr-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.tr-details summary::after,.tr-faq summary::after{transition:none}}
+#requisitos .two-column h3.section-title.small{margin-top:.6rem}
