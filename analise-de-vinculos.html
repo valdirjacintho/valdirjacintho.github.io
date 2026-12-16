@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Análise de vínculos: o que é, como funciona e ferramentas | SEEAI</title>
+  <meta name="twitter:description" content="Análise de vínculos (link analysis) liga pessoas, empresas, contas e eventos para revelar redes de fraude e lavagem. Veja etapas, técnicas, exemplo e ferramentas." />
+  <meta name="twitter:title" content="Análise de vínculos: o que é, como funciona e ferramentas | SEEAI" />
+
+  <meta name="description" content="Análise de vínculos (link analysis) liga pessoas, empresas, contas e eventos para revelar redes de fraude e lavagem. Veja etapas, técnicas, exemplo e ferramentas." />
+  <meta name="keywords" content="análise de vínculos, link analysis, o que é análise de vínculos, software de análise de vínculos, investigação de fraudes, lavagem de dinheiro, PLD/FT, análise de redes, i2 Analyst's Notebook, SEEAI EXPLORE" />
+
+  <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
+  <script>
+    window.seeaiConsentGet = function () {
+      var v = null; try { v = localStorage.getItem('cookieConsent'); } catch (e) {}
+      if (!v) { var m = document.cookie.match(/(?:^|; )cookieConsent=([^;]+)/); if (m) v = decodeURIComponent(m[1]); }
+      return v;
+    };
+    window.seeaiConsentSet = function (v) {
+      try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+      try { document.cookie = 'cookieConsent=' + encodeURIComponent(v) + '; max-age=31536000; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : ''); } catch (e) {}
+    };
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    if (window.seeaiConsentGet() === 'accepted') window.seeaiLoadGA();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css?v=apple3" />
+  <link rel="stylesheet" href="fx.css?v=apple2" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://seeaidata.com.br/analise-de-vinculos.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Análise de vínculos: o que é, como funciona e ferramentas | SEEAI" />
+  <meta property="og:description" content="Análise de vínculos (link analysis) liga pessoas, empresas, contas e eventos para revelar redes de fraude e lavagem. Veja etapas, técnicas, exemplo e ferramentas." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://seeaidata.com.br/analise-de-vinculos.html" />
+
+  <!-- (Opcional) Se você tiver uma imagem OG no futuro:
+  -->
+  <!-- Favicon SEEAI -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#080d18">
+  <!-- Previa de link (Open Graph / Twitter) -->
+  <meta property="og:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="SEEAI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <script defer src="/analytics.js"></script>
+  <link rel="stylesheet" href="treinamento-i2.css?v=3" />
+  <link rel="stylesheet" href="implantacao-i2.css?v=2" />
+  <link rel="stylesheet" href="analise-de-vinculos.css?v=1" />
+  <script type="application/ld+json" id="seo-ld">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://seeaidata.com.br/analise-de-vinculos.html#artigo",
+   "headline": "Análise de vínculos: o que é, como funciona e ferramentas",
+   "description": "Análise de vínculos (link analysis) liga pessoas, empresas, contas e eventos para revelar redes de fraude e lavagem. Veja etapas, técnicas, exemplo e ferramentas.",
+   "inLanguage": "pt-BR",
+   "url": "https://seeaidata.com.br/analise-de-vinculos.html",
+   "mainEntityOfPage": "https://seeaidata.com.br/analise-de-vinculos.html",
+   "datePublished": "2026-12-16",
+   "dateModified": "2026-12-16",
+   "author": {
+    "@type": "Person",
+    "name": "Valdir Jacintho",
+    "jobTitle": "Gerente Comercial",
+    "worksFor": {
+     "@id": "https://seeaidata.com.br/#org"
+    },
+    "sameAs": [
+     "https://www.linkedin.com/in/valdirjacintho"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://seeaidata.com.br/#org",
+    "name": "SEEAI DATA",
+    "url": "https://seeaidata.com.br/",
+    "logo": "https://seeaidata.com.br/img/email/seeai-logo-email.png"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Análise de vínculos"
+    },
+    {
+     "@type": "Thing",
+     "name": "Link analysis"
+    }
+   ],
+   "citation": [
+    "https://bdjur.stj.jus.br/jspui/bitstream/2011/161279/02_utilizacao_ferramentas_analise_romao.pdf",
+    "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13964.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+   ]
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "Análise de vínculos",
+   "alternateName": "Link analysis",
+   "description": "Análise de vínculos (em inglês, link analysis) é a técnica de investigação que representa pessoas, empresas, contas, telefones, endereços e eventos como entidades ligadas por relações, para revelar conexões que não aparecem nos dados isolados. É usada em prevenção a fraudes, combate à lavagem de dinheiro, investigação criminal e compliance.",
+   "url": "https://seeaidata.com.br/analise-de-vinculos.html#definicao"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://seeaidata.com.br/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Análise de vínculos",
+     "item": "https://seeaidata.com.br/analise-de-vinculos.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Análise de vínculos e link analysis são a mesma coisa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Link analysis é o nome em inglês da mesma técnica: representar entidades e as relações entre elas para descobrir conexões que não aparecem nos dados isolados."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Qual a diferença entre análise de vínculos e análise de redes sociais?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A análise de redes sociais (SNA) é o conjunto de medidas matemáticas sobre a rede, como centralidade e agrupamentos. A análise de vínculos é o trabalho investigativo completo, que usa essas medidas junto com datas, valores, documentos e o conhecimento do analista."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Que dados podem entrar numa análise de vínculos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Qualquer dado que relacione duas coisas: cadastros, quadro societário, transações financeiras, registros telefônicos, extrações de celular, e-mails, documentos e bases públicas. O tratamento de dados pessoais precisa de base legal e de registro, como exige a LGPD."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "É preciso saber programar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. As ferramentas de análise de vínculos importam planilhas e documentos e trabalham com o gráfico na tela. Integrações com bancos de dados e conectores ficam a cargo da equipe técnica ou de uma consultoria."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como aprender análise de vínculos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Com treinamento na ferramenta e prática com casos. A SEEAI oferece cursos de i2 Analyst's Notebook, Analysis Studio, iBase e Analysis Hub, presenciais ou online, e demonstrações do SEEAI EXPLORE."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<!-- Cookie Consent -->
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies">
+  <p>
+    Utilizamos cookies para melhorar sua experiência e analisar o tráfego do site.
+    <a href="politica-de-privacidade.html">Saiba mais</a>.
+  </p>
+  <div class="cookie-actions">
+    <button id="cookie-accept" class="btn btn-primary small-btn">Aceitar</button>
+    <button id="cookie-decline" class="btn btn-secondary small-btn">Recusar</button>
+  </div>
+</div>
+  <!-- Fundo animado -->
+  <canvas id="network-bg" aria-hidden="true"></canvas>
+
+  <div class="content-wrapper">
+
+    <!-- HEADER -->
+    <header>
+      <div class="nav-inner">
+
+        <a href="/#top" class="brand">
+          <img src="img/seeai-logo-128.webp" alt="" width="26" height="26" class="logo-small" />
+          <span class="brand-name">SEEAI</span>
+        </a>
+
+        <!-- NAV DESKTOP -->
+        <nav class="nav-desktop" aria-label="Navegação principal">
+          <ul>
+            <li><a href="/#quem-somos" class="">Quem somos</a></li>
+            <li><a href="/#servicos">Serviços</a></li>
+            <li><a href="consultoria-i2.html">Consultoria i2</a></li>
+            <li><a href="treinamento-i2.html">Treinamento i2</a></li>
+            <li><a href="datahub.html">SEEAI Data Hub</a></li>
+            <li><a href="produtos-i2.html">Produtos i2</a></li>
+            <li><a href="/#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <!-- BOTÃO MOBILE -->
+                <div class="lang-switch" aria-label="Seleção de idioma">
+          <a href="/" lang="pt-BR" class="is-active">PT</a>
+          <a href="index-en.html" lang="en">EN</a>
+          <a href="index-es.html" lang="es">ES</a>
+        </div>
+
+        <button class="nav-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-controls="mobile-nav"
+                aria-expanded="false">
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+        </button>
+
+      </div>
+
+      <!-- NAV MOBILE (drawer) -->
+      <div id="mobile-nav" class="nav-mobile" aria-hidden="true" inert>
+        <div class="nav-mobile-inner">
+          <div class="nav-mobile-top">
+            <span class="nav-mobile-title">Menu</span>
+            <button class="nav-close" type="button" aria-label="Fechar menu">
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+
+          <a href="/#quem-somos" class="nav-mobile-link">Quem somos</a>
+          <a href="/#servicos" class="nav-mobile-link">Serviços</a>
+          <a href="consultoria-i2.html" class="nav-mobile-link">Consultoria i2</a>
+          <a href="treinamento-i2.html" class="nav-mobile-link">Treinamento i2</a>
+          <a href="datahub.html" class="nav-mobile-link">SEEAI Data Hub</a>
+          <a href="produtos-i2.html" class="nav-mobile-link">Produtos i2</a>
+          <a href="/#contato" class="nav-mobile-link">Contato</a>
+
+          <div class="nav-mobile-section">
+            <div class="nav-mobile-section-title">Idioma</div>
+            <a href="/" class="nav-mobile-sublink is-active">Português</a>
+            <a href="index-en.html" class="nav-mobile-sublink">English</a>
+            <a href="index-es.html" class="nav-mobile-sublink">Español</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="nav-overlay" aria-hidden="true"></div>
+    </header>
+
+    <!-- HERO -->
+    <section class="section-large section-block alt1" id="top">
+      <p class="av-crumb"><a href="/">Início</a> <span aria-hidden="true">/</span> Guia</p>
+      <h1 class="section-title">Análise de vínculos: o que é, como funciona e ferramentas</h1>
+      <p class="section-sub av-def" id="definicao">Análise de vínculos (em inglês, link analysis) é a técnica de investigação que representa pessoas, empresas, contas, telefones, endereços e eventos como entidades ligadas por relações, para revelar conexões que não aparecem nos dados isolados. É usada em prevenção a fraudes, combate à lavagem de dinheiro, investigação criminal e compliance.</p>
+      <p class="av-byline">Por <a href="https://www.linkedin.com/in/valdirjacintho" rel="noopener" target="_blank">Valdir Jacintho</a>, SEEAI DATA, 14 anos em soluções de prevenção a fraudes e crimes. Publicado em <time datetime="2026-12-16">16 de dezembro de 2026</time>.</p>
+      <nav class="av-toc" aria-label="Neste guia">
+        <a href="#para-que-serve">Para que serve</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#tecnicas">Técnicas</a>
+        <a href="#exemplo">Exemplo</a>
+        <a href="#planilha">Comparação com planilha</a>
+        <a href="#ferramentas">Ferramentas</a>
+        <a href="#cuidados">Cuidados legais</a>
+        <a href="#perguntas">Perguntas</a>
+      </nav>
+    </section>
+
+    <section class="section-large section-block alt2" id="para-que-serve">
+      <h2 class="section-title">Para que serve a análise de vínculos</h2>
+      <p class="section-sub">Serve para responder perguntas sobre relações: quem está ligado a quem, por qual caminho e desde quando. As áreas que mais usam a técnica são estas.</p>
+      <div class="grid-3">
+        <div class="card"><h3>Prevenção a fraudes</h3><p class="text-body">Liga contas, cartões, dispositivos, telefones e endereços para achar grupos que agem juntos, como redes de contas de passagem e cadastros com dados em comum.</p></div>
+        <div class="card"><h3>Lavagem de dinheiro (PLD/FT)</h3><p class="text-body">Segue o caminho do dinheiro entre pessoas, empresas e contas para mostrar origem, camadas de passagem e destino dos recursos.</p></div>
+        <div class="card"><h3>Investigação criminal e segurança pública</h3><p class="text-body">Organiza o que vem de inquéritos, quebras de sigilo, extrações de celular e relatórios para mostrar quem se relaciona com quem e quando.</p></div>
+        <div class="card"><h3>Compliance e due diligence</h3><p class="text-body">Revela sócios, administradores e partes relacionadas de fornecedores e clientes antes de um contrato ou de um crédito.</p></div>
+        <div class="card"><h3>Auditoria e investigação corporativa</h3><p class="text-body">Cruza cadastros de fornecedores, empregados e pagamentos para encontrar conflitos de interesse e pagamentos indevidos.</p></div>
+        <div class="card"><h3>Inteligência de fontes abertas (OSINT)</h3><p class="text-body">Junta perfis, domínios, telefones e publicações encontrados em fontes públicas num só mapa de relações.</p></div>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1" id="como-funciona">
+      <h2 class="section-title">Como funciona a análise de vínculos, passo a passo</h2>
+      <p class="section-sub">Uma análise de vínculos parte de uma pergunta e termina num resultado que outra pessoa consegue conferir.</p>
+      <ol class="im-steps av-steps">
+        <li class="im-step"><h3>Definir a pergunta</h3><p class="text-body">O que precisa ser provado ou descoberto: quem controla um grupo de empresas, para onde foi um valor, quem participou de um evento.</p></li>
+        <li class="im-step"><h3>Reunir as fontes</h3><p class="text-body">Cadastros, transações, registros telefônicos, documentos, extrações forenses e bases públicas que ajudam a responder a pergunta.</p></li>
+        <li class="im-step"><h3>Modelar entidades e vínculos</h3><p class="text-body">Decidir o que vira entidade (pessoa, empresa, conta, telefone, endereço, evento) e o que vira vínculo (sócio de, transferiu para, ligou para, reside em).</p></li>
+        <li class="im-step"><h3>Carregar e unificar</h3><p class="text-body">Importar os dados e juntar registros que representam a mesma entidade, como a mesma pessoa escrita de formas diferentes em duas bases.</p></li>
+        <li class="im-step"><h3>Visualizar e analisar</h3><p class="text-body">Ver a rede no gráfico, aplicar as técnicas de análise, filtrar por período e destacar o que responde à pergunta.</p></li>
+        <li class="im-step"><h3>Documentar e preservar</h3><p class="text-body">Registrar de onde veio cada dado, montar o relatório e manter a integridade das evidências para uso em processo.</p></li>
+      </ol>
+    </section>
+
+    <section class="section-large section-block alt2" id="tecnicas">
+      <h2 class="section-title">Técnicas mais usadas</h2>
+      <p class="section-sub">Cada técnica revela um tipo de estrutura na rede. Na prática, o analista combina várias.</p>
+      <div class="av-tablewrap">
+        <table class="av-table">
+          <thead><tr><th scope="col">Técnica</th><th scope="col">O que revela</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Centralidade</th><td>Quem tem mais ligações ou está no meio do maior número de caminhos. Costuma apontar articuladores e contas concentradoras.</td></tr>
+            <tr><th scope="row">Pontes e intermediários</th><td>Entidades que ligam dois grupos que não se falam diretamente, como um sócio comum ou uma conta de passagem.</td></tr>
+            <tr><th scope="row">Agrupamentos</th><td>Conjuntos de entidades muito ligadas entre si, que podem ser um núcleo de uma organização ou um grupo de cadastros fraudulentos.</td></tr>
+            <tr><th scope="row">Caminho entre entidades</th><td>A sequência mais curta de vínculos entre duas pessoas ou empresas que, à primeira vista, não têm relação.</td></tr>
+            <tr><th scope="row">Linha do tempo</th><td>Os vínculos ordenados por data, para ver a sequência dos fatos e o que aconteceu antes e depois de um evento.</td></tr>
+            <tr><th scope="row">Seguir o dinheiro</th><td>O fluxo de valores entre contas ou carteiras, com padrões como fluxo circular, dispersão, concentração e passagem rápida.</td></tr>
+            <tr><th scope="row">Dados em comum</th><td>Registros que compartilham telefone, e-mail, endereço ou dispositivo, um sinal frequente de identidade falsa ou de grupo coordenado.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1" id="exemplo">
+      <div class="two-column">
+        <div>
+          <h2 class="section-title">Exemplo: contas de passagem</h2>
+          <p class="text-body">Duas empresas sem relação aparente recebem e repassam valores. Nas planilhas, cada uma tem seu próprio cadastro e suas próprias contas.</p>
+          <p class="text-body">No gráfico, as duas aparecem ligadas à mesma pessoa, que é sócia de ambas e titular das contas que transferem para um mesmo destino. A Empresa B ainda usa o telefone pessoal dessa sócia. A centralidade aponta a Pessoa 1, e seguir o dinheiro mostra a concentração na Conta 3.</p>
+        </div>
+        <figure class="im-fig">
+<svg class="im-model av-ex" viewBox="0 0 580 390" role="img" aria-label="Exemplo fictício: a Pessoa 1 é sócia das Empresas A e B, titular das Contas 1 e 2, que transferem para a Conta 3; a Empresa B usa o mesmo telefone da Pessoa 1">
+<line x1="70" y1="60" x2="250" y2="165"/>
+<line x1="70" y1="270" x2="250" y2="165"/>
+<line x1="250" y1="165" x2="400" y2="60"/>
+<line x1="250" y1="165" x2="400" y2="270"/>
+<line x1="400" y1="60" x2="510" y2="165"/>
+<line x1="400" y1="270" x2="510" y2="165"/>
+<line x1="250" y1="165" x2="250" y2="330"/>
+<line x1="70" y1="270" x2="250" y2="330"/>
+<text class="im-el" x="160.0" y="106.5">sócio</text>
+<text class="im-el" x="160.0" y="211.5">sócio</text>
+<text class="im-el" x="325.0" y="106.5">titular</text>
+<text class="im-el" x="325.0" y="211.5">titular</text>
+<text class="im-el" x="477.0" y="116.5">transferiu</text>
+<text class="im-el" x="439.0" y="227.5">transferiu</text>
+<text class="im-el" x="250.0" y="241.5">usa</text>
+<text class="im-el" x="160.0" y="294.0">cadastro</text>
+<g class="im-node"><circle cx="70" cy="60" r="22"/><text x="70" y="102">Empresa A</text></g>
+<g class="im-node"><circle cx="70" cy="270" r="22"/><text x="70" y="312">Empresa B</text></g>
+<g class="im-node av-hub"><circle cx="250" cy="165" r="22"/><text x="250" y="207">Pessoa 1</text></g>
+<g class="im-node"><circle cx="400" cy="60" r="22"/><text x="400" y="102">Conta 1</text></g>
+<g class="im-node"><circle cx="400" cy="270" r="22"/><text x="400" y="312">Conta 2</text></g>
+<g class="im-node"><circle cx="250" cy="330" r="22"/><text x="250" y="372">Telefone</text></g>
+<g class="im-node"><circle cx="510" cy="165" r="22"/><text x="510" y="207">Conta 3</text></g>
+</svg>
+          <figcaption>Exemplo com dados fictícios.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt2" id="planilha">
+      <h2 class="section-title">Análise de vínculos ou planilha?</h2>
+      <p class="section-sub">A planilha continua útil para totais e listas. A análise de vínculos entra quando a pergunta é sobre relações.</p>
+      <div class="av-tablewrap">
+        <table class="av-table av-table-3">
+          <thead><tr><th scope="col">Critério</th><th scope="col">Planilha</th><th scope="col">Análise de vínculos</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Pergunta que responde melhor</th><td>Quanto, quantos, qual o total</td><td>Quem está ligado a quem, e por onde</td></tr>
+            <tr><th scope="row">Relações indiretas (A ligado a C por meio de B)</th><td>Exige cruzar abas e fórmulas</td><td>Aparecem no gráfico</td></tr>
+            <tr><th scope="row">Volume de dados</th><td>Fica difícil de ler com milhares de linhas</td><td>Filtros e técnicas reduzem a rede ao que importa</td></tr>
+            <tr><th scope="row">Apresentação do resultado</th><td>Tabelas</td><td>Gráfico que mostra a estrutura da rede, e o relatório</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1" id="ferramentas">
+      <h2 class="section-title">Ferramentas de análise de vínculos</h2>
+      <p class="section-sub">A SEEAI DATA é parceira oficial i2 no Brasil e desenvolvedora do SEEAI EXPLORE. Estas são as ferramentas com que a SEEAI trabalha.</p>
+      <div class="grid-3">
+        <div class="card"><h3>i2 Analyst&#x27;s Notebook</h3><p class="text-body">Ferramenta de análise visual de vínculos de longa tradição em polícias, órgãos de controle, bancos e seguradoras. Monta gráficos de rede e linhas do tempo a partir de importações e de bases conectadas.</p><p class="text-body"><a href="produtos-i2.html#analysts-notebook" class="im-link">Saiba mais sobre i2 Analyst&#x27;s Notebook</a></p></div>
+        <div class="card"><h3>i2 iBase e i2 Analysis Hub</h3><p class="text-body">Repositórios para guardar e compartilhar dados de investigação entre analistas, com pesquisa e envio direto para o gráfico.</p><p class="text-body"><a href="produtos-i2.html#ibase" class="im-link">Saiba mais sobre i2 iBase e i2 Analysis Hub</a></p></div>
+        <div class="card"><h3>SEEAI EXPLORE</h3><p class="text-body">Plataforma brasileira de análise de vínculos com IA, no navegador: gráfico 2D e 3D, importação de documentos com OCR, integração com bases da organização, criptoanálise, casos e cadeia de custódia.</p><p class="text-body"><a href="explore/" class="im-link">Saiba mais sobre SEEAI EXPLORE</a></p></div>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt2" id="cuidados">
+      <h2 class="section-title">Cuidados legais no Brasil</h2>
+      <ul class="list av-list">
+        <li><strong>LGPD.</strong> Dados pessoais só entram com base legal, e a organização precisa manter o registro das operações de tratamento (art. 37 da Lei 13.709/2018).</li>
+        <li><strong>Cadeia de custódia.</strong> Quando o resultado vira prova em processo penal, vale a cadeia de custódia dos arts. 158-A a 158-F do Código de Processo Penal: registrar a origem de cada vestígio e manter sua integridade.</li>
+        <li><strong>Rastreabilidade.</strong> Cada vínculo do gráfico deve apontar para a fonte que o sustenta, para que outra pessoa consiga conferir a conclusão.</li>
+      </ul>
+    </section>
+
+    <section class="section-large section-block alt1" id="perguntas">
+      <h2 class="section-title">Perguntas frequentes</h2>
+      <div class="tr-faqs">
+        <details class="tr-faq">
+          <summary>Análise de vínculos e link analysis são a mesma coisa?</summary>
+          <p class="text-body">Sim. Link analysis é o nome em inglês da mesma técnica: representar entidades e as relações entre elas para descobrir conexões que não aparecem nos dados isolados.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>Qual a diferença entre análise de vínculos e análise de redes sociais?</summary>
+          <p class="text-body">A análise de redes sociais (SNA) é o conjunto de medidas matemáticas sobre a rede, como centralidade e agrupamentos. A análise de vínculos é o trabalho investigativo completo, que usa essas medidas junto com datas, valores, documentos e o conhecimento do analista.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>Que dados podem entrar numa análise de vínculos?</summary>
+          <p class="text-body">Qualquer dado que relacione duas coisas: cadastros, quadro societário, transações financeiras, registros telefônicos, extrações de celular, e-mails, documentos e bases públicas. O tratamento de dados pessoais precisa de base legal e de registro, como exige a LGPD.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>É preciso saber programar?</summary>
+          <p class="text-body">Não. As ferramentas de análise de vínculos importam planilhas e documentos e trabalham com o gráfico na tela. Integrações com bancos de dados e conectores ficam a cargo da equipe técnica ou de uma consultoria.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>Como aprender análise de vínculos?</summary>
+          <p class="text-body">Com treinamento na ferramenta e prática com casos. A SEEAI oferece cursos de i2 Analyst&#x27;s Notebook, Analysis Studio, iBase e Analysis Hub, presenciais ou online, e demonstrações do SEEAI EXPLORE.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt2" id="referencias">
+      <h2 class="section-title">Referências</h2>
+      <ul class="list av-refs">
+          <li>ROMÃO, Cide Ferreira. A utilização de ferramentas de análise de vínculos no combate aos crimes de lavagem de ativos. Revista Brasileira de Ciências Policiais, v. 4, n. 1, p. 35-67, jan./jun. 2013. <a href="https://bdjur.stj.jus.br/jspui/bitstream/2011/161279/02_utilizacao_ferramentas_analise_romao.pdf" class="im-link" rel="noopener" target="_blank">Acessar</a></li>
+          <li>Lei nº 13.964/2019, que incluiu a cadeia de custódia no Código de Processo Penal (arts. 158-A a 158-F). <a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13964.htm" class="im-link" rel="noopener" target="_blank">Acessar</a></li>
+          <li>Lei nº 13.709/2018, Lei Geral de Proteção de Dados Pessoais (LGPD). <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" class="im-link" rel="noopener" target="_blank">Acessar</a></li>
+      </ul>
+    </section>
+
+    <section class="section-large section-block alt3">
+      <h2 class="section-title">Leve a análise de vínculos para a sua equipe</h2>
+      <p class="section-sub">A SEEAI implanta, treina e dá suporte nas soluções i2 e no SEEAI EXPLORE.</p>
+      <div class="hero-actions">
+        <a href="/#contato" class="btn btn-primary">Falar com a SEEAI</a>
+        <a href="treinamento-i2.html" class="btn btn-secondary">Ver os treinamentos</a>
+        <a href="explore/" class="btn btn-secondary">Conhecer o SEEAI EXPLORE</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-inner">
+        <span class="footer-copyright">© <span id="year"></span> SEEAI · Consultoria & Inteligência Investigativa</span>
+        <a class="footer-yt" href="https://www.youtube.com/@seeaidata" target="_blank" rel="noopener noreferrer" aria-label="Canal SEEAI no YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg><span>YouTube</span></a>
+      </div>
+      <div class="footer-partner">
+        <img src="img/Logoi2_2024_invertifo.png" alt="i2 Group" class="footer-i2-logo" width="300" height="120" loading="lazy">
+        <span class="footer-partner-label">Parceiro Oficial</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- WhatsApp flutuante -->
+  <a class="whatsapp-float"
+     href="https://wa.me/5511978596000"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Fale conosco no WhatsApp">
+    <span class="whatsapp-float__ring" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.14 6.44 2.14 11.9c0 1.74.46 3.44 1.34 4.95L2 22l5.26-1.38a9.86 9.86 0 004.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.77 14.29c-.24.67-1.18 1.28-1.63 1.35-.41.06-.93.09-1.5-.1-.35-.11-.8-.26-1.38-.51-2.43-1.05-4.02-3.48-4.14-3.65-.12-.17-.99-1.32-.99-2.52 0-1.2.63-1.79.85-2.03.22-.24.48-.3.64-.3h.46c.15 0 .35-.06.55.42.2.48.7 1.67.76 1.79.06.12.1.26.02.42-.08.17-.12.26-.24.4-.12.14-.25.31-.35.42-.12.12-.25.26-.1.51.15.26.66 1.1 1.42 1.78.98.88 1.81 1.15 2.07 1.28.26.12.41.11.57-.07.16-.18.65-.76.83-1.02.18-.26.35-.22.59-.13.24.09 1.5.71 1.76.84.26.13.43.2.49.31.06.11.06.65-.18 1.32z"/>
+    </svg>
+  </a>
+
+  <!-- SCRIPT: ano + animação + menu -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    /* ===== Canvas network ===== */
+    const canvas = document.getElementById("network-bg");
+    const ctx = canvas.getContext("2d");
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener("resize", resize);
+
+    let nodes = [];
+    const NODE_COUNT = 90;
+    const MAX_DISTANCE = 150;
+
+    function initNodes() {
+      nodes = [];
+      for (let i = 0; i < NODE_COUNT; i++) {
+        nodes.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          vx: (Math.random() - 0.5) * 0.6,
+          vy: (Math.random() - 0.5) * 0.6
+        });
+      }
+    }
+    initNodes();
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      ctx.fillStyle = "rgba(5, 13, 31, 1)";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      nodes.forEach(node => {
+        node.x += node.vx;
+        node.y += node.vy;
+
+        if (node.x < 0 || node.x > canvas.width) node.vx *= -1;
+        if (node.y < 0 || node.y > canvas.height) node.vy *= -1;
+
+        ctx.beginPath();
+        ctx.arc(node.x, node.y, 3, 0, Math.PI * 2);
+        ctx.fillStyle = "#1ea4ff";
+        ctx.fill();
+
+        if (Math.random() < 0.003) {
+          ctx.beginPath();
+          ctx.arc(node.x, node.y, 4, 0, Math.PI * 2);
+          ctx.fillStyle = "#e6323a";
+          ctx.fill();
+        }
+      });
+
+      for (let a = 0; a < NODE_COUNT; a++) {
+        for (let b = a + 1; b < NODE_COUNT; b++) {
+          const dx = nodes[a].x - nodes[b].x;
+          const dy = nodes[a].y - nodes[b].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+
+          if (dist < MAX_DISTANCE) {
+            ctx.strokeStyle = "rgba(30, 164, 255," + (1 - dist / MAX_DISTANCE) + ")";
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(nodes[a].x, nodes[a].y);
+            ctx.lineTo(nodes[b].x, nodes[b].y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      requestAnimationFrame(animate);
+    }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { ctx.fillStyle = "rgba(5, 13, 31, 1)"; ctx.fillRect(0, 0, canvas.width, canvas.height); } else { animate(); }
+
+    /* ===== Mobile nav (drawer) ===== */
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.querySelector(".nav-toggle");
+      const drawer = document.getElementById("mobile-nav");
+      const overlay = document.querySelector(".nav-overlay");
+      const closeBtn = document.querySelector(".nav-close");
+      const links = document.querySelectorAll(".nav-mobile-link, .nav-mobile-sublink");
+
+      if (!toggle || !drawer || !overlay || !closeBtn) return;
+
+      function openNav() {
+        root.classList.add("nav-open");
+        toggle.setAttribute("aria-expanded", "true");
+        drawer.setAttribute("aria-hidden", "false");
+        drawer.inert = false;
+        closeBtn.focus();
+        overlay.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeNav() {
+        var wasOpen = root.classList.contains("nav-open");
+        root.classList.remove("nav-open");
+        toggle.setAttribute("aria-expanded", "false");
+        drawer.setAttribute("aria-hidden", "true");
+        drawer.inert = true;
+        overlay.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        if (wasOpen) toggle.focus();
+      }
+
+      toggle.addEventListener("click", () => {
+        const isOpen = root.classList.contains("nav-open");
+        isOpen ? closeNav() : openNav();
+      });
+
+      closeBtn.addEventListener("click", closeNav);
+      overlay.addEventListener("click", closeNav);
+      links.forEach(a => a.addEventListener("click", closeNav));
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeNav();
+      });
+    })();
+  </script>
+
+<script>
+  (function () {
+    var banner = document.getElementById("cookie-banner");
+    if (!banner) return;
+    var consent = window.seeaiConsentGet();
+    if (consent) { banner.style.display = "none"; return; }
+    document.getElementById("cookie-accept").addEventListener("click", function () {
+      window.seeaiConsentSet("accepted");
+      banner.style.display = "none"; if (window.seeaiLoadGA) window.seeaiLoadGA();
+    });
+    document.getElementById("cookie-decline").addEventListener("click", function () {
+      window.seeaiConsentSet("declined");
+      banner.style.display = "none";
+    });
+  })();
+  </script>
+<script src="fx.js?v=apple2" defer></script>
+<script defer src="/festas.js" data-estilo="cartao"></script>
+</body>
+</html>
