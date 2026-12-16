@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tecnologias de investigação: IA e software investigativo | SEEAI</title>
+  <meta name="twitter:description" content="IA na investigação, análise de vínculos, OCR e cadeia de custódia: as tecnologias de investigação e o que um software de investigação precisa ter." />
+  <meta name="twitter:title" content="Tecnologias de investigação: IA e software investigativo | SEEAI" />
+
+  <meta name="description" content="IA na investigação, análise de vínculos, OCR e cadeia de custódia: as tecnologias de investigação e o que um software de investigação precisa ter." />
+  <meta name="keywords" content="tecnologias de investigação, tecnologia de investigação, IA na investigação, investigação com IA, inteligência artificial na investigação, software de investigação, ferramenta de investigação, software investigativo, tecnologias avançadas de investigação, análise de vínculos" />
+
+  <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
+  <script>
+    window.seeaiConsentGet = function () {
+      var v = null; try { v = localStorage.getItem('cookieConsent'); } catch (e) {}
+      if (!v) { var m = document.cookie.match(/(?:^|; )cookieConsent=([^;]+)/); if (m) v = decodeURIComponent(m[1]); }
+      return v;
+    };
+    window.seeaiConsentSet = function (v) {
+      try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+      try { document.cookie = 'cookieConsent=' + encodeURIComponent(v) + '; max-age=31536000; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : ''); } catch (e) {}
+    };
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    if (window.seeaiConsentGet() === 'accepted') window.seeaiLoadGA();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css?v=apple3" />
+  <link rel="stylesheet" href="fx.css?v=apple2" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://seeaidata.com.br/tecnologias-de-investigacao.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Tecnologias de investigação: IA e software investigativo | SEEAI" />
+  <meta property="og:description" content="IA na investigação, análise de vínculos, OCR e cadeia de custódia: as tecnologias de investigação e o que um software de investigação precisa ter." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://seeaidata.com.br/tecnologias-de-investigacao.html" />
+
+  <!-- (Opcional) Se você tiver uma imagem OG no futuro:
+  -->
+  <!-- Favicon SEEAI -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#080d18">
+  <!-- Previa de link (Open Graph / Twitter) -->
+  <meta property="og:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="SEEAI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <script defer src="/analytics.js"></script>
+  <link rel="stylesheet" href="treinamento-i2.css?v=3" />
+  <link rel="stylesheet" href="implantacao-i2.css?v=2" />
+  <link rel="stylesheet" href="analise-de-vinculos.css?v=2" />
+  <script type="application/ld+json" id="seo-ld">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://seeaidata.com.br/tecnologias-de-investigacao.html#artigo",
+   "headline": "Tecnologias de investigação: IA, análise de vínculos e software investigativo",
+   "description": "IA na investigação, análise de vínculos, OCR e cadeia de custódia: as tecnologias de investigação e o que um software de investigação precisa ter.",
+   "inLanguage": "pt-BR",
+   "url": "https://seeaidata.com.br/tecnologias-de-investigacao.html",
+   "mainEntityOfPage": "https://seeaidata.com.br/tecnologias-de-investigacao.html",
+   "datePublished": "2026-12-16",
+   "dateModified": "2026-12-16",
+   "author": {
+    "@type": "Person",
+    "name": "Valdir Jacintho",
+    "jobTitle": "Gerente Comercial",
+    "worksFor": {
+     "@id": "https://seeaidata.com.br/#org"
+    },
+    "sameAs": [
+     "https://www.linkedin.com/in/valdirjacintho"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://seeaidata.com.br/#org",
+    "name": "SEEAI DATA",
+    "url": "https://seeaidata.com.br/",
+    "logo": "https://seeaidata.com.br/img/email/seeai-logo-email.png"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Tecnologias de investigação"
+    },
+    {
+     "@type": "Thing",
+     "name": "Inteligência artificial na investigação"
+    },
+    {
+     "@type": "Thing",
+     "name": "Software de investigação"
+    },
+    {
+     "@type": "Thing",
+     "name": "Análise de vínculos"
+    }
+   ],
+   "citation": [
+    "https://bdjur.stj.jus.br/jspui/bitstream/2011/161279/02_utilizacao_ferramentas_analise_romao.pdf",
+    "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13964.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://seeaidata.com.br/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Tecnologias de investigação",
+     "item": "https://seeaidata.com.br/tecnologias-de-investigacao.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Quais são as principais tecnologias de investigação?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Análise de vínculos, inteligência artificial, leitura de documentos com OCR, unificação de cadastros, integração de bases, rastreamento financeiro, fontes abertas (OSINT) e cadeia de custódia digital. Na prática, um bom software de investigação reúne várias delas num mesmo lugar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como a inteligência artificial é usada na investigação?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A IA na investigação lê documentos e áudios, organiza os dados num gráfico de vínculos, aponta padrões e vínculos prováveis e responde perguntas em português sobre o caso. A investigação com IA funciona melhor quando cada resposta mostra o que a sustenta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A IA substitui o investigador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. A IA acelera a leitura e aponta indícios, mas a conclusão é do analista, que confere a origem de cada dado e decide o que entra no relatório."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O que avaliar ao escolher um software de investigação?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Se ele importa os formatos que a equipe já tem, liga às bases da organização, mostra a origem de cada dado, tem IA explicável, controla acesso, preserva a prova e oferece suporte e treinamento em português."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Onde aprender a usar ferramentas de investigação?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A SEEAI oferece treinamento i2 (cursos de Analyst's Notebook, Analysis Studio, iBase, Analysis Hub e i2 Connect) e demonstrações do SEEAI EXPLORE, presenciais ou online."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<!-- Cookie Consent -->
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies">
+  <p>
+    Utilizamos cookies para melhorar sua experiência e analisar o tráfego do site.
+    <a href="politica-de-privacidade.html">Saiba mais</a>.
+  </p>
+  <div class="cookie-actions">
+    <button id="cookie-accept" class="btn btn-primary small-btn">Aceitar</button>
+    <button id="cookie-decline" class="btn btn-secondary small-btn">Recusar</button>
+  </div>
+</div>
+  <!-- Fundo animado -->
+  <canvas id="network-bg" aria-hidden="true"></canvas>
+
+  <div class="content-wrapper">
+
+    <!-- HEADER -->
+    <header>
+      <div class="nav-inner">
+
+        <a href="/#top" class="brand">
+          <img src="img/seeai-logo-128.webp" alt="" width="26" height="26" class="logo-small" />
+          <span class="brand-name">SEEAI</span>
+        </a>
+
+        <!-- NAV DESKTOP -->
+        <nav class="nav-desktop" aria-label="Navegação principal">
+          <ul>
+            <li><a href="/#quem-somos" class="">Quem somos</a></li>
+            <li><a href="/#servicos">Serviços</a></li>
+            <li><a href="consultoria-i2.html">Consultoria i2</a></li>
+            <li><a href="treinamento-i2.html">Treinamento i2</a></li>
+            <li><a href="datahub.html">SEEAI Data Hub</a></li>
+            <li><a href="produtos-i2.html">Produtos i2</a></li>
+            <li><a href="/#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <!-- BOTÃO MOBILE -->
+                <div class="lang-switch" aria-label="Seleção de idioma">
+          <a href="/" lang="pt-BR" class="is-active">PT</a>
+          <a href="index-en.html" lang="en">EN</a>
+          <a href="index-es.html" lang="es">ES</a>
+        </div>
+
+        <button class="nav-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-controls="mobile-nav"
+                aria-expanded="false">
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+        </button>
+
+      </div>
+
+      <!-- NAV MOBILE (drawer) -->
+      <div id="mobile-nav" class="nav-mobile" aria-hidden="true" inert>
+        <div class="nav-mobile-inner">
+          <div class="nav-mobile-top">
+            <span class="nav-mobile-title">Menu</span>
+            <button class="nav-close" type="button" aria-label="Fechar menu">
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+
+          <a href="/#quem-somos" class="nav-mobile-link">Quem somos</a>
+          <a href="/#servicos" class="nav-mobile-link">Serviços</a>
+          <a href="consultoria-i2.html" class="nav-mobile-link">Consultoria i2</a>
+          <a href="treinamento-i2.html" class="nav-mobile-link">Treinamento i2</a>
+          <a href="datahub.html" class="nav-mobile-link">SEEAI Data Hub</a>
+          <a href="produtos-i2.html" class="nav-mobile-link">Produtos i2</a>
+          <a href="/#contato" class="nav-mobile-link">Contato</a>
+
+          <div class="nav-mobile-section">
+            <div class="nav-mobile-section-title">Idioma</div>
+            <a href="/" class="nav-mobile-sublink is-active">Português</a>
+            <a href="index-en.html" class="nav-mobile-sublink">English</a>
+            <a href="index-es.html" class="nav-mobile-sublink">Español</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="nav-overlay" aria-hidden="true"></div>
+    </header>
+
+    <!-- HERO -->
+    <section class="section-large section-block alt1" id="top">
+      <p class="av-crumb"><a href="/">Início</a> <span aria-hidden="true">/</span> Guia</p>
+      <h1 class="section-title">Tecnologias de investigação: IA, análise de vínculos e software investigativo</h1>
+      <p class="section-sub av-def" id="definicao">Tecnologias de investigação são os softwares e métodos que ajudam analistas a reunir, ler, relacionar e comprovar as informações de um caso: análise de vínculos, inteligência artificial, leitura de documentos, integração de bases, rastreamento financeiro e cadeia de custódia digital. Elas reduzem o trabalho manual e deixam cada conclusão verificável.</p>
+      <p class="av-byline">Por <a href="https://www.linkedin.com/in/valdirjacintho" rel="noopener" target="_blank">Valdir Jacintho</a>, SEEAI DATA, 14 anos em soluções de prevenção a fraudes e crimes. Publicado em <time datetime="2026-12-16">16 de dezembro de 2026</time>.</p>
+      <nav class="av-toc" aria-label="Neste guia">
+        <a href="#principais">Principais tecnologias</a>
+        <a href="#ia-na-investigacao">IA na investigação</a>
+        <a href="#software">Software de investigação</a>
+        <a href="#avancadas">Tecnologias avançadas</a>
+        <a href="#ferramentas">Ferramentas</a>
+        <a href="#perguntas">Perguntas</a>
+      </nav>
+    </section>
+
+    <section class="section-large section-block alt2" id="principais">
+      <h2 class="section-title">Principais tecnologias de investigação</h2>
+      <p class="section-sub">Cada tecnologia resolve uma parte do trabalho. As mais usadas em investigação criminal, prevenção a fraudes e compliance são estas.</p>
+      <div class="av-tablewrap">
+        <table class="av-table av-table-3">
+          <thead><tr><th scope="col">Tecnologia</th><th scope="col">O que faz</th><th scope="col">Exemplo de uso</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Análise de vínculos</th><td>Liga pessoas, empresas, contas, telefones e eventos num gráfico.</td><td>Descobrir quem controla um grupo de empresas.</td></tr>
+            <tr><th scope="row">Inteligência artificial</th><td>Resume dados, aponta padrões e responde perguntas sobre o caso.</td><td>Perguntar quem conecta dois grupos e ver a resposta no gráfico.</td></tr>
+            <tr><th scope="row">Leitura de documentos (OCR)</th><td>Transforma PDFs digitalizados, imagens e áudios em texto pesquisável.</td><td>Achar um telefone citado na página 2 de um cadastro escaneado.</td></tr>
+            <tr><th scope="row">Unificação de cadastros</th><td>Junta registros que são a mesma pessoa ou empresa escrita de formas diferentes.</td><td>Revelar que três cadastros usam o mesmo e-mail e endereço.</td></tr>
+            <tr><th scope="row">Integração de bases</th><td>Consulta bancos de dados, APIs e cargas agendadas da organização.</td><td>Trazer para o caso os dados de clientes e transações.</td></tr>
+            <tr><th scope="row">Rastreamento financeiro</th><td>Segue valores entre contas e carteiras de criptoativos.</td><td>Mostrar para onde foi um valor e por quantas contas passou.</td></tr>
+            <tr><th scope="row">Fontes abertas (OSINT)</th><td>Reúne informações públicas sobre pessoas, empresas e domínios.</td><td>Completar o quadro societário de uma empresa investigada.</td></tr>
+            <tr><th scope="row">Cadeia de custódia digital</th><td>Registra origem, data e hash de cada arquivo usado como prova.</td><td>Comprovar que um documento não foi alterado.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-body av-more">Para entender a base de quase todas elas, leia o guia <a href="analise-de-vinculos.html" class="im-link">Análise de vínculos: o que é, como funciona e ferramentas</a>.</p>
+    </section>
+
+    <section class="section-large section-block alt1" id="ia-na-investigacao">
+      <h2 class="section-title">IA na investigação: como a inteligência artificial ajuda</h2>
+      <p class="section-sub">A investigação com IA não troca o analista por uma máquina. A IA faz o trabalho repetitivo em quatro frentes e devolve indícios para o analista conferir.</p>
+      <ol class="im-steps">
+        <li class="im-step"><h3>Ler</h3><p class="text-body">A IA extrai pessoas, empresas, telefones, valores e datas de documentos, áudios e vídeos.</p></li>
+        <li class="im-step"><h3>Organizar</h3><p class="text-body">A IA monta o gráfico de vínculos a partir do que foi extraído.</p></li>
+        <li class="im-step"><h3>Apontar</h3><p class="text-body">A IA destaca padrões, pontes entre grupos e vínculos prováveis que ainda não estão no gráfico.</p></li>
+        <li class="im-step"><h3>Responder</h3><p class="text-body">A IA responde em português a perguntas sobre o caso, mostrando no gráfico o que sustenta a resposta.</p></li>
+      </ol>
+      <h3 class="av-h3">Cuidados ao usar IA na investigação</h3>
+      <ul class="list av-list">
+        <li><strong>Explicação.</strong> Cada sugestão da IA precisa mostrar de onde veio, para o analista conferir.</li>
+        <li><strong>Decisão humana.</strong> A IA aponta indícios, e quem conclui é o analista.</li>
+        <li><strong>Dados protegidos.</strong> Os dados do caso não devem sair do ambiente da organização sem controle.</li>
+        <li><strong>LGPD.</strong> O uso de dados pessoais precisa de base legal e de registro das operações de tratamento.</li>
+      </ul>
+    </section>
+
+    <section class="section-large section-block alt2" id="software">
+      <h2 class="section-title">O que um software de investigação precisa ter</h2>
+      <p class="section-sub">Use esta lista para avaliar uma ferramenta de investigação antes de contratar.</p>
+      <div class="av-tablewrap">
+        <table class="av-table">
+          <thead><tr><th scope="col">Critério</th><th scope="col">Por que importa</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Importa os formatos que a equipe já tem</th><td>Planilhas, PDFs, imagens, extrações forenses e registros telefônicos entram sem digitação.</td></tr>
+            <tr><th scope="row">Liga às bases da organização</th><td>Evita exportar e importar arquivos a cada consulta.</td></tr>
+            <tr><th scope="row">Mostra a origem de cada dado</th><td>Sem rastreabilidade, a conclusão não se sustenta numa auditoria ou num processo.</td></tr>
+            <tr><th scope="row">Aguenta grandes volumes</th><td>Filtros e técnicas de análise reduzem milhares de vínculos ao que importa.</td></tr>
+            <tr><th scope="row">Tem IA explicável</th><td>A IA ajuda quando mostra o porquê de cada sugestão.</td></tr>
+            <tr><th scope="row">Controla acesso e registra o uso</th><td>Permissões por usuário, segundo fator e trilha de auditoria.</td></tr>
+            <tr><th scope="row">Preserva a prova</th><td>Hash, data e origem de cada arquivo, para a cadeia de custódia.</td></tr>
+            <tr><th scope="row">Tem suporte e treinamento em português</th><td>A ferramenta só rende quando a equipe sabe usá-la.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1" id="avancadas">
+      <h2 class="section-title">Tecnologias avançadas de investigação</h2>
+      <p class="section-sub">Recursos que vão além do gráfico tradicional e já estão em uso no SEEAI EXPLORE.</p>
+      <div class="grid-2 av-grid2">
+        <div class="card"><h3>Gráfico 3D</h3><p class="text-body">Redes grandes ganham profundidade: grupos e pontes ficam visíveis onde o 2D embaralha.</p></div>
+        <div class="card"><h3>Vínculos prováveis</h3><p class="text-body">A plataforma sugere pares sem ligação que provavelmente se relacionam e explica por quê.</p></div>
+        <div class="card"><h3>Criptoanálise</h3><p class="text-body">Segue o dinheiro entre carteiras e mostra padrões como fluxo circular, dispersão e passagem rápida.</p></div>
+        <div class="card"><h3>IA da organização conectada</h3><p class="text-body">Pelo padrão aberto MCP, a IA que a organização já usa consulta o caso, só para leitura e dentro das permissões.</p></div>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt2" id="ferramentas">
+      <h2 class="section-title">Tecnologias com que a SEEAI trabalha</h2>
+      <p class="section-sub">A SEEAI DATA é parceira oficial i2 no Brasil e desenvolvedora do SEEAI EXPLORE.</p>
+      <div class="grid-3">
+        <div class="card"><h3>SEEAI EXPLORE</h3><p class="text-body">Software de investigação e análise de vínculos com IA, desenvolvido no Brasil pela SEEAI DATA. Reúne gráfico 2D e 3D, OCR em português, integração com bases, criptoanálise, casos e cadeia de custódia.</p><p class="text-body"><a href="explore/" class="im-link">Conhecer SEEAI EXPLORE</a></p></div>
+        <div class="card"><h3>Soluções i2</h3><p class="text-body">i2 Analyst&#x27;s Notebook, iBase, Analysis Hub e Analysis Studio, com implantação, treinamento e suporte da SEEAI, parceira oficial i2 no Brasil.</p><p class="text-body"><a href="produtos-i2.html" class="im-link">Conhecer Soluções i2</a></p></div>
+        <div class="card"><h3>SEEAI Data Hub</h3><p class="text-body">Conectores e integração contínua de dados cadastrais e de risco para investigação e antifraude.</p><p class="text-body"><a href="datahub.html" class="im-link">Conhecer SEEAI Data Hub</a></p></div>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1" id="perguntas">
+      <h2 class="section-title">Perguntas frequentes</h2>
+      <div class="tr-faqs">
+        <details class="tr-faq">
+          <summary>Quais são as principais tecnologias de investigação?</summary>
+          <p class="text-body">Análise de vínculos, inteligência artificial, leitura de documentos com OCR, unificação de cadastros, integração de bases, rastreamento financeiro, fontes abertas (OSINT) e cadeia de custódia digital. Na prática, um bom software de investigação reúne várias delas num mesmo lugar.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>Como a inteligência artificial é usada na investigação?</summary>
+          <p class="text-body">A IA na investigação lê documentos e áudios, organiza os dados num gráfico de vínculos, aponta padrões e vínculos prováveis e responde perguntas em português sobre o caso. A investigação com IA funciona melhor quando cada resposta mostra o que a sustenta.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>A IA substitui o investigador?</summary>
+          <p class="text-body">Não. A IA acelera a leitura e aponta indícios, mas a conclusão é do analista, que confere a origem de cada dado e decide o que entra no relatório.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>O que avaliar ao escolher um software de investigação?</summary>
+          <p class="text-body">Se ele importa os formatos que a equipe já tem, liga às bases da organização, mostra a origem de cada dado, tem IA explicável, controla acesso, preserva a prova e oferece suporte e treinamento em português.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>Onde aprender a usar ferramentas de investigação?</summary>
+          <p class="text-body">A SEEAI oferece treinamento i2 (cursos de Analyst&#x27;s Notebook, Analysis Studio, iBase, Analysis Hub e i2 Connect) e demonstrações do SEEAI EXPLORE, presenciais ou online.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt2" id="referencias">
+      <h2 class="section-title">Referências</h2>
+      <ul class="list av-refs">
+          <li>ROMÃO, Cide Ferreira. A utilização de ferramentas de análise de vínculos no combate aos crimes de lavagem de ativos. Revista Brasileira de Ciências Policiais, v. 4, n. 1, p. 35-67, jan./jun. 2013. <a href="https://bdjur.stj.jus.br/jspui/bitstream/2011/161279/02_utilizacao_ferramentas_analise_romao.pdf" class="im-link" rel="noopener" target="_blank">Acessar</a></li>
+          <li>Lei nº 13.964/2019, que incluiu a cadeia de custódia no Código de Processo Penal (arts. 158-A a 158-F). <a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13964.htm" class="im-link" rel="noopener" target="_blank">Acessar</a></li>
+          <li>Lei nº 13.709/2018, Lei Geral de Proteção de Dados Pessoais (LGPD). <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" class="im-link" rel="noopener" target="_blank">Acessar</a></li>
+      </ul>
+    </section>
+
+    <section class="section-large section-block alt3">
+      <h2 class="section-title">Veja essas tecnologias com os dados da sua organização</h2>
+      <p class="section-sub">A SEEAI apresenta o SEEAI EXPLORE e as soluções i2 no cenário da sua equipe.</p>
+      <div class="hero-actions">
+        <a href="/#contato" class="btn btn-primary">Falar com a SEEAI</a>
+        <a href="explore/" class="btn btn-secondary">Conhecer o SEEAI EXPLORE</a>
+        <a href="treinamento-i2.html" class="btn btn-secondary">Ver os treinamentos i2</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-inner">
+        <span class="footer-copyright">© <span id="year"></span> SEEAI · Consultoria & Inteligência Investigativa</span>
+        <a class="footer-yt" href="https://www.youtube.com/@seeaidata" target="_blank" rel="noopener noreferrer" aria-label="Canal SEEAI no YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg><span>YouTube</span></a>
+      </div>
+      <div class="footer-partner">
+        <img src="img/Logoi2_2024_invertifo.png" alt="i2 Group" class="footer-i2-logo" width="300" height="120" loading="lazy">
+        <span class="footer-partner-label">Parceiro Oficial</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- WhatsApp flutuante -->
+  <a class="whatsapp-float"
+     href="https://wa.me/5511978596000"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Fale conosco no WhatsApp">
+    <span class="whatsapp-float__ring" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.14 6.44 2.14 11.9c0 1.74.46 3.44 1.34 4.95L2 22l5.26-1.38a9.86 9.86 0 004.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.77 14.29c-.24.67-1.18 1.28-1.63 1.35-.41.06-.93.09-1.5-.1-.35-.11-.8-.26-1.38-.51-2.43-1.05-4.02-3.48-4.14-3.65-.12-.17-.99-1.32-.99-2.52 0-1.2.63-1.79.85-2.03.22-.24.48-.3.64-.3h.46c.15 0 .35-.06.55.42.2.48.7 1.67.76 1.79.06.12.1.26.02.42-.08.17-.12.26-.24.4-.12.14-.25.31-.35.42-.12.12-.25.26-.1.51.15.26.66 1.1 1.42 1.78.98.88 1.81 1.15 2.07 1.28.26.12.41.11.57-.07.16-.18.65-.76.83-1.02.18-.26.35-.22.59-.13.24.09 1.5.71 1.76.84.26.13.43.2.49.31.06.11.06.65-.18 1.32z"/>
+    </svg>
+  </a>
+
+  <!-- SCRIPT: ano + animação + menu -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    /* ===== Canvas network ===== */
+    const canvas = document.getElementById("network-bg");
+    const ctx = canvas.getContext("2d");
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener("resize", resize);
+
+    let nodes = [];
+    const NODE_COUNT = 90;
+    const MAX_DISTANCE = 150;
+
+    function initNodes() {
+      nodes = [];
+      for (let i = 0; i < NODE_COUNT; i++) {
+        nodes.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          vx: (Math.random() - 0.5) * 0.6,
+          vy: (Math.random() - 0.5) * 0.6
+        });
+      }
+    }
+    initNodes();
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      ctx.fillStyle = "rgba(5, 13, 31, 1)";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      nodes.forEach(node => {
+        node.x += node.vx;
+        node.y += node.vy;
+
+        if (node.x < 0 || node.x > canvas.width) node.vx *= -1;
+        if (node.y < 0 || node.y > canvas.height) node.vy *= -1;
+
+        ctx.beginPath();
+        ctx.arc(node.x, node.y, 3, 0, Math.PI * 2);
+        ctx.fillStyle = "#1ea4ff";
+        ctx.fill();
+
+        if (Math.random() < 0.003) {
+          ctx.beginPath();
+          ctx.arc(node.x, node.y, 4, 0, Math.PI * 2);
+          ctx.fillStyle = "#e6323a";
+          ctx.fill();
+        }
+      });
+
+      for (let a = 0; a < NODE_COUNT; a++) {
+        for (let b = a + 1; b < NODE_COUNT; b++) {
+          const dx = nodes[a].x - nodes[b].x;
+          const dy = nodes[a].y - nodes[b].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+
+          if (dist < MAX_DISTANCE) {
+            ctx.strokeStyle = "rgba(30, 164, 255," + (1 - dist / MAX_DISTANCE) + ")";
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(nodes[a].x, nodes[a].y);
+            ctx.lineTo(nodes[b].x, nodes[b].y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      requestAnimationFrame(animate);
+    }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { ctx.fillStyle = "rgba(5, 13, 31, 1)"; ctx.fillRect(0, 0, canvas.width, canvas.height); } else { animate(); }
+
+    /* ===== Mobile nav (drawer) ===== */
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.querySelector(".nav-toggle");
+      const drawer = document.getElementById("mobile-nav");
+      const overlay = document.querySelector(".nav-overlay");
+      const closeBtn = document.querySelector(".nav-close");
+      const links = document.querySelectorAll(".nav-mobile-link, .nav-mobile-sublink");
+
+      if (!toggle || !drawer || !overlay || !closeBtn) return;
+
+      function openNav() {
+        root.classList.add("nav-open");
+        toggle.setAttribute("aria-expanded", "true");
+        drawer.setAttribute("aria-hidden", "false");
+        drawer.inert = false;
+        closeBtn.focus();
+        overlay.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeNav() {
+        var wasOpen = root.classList.contains("nav-open");
+        root.classList.remove("nav-open");
+        toggle.setAttribute("aria-expanded", "false");
+        drawer.setAttribute("aria-hidden", "true");
+        drawer.inert = true;
+        overlay.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        if (wasOpen) toggle.focus();
+      }
+
+      toggle.addEventListener("click", () => {
+        const isOpen = root.classList.contains("nav-open");
+        isOpen ? closeNav() : openNav();
+      });
+
+      closeBtn.addEventListener("click", closeNav);
+      overlay.addEventListener("click", closeNav);
+      links.forEach(a => a.addEventListener("click", closeNav));
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeNav();
+      });
+    })();
+  </script>
+
+<script>
+  (function () {
+    var banner = document.getElementById("cookie-banner");
+    if (!banner) return;
+    var consent = window.seeaiConsentGet();
+    if (consent) { banner.style.display = "none"; return; }
+    document.getElementById("cookie-accept").addEventListener("click", function () {
+      window.seeaiConsentSet("accepted");
+      banner.style.display = "none"; if (window.seeaiLoadGA) window.seeaiLoadGA();
+    });
+    document.getElementById("cookie-decline").addEventListener("click", function () {
+      window.seeaiConsentSet("declined");
+      banner.style.display = "none";
+    });
+  })();
+  </script>
+<script src="fx.js?v=apple2" defer></script>
+<script defer src="/festas.js" data-estilo="cartao"></script>
+</body>
+</html>

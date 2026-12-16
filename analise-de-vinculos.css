@@ -24,3 +24,8 @@
 @media (max-width:640px){.av-steps{grid-template-columns:1fr}.av-table th,.av-table td{padding:.7rem .8rem}}
 .av-ex .im-el{font-size:13px}
 .av-ex .im-node text{font-size:15px}
+.av-h3{font-size:1.25rem;margin:2.2rem 0 .8rem}
+.av-more{margin-top:1.2rem}
+.av-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.av-grid2 .card{border:0}
+@media (max-width:640px){.av-grid2{grid-template-columns:1fr}}
