@@ -709,3 +709,19 @@ h1#intro-title > span.h1-kicker{ display:block !important; font-size:clamp(.82re
 :root{color-scheme:dark}
 .skip-link{position:absolute;left:1rem;top:-100px;z-index:10000;background:#1ea4ff;color:#04121f;padding:.6rem 1rem;font-weight:600;border-radius:6px}
 .skip-link:focus{top:1rem}
+/* formulário de demonstração (serviço SEEAI na VPS) */
+.ex-contact-form{max-width:680px;margin:1.6rem auto 0;text-align:left}
+.ex-contact-form label{display:block;margin-top:.9rem;font-size:.88rem;color:var(--muted)}
+.ex-contact-form .ex-form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.ex-contact-form .ex-form-row label{margin-top:0}
+.ex-contact-form input:not([type=checkbox]),.ex-contact-form textarea{margin-top:.35rem}
+.ex-contact-form input:focus-visible,.ex-contact-form textarea:focus-visible{outline:2px solid #1ea4ff;outline-offset:1px;border-color:#1ea4ff}
+.ex-contact-form .hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ex-contact-form .consent-field{display:flex;gap:.6rem;align-items:flex-start;margin-top:1rem;font-size:.88rem;color:var(--muted);line-height:1.5;cursor:pointer}
+.ex-contact-form .consent-field input{width:18px;height:18px;margin:.15rem 0 0;flex:none;accent-color:#1ea4ff}
+.ex-contact-form .consent-field a{color:#1ea4ff;text-decoration:underline;text-underline-offset:3px}
+.ex-contact-form .form-status{margin:.6rem 0 0;font-size:.9rem;color:var(--muted);min-height:1.2em}
+.ex-contact-form .form-status.is-error{color:#ff8a8f}
+.ex-contact-form [aria-invalid="true"]{border-color:#ff6b72}
+.ex-contact-form .ex-cta-btns{margin-top:1.2rem}
+@media (max-width:640px){.ex-contact-form .ex-form-row{grid-template-columns:1fr;gap:0}.ex-contact-form .ex-form-row div+div label{margin-top:.9rem}}

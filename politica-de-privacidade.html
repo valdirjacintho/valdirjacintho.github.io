@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Política de Privacidade | SEEAI</title>
+  <meta name="twitter:description" content="Como a SEEAI DATA trata os dados pessoais enviados pelo site seeaidata.com.br: finalidade, base legal, prazo de guarda e direitos do titular (LGPD)." />
+  <meta name="twitter:title" content="Política de Privacidade | SEEAI" />
+
+  <meta name="description" content="Como a SEEAI DATA trata os dados pessoais enviados pelo site seeaidata.com.br: finalidade, base legal, prazo de guarda e direitos do titular (LGPD)." />
+
+  <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
+  <script>
+    window.seeaiConsentGet = function () {
+      var v = null; try { v = localStorage.getItem('cookieConsent'); } catch (e) {}
+      if (!v) { var m = document.cookie.match(/(?:^|; )cookieConsent=([^;]+)/); if (m) v = decodeURIComponent(m[1]); }
+      return v;
+    };
+    window.seeaiConsentSet = function (v) {
+      try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+      try { document.cookie = 'cookieConsent=' + encodeURIComponent(v) + '; max-age=31536000; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : ''); } catch (e) {}
+    };
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    if (window.seeaiConsentGet() === 'accepted') window.seeaiLoadGA();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css?v=apple3" />
+  <link rel="stylesheet" href="fx.css?v=apple2" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://seeaidata.com.br/politica-de-privacidade.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Política de Privacidade | SEEAI" />
+  <meta property="og:description" content="Como a SEEAI DATA trata os dados pessoais enviados pelo site seeaidata.com.br: finalidade, base legal, prazo de guarda e direitos do titular (LGPD)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://seeaidata.com.br/politica-de-privacidade.html" />
+
+  <!-- (Opcional) Se você tiver uma imagem OG no futuro:
+  -->
+    <link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/politica-de-privacidade.html" />
+  <link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/politica-de-privacidade.html" />
+  <!-- Favicon SEEAI -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#080d18">
+  <!-- Previa de link (Open Graph / Twitter) -->
+  <meta property="og:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="SEEAI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <script defer src="/analytics.js"></script>
+<style>.pp h2{font-size:1.35rem;margin:2.2rem 0 .2rem}.pp .text-body a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}.pp-date{font-family:var(--fm);font-size:.82rem;color:var(--faint)}.pp .list{max-width:72ch}</style>
+</head>
+
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<!-- Cookie Consent -->
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies">
+  <p>
+    Utilizamos cookies para melhorar sua experiência e analisar o tráfego do site.
+    <a href="politica-de-privacidade.html">Saiba mais</a>.
+  </p>
+  <div class="cookie-actions">
+    <button id="cookie-accept" class="btn btn-primary small-btn">Aceitar</button>
+    <button id="cookie-decline" class="btn btn-secondary small-btn">Recusar</button>
+  </div>
+</div>
+  <!-- Fundo animado -->
+  <canvas id="network-bg"></canvas>
+
+  <div class="content-wrapper">
+
+    <!-- HEADER -->
+    <header>
+      <div class="nav-inner">
+
+        <a href="/#top" class="brand">
+          <img src="img/seeai-logo-128.webp" alt="" width="26" height="26" class="logo-small" />
+          <span class="brand-name">SEEAI</span>
+        </a>
+
+        <!-- NAV DESKTOP -->
+        <nav class="nav-desktop" aria-label="Navegação principal">
+          <ul>
+            <li><a href="/#quem-somos" class="">Quem somos</a></li>
+            <li><a href="/#servicos">Serviços</a></li>
+            <li><a href="consultoria-i2.html">Consultoria i2</a></li>
+            <li><a href="treinamento-i2.html">Treinamento i2</a></li>
+            <li><a href="datahub.html">SEEAI Data Hub</a></li>
+            <li><a href="produtos-i2.html">Produtos i2</a></li>
+            <li><a href="/#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <!-- BOTÃO MOBILE -->
+                <div class="lang-switch" aria-label="Seleção de idioma">
+          <a href="/" lang="pt-BR" class="is-active">PT</a>
+          <a href="index-en.html" lang="en">EN</a>
+          <a href="index-es.html" lang="es">ES</a>
+        </div>
+
+        <button class="nav-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-controls="mobile-nav"
+                aria-expanded="false">
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+        </button>
+
+      </div>
+
+      <!-- NAV MOBILE (drawer) -->
+      <div id="mobile-nav" class="nav-mobile" aria-hidden="true" inert>
+        <div class="nav-mobile-inner">
+          <div class="nav-mobile-top">
+            <span class="nav-mobile-title">Menu</span>
+            <button class="nav-close" type="button" aria-label="Fechar menu">
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+
+          <a href="/#quem-somos" class="nav-mobile-link is-active">Quem somos</a>
+          <a href="/#servicos" class="nav-mobile-link">Serviços</a>
+          <a href="consultoria-i2.html" class="nav-mobile-link">Consultoria i2</a>
+          <a href="treinamento-i2.html" class="nav-mobile-link">Treinamento i2</a>
+          <a href="datahub.html" class="nav-mobile-link">SEEAI Data Hub</a>
+          <a href="produtos-i2.html" class="nav-mobile-link">Produtos i2</a>
+          <a href="/#contato" class="nav-mobile-link">Contato</a>
+
+          <div class="nav-mobile-section">
+            <div class="nav-mobile-section-title">Idioma</div>
+            <a href="/" class="nav-mobile-sublink is-active">Português</a>
+            <a href="index-en.html" class="nav-mobile-sublink">English</a>
+            <a href="index-es.html" class="nav-mobile-sublink">Español</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="nav-overlay" aria-hidden="true"></div>
+    </header>
+
+    <!-- POLÍTICA -->
+    <main id="conteudo">
+    <section class="section-large section-block alt1 pp" id="top">
+      <h1 class="section-title">Política de Privacidade</h1>
+      <p class="section-sub">Como a SEEAI DATA trata os dados pessoais enviados pelo site seeaidata.com.br, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018).</p>
+      <p class="pp-date">Atualizada em 16 de dezembro de 2026.</p>
+
+      <h2>Quem trata os dados</h2>
+      <p class="text-body">A SEEAI DATA, marca da GMART Comércio de Software Ltda., é a controladora dos dados pessoais enviados por este site. Pedidos sobre seus dados: <a href="mailto:comercial@seeaidata.com.br">comercial@seeaidata.com.br</a>.</p>
+
+      <h2>Quais dados coletamos</h2>
+      <ul class="list">
+        <li><strong>Formulário de contato:</strong> nome, e-mail, organização e a mensagem que você escreve.</li>
+        <li><strong>Proteção contra abuso:</strong> o endereço IP é convertido em um código que não permite voltar ao endereço original e serve só para limitar envios repetidos.</li>
+        <li><strong>Verificação de segurança:</strong> o Cloudflare Turnstile analisa sinais do navegador para distinguir pessoas de robôs, sem pedir quebra-cabeças na maioria dos casos.</li>
+        <li><strong>Estatísticas de visita:</strong> contagem de páginas vistas, sem cookies e sem identificar quem visitou.</li>
+        <li><strong>Google Analytics:</strong> só é ativado se você clicar em "Aceitar" no aviso de cookies.</li>
+      </ul>
+
+      <h2>Para que usamos</h2>
+      <p class="text-body">Para responder ao seu contato, enviar a proposta ou agendar a apresentação pedida, e para proteger o site contra spam e abuso. Não vendemos dados nem os usamos para outra finalidade.</p>
+
+      <h2>Base legal</h2>
+      <p class="text-body">Seu consentimento, dado na caixa de autorização do formulário (art. 7º, I), e os procedimentos preliminares a um contrato pedidos por você (art. 7º, V). A proteção contra abuso se apoia no legítimo interesse (art. 7º, IX).</p>
+
+      <h2>Com quem compartilhamos</h2>
+      <ul class="list">
+        <li>Google Workspace, que hospeda o e-mail da SEEAI.</li>
+        <li>Cloudflare, que faz a verificação de segurança do formulário.</li>
+        <li>O provedor do servidor contratado pela SEEAI, onde o formulário é processado.</li>
+      </ul>
+      <p class="text-body">Esses fornecedores tratam os dados apenas para prestar o serviço à SEEAI.</p>
+
+      <h2>Por quanto tempo guardamos</h2>
+      <p class="text-body">As mensagens do formulário ficam guardadas por até dois anos e depois são apagadas automaticamente. Os registros usados para limitar envios repetidos são apagados em 24 horas.</p>
+
+      <h2>Seus direitos</h2>
+      <p class="text-body">Você pode pedir a confirmação do tratamento, o acesso, a correção, a exclusão dos seus dados e a revogação do consentimento, entre os demais direitos do art. 18 da LGPD. Escreva para <a href="mailto:comercial@seeaidata.com.br">comercial@seeaidata.com.br</a>. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+
+      <h2>Segurança</h2>
+      <p class="text-body">O envio é feito por conexão cifrada (HTTPS). O acesso aos dados é restrito à equipe que atende os contatos.</p>
+    </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <span class="footer-copyright">© <span id="year"></span> SEEAI · Consultoria & Inteligência Investigativa</span>
+        <a class="footer-yt" href="https://www.youtube.com/@seeaidata" target="_blank" rel="noopener noreferrer" aria-label="Canal SEEAI no YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg><span>YouTube</span></a>
+      </div>
+      <div class="footer-partner">
+        <img src="img/Logoi2_2024_invertifo.png" alt="i2 Group" class="footer-i2-logo">
+        <span class="footer-partner-label">Parceiro Oficial</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- WhatsApp flutuante -->
+  <a class="whatsapp-float"
+     href="https://wa.me/5511978596000"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Fale conosco no WhatsApp">
+    <span class="whatsapp-float__ring" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.14 6.44 2.14 11.9c0 1.74.46 3.44 1.34 4.95L2 22l5.26-1.38a9.86 9.86 0 004.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.77 14.29c-.24.67-1.18 1.28-1.63 1.35-.41.06-.93.09-1.5-.1-.35-.11-.8-.26-1.38-.51-2.43-1.05-4.02-3.48-4.14-3.65-.12-.17-.99-1.32-.99-2.52 0-1.2.63-1.79.85-2.03.22-.24.48-.3.64-.3h.46c.15 0 .35-.06.55.42.2.48.7 1.67.76 1.79.06.12.1.26.02.42-.08.17-.12.26-.24.4-.12.14-.25.31-.35.42-.12.12-.25.26-.1.51.15.26.66 1.1 1.42 1.78.98.88 1.81 1.15 2.07 1.28.26.12.41.11.57-.07.16-.18.65-.76.83-1.02.18-.26.35-.22.59-.13.24.09 1.5.71 1.76.84.26.13.43.2.49.31.06.11.06.65-.18 1.32z"/>
+    </svg>
+  </a>
+
+  <!-- SCRIPT: ano + animação + menu -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    /* ===== Canvas network ===== */
+    const canvas = document.getElementById("network-bg");
+    const ctx = canvas.getContext("2d");
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener("resize", resize);
+
+    let nodes = [];
+    const NODE_COUNT = 90;
+    const MAX_DISTANCE = 150;
+
+    function initNodes() {
+      nodes = [];
+      for (let i = 0; i < NODE_COUNT; i++) {
+        nodes.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          vx: (Math.random() - 0.5) * 0.6,
+          vy: (Math.random() - 0.5) * 0.6
+        });
+      }
+    }
+    initNodes();
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      ctx.fillStyle = "rgba(5, 13, 31, 1)";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      nodes.forEach(node => {
+        node.x += node.vx;
+        node.y += node.vy;
+
+        if (node.x < 0 || node.x > canvas.width) node.vx *= -1;
+        if (node.y < 0 || node.y > canvas.height) node.vy *= -1;
+
+        ctx.beginPath();
+        ctx.arc(node.x, node.y, 3, 0, Math.PI * 2);
+        ctx.fillStyle = "#1ea4ff";
+        ctx.fill();
+
+        if (Math.random() < 0.003) {
+          ctx.beginPath();
+          ctx.arc(node.x, node.y, 4, 0, Math.PI * 2);
+          ctx.fillStyle = "#e6323a";
+          ctx.fill();
+        }
+      });
+
+      for (let a = 0; a < NODE_COUNT; a++) {
+        for (let b = a + 1; b < NODE_COUNT; b++) {
+          const dx = nodes[a].x - nodes[b].x;
+          const dy = nodes[a].y - nodes[b].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+
+          if (dist < MAX_DISTANCE) {
+            ctx.strokeStyle = "rgba(30, 164, 255," + (1 - dist / MAX_DISTANCE) + ")";
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(nodes[a].x, nodes[a].y);
+            ctx.lineTo(nodes[b].x, nodes[b].y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      requestAnimationFrame(animate);
+    }
+    animate();
+
+    /* ===== Mobile nav (drawer) ===== */
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.querySelector(".nav-toggle");
+      const drawer = document.getElementById("mobile-nav");
+      const overlay = document.querySelector(".nav-overlay");
+      const closeBtn = document.querySelector(".nav-close");
+      const links = document.querySelectorAll(".nav-mobile-link, .nav-mobile-sublink");
+
+      if (!toggle || !drawer || !overlay || !closeBtn) return;
+
+      function openNav() {
+        root.classList.add("nav-open");
+        toggle.setAttribute("aria-expanded", "true");
+        drawer.setAttribute("aria-hidden", "false");
+        drawer.inert = false;
+        closeBtn.focus();
+        overlay.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeNav() {
+        var wasOpen = root.classList.contains("nav-open");
+        root.classList.remove("nav-open");
+        toggle.setAttribute("aria-expanded", "false");
+        drawer.setAttribute("aria-hidden", "true");
+        drawer.inert = true;
+        overlay.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        if (wasOpen) toggle.focus();
+      }
+
+      toggle.addEventListener("click", () => {
+        const isOpen = root.classList.contains("nav-open");
+        isOpen ? closeNav() : openNav();
+      });
+
+      closeBtn.addEventListener("click", closeNav);
+      overlay.addEventListener("click", closeNav);
+      links.forEach(a => a.addEventListener("click", closeNav));
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeNav();
+      });
+    })();
+  </script>
+
+<script>
+  (function () {
+    var banner = document.getElementById("cookie-banner");
+    if (!banner) return;
+    var consent = window.seeaiConsentGet();
+    if (consent) { banner.style.display = "none"; return; }
+    document.getElementById("cookie-accept").addEventListener("click", function () {
+      window.seeaiConsentSet("accepted");
+      banner.style.display = "none"; if (window.seeaiLoadGA) window.seeaiLoadGA();
+    });
+    document.getElementById("cookie-decline").addEventListener("click", function () {
+      window.seeaiConsentSet("declined");
+      banner.style.display = "none";
+    });
+  })();
+  </script>
+<script src="fx.js?v=apple2" defer></script>
+<script defer src="/festas.js" data-estilo="cartao"></script>
+</body>
+</html>
