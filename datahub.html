@@ -45,7 +45,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="style.css?v=apple2" />
+  <link rel="stylesheet" href="style.css?v=apple3" />
   <link rel="stylesheet" href="fx.css?v=apple2" />
     <link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/datahub.html" />
   <link rel="alternate" hreflang="en" href="https://seeaidata.com.br/datahub-en.html" />
@@ -489,13 +489,13 @@
               method="POST">
 
           <label for="nome">Nome*</label>
-          <input id="nome" name="name" type="text" required />
+          <input id="nome" name="name" type="text" autocomplete="name" required />
 
           <label for="email">E-mail corporativo*</label>
-          <input id="email" name="email" type="email" required />
+          <input id="email" name="email" type="email" autocomplete="email" spellcheck="false" required />
 
           <label for="org">Organização</label>
-          <input id="org" name="organization" type="text" />
+          <input id="org" name="organization" type="text" autocomplete="organization" />
 
           <label for="msg">Mensagem*</label>
           <textarea id="msg" name="message" rows="6" required></textarea>
