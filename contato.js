@@ -2,7 +2,7 @@
    (Cloudflare Turnstile), campo-isca, tempo mínimo e consentimento LGPD. Sem chaves secretas aqui. */
 (function () {
   var API = 'https://contato.seeaidata.com.br/v1/';
-  var SITE_KEY = '1x00000000000000000000AA'; // chave pública de TESTE; trocar pela chave do site no Turnstile
+  var SITE_KEY = '0x4AAAAAAGyvJ6gnYqhCrN8c'; // chave pública do site (Cloudflare Turnstile)
   var lang = (document.documentElement.lang || 'pt').slice(0, 2);
   var ALL = {
     pt: { enviando: 'Enviando…', erro: 'Não foi possível enviar agora. Tente de novo em instantes ou escreva para comercial@seeaidata.com.br.',
