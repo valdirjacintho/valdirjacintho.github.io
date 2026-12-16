@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Implantação i2: levantamento, modelagem e conectores | SEEAI</title>
+  <meta name="twitter:description" content="Projetos de implantação i2: levantamento das bases, instalação, modelagem de dados, cargas, conectores i2 Connect e integrações, com gestão e cronograma da SEEAI." />
+  <meta name="twitter:title" content="Implantação i2: levantamento, modelagem e conectores | SEEAI" />
+
+  <meta name="description" content="Projetos de implantação i2: levantamento das bases, instalação, modelagem de dados, cargas, conectores i2 Connect e integrações, com gestão e cronograma da SEEAI." />
+  <meta name="keywords" content="implantação i2, consultoria i2, projeto i2, modelagem de dados i2, i2 Connect, conector i2, Information Store, Analysis Hub, iBase, integração de bases de dados" />
+
+  <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
+  <script>
+    window.seeaiConsentGet = function () {
+      var v = null; try { v = localStorage.getItem('cookieConsent'); } catch (e) {}
+      if (!v) { var m = document.cookie.match(/(?:^|; )cookieConsent=([^;]+)/); if (m) v = decodeURIComponent(m[1]); }
+      return v;
+    };
+    window.seeaiConsentSet = function (v) {
+      try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+      try { document.cookie = 'cookieConsent=' + encodeURIComponent(v) + '; max-age=31536000; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : ''); } catch (e) {}
+    };
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    if (window.seeaiConsentGet() === 'accepted') window.seeaiLoadGA();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css?v=apple2" />
+  <link rel="stylesheet" href="fx.css?v=apple2" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://seeaidata.com.br/implantacao-i2.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Implantação i2: levantamento, modelagem e conectores | SEEAI" />
+  <meta property="og:description" content="Projetos de implantação i2: levantamento das bases, instalação, modelagem de dados, cargas, conectores i2 Connect e integrações, com gestão e cronograma da SEEAI." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://seeaidata.com.br/implantacao-i2.html" />
+
+  <!-- (Opcional) Se você tiver uma imagem OG no futuro:
+  -->
+    <link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/implantacao-i2.html" />
+  <link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/implantacao-i2.html" />
+  <!-- Favicon SEEAI -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#080d18">
+  <!-- Previa de link (Open Graph / Twitter) -->
+  <meta property="og:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="SEEAI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <script defer src="/analytics.js"></script>
+  <link rel="stylesheet" href="treinamento-i2.css?v=2" />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://seeaidata.com.br/implantacao-i2.html",
+   "url": "https://seeaidata.com.br/implantacao-i2.html",
+   "name": "Implantação i2: levantamento, modelagem e conectores | SEEAI",
+   "description": "Projetos de implantação i2: levantamento das bases, instalação, modelagem de dados, cargas, conectores i2 Connect e integrações, com gestão e cronograma da SEEAI.",
+   "inLanguage": "pt-BR",
+   "isPartOf": {
+    "@id": "https://seeaidata.com.br/#website"
+   }
+  },
+  {
+   "@type": "Service",
+   "name": "Implantação i2",
+   "serviceType": "Consultoria de implantação de software i2",
+   "provider": {
+    "@type": "Organization",
+    "name": "SEEAI",
+    "sameAs": "https://seeaidata.com.br/"
+   },
+   "areaServed": [
+    "BR",
+    "Latin America"
+   ],
+   "url": "https://seeaidata.com.br/implantacao-i2.html",
+   "description": "Projetos de implantação i2: levantamento das bases, instalação, modelagem de dados, cargas, conectores i2 Connect e integrações, com gestão e cronograma da SEEAI."
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://seeaidata.com.br/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Consultoria i2",
+     "item": "https://seeaidata.com.br/consultoria-i2.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Implantação i2",
+     "item": "https://seeaidata.com.br/implantacao-i2.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Quanto tempo leva uma implantação i2?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Um projeto de referência, com duas bases de dados, um conector i2 Connect e um modelo investigativo, leva cerca de 16 semanas. O cronograma final sai do levantamento."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A equipe da organização consegue fazer novas cargas depois?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. O repasse técnico faz parte da implantação, para que a equipe interna faça novas cargas e mantenha o ambiente."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O trabalho é presencial ou remoto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Os dois. Os consultores trabalham na organização ou por acesso remoto, conforme a política de segurança e o acesso às bases."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A limpeza dos dados está incluída?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não no escopo de referência. A limpeza e a padronização dos dados (data cleaning) podem ser contratadas como etapa à parte."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Com quais produtos i2 a SEEAI trabalha?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "i2 Analyst's Notebook com iBase, Analysis Studio e Analysis Hub, incluindo i2 Analyze, Information Store e conectores i2 Connect."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <link rel="stylesheet" href="implantacao-i2.css?v=1" />
+</head>
+
+<body>
+<!-- Cookie Consent -->
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies">
+  <p>
+    Utilizamos cookies para melhorar sua experiência e analisar o tráfego do site.
+    <a href="politica-de-privacidade.html">Saiba mais</a>.
+  </p>
+  <div class="cookie-actions">
+    <button id="cookie-accept" class="btn btn-primary small-btn">Aceitar</button>
+    <button id="cookie-decline" class="btn btn-secondary small-btn">Recusar</button>
+  </div>
+</div>
+  <!-- Fundo animado -->
+  <canvas id="network-bg"></canvas>
+
+  <div class="content-wrapper">
+
+    <!-- HEADER -->
+    <header>
+      <div class="nav-inner">
+
+        <a href="/#top" class="brand">
+          <img src="img/seeai-logo-128.webp" alt="" width="26" height="26" class="logo-small" />
+          <span class="brand-name">SEEAI</span>
+        </a>
+
+        <!-- NAV DESKTOP -->
+        <nav class="nav-desktop" aria-label="Navegação principal">
+          <ul>
+            <li><a href="/#quem-somos" class="">Quem somos</a></li>
+            <li><a href="/#servicos">Serviços</a></li>
+            <li><a href="consultoria-i2.html" class="is-active">Consultoria i2</a></li>
+            <li><a href="treinamento-i2.html">Treinamento i2</a></li>
+            <li><a href="datahub.html">SEEAI Data Hub</a></li>
+            <li><a href="produtos-i2.html">Produtos i2</a></li>
+            <li><a href="/#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <!-- BOTÃO MOBILE -->
+                <div class="lang-switch" aria-label="Seleção de idioma">
+          <a href="/" lang="pt-BR" class="is-active">PT</a>
+          <a href="index-en.html" lang="en">EN</a>
+          <a href="index-es.html" lang="es">ES</a>
+        </div>
+
+        <button class="nav-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-controls="mobile-nav"
+                aria-expanded="false">
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+        </button>
+
+      </div>
+
+      <!-- NAV MOBILE (drawer) -->
+      <div id="mobile-nav" class="nav-mobile" aria-hidden="true" inert>
+        <div class="nav-mobile-inner">
+          <div class="nav-mobile-top">
+            <span class="nav-mobile-title">Menu</span>
+            <button class="nav-close" type="button" aria-label="Fechar menu">
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+
+          <a href="/#quem-somos" class="nav-mobile-link">Quem somos</a>
+          <a href="/#servicos" class="nav-mobile-link">Serviços</a>
+          <a href="consultoria-i2.html" class="nav-mobile-link">Consultoria i2</a>
+          <a href="treinamento-i2.html" class="nav-mobile-link">Treinamento i2</a>
+          <a href="datahub.html" class="nav-mobile-link">SEEAI Data Hub</a>
+          <a href="produtos-i2.html" class="nav-mobile-link">Produtos i2</a>
+          <a href="/#contato" class="nav-mobile-link">Contato</a>
+
+          <div class="nav-mobile-section">
+            <div class="nav-mobile-section-title">Idioma</div>
+            <a href="/" class="nav-mobile-sublink is-active">Português</a>
+            <a href="index-en.html" class="nav-mobile-sublink">English</a>
+            <a href="index-es.html" class="nav-mobile-sublink">Español</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="nav-overlay" aria-hidden="true"></div>
+    </header>
+
+    <!-- HERO -->
+    <section class="section-large section-block alt1" id="top">
+      <h1 class="section-title">Implantação i2: das bases da organização ao diagrama</h1>
+      <p class="section-sub">
+        Projetos conduzidos pela SEEAI, parceira oficial i2 Group: levantamento das bases, instalação,
+        modelagem dos dados, cargas, conectores e integrações, com gerente de projeto e cronograma.
+      </p>
+      <div class="hero-actions">
+        <a href="/#contato" class="btn btn-primary">Planejar uma implantação</a>
+        <a href="#etapas" class="btn btn-secondary">Ver as etapas</a>
+      </div>
+    </section>
+
+    <!-- ETAPAS -->
+    <section class="section-large section-block alt2" id="etapas">
+      <h2 class="section-title">Etapas do projeto</h2>
+      <p class="section-sub">Cada etapa termina com entrega validada pela organização antes da próxima começar.</p>
+      <ol class="im-steps">
+        <li class="im-step">
+          <h3>Levantamento das bases</h3>
+          <p class="im-dur">4 semanas</p>
+          <p class="text-body">Os consultores acessam as bases indicadas e mapeiam a estrutura, as entidades que entram nas investigações, o volume e as chaves de relacionamento. As áreas usuárias dizem o que precisam encontrar.</p>
+        </li>
+        <li class="im-step">
+          <h3>Instalação dos produtos</h3>
+          <p class="im-dur">1 semana</p>
+          <p class="text-body">Instalação dos componentes i2 na infraestrutura da organização, com testes de funcionalidade e de conectividade.</p>
+        </li>
+        <li class="im-step">
+          <h3>Modelagem e desenvolvimento</h3>
+          <p class="im-dur">8 semanas</p>
+          <p class="text-body">Desenho do modelo investigativo, processo de seleção e carga dos dados no i2, desenvolvimento dos conectores i2 Connect e das integrações com as bases mapeadas.</p>
+        </li>
+        <li class="im-step">
+          <h3>Implantação e repasse</h3>
+          <p class="im-dur">3 semanas</p>
+          <p class="text-body">Entrada em produção das cargas e conectores, testes de investigação e de relacionamento com os analistas e repasse técnico para a equipe fazer novas cargas.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CRONOGRAMA -->
+    <section class="section-large section-block alt1" id="cronograma">
+      <h2 class="section-title">Cronograma de referência</h2>
+      <p class="section-sub">16 semanas para um escopo de duas bases de dados, um conector i2 Connect e um modelo investigativo com 10 entidades e 7 vínculos. O cronograma de cada projeto sai do levantamento.</p>
+      <div class="im-gantt" role="img" aria-label="Cronograma de 16 semanas: levantamento nas semanas 1 a 4, instalação na 5, modelagem e desenvolvimento da 6 à 13, implantação da 14 à 16">
+        <div class="im-g-row im-g-head"><span class="im-g-lab">Semana</span><span class="im-g-track im-g-ticks"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span></span></div>
+          <div class="im-g-row"><span class="im-g-lab">Levantamento das bases</span><span class="im-g-track"><span class="im-g-bar" style="--s:1;--d:4" title="Semanas 1 a 4"></span></span></div>
+          <div class="im-g-row"><span class="im-g-lab">Instalação dos produtos</span><span class="im-g-track"><span class="im-g-bar" style="--s:5;--d:1" title="Semanas 5 a 5"></span></span></div>
+          <div class="im-g-row"><span class="im-g-lab">Modelagem e desenvolvimento</span><span class="im-g-track"><span class="im-g-bar" style="--s:6;--d:8" title="Semanas 6 a 13"></span></span></div>
+          <div class="im-g-row"><span class="im-g-lab">Implantação e repasse</span><span class="im-g-track"><span class="im-g-bar" style="--s:14;--d:3" title="Semanas 14 a 16"></span></span></div>
+      </div>
+    </section>
+
+    <!-- MODELO -->
+    <section class="section-large section-block alt2" id="modelo">
+      <div class="two-column">
+        <div>
+          <h2 class="section-title">Modelo investigativo</h2>
+          <p class="text-body">O modelo define as entidades, os vínculos e os atributos que os analistas vão ver no diagrama, a partir do que as áreas usuárias precisam investigar.</p>
+          <ul class="list">
+            <li><strong>Entidades:</strong> pessoa, empresa, conta, cartão, endereço, telefone e as próprias do negócio</li>
+            <li><strong>Vínculos:</strong> sociedade, titularidade, uso, residência e outros relacionamentos</li>
+            <li><strong>Atributos:</strong> os campos de cada entidade e vínculo que entram nas pesquisas</li>
+          </ul>
+        </div>
+        <figure class="im-fig">
+<svg class="im-model" viewBox="0 0 640 330" role="img" aria-label="Exemplo de modelo investigativo: pessoa, empresa, endereço, conta, cartão, telefone e ocorrência ligados por vínculos">
+<line x1="320" y1="70" x2="90" y2="70"/>
+<line x1="320" y1="70" x2="550" y2="70"/>
+<line x1="320" y1="70" x2="240" y2="270"/>
+<line x1="240" y1="270" x2="90" y2="270"/>
+<line x1="320" y1="70" x2="400" y2="270"/>
+<line x1="400" y1="270" x2="550" y2="270"/>
+<line x1="320" y1="70" x2="550" y2="270"/>
+<text class="im-el" x="205.0" y="60.0">sócio de</text>
+<text class="im-el" x="435.0" y="60.0">reside em</text>
+<text class="im-el" x="254.0" y="170.0">titular</text>
+<text class="im-el" x="165.0" y="260.0">vinculado</text>
+<text class="im-el" x="382.0" y="170.0">usa</text>
+<text class="im-el" x="475.0" y="260.0">comunicou</text>
+<text class="im-el" x="473.0" y="162.0">envolvido em</text>
+<g class="im-node"><circle cx="90" cy="70" r="24"/><text x="90" y="116">Empresa</text></g>
+<g class="im-node"><circle cx="320" cy="70" r="24"/><text x="320" y="116">Pessoa</text></g>
+<g class="im-node"><circle cx="550" cy="70" r="24"/><text x="550" y="116">Endereço</text></g>
+<g class="im-node"><circle cx="90" cy="270" r="24"/><text x="90" y="316">Cartão</text></g>
+<g class="im-node"><circle cx="240" cy="270" r="24"/><text x="240" y="316">Conta</text></g>
+<g class="im-node"><circle cx="400" cy="270" r="24"/><text x="400" y="316">Telefone</text></g>
+<g class="im-node"><circle cx="550" cy="270" r="24"/><text x="550" y="316">Ocorrência</text></g>
+</svg>
+          <figcaption>Exemplo de modelo investigativo, com tipos de entidade fictícios.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ENTREGAS -->
+    <section class="section-large section-block alt1" id="entregas">
+      <h2 class="section-title">O que o projeto entrega</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Ambiente instalado</h3><p class="text-body">Componentes i2 na infraestrutura da organização, testados em funcionalidade e conectividade.</p></div>
+        <div class="card"><h3>Dados no i2</h3><p class="text-body">Bases mapeadas, modeladas e carregadas no repositório, prontas para pesquisa, expansão e análise de vínculos.</p></div>
+        <div class="card"><h3>Conectores e integrações</h3><p class="text-body">Conectores i2 Connect desenvolvidos em Python para consulta sob demanda a bases internas e externas.</p></div>
+        <div class="card"><h3>Gestão do projeto</h3><p class="text-body">Gerente de projeto da SEEAI coordena as atividades, acompanha o cronograma e reporta o andamento à gestão.</p></div>
+        <div class="card"><h3>Repasse técnico</h3><p class="text-body">A equipe técnica da organização aprende a fazer novas cargas e a manter o ambiente.</p></div>
+        <div class="card"><h3>Treinamento</h3><p class="text-body">Cursos para analistas e TI no próprio ambiente implantado. <a href="treinamento-i2.html" class="im-link">Ver os cursos</a></p></div>
+      </div>
+    </section>
+
+    <!-- EQUIPE -->
+    <section class="section-large section-block alt2" id="equipe">
+      <h2 class="section-title">Equipe do projeto</h2>
+      <ul class="list im-team">
+        <li><strong>Gerente de projeto.</strong> Coordena as atividades, o cronograma e o reporte à gestão da organização.</li>
+        <li><strong>Consultores especialistas i2.</strong> Levantamento, instalação, modelagem, cargas e testes de investigação.</li>
+        <li><strong>Desenvolvedor Python especialista em i2.</strong> Conectores i2 Connect e integrações com as bases.</li>
+      </ul>
+      <p class="text-body">Para fontes externas de dados cadastrais e de risco, os <a href="datahub.html" class="im-link">conectores do SEEAI Data Hub</a> já chegam prontos para o i2.</p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-large section-block alt1" id="perguntas">
+      <h2 class="section-title">Perguntas frequentes</h2>
+      <div class="tr-faqs">
+        <details class="tr-faq">
+          <summary>Quanto tempo leva uma implantação i2?</summary>
+          <p class="text-body">Um projeto de referência, com duas bases de dados, um conector i2 Connect e um modelo investigativo, leva cerca de 16 semanas. O cronograma final sai do levantamento.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>A equipe da organização consegue fazer novas cargas depois?</summary>
+          <p class="text-body">Sim. O repasse técnico faz parte da implantação, para que a equipe interna faça novas cargas e mantenha o ambiente.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>O trabalho é presencial ou remoto?</summary>
+          <p class="text-body">Os dois. Os consultores trabalham na organização ou por acesso remoto, conforme a política de segurança e o acesso às bases.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>A limpeza dos dados está incluída?</summary>
+          <p class="text-body">Não no escopo de referência. A limpeza e a padronização dos dados (data cleaning) podem ser contratadas como etapa à parte.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>Com quais produtos i2 a SEEAI trabalha?</summary>
+          <p class="text-body">i2 Analyst&#x27;s Notebook com iBase, Analysis Studio e Analysis Hub, incluindo i2 Analyze, Information Store e conectores i2 Connect.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-large section-block alt3">
+      <h2 class="section-title">Comece pelo levantamento</h2>
+      <p class="section-sub">Conte quais bases a organização quer investigar e quem vai usar o i2. A SEEAI devolve escopo, equipe e cronograma.</p>
+      <div class="hero-actions">
+        <a href="/#contato" class="btn btn-primary">Planejar uma implantação</a>
+        <a href="consultoria-i2.html" class="btn btn-secondary">Consultoria e sustentação i2</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-inner">
+        <span class="footer-copyright">© <span id="year"></span> SEEAI · Consultoria & Inteligência Investigativa</span>
+        <a class="footer-yt" href="https://www.youtube.com/@seeaidata" target="_blank" rel="noopener noreferrer" aria-label="Canal SEEAI no YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg><span>YouTube</span></a>
+      </div>
+      <div class="footer-partner">
+        <img src="img/Logoi2_2024_invertifo.png" alt="i2 Group" class="footer-i2-logo">
+        <span class="footer-partner-label">Parceiro Oficial</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- WhatsApp flutuante -->
+  <a class="whatsapp-float"
+     href="https://wa.me/5511978596000"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Fale conosco no WhatsApp">
+    <span class="whatsapp-float__ring" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.14 6.44 2.14 11.9c0 1.74.46 3.44 1.34 4.95L2 22l5.26-1.38a9.86 9.86 0 004.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.77 14.29c-.24.67-1.18 1.28-1.63 1.35-.41.06-.93.09-1.5-.1-.35-.11-.8-.26-1.38-.51-2.43-1.05-4.02-3.48-4.14-3.65-.12-.17-.99-1.32-.99-2.52 0-1.2.63-1.79.85-2.03.22-.24.48-.3.64-.3h.46c.15 0 .35-.06.55.42.2.48.7 1.67.76 1.79.06.12.1.26.02.42-.08.17-.12.26-.24.4-.12.14-.25.31-.35.42-.12.12-.25.26-.1.51.15.26.66 1.1 1.42 1.78.98.88 1.81 1.15 2.07 1.28.26.12.41.11.57-.07.16-.18.65-.76.83-1.02.18-.26.35-.22.59-.13.24.09 1.5.71 1.76.84.26.13.43.2.49.31.06.11.06.65-.18 1.32z"/>
+    </svg>
+  </a>
+
+  <!-- SCRIPT: ano + animação + menu -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    /* ===== Canvas network ===== */
+    const canvas = document.getElementById("network-bg");
+    const ctx = canvas.getContext("2d");
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener("resize", resize);
+
+    let nodes = [];
+    const NODE_COUNT = 90;
+    const MAX_DISTANCE = 150;
+
+    function initNodes() {
+      nodes = [];
+      for (let i = 0; i < NODE_COUNT; i++) {
+        nodes.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          vx: (Math.random() - 0.5) * 0.6,
+          vy: (Math.random() - 0.5) * 0.6
+        });
+      }
+    }
+    initNodes();
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      ctx.fillStyle = "rgba(5, 13, 31, 1)";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      nodes.forEach(node => {
+        node.x += node.vx;
+        node.y += node.vy;
+
+        if (node.x < 0 || node.x > canvas.width) node.vx *= -1;
+        if (node.y < 0 || node.y > canvas.height) node.vy *= -1;
+
+        ctx.beginPath();
+        ctx.arc(node.x, node.y, 3, 0, Math.PI * 2);
+        ctx.fillStyle = "#1ea4ff";
+        ctx.fill();
+
+        if (Math.random() < 0.003) {
+          ctx.beginPath();
+          ctx.arc(node.x, node.y, 4, 0, Math.PI * 2);
+          ctx.fillStyle = "#e6323a";
+          ctx.fill();
+        }
+      });
+
+      for (let a = 0; a < NODE_COUNT; a++) {
+        for (let b = a + 1; b < NODE_COUNT; b++) {
+          const dx = nodes[a].x - nodes[b].x;
+          const dy = nodes[a].y - nodes[b].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+
+          if (dist < MAX_DISTANCE) {
+            ctx.strokeStyle = "rgba(30, 164, 255," + (1 - dist / MAX_DISTANCE) + ")";
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(nodes[a].x, nodes[a].y);
+            ctx.lineTo(nodes[b].x, nodes[b].y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      requestAnimationFrame(animate);
+    }
+    animate();
+
+    /* ===== Mobile nav (drawer) ===== */
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.querySelector(".nav-toggle");
+      const drawer = document.getElementById("mobile-nav");
+      const overlay = document.querySelector(".nav-overlay");
+      const closeBtn = document.querySelector(".nav-close");
+      const links = document.querySelectorAll(".nav-mobile-link, .nav-mobile-sublink");
+
+      if (!toggle || !drawer || !overlay || !closeBtn) return;
+
+      function openNav() {
+        root.classList.add("nav-open");
+        toggle.setAttribute("aria-expanded", "true");
+        drawer.setAttribute("aria-hidden", "false");
+        drawer.inert = false;
+        closeBtn.focus();
+        overlay.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeNav() {
+        var wasOpen = root.classList.contains("nav-open");
+        root.classList.remove("nav-open");
+        toggle.setAttribute("aria-expanded", "false");
+        drawer.setAttribute("aria-hidden", "true");
+        drawer.inert = true;
+        overlay.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        if (wasOpen) toggle.focus();
+      }
+
+      toggle.addEventListener("click", () => {
+        const isOpen = root.classList.contains("nav-open");
+        isOpen ? closeNav() : openNav();
+      });
+
+      closeBtn.addEventListener("click", closeNav);
+      overlay.addEventListener("click", closeNav);
+      links.forEach(a => a.addEventListener("click", closeNav));
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeNav();
+      });
+    })();
+  </script>
+
+<script>
+  (function () {
+    var banner = document.getElementById("cookie-banner");
+    if (!banner) return;
+    var consent = window.seeaiConsentGet();
+    if (consent) { banner.style.display = "none"; return; }
+    document.getElementById("cookie-accept").addEventListener("click", function () {
+      window.seeaiConsentSet("accepted");
+      banner.style.display = "none"; if (window.seeaiLoadGA) window.seeaiLoadGA();
+    });
+    document.getElementById("cookie-decline").addEventListener("click", function () {
+      window.seeaiConsentSet("declined");
+      banner.style.display = "none";
+    });
+  })();
+  </script>
+<script src="fx.js?v=apple2" defer></script>
+<script defer src="/festas.js" data-estilo="cartao"></script>
+</body>
+</html>
