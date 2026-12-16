@@ -1,0 +1,53 @@
+1
+00:00:01,600 --> 00:00:04,600
+Criptoanálise
+Siga o dinheiro em criptoativos, direto no gráfico
+
+2
+00:00:04,700 --> 00:00:09,300
+Criptoanálise, agora no SEEAI EXPLORE.
+
+3
+00:00:09,400 --> 00:00:11,700
+No menu Análise, abra a Criptoanálise.
+
+4
+00:00:11,900 --> 00:00:14,500
+Visão geral: movimento no tempo e ativos.
+
+5
+00:00:14,600 --> 00:00:21,000
+Quem mais recebeu, mais enviou, mais contrapartes.
+Clique e veja em destaque no gráfico.
+
+6
+00:00:21,100 --> 00:00:28,200
+Siga o dinheiro: para onde foi…
+
+7
+00:00:28,300 --> 00:00:35,500
+…e de onde veio, salto a salto:
+volumes, carteiras e transações.
+
+8
+00:00:35,600 --> 00:00:39,800
+Padrões: fluxo circular, dispersão,
+convergência e passagem rápida.
+
+9
+00:00:39,900 --> 00:00:42,900
+Foque só no resultado.
+
+10
+00:00:43,000 --> 00:00:45,800
+O fluxo circular, isolado no gráfico.
+
+11
+00:00:45,900 --> 00:00:50,600
+Visão geral, seguir o dinheiro, mesmo dono e padrões.
+Já disponível no SEEAI EXPLORE.
+
+12
+00:00:50,800 --> 00:00:56,000
+Criptoanálise: disponível agora
+seeaidata.com.br/explore
