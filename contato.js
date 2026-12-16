@@ -5,13 +5,13 @@
   var SITE_KEY = '0x4AAAAAAGyvJ6gnYqhCrN8c'; // chave pública do site (Cloudflare Turnstile)
   var lang = (document.documentElement.lang || 'pt').slice(0, 2);
   var ALL = {
-    pt: { enviando: 'Enviando…', erro: 'Não foi possível enviar agora. Tente de novo em instantes ou escreva para comercial@seeaidata.com.br.',
+    pt: { enviando: 'Enviando…', confirmando: 'Confirmando a verificação de segurança…', erro: 'Não foi possível enviar agora. Tente de novo em instantes ou escreva para comercial@seeaidata.com.br.',
           rapido: 'Confira os campos e envie novamente.', limite: 'Recebemos várias mensagens deste endereço. Tente de novo mais tarde ou escreva para comercial@seeaidata.com.br.',
           verificacao: 'Confirme a verificação de segurança e envie novamente.', campos: 'Confira os campos destacados.', obrigado: '/obrigado.html' },
-    en: { enviando: 'Sending…', erro: 'We could not send your message right now. Try again shortly or write to comercial@seeaidata.com.br.',
+    en: { enviando: 'Sending…', confirmando: 'Completing the security check…', erro: 'We could not send your message right now. Try again shortly or write to comercial@seeaidata.com.br.',
           rapido: 'Check the fields and send again.', limite: 'We received several messages from this address. Try again later or write to comercial@seeaidata.com.br.',
           verificacao: 'Complete the security check and send again.', campos: 'Check the highlighted fields.', obrigado: '/obrigado-en.html' },
-    es: { enviando: 'Enviando…', erro: 'No pudimos enviar su mensaje ahora. Intente de nuevo en unos instantes o escriba a comercial@seeaidata.com.br.',
+    es: { enviando: 'Enviando…', confirmando: 'Completando la verificación de seguridad…', erro: 'No pudimos enviar su mensaje ahora. Intente de nuevo en unos instantes o escriba a comercial@seeaidata.com.br.',
           rapido: 'Revise los campos y envíe de nuevo.', limite: 'Recibimos varios mensajes desde esta dirección. Intente más tarde o escriba a comercial@seeaidata.com.br.',
           verificacao: 'Complete la verificación de seguridad y envíe de nuevo.', campos: 'Revise los campos destacados.', obrigado: '/obrigado-es.html' }
   };
@@ -50,7 +50,17 @@
       ev.preventDefault();
       f.querySelectorAll('[aria-invalid]').forEach(function (el) { el.removeAttribute('aria-invalid'); });
       if (!f.checkValidity()) { f.reportValidity(); return; }
-      var ts = (window.turnstile && f._tsId !== undefined) ? window.turnstile.getResponse(f._tsId) : '';
+      var getTs = function () { return (window.turnstile && f._tsId !== undefined) ? (window.turnstile.getResponse(f._tsId) || '') : ''; };
+      var ts = getTs();
+      if (!ts && !f._waitingTs) {  // verificação ainda em andamento: espera até 10 s e reenvia
+        f._waitingTs = true; loadTurnstile(); say(L.confirmando);
+        var tries = 0, iv = setInterval(function () {
+          tries++;
+          if (getTs() || tries > 20) { clearInterval(iv); f._waitingTs = false; if (getTs()) { f.requestSubmit ? f.requestSubmit() : f.dispatchEvent(new Event('submit', { cancelable: true })); } else say(L.verificacao, true); }
+        }, 500);
+        return;
+      }
+      if (f._waitingTs) return;
       var data = {
         nome: f.elements.name.value, email: f.elements.email.value,
         organizacao: f.elements.organization ? f.elements.organization.value : '',
