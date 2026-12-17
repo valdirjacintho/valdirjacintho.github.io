@@ -83,7 +83,7 @@
    "@id": "https://seeaidata.com.br/explore/#software",
    "applicationSubCategory": "Análise de vínculos e investigação",
    "featureList": [
-    "Gráfico de vínculos 2D e 3D",
+    "Gráfico de vínculos 2D e 3D, com entidades vistas como cartões",
     "Importação de documentos com OCR em português, planilhas e Parquet",
     "Integração com bancos da organização e cargas agendadas",
     "Criptoanálise: seguir o dinheiro entre carteiras",
@@ -228,6 +228,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Sim. O painel Criptoanálise segue o valor de uma carteira salto a salto, agrupa carteiras com provável mesmo dono e aponta padrões como descascamento, passagem rápida e fluxo circular, sobre as transações que estão no gráfico."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Dá para ver os dados das entidades direto no gráfico?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. Com Ver como cartões, cada entidade aparece como um cartão no gráfico 2D e no 3D. O cartão mostra o nome, o tipo e as propriedades escolhidas em Detalhes, em três níveis: compacto, padrão e completo. As marcas de alvo, nota e hipótese continuam na borda do cartão."
      }
     },
     {
@@ -740,6 +748,19 @@
           <figure class="nv-shot"><img src="img/novo/02_layout_peacock.png" alt="Layout Peacock 2D com a gaveta de visualizações" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Peacock 2D</figcaption></figure>
           <figure class="nv-shot"><img src="img/novo/03_layout_compact_peacock.png" alt="Layout Compact Peacock 2D com a gaveta de visualizações" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Compact Peacock 2D</figcaption></figure>
           <figure class="nv-shot"><img src="img/novo/05_layout_3d_organico.png" alt="Rede no layout orgânico 3D, girado" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Orgânico 3D, com a rede girada</figcaption></figure>
+        </div>
+        <div class="nv-cards" id="ver-como-cartoes" data-explore-destination tabindex="-1">
+          <figure class="nv-shot nv-shot--free"><img src="img/novo/40_ver_como_cartoes.jpg" alt="Gráfico com as entidades vistas como cartões no nível completo e o seletor Compacto, Padrão e Completo na barra inferior" loading="lazy" decoding="async" width="1080" height="725" /><figcaption>Ver como cartões, no nível completo (dados fictícios)</figcaption></figure>
+          <div class="nv-cards-txt">
+            <h3>Ver como cartões</h3>
+            <p>Um botão na barra inferior mostra cada entidade como um cartão, no gráfico 2D e no 3D. Os dados do cartão são as propriedades escolhidas em Detalhes, e um seletor define o quanto aparece:</p>
+            <ul>
+              <li><strong>Compacto</strong>: só o nome e o tipo.</li>
+              <li><strong>Padrão</strong>: até quatro dados.</li>
+              <li><strong>Completo</strong>: até oito dados.</li>
+            </ul>
+            <p>As marcas de alvo, nota e hipótese continuam na borda do cartão. Em gráficos de até 500 entidades os cartões ficam sempre à vista. Em redes maiores, o cartão aparece quando a entidade se aproxima, para o gráfico seguir leve. A escolha fica guardada para cada usuário e vale nos temas claro, escuro e de vidro.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -1740,7 +1761,7 @@
           <div class="ex-feature" id="nv-layouts" data-explore-destination tabindex="-1">
             <div class="ex-feat-num">12</div>
             <div class="ex-feat-title">Layouts do gráfico</div>
-            <div class="ex-feat-desc">Peacock, Compact Peacock, Hierárquico, Organograma, Minimizar cruzamentos e Globo 3D. Mudar a posição não cria nem apaga nenhuma relação.</div>
+            <div class="ex-feat-desc">Peacock, Compact Peacock, Hierárquico, Organograma, Minimizar cruzamentos e Globo 3D, com as entidades também vistas como cartões. Mudar a posição não cria nem apaga nenhuma relação.</div>
             <a class="ex-update-link" href="#nv-layouts-detalhe"><span>Ver os layouts</span></a>
           </div>
           <div class="ex-feature" id="nv-relatorios-card" data-explore-destination tabindex="-1">
@@ -2093,6 +2114,10 @@
           <div class="objection">
             <div class="objection-q">Conseguimos rastrear transações com criptoativos?</div>
             <div class="objection-a">Sim. O painel Criptoanálise segue o valor de uma carteira salto a salto, agrupa carteiras com provável mesmo dono e aponta padrões como descascamento, passagem rápida e fluxo circular, sobre as transações que estão no gráfico.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">Dá para ver os dados das entidades direto no gráfico?</div>
+            <div class="objection-a">Sim. Com Ver como cartões, cada entidade aparece como um cartão no gráfico 2D e no 3D. O cartão mostra o nome, o tipo e as propriedades escolhidas em Detalhes, em três níveis: compacto, padrão e completo. As marcas de alvo, nota e hipótese continuam na borda do cartão.</div>
           </div>
           <div class="objection">
             <div class="objection-q">O analista precisa consultar os nossos sistemas a cada clique?</div>
