@@ -8,7 +8,7 @@
   var estilo = q ? q[1] : (s && s.getAttribute('data-estilo')) || 'cartao';
   var hoje = new Date(), m = hoje.getMonth(), d = hoje.getDate();
   var temporada = (m === 11 && d >= 10) || (m === 0 && d <= 6);
-  var ano = m === 11 ? hoje.getFullYear() : hoje.getFullYear() - 1, chave = 'seeaiFestas' + ano;
+  var ano = m === 11 ? hoje.getFullYear() : hoje.getFullYear() - 1, chave = 'seeaiFestasVideo' + ano;
   if (!q) { if (!temporada) return; try { if (localStorage.getItem(chave)) return; } catch (e) {} }
   if (estilo === 'abertura' && matchMedia('(max-width:760px)').matches) estilo = 'cartao';
 
