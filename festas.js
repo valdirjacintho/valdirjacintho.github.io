@@ -97,7 +97,7 @@
         '<button type="button" class="sf-ent">' + T.b + '</button></div></div>';
       box = wrap.firstChild;
     } else {
-      var VID = '/video/institucional/seeai-boas-festas-2026-cartao.mp4', calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+      var VID = '/video/institucional/seeai-boas-festas-2026-cartao.mp4', calmo = false;
       wrap.innerHTML = '<div class="sf-cartao sf-vid">' + xbtn + '<div class="sf-vw"><video src="' + VID + '" poster="/video/institucional/seeai-boas-festas-2026-cartao.jpg" muted playsinline preload="metadata"' + (calmo ? ' controls' : ' autoplay') + ' aria-label="' + T.h + '"></video>' +
         (calmo ? '' : '<button type="button" class="sf-som" aria-pressed="false"><svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 6h3l4-3v10l-4-3H3z"/><path d="M12 5.5a3.5 3.5 0 0 1 0 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>' + T.s + '</span></button>') + '</div><p class="sf-k">' + T.k + '</p><h2 class="sf-h">' + T.h + '</h2><p class="sf-p">' + T.p + '</p><p class="sf-a">' + T.a + '</p></div>';
       box = wrap.firstChild;
@@ -116,6 +116,7 @@
     document.addEventListener('keydown', esc);
     wrap.querySelectorAll('.sf-x,.sf-ent').forEach(function (b) { b.addEventListener('click', fechar); });
     var v = wrap.querySelector('.sf-vw video'), sb = wrap.querySelector('.sf-som');
+    if (v) { var tenta = function () { var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); }; tenta(); v.addEventListener('loadeddata', tenta, { once: true }); }
     if (v && sb) sb.addEventListener('click', function () { v.muted = !v.muted; if (!v.muted) { v.currentTime = v.ended ? 0 : v.currentTime; v.play(); } sb.setAttribute('aria-pressed', String(!v.muted)); sb.querySelector('span').textContent = v.muted ? T.s : T.m; });
     if (estilo === 'abertura') { box.addEventListener('click', function (e) { if (e.target === box) fechar(); }); var b = wrap.querySelector('.sf-ent'); if (b) b.focus({ preventScroll: true }); }
   }
