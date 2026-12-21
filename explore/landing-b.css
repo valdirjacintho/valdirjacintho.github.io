@@ -207,7 +207,7 @@ html{scrollbar-color:#22365c var(--navy)}
 .intro-evidence{justify-self:end;max-width:400px;background:rgba(7,18,38,.92)!important}
 .intro-evidence .intro-caption strong{font-size:1rem!important}.intro-evidence .intro-caption div>span{font-size:.86rem!important}
 @media(max-width:850px){.hero-video{inset:0;opacity:.45}.hero-video-cap{position:static;padding:1rem 1.25rem 0}.hero-stage{display:block;min-height:0}.intro-evidence{justify-self:stretch;max-width:none}.intro-explore{grid-template-columns:minmax(0,1fr)!important}}
-@media(prefers-reduced-motion:reduce){.hero-video video{display:none}.hero-video{background:url(img/novo/hero-50k.jpg) 68% 55%/cover}}
+@media(prefers-reduced-motion:reduce){.hero-video video{display:none}.hero-video{background:url(img/novo/hero-50k-20261221.jpg) 68% 55%/cover}}
 .intro-explore h1{max-width:none!important;font-size:clamp(34px,3.5vw,54px)!important}
 .intro-explore h1 span{display:block}.intro-explore h1 span+span{color:#8fd0ff}
 .hero-video video{transform:scale(1.1)!important;object-position:60% 50%!important}
