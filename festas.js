@@ -14,11 +14,11 @@
 
   var L = (document.documentElement.lang || 'pt').slice(0, 2);
   var T = {
-    pt: { k: 'Natal e Ano-Novo', h: 'Boas festas', p: 'Obrigado pelas conexões de ' + ano + '. Que ' + (ano + 1) + ' traga grandes descobertas.', a: 'Equipe SEEAI DATA', b: 'Entrar no site', x: 'Fechar mensagem' },
-    en: { k: 'Season’s greetings', h: 'Happy holidays', p: 'Thank you for the connections of ' + ano + '. May ' + (ano + 1) + ' bring great discoveries.', a: 'The SEEAI DATA team', b: 'Enter the site', x: 'Close message' },
-    es: { k: 'Navidad y Año Nuevo', h: 'Felices fiestas', p: 'Gracias por las conexiones de ' + ano + '. Que ' + (ano + 1) + ' traiga grandes descubrimientos.', a: 'Equipo SEEAI DATA', b: 'Entrar al sitio', x: 'Cerrar mensaje' }
+    pt: { k: 'Natal e Ano-Novo', h: 'Boas festas', p: 'Obrigado pelas conexões de ' + ano + '. Que ' + (ano + 1) + ' traga grandes descobertas.', a: 'Equipe SEEAI DATA', b: 'Entrar no site', x: 'Fechar mensagem', s: 'Ouvir com som', m: 'Sem som' },
+    en: { k: 'Season’s greetings', h: 'Happy holidays', p: 'Thank you for the connections of ' + ano + '. May ' + (ano + 1) + ' bring great discoveries.', a: 'The SEEAI DATA team', b: 'Enter the site', x: 'Close message', s: 'Play with sound', m: 'Mute' },
+    es: { k: 'Navidad y Año Nuevo', h: 'Felices fiestas', p: 'Gracias por las conexiones de ' + ano + '. Que ' + (ano + 1) + ' traiga grandes descubrimientos.', a: 'Equipo SEEAI DATA', b: 'Entrar al sitio', x: 'Cerrar mensaje', s: 'Escuchar con sonido', m: 'Sin sonido' }
   }[L] || null;
-  if (!T) T = { k: 'Natal e Ano-Novo', h: 'Boas festas', p: '', a: 'Equipe SEEAI DATA', b: 'Entrar no site', x: 'Fechar' };
+  if (!T) T = { k: 'Natal e Ano-Novo', h: 'Boas festas', p: '', a: 'Equipe SEEAI DATA', b: 'Entrar no site', x: 'Fechar', s: 'Ouvir com som', m: 'Sem som' };
 
   /* árvore feita de vínculos (os nós acendem uma vez, em sequência) */
   function arvore(w, h) {
@@ -65,6 +65,14 @@
     /* cartão */
     '.sf-cartao{position:fixed;right:22px;bottom:calc(22px + var(--sf-b,0px));z-index:9990;width:min(360px,calc(100vw - 28px));background:radial-gradient(ellipse 90% 70% at 70% 20%,var(--n2),var(--n));border:1px solid rgba(30,164,255,.22);border-radius:18px;padding:18px 22px 22px;box-shadow:0 24px 70px rgba(0,0,0,.55);animation:sfRise .6s cubic-bezier(.2,.8,.2,1) both}' +
     '.sf-cartao .sf-tree{display:block;width:100%;height:210px;margin:0 0 6px}' +
+    '.sf-cartao.sf-vid{width:min(420px,calc(100vw - 28px));padding:12px 12px 16px}' +
+    '.sf-vw{position:relative;border-radius:12px;overflow:hidden;background:#030914;aspect-ratio:16/9;margin:0 0 14px}' +
+    '.sf-vw video{display:block;width:100%;height:100%;object-fit:cover}' +
+    '.sf-som{position:absolute;left:10px;top:10px;display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(3,9,20,.72);color:#fff;font:500 12px "IBM Plex Sans",sans-serif;cursor:pointer;transition:border-color .15s}' +
+    '.sf-som:hover{border-color:var(--a)}.sf-som:focus-visible{outline:2px solid var(--a);outline-offset:2px}' +
+    '.sf-vid .sf-k,.sf-vid .sf-h,.sf-vid .sf-p,.sf-vid .sf-a{padding-inline:10px}.sf-vid .sf-h{font-size:26px}.sf-vid .sf-p{font-size:14px}' +
+    '.sf-vid .sf-x{background:rgba(3,9,20,.6);top:18px;right:18px}' +
+    '@media (max-width:760px){.sf-cartao.sf-vid{left:14px;right:14px;width:auto}.sf-vid .sf-h{font-size:22px}}' +
     '@media (max-width:760px){.sf-faixa{flex-wrap:wrap;gap:4px 10px;padding:10px 48px 10px 16px;justify-content:flex-start;font-size:13px}.sf-cartao{right:14px;left:14px;bottom:calc(14px + var(--sf-b,0px));width:auto}.sf-cartao .sf-tree{height:130px}.sf-cartao{padding:14px 18px 16px}.sf-cartao .sf-h{font-size:24px}.sf-cartao .sf-p{font-size:14px}}' +
     /* abertura */
     '.sf-veu{position:fixed;inset:0;z-index:9991;background:rgba(3,7,15,.62);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);display:grid;place-items:center;padding:20px;animation:sfIn .4s ease both}' +
@@ -89,7 +97,9 @@
         '<button type="button" class="sf-ent">' + T.b + '</button></div></div>';
       box = wrap.firstChild;
     } else {
-      wrap.innerHTML = '<div class="sf-cartao">' + xbtn + arvore(320, 230) + '<p class="sf-k">' + T.k + '</p><h2 class="sf-h">' + T.h + '</h2><p class="sf-p">' + T.p + '</p><p class="sf-a">' + T.a + '</p></div>';
+      var VID = '/video/institucional/seeai-boas-festas-2026-cartao.mp4', calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+      wrap.innerHTML = '<div class="sf-cartao sf-vid">' + xbtn + '<div class="sf-vw"><video src="' + VID + '" poster="/video/institucional/seeai-boas-festas-2026-cartao.jpg" muted playsinline preload="metadata"' + (calmo ? ' controls' : ' autoplay') + ' aria-label="' + T.h + '"></video>' +
+        (calmo ? '' : '<button type="button" class="sf-som" aria-pressed="false"><svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 6h3l4-3v10l-4-3H3z"/><path d="M12 5.5a3.5 3.5 0 0 1 0 5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>' + T.s + '</span></button>') + '</div><p class="sf-k">' + T.k + '</p><h2 class="sf-h">' + T.h + '</h2><p class="sf-p">' + T.p + '</p><p class="sf-a">' + T.a + '</p></div>';
       box = wrap.firstChild;
     }
     document.body.appendChild(wrap);
@@ -105,6 +115,8 @@
     function esc(e) { if (e.key === 'Escape') fechar(); }
     document.addEventListener('keydown', esc);
     wrap.querySelectorAll('.sf-x,.sf-ent').forEach(function (b) { b.addEventListener('click', fechar); });
+    var v = wrap.querySelector('.sf-vw video'), sb = wrap.querySelector('.sf-som');
+    if (v && sb) sb.addEventListener('click', function () { v.muted = !v.muted; if (!v.muted) { v.currentTime = v.ended ? 0 : v.currentTime; v.play(); } sb.setAttribute('aria-pressed', String(!v.muted)); sb.querySelector('span').textContent = v.muted ? T.s : T.m; });
     if (estilo === 'abertura') { box.addEventListener('click', function (e) { if (e.target === box) fechar(); }); var b = wrap.querySelector('.sf-ent'); if (b) b.focus({ preventScroll: true }); }
   }
   var espera = estilo === 'faixa' ? 300 : 1400;
