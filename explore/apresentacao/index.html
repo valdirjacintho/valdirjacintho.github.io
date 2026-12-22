@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<title>SEEAI EXPLORE · Material de apresentação</title>
+<title>SEEAI · Material de apresentação</title>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta name="theme-color" content="#050d1f">
@@ -27,12 +27,12 @@ h1{font-family:var(--fd);font-weight:500;color:var(--fg);font-size:clamp(2rem,6v
 .item{display:flex;align-items:center;gap:1.2rem;justify-content:space-between;flex-wrap:wrap;
   background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(1rem,3vw,1.4rem) clamp(1.1rem,3vw,1.6rem);
   animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
-.item:nth-child(2){animation-delay:.06s}.item:nth-child(3){animation-delay:.12s}
+.item:nth-child(2){animation-delay:.06s}.item:nth-child(3){animation-delay:.12s}.item:nth-child(4){animation-delay:.18s}
 .info h2{font-family:var(--fb);font-weight:600;font-size:1.18rem;color:var(--fg)}
 .meta{font-family:var(--fm);font-size:.8rem;color:var(--faint);margin-top:.3rem}
 .acts{display:flex;gap:.6rem;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;border-radius:10px;padding:.72rem 1.05rem;
-  font-weight:500;font-size:.95rem;border:1px solid var(--line);color:var(--fg);background:transparent;
+  font-weight:500;font-size:.95rem;border:1px solid var(--line);color:var(--fg);background:transparent;font-family:inherit;cursor:pointer;
   transition:border-color .18s ease,background-color .18s ease,transform .1s ease-out;-webkit-tap-highlight-color:transparent}
 .btn svg{width:1.05em;height:1.05em;flex:none}
 .btn.pri{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
@@ -51,7 +51,7 @@ footer a{color:var(--acc);text-decoration:none}
 </head>
 <body>
 <main class="wrap">
-  <header><img src="/img/seeai-eye.png" alt=""><span>SEEAI EXPLORE</span></header>
+  <header><img src="/img/seeai-eye.png" alt=""><span>SEEAI</span></header>
   <h1>Material de apresentação</h1>
   <p class="lead">Apresentações para abrir direto na tela e documentos em PDF para enviar.</p>
 
@@ -77,11 +77,20 @@ footer a{color:var(--acc);text-decoration:none}
         <a class="btn" href="SEEAI-Explore-Especificacao-Tecnica-v1.3.pdf?v=6" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>Baixar PDF</a>
       </div>
     </section>
+    <section class="item">
+      <div class="info"><h2>Portfólio de soluções</h2><p class="meta">i2 e SEEAI EXPLORE · PDF · 24 páginas · 14 MB</p></div>
+      <div class="acts">
+        <a class="btn" href="/portfolio/SEEAI-Portfolio-de-Solucoes.pdf?v=20261222" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></svg>Abrir</a>
+        <a class="btn" href="/portfolio/SEEAI-Portfolio-de-Solucoes.pdf?v=20261222" download="SEEAI Portfolio de Solucoes.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>Baixar PDF</a>
+        <button class="btn" type="button" data-link="https://www.seeaidata.com.br/portfolio/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 6 .4l3-3a4 4 0 0 0-5.7-5.7L12 7M14 10a4 4 0 0 0-6-.4l-3 3a4 4 0 0 0 5.7 5.7L12 17"/></svg><span aria-live="polite">Copiar link</span></button>
+      </div>
+    </section>
   </div>
 
   <p class="tip"><b>Na apresentação:</b> <span class="kbd">→</span> e <span class="kbd">←</span> passam os slides, <span class="kbd">F</span> liga a tela cheia e <span class="kbd">N</span> mostra as notas.</p>
 
   <footer><span>Página não divulgada</span><a href="/vj/">Cartão de visita</a></footer>
 </main>
+<script>document.querySelectorAll('[data-link]').forEach(function(b){var t=b.querySelector('span');b.addEventListener('click',function(){navigator.clipboard.writeText(b.dataset.link).then(function(){t.textContent='Link copiado'},function(){prompt('Copie o link:',b.dataset.link)});setTimeout(function(){t.textContent='Copiar link'},2500)})})</script>
 </body>
 </html>
