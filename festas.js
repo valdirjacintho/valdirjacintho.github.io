@@ -2,6 +2,7 @@
    - Só aparece entre 10/12 e 06/01, e volta uma vez por dia para quem fechou (fecha no X, no Esc ou clicando fora).
    - Não altera o layout: fica por cima, sem empurrar nada.
    - Estilo: data-estilo="faixa" | "cartao" | "abertura" na tag <script>. "abertura" vira "cartao" no celular.
+   - data-sempre: aparece em toda visita, mesmo para quem já fechou. data-espera="20": entra após 20 s.
    - Prévia fora da data: ?festas=faixa|cartao|abertura */
 (function () {
   var s = document.currentScript, q = location.search.match(/[?&]festas=(\w+)/);
@@ -9,7 +10,7 @@
   var hoje = new Date(), m = hoje.getMonth(), d = hoje.getDate();
   var temporada = (m === 11 && d >= 10) || (m === 0 && d <= 6);
   var ano = m === 11 ? hoje.getFullYear() : hoje.getFullYear() - 1, chave = 'seeaiFestasVideo' + ano, dia = hoje.getFullYear() + '-' + (m + 1) + '-' + d;
-  if (!q) { if (!temporada) return; try { if (localStorage.getItem(chave) === dia) return; } catch (e) {} }
+  if (!q) { if (!temporada) return; if (!(s && s.hasAttribute('data-sempre'))) { try { if (localStorage.getItem(chave) === dia) return; } catch (e) {} } }
   if (estilo === 'abertura' && matchMedia('(max-width:760px)').matches) estilo = 'cartao';
 
   var L = (document.documentElement.lang || 'pt').slice(0, 2);
@@ -123,17 +124,9 @@
     if (estilo === 'abertura') { box.addEventListener('click', function (e) { if (e.target === box) fechar(); }); var b = wrap.querySelector('.sf-ent'); if (b) b.focus({ preventScroll: true }); }
   }
   var espera = estilo === 'faixa' ? 300 : 1400;
-  /* data-depois="seletor": espera o visitante passar desse trecho da página (ou 30 s) */
-  var dep = !q && s && s.getAttribute('data-depois');
-  function iniciar() {
-    var alvo = dep && document.querySelector(dep);
-    if (!alvo || !('IntersectionObserver' in window)) { setTimeout(montar, espera); return; }
-    var feito = false, io, lim;
-    function vai() { if (feito) return; feito = true; io.disconnect(); clearTimeout(lim); montar(); }
-    lim = setTimeout(vai, 30000);
-    io = new IntersectionObserver(function (es) { if (es[es.length - 1].intersectionRatio < 0.35) vai(); }, { threshold: [0, 0.35] });
-    io.observe(alvo);
-  }
+  /* data-espera="20": segundos até o cartão entrar */
+  var seg = !q && s && parseFloat(s.getAttribute('data-espera'));
+  function iniciar() { setTimeout(montar, seg ? seg * 1000 : espera); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar);
   else iniciar();
 })();

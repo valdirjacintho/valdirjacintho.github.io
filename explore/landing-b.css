@@ -728,3 +728,4 @@ h1#intro-title > span.h1-kicker{ display:block !important; font-size:clamp(.82re
 @media(max-width:900px){.nv-cards{grid-template-columns:minmax(0,1fr)}}
 
 .ex-resource-group .ex-rg-title button{font:inherit;letter-spacing:inherit}
+@media(min-width:851px){.hero-video video{transform:translateY(36px)!important;-webkit-mask-image:linear-gradient(transparent 0,rgba(0,0,0,.45) 60px,#000 150px);mask-image:linear-gradient(transparent 0,rgba(0,0,0,.45) 60px,#000 150px)}}
