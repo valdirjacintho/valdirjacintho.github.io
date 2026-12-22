@@ -1,5 +1,5 @@
 /* Mensagem de fim de ano da SEEAI.
-   - Só aparece entre 10/12 e 06/01, uma vez por visitante (fecha no X, no Esc ou clicando fora).
+   - Só aparece entre 10/12 e 06/01, e volta uma vez por dia para quem fechou (fecha no X, no Esc ou clicando fora).
    - Não altera o layout: fica por cima, sem empurrar nada.
    - Estilo: data-estilo="faixa" | "cartao" | "abertura" na tag <script>. "abertura" vira "cartao" no celular.
    - Prévia fora da data: ?festas=faixa|cartao|abertura */
@@ -8,8 +8,8 @@
   var estilo = q ? q[1] : (s && s.getAttribute('data-estilo')) || 'cartao';
   var hoje = new Date(), m = hoje.getMonth(), d = hoje.getDate();
   var temporada = (m === 11 && d >= 10) || (m === 0 && d <= 6);
-  var ano = m === 11 ? hoje.getFullYear() : hoje.getFullYear() - 1, chave = 'seeaiFestasVideo' + ano;
-  if (!q) { if (!temporada) return; try { if (localStorage.getItem(chave)) return; } catch (e) {} }
+  var ano = m === 11 ? hoje.getFullYear() : hoje.getFullYear() - 1, chave = 'seeaiFestasVideo' + ano, dia = hoje.getFullYear() + '-' + (m + 1) + '-' + d;
+  if (!q) { if (!temporada) return; try { if (localStorage.getItem(chave) === dia) return; } catch (e) {} }
   if (estilo === 'abertura' && matchMedia('(max-width:760px)').matches) estilo = 'cartao';
 
   var L = (document.documentElement.lang || 'pt').slice(0, 2);
@@ -110,7 +110,7 @@
     ajusta(); if (ck && window.ResizeObserver) new ResizeObserver(ajusta).observe(ck);
     if (ck) new MutationObserver(ajusta).observe(ck, { attributes: true, attributeFilter: ['style', 'class', 'hidden'] });
     function fechar() {
-      try { localStorage.setItem(chave, '1'); } catch (e) {}
+      try { localStorage.setItem(chave, dia); } catch (e) {}
       box.classList.add('sf-sai'); document.removeEventListener('keydown', esc);
       setTimeout(function () { wrap.remove(); }, 300);
     }
