@@ -43,7 +43,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="../style.css?v=apple3">
-  <link rel="stylesheet" href="landing-b.css?v=3">
+  <link rel="stylesheet" href="landing-b.css?v=4">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -2437,8 +2437,9 @@
   const groups = [...document.querySelectorAll('.ex-resource-group')];
   function updateGroups() {
     for (const [i, group] of groups.entries()) {
-      const heading = group.querySelector('h3');
+      const heading = group.querySelector('.ex-rg-title, h3');
       const list = group.querySelector('ul');
+      if (!heading || !list) continue;
       let button = heading.querySelector('button');
       if (compact.matches && !button) {
         list.id = 'resource-group-' + (i + 1);
@@ -2462,7 +2463,7 @@
   updateGroups();
   const intro = document.querySelector('.intro-explore');
   const contact = document.querySelector('.whatsapp-float');
-  if (contact && 'IntersectionObserver' in window) {
+  if (contact && intro && 'IntersectionObserver' in window) {
     let inIntro = false;
     function adjustContact() { contact.style.visibility = compact.matches && inIntro ? 'hidden' : ''; }
     new IntersectionObserver(([entry]) => { inIntro = entry.isIntersecting; adjustContact(); }).observe(intro);
@@ -2573,7 +2574,7 @@
 })();
 </script>
 <script src="hairline/figuras.js?v=1" defer></script>
-<script defer src="/festas.js?v=20261221b" data-estilo="cartao"></script>
+<script defer src="/festas.js?v=20261222" data-estilo="cartao" data-depois=".hero-stage"></script>
 <script src="../contato.js?v=2" defer></script>
 </body>
 </html>
