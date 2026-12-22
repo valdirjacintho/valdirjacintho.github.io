@@ -232,13 +232,6 @@ html{scrollbar-color:#22365c var(--navy)}
 @media(prefers-reduced-motion:reduce){.ass-ask-txt::after{animation:none}}
 .intro-explore{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)!important}
 .ass-copy .cap-name{font-size:clamp(1.9rem,3vw,2.8rem)}
-.hero-card{justify-self:end;align-self:end;width:min(100%,440px);display:block;text-decoration:none;border:1px solid rgba(255,255,255,.16);border-radius:14px;overflow:hidden;background:#071226;box-shadow:0 40px 90px -40px rgba(0,0,0,.9),0 30px 70px -45px rgba(30,164,255,.8);transition:transform .5s cubic-bezier(.16,1,.3,1)}
-.hero-card:hover{transform:translateY(-4px)}
-.hero-card video{display:block;width:100%;aspect-ratio:848/526;object-fit:cover}
-.hero-card span{display:block;padding:.8rem 1rem .9rem;color:var(--muted);font-size:.86rem;line-height:1.45;border-top:1px solid rgba(255,255,255,.08)}
-.hero-card strong{display:block;color:#fff;font-size:.98rem;margin-bottom:.15rem}
-@media(prefers-reduced-motion:no-preference){.hero-card{animation:heroShot 1.2s cubic-bezier(.16,1,.3,1) .25s both}}
-@media(max-width:850px){.hero-card{justify-self:stretch;width:100%}}
 /* rede de ponta a ponta */
 .hero-video{inset:0!important;mask-image:linear-gradient(90deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,.5) 34%,#000 62%),linear-gradient(#000 78%,transparent 100%)!important;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,.5) 34%,#000 62%),linear-gradient(#000 78%,transparent 100%)!important;mask-composite:intersect;-webkit-mask-composite:source-in}
 .hero-video video{transform:none!important;object-position:50% 50%!important;opacity:1!important}
