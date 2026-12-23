@@ -522,3 +522,23 @@ footer { padding:1.8rem 1.4rem; border-top:1px solid var(--line); background:tra
 .form-status{margin:.6rem 0 0;font-size:.9rem;color:var(--muted);min-height:1.2em}
 .form-status.is-error{color:#ff8a8f}
 .contact-form [aria-invalid="true"]{border-color:#ff6b72 !important}
+
+/* ===== 23/12/2026: faixas de ponta a ponta, títulos e tamanhos ===== */
+.section-large.section-block,.partners-section{ max-width:none; padding-inline:max(1.4rem,calc((100% - var(--maxw))/2 + 1.4rem)); }
+.atuacao-hero{ box-shadow:0 0 0 100vmax #0b1322; clip-path:inset(0 -100vmax); }
+.partners-section .partners-title{ text-align:left; font-family:var(--fd); font-size:clamp(1.6rem,3vw,2.3rem); font-weight:600; color:inherit; margin-bottom:1.6rem; }
+.partners-section .partners-track-wrapper{ max-width:none; margin:0; }
+.hero-panel{ border-top:1px solid var(--line); }
+.hero-panel h2{ margin-top:0; }
+footer,.footer-yt{ font-family:var(--fb); font-size:.86rem; }
+.footer-partner-label{ font-size:.78rem; }
+.hl-cap{ font-family:var(--fb); font-size:.86rem; }
+.lang-switch a{ font-size:.75rem; }
+.so-toque{ display:none; }
+@media(hover:none){ .so-mouse{ display:none; } .so-toque{ display:inline; } }
+@media(max-width:820px){
+  .brand,.footer-yt{ min-height:44px; display:inline-flex; align-items:center; }
+  .link-pill{ min-height:44px; display:inline-flex; align-items:center; }
+  .contact-form input[type=checkbox]{ width:24px; height:24px; }
+}
+.form-note,.contact-form .form-hint{ font-family:var(--fb); }

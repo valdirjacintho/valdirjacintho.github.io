@@ -41,7 +41,7 @@
       c.addEventListener('pointerup', function(){ down=false; tg.s=hover?1.035:1; kick(); });
     });
 
-    /* scroll reveal: entra ao rolar, reanima ao voltar */
+    /* scroll reveal: entra ao rolar, uma vez só */
     if(!reduce && 'IntersectionObserver' in window){
       var sel=['h1','h2','h3','h4','p','ul','ol','figure','picture','img','video','table','form','blockquote','.badge',
         '[class*="card"]','[class*="bullets"]','[class*="cta-row"]','[class*="panel"]','[class*="item"]','[class*="screenshot"]','[class*="shot"]','[class*="slot"]','[class*="actions"]','[class*="btns"]','.btn','[class*="badge"]','.use-case',
@@ -59,10 +59,16 @@
         el.classList.add('fx-reveal');
       });
       var io=new IntersectionObserver(function(es){ es.forEach(function(en){
-        if(en.isIntersecting) en.target.classList.add('fx-in');
-        else if(en.boundingClientRect.top>0) en.target.classList.remove('fx-in');
-      }); }, {rootMargin:'0px 0px -6% 0px', threshold:0});
+        if(en.isIntersecting || en.boundingClientRect.top<0){ en.target.classList.add('fx-in'); io.unobserve(en.target); }
+      }); }, {rootMargin:'0px 0px 0px 0px', threshold:0});
       els.forEach(function(el){ io.observe(el); });
+      /* num salto (menu, tecla End), mostra também o que ficou para trás */
+      var ped=false, passou=function(){ ped=false; els=els.filter(function(el){
+        if(el.classList.contains('fx-in')) return false;
+        if(el.offsetParent && el.getBoundingClientRect().bottom<0){ el.classList.add('fx-in'); io.unobserve(el); return false; }
+        return true; }); if(!els.length) removeEventListener('scroll',rola); };
+      var rola=function(){ if(!ped){ ped=true; requestAnimationFrame(passou); } };
+      addEventListener('scroll',rola,{passive:true});
     }
 
     /* a gaveta do menu sai de dentro do <header>: o desfoque do vidro (backdrop-filter) prendia o fixed ao cabeçalho */

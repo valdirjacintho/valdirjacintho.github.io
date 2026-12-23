@@ -10,7 +10,7 @@ header.fx-hd.fx-glass .nav-inner{ padding-top:.45rem; padding-bottom:.45rem; }
 .fx-card.fx-on{ z-index:3; outline:1px solid rgba(90,190,255,.75); box-shadow:0 22px 48px rgba(0,0,0,.55), 0 0 34px rgba(30,164,255,.22); }
 .fx-card.fx-on::after{ opacity:1; }
 
-.fx-reveal{ opacity:0; transform:translateY(28px) scale(.985); transition:opacity .75s cubic-bezier(.2,.7,.2,1), transform .75s cubic-bezier(.2,.7,.2,1); transition-delay:var(--fx-d,0ms); }
+.fx-reveal{ opacity:0; transform:translateY(18px); transition:opacity .5s cubic-bezier(.2,.7,.2,1), transform .5s cubic-bezier(.2,.7,.2,1); transition-delay:var(--fx-d,0ms); }
 .fx-reveal.fx-in{ opacity:1; transform:none; }
 .fx-card.fx-reveal.fx-in.fx-on{ transition-delay:0ms; }
 
