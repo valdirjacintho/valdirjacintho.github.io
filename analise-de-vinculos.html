@@ -7,7 +7,7 @@
   <meta name="twitter:title" content="Análise de vínculos: o que é, como funciona e ferramentas | SEEAI" />
 
   <meta name="description" content="Análise de vínculos (link analysis) liga pessoas, empresas, contas e eventos para revelar redes de fraude e lavagem. Veja etapas, técnicas, exemplo e ferramentas." />
-  <meta name="keywords" content="análise de vínculos, link analysis, o que é análise de vínculos, software de análise de vínculos, investigação de fraudes, lavagem de dinheiro, PLD/FT, análise de redes, i2 Analyst's Notebook, SEEAI EXPLORE" />
+  <meta name="keywords" content="análise de vínculos, análise de vínculos com inteligência artificial, diagrama de vínculos, ferramentas de análise de vínculos, link analysis, o que é análise de vínculos, software de análise de vínculos, investigação de fraudes, lavagem de dinheiro, PLD/FT, análise de redes, i2 Analyst's Notebook, SEEAI EXPLORE" />
 
   <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
   <script>
@@ -67,7 +67,7 @@
   <script defer src="/analytics.js"></script>
   <link rel="stylesheet" href="treinamento-i2.css?v=3" />
   <link rel="stylesheet" href="implantacao-i2.css?v=2" />
-  <link rel="stylesheet" href="analise-de-vinculos.css?v=2" />
+  <link rel="stylesheet" href="analise-de-vinculos.css?v=3" />
   <script type="application/ld+json" id="seo-ld">
 {
  "@context": "https://schema.org",
@@ -81,7 +81,7 @@
    "url": "https://seeaidata.com.br/analise-de-vinculos.html",
    "mainEntityOfPage": "https://seeaidata.com.br/analise-de-vinculos.html",
    "datePublished": "2026-12-16",
-   "dateModified": "2026-12-16",
+   "dateModified": "2026-12-23",
    "author": {
     "@type": "Person",
     "name": "Valdir Jacintho",
@@ -177,17 +177,33 @@
     },
     {
      "@type": "Question",
-     "name": "Como aprender análise de vínculos?",
+     "name": "Como aprender análise de vínculos? Existe curso?",
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Com treinamento na ferramenta e prática com casos. A SEEAI oferece cursos de i2 Analyst's Notebook, Analysis Studio, iBase e Analysis Hub, presenciais ou online, e demonstrações do SEEAI EXPLORE."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Existe software de análise de vínculos gratuito?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Há programas abertos de visualização de redes, como o Gephi, úteis para estudar e para casos pequenos. Numa investigação, avalie também o que eles não trazem: importação de documentos, controle de acesso, registro de auditoria, cadeia de custódia e suporte em português."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O que é um diagrama de vínculos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "É o desenho que resulta da análise: cada pessoa, empresa, conta ou telefone é um ponto, e cada relação é uma linha entre dois pontos. Na investigação criminal, ele resume o caso numa imagem que outra pessoa consegue conferir."
      }
     }
    ]
   }
  ]
 }
-  </script>
+</script>
 </head>
 
 <body>
@@ -281,14 +297,15 @@
     <!-- HERO -->
     <section class="section-large section-block alt1" id="top">
       <p class="av-crumb"><a href="/">Início</a> <span aria-hidden="true">/</span> Guia</p>
-      <h1 class="section-title">Análise de vínculos: o que é, como funciona e ferramentas</h1>
+      <h1 class="section-title" id="conteudo" tabindex="-1">Análise de vínculos: o que é, como funciona e ferramentas</h1>
       <p class="section-sub av-def" id="definicao">Análise de vínculos (em inglês, link analysis) é a técnica de investigação que representa pessoas, empresas, contas, telefones, endereços e eventos como entidades ligadas por relações, para revelar conexões que não aparecem nos dados isolados. É usada em prevenção a fraudes, combate à lavagem de dinheiro, investigação criminal e compliance.</p>
-      <p class="av-byline">Por <a href="https://www.linkedin.com/in/valdirjacintho" rel="noopener" target="_blank">Valdir Jacintho</a>, SEEAI DATA, 14 anos em soluções de prevenção a fraudes e crimes. Publicado em <time datetime="2026-12-16">16 de dezembro de 2026</time>.</p>
+      <p class="av-byline">Por <a href="https://www.linkedin.com/in/valdirjacintho" rel="noopener" target="_blank">Valdir Jacintho</a>, SEEAI DATA, 14 anos em soluções de prevenção a fraudes e crimes. Publicado em <time datetime="2026-12-16">16 de dezembro de 2026</time>. Atualizado em <time datetime="2026-12-23">23 de dezembro de 2026</time>.</p>
       <nav class="av-toc" aria-label="Neste guia">
         <a href="#para-que-serve">Para que serve</a>
         <a href="#como-funciona">Como funciona</a>
         <a href="#tecnicas">Técnicas</a>
         <a href="#exemplo">Exemplo</a>
+        <a href="#com-ia">Com inteligência artificial</a>
         <a href="#planilha">Comparação com planilha</a>
         <a href="#ferramentas">Ferramentas</a>
         <a href="#cuidados">Cuidados legais</a>
@@ -302,8 +319,8 @@
       <div class="grid-3">
         <div class="card"><h3>Prevenção a fraudes</h3><p class="text-body">Liga contas, cartões, dispositivos, telefones e endereços para achar grupos que agem juntos, como redes de contas de passagem e cadastros com dados em comum.</p></div>
         <div class="card"><h3>Lavagem de dinheiro (PLD/FT)</h3><p class="text-body">Segue o caminho do dinheiro entre pessoas, empresas e contas para mostrar origem, camadas de passagem e destino dos recursos.</p></div>
-        <div class="card"><h3>Investigação criminal e segurança pública</h3><p class="text-body">Organiza o que vem de inquéritos, quebras de sigilo, extrações de celular e relatórios para mostrar quem se relaciona com quem e quando.</p></div>
-        <div class="card"><h3>Compliance e due diligence</h3><p class="text-body">Revela sócios, administradores e partes relacionadas de fornecedores e clientes antes de um contrato ou de um crédito.</p></div>
+        <div class="card"><h3>Investigação criminal e segurança pública</h3><p class="text-body">Na investigação criminal, organiza o que vem de inquéritos, quebras de sigilo, extrações de celular, bilhetagem e antenas (ERBs) para mostrar quem se relaciona com quem e quando.</p></div>
+        <div class="card"><h3>Compliance e due diligence</h3><p class="text-body">Revela sócios, administradores e partes relacionadas de fornecedores e clientes antes de um contrato ou de um crédito. Veja o guia de <a href="analise-de-vinculos-societarios.html" class="im-link">vínculos societários</a>.</p></div>
         <div class="card"><h3>Auditoria e investigação corporativa</h3><p class="text-body">Cruza cadastros de fornecedores, empregados e pagamentos para encontrar conflitos de interesse e pagamentos indevidos.</p></div>
         <div class="card"><h3>Inteligência de fontes abertas (OSINT)</h3><p class="text-body">Junta perfis, domínios, telefones e publicações encontrados em fontes públicas num só mapa de relações.</p></div>
       </div>
@@ -317,7 +334,7 @@
         <li class="im-step"><h3>Reunir as fontes</h3><p class="text-body">Cadastros, transações, registros telefônicos, documentos, extrações forenses e bases públicas que ajudam a responder a pergunta.</p></li>
         <li class="im-step"><h3>Modelar entidades e vínculos</h3><p class="text-body">Decidir o que vira entidade (pessoa, empresa, conta, telefone, endereço, evento) e o que vira vínculo (sócio de, transferiu para, ligou para, reside em).</p></li>
         <li class="im-step"><h3>Carregar e unificar</h3><p class="text-body">Importar os dados e juntar registros que representam a mesma entidade, como a mesma pessoa escrita de formas diferentes em duas bases.</p></li>
-        <li class="im-step"><h3>Visualizar e analisar</h3><p class="text-body">Ver a rede no gráfico, aplicar as técnicas de análise, filtrar por período e destacar o que responde à pergunta.</p></li>
+        <li class="im-step"><h3>Visualizar e analisar</h3><p class="text-body">Ver a rede no diagrama de vínculos, também chamado de grafo ou mapa de relacionamentos, aplicar as técnicas de análise, filtrar por período e destacar o que responde à pergunta.</p></li>
         <li class="im-step"><h3>Documentar e preservar</h3><p class="text-body">Registrar de onde veio cada dado, montar o relatório e manter a integridade das evidências para uso em processo.</p></li>
       </ol>
     </section>
@@ -379,24 +396,35 @@
       </div>
     </section>
 
-    <section class="section-large section-block alt2" id="planilha">
+    <section class="section-large section-block alt2" id="com-ia">
+      <h2 class="section-title">Análise de vínculos com inteligência artificial</h2>
+      <p class="section-sub">A IA adianta o trabalho repetitivo e aponta por onde começar. Quem conclui é o analista.</p>
+      <div class="grid-3">
+        <div class="card"><h3>Monta o gráfico a partir de documentos</h3><p class="text-body">A IA extrai pessoas, empresas, telefones, valores e datas de PDFs, imagens e áudios e propõe as entidades e os vínculos.</p></div>
+        <div class="card"><h3>Sugere vínculos que faltam</h3><p class="text-body">Aponta pares sem ligação que provavelmente se relacionam, com o motivo de cada sugestão, e destaca grupos e pontes.</p></div>
+        <div class="card"><h3>Responde perguntas sobre o caso</h3><p class="text-body">O analista pergunta em português quem conecta dois grupos ou para onde foi um valor e vê no gráfico o que sustenta a resposta.</p></div>
+      </div>
+      <p class="text-body av-more">Na detecção de fraudes, isso ajuda a achar grupos de contas e cadastros ligados entre si. Na investigação criminal, encurta a leitura de grandes volumes. Nos dois casos, a sugestão da IA é indício e precisa ser conferida na fonte. Saiba mais em <a href="tecnologias-de-investigacao.html#ia-na-investigacao" class="im-link">IA na investigação</a> e em <a href="explore/ia-investigativa/" class="im-link">IA investigativa no SEEAI EXPLORE</a>.</p>
+    </section>
+
+    <section class="section-large section-block alt1" id="planilha">
       <h2 class="section-title">Análise de vínculos ou planilha?</h2>
       <p class="section-sub">A planilha continua útil para totais e listas. A análise de vínculos entra quando a pergunta é sobre relações.</p>
       <div class="av-tablewrap">
         <table class="av-table av-table-3">
           <thead><tr><th scope="col">Critério</th><th scope="col">Planilha</th><th scope="col">Análise de vínculos</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Pergunta que responde melhor</th><td>Quanto, quantos, qual o total</td><td>Quem está ligado a quem, e por onde</td></tr>
-            <tr><th scope="row">Relações indiretas (A ligado a C por meio de B)</th><td>Exige cruzar abas e fórmulas</td><td>Aparecem no gráfico</td></tr>
-            <tr><th scope="row">Volume de dados</th><td>Fica difícil de ler com milhares de linhas</td><td>Filtros e técnicas reduzem a rede ao que importa</td></tr>
-            <tr><th scope="row">Apresentação do resultado</th><td>Tabelas</td><td>Gráfico que mostra a estrutura da rede, e o relatório</td></tr>
+            <tr><th scope="row">Pergunta que responde melhor</th><td><span class="av-l">Planilha</span>Quanto, quantos, qual o total</td><td><span class="av-l">Análise de vínculos</span>Quem está ligado a quem, e por onde</td></tr>
+            <tr><th scope="row">Relações indiretas (A ligado a C por meio de B)</th><td><span class="av-l">Planilha</span>Exige cruzar abas e fórmulas</td><td><span class="av-l">Análise de vínculos</span>Aparecem no gráfico</td></tr>
+            <tr><th scope="row">Volume de dados</th><td><span class="av-l">Planilha</span>Fica difícil de ler com milhares de linhas</td><td><span class="av-l">Análise de vínculos</span>Filtros e técnicas reduzem a rede ao que importa</td></tr>
+            <tr><th scope="row">Apresentação do resultado</th><td><span class="av-l">Planilha</span>Tabelas</td><td><span class="av-l">Análise de vínculos</span>Gráfico que mostra a estrutura da rede, e o relatório</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <section class="section-large section-block alt1" id="ferramentas">
-      <h2 class="section-title">Ferramentas de análise de vínculos</h2>
+    <section class="section-large section-block alt2" id="ferramentas">
+      <h2 class="section-title">Ferramentas e software de análise de vínculos</h2>
       <p class="section-sub">A SEEAI DATA é parceira oficial i2 no Brasil e desenvolvedora do SEEAI EXPLORE. Estas são as ferramentas com que a SEEAI trabalha. Para comparar com outras tecnologias, como IA e OCR, veja o guia <a href="tecnologias-de-investigacao.html" class="im-link">Tecnologias de investigação</a>.</p>
       <div class="grid-3">
         <div class="card"><h3>i2 Analyst&#x27;s Notebook</h3><p class="text-body">Ferramenta de análise visual de vínculos de longa tradição em polícias, órgãos de controle, bancos e seguradoras. Monta gráficos de rede e linhas do tempo a partir de importações e de bases conectadas.</p><p class="text-body"><a href="produtos-i2.html#analysts-notebook" class="im-link">Saiba mais sobre i2 Analyst&#x27;s Notebook</a></p></div>
@@ -405,7 +433,7 @@
       </div>
     </section>
 
-    <section class="section-large section-block alt2" id="cuidados">
+    <section class="section-large section-block alt1" id="cuidados">
       <h2 class="section-title">Cuidados legais no Brasil</h2>
       <ul class="list av-list">
         <li><strong>LGPD.</strong> Dados pessoais só entram com base legal, e a organização precisa manter o registro das operações de tratamento (art. 37 da Lei 13.709/2018).</li>
@@ -414,7 +442,7 @@
       </ul>
     </section>
 
-    <section class="section-large section-block alt1" id="perguntas">
+    <section class="section-large section-block alt2" id="perguntas">
       <h2 class="section-title">Perguntas frequentes</h2>
       <div class="tr-faqs">
         <details class="tr-faq">
@@ -430,17 +458,25 @@
           <p class="text-body">Qualquer dado que relacione duas coisas: cadastros, quadro societário, transações financeiras, registros telefônicos, extrações de celular, e-mails, documentos e bases públicas. O tratamento de dados pessoais precisa de base legal e de registro, como exige a LGPD.</p>
         </details>
         <details class="tr-faq">
+          <summary>Existe software de análise de vínculos gratuito?</summary>
+          <p class="text-body">Há programas abertos de visualização de redes, como o Gephi, úteis para estudar e para casos pequenos. Numa investigação, avalie também o que eles não trazem: importação de documentos, controle de acesso, registro de auditoria, cadeia de custódia e suporte em português.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>O que é um diagrama de vínculos?</summary>
+          <p class="text-body">É o desenho que resulta da análise: cada pessoa, empresa, conta ou telefone é um ponto, e cada relação é uma linha entre dois pontos. Na investigação criminal, ele resume o caso numa imagem que outra pessoa consegue conferir.</p>
+        </details>
+        <details class="tr-faq">
           <summary>É preciso saber programar?</summary>
           <p class="text-body">Não. As ferramentas de análise de vínculos importam planilhas e documentos e trabalham com o gráfico na tela. Integrações com bancos de dados e conectores ficam a cargo da equipe técnica ou de uma consultoria.</p>
         </details>
         <details class="tr-faq">
-          <summary>Como aprender análise de vínculos?</summary>
+          <summary>Como aprender análise de vínculos? Existe curso?</summary>
           <p class="text-body">Com treinamento na ferramenta e prática com casos. A SEEAI oferece cursos de i2 Analyst&#x27;s Notebook, Analysis Studio, iBase e Analysis Hub, presenciais ou online, e demonstrações do SEEAI EXPLORE.</p>
         </details>
       </div>
     </section>
 
-    <section class="section-large section-block alt2" id="referencias">
+    <section class="section-large section-block alt1" id="referencias">
       <h2 class="section-title">Referências</h2>
       <ul class="list av-refs">
           <li>ROMÃO, Cide Ferreira. A utilização de ferramentas de análise de vínculos no combate aos crimes de lavagem de ativos. Revista Brasileira de Ciências Policiais, v. 4, n. 1, p. 35-67, jan./jun. 2013. <a href="https://bdjur.stj.jus.br/jspui/bitstream/2011/161279/02_utilizacao_ferramentas_analise_romao.pdf" class="im-link" rel="noopener" target="_blank">Acessar</a></li>

@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Análise de vínculos societários: guia prático | SEEAI</title>
+  <meta name="twitter:description" content="Como mapear sócios, holdings e procuradores até o beneficiário final, reconhecer sinais de laranja e grupo econômico, e quais fontes públicas usar." />
+  <meta name="twitter:title" content="Análise de vínculos societários: guia prático | SEEAI" />
+
+  <meta name="description" content="Como mapear sócios, holdings e procuradores até o beneficiário final, reconhecer sinais de laranja e grupo econômico, e quais fontes públicas usar." />
+  <meta name="keywords" content="análise de vínculos societários, vínculos societários, quadro societário, beneficiário final, UBO, grupo econômico, laranja, investigação patrimonial, investigação corporativa, PLD/FT" />
+
+  <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
+  <script>
+    window.seeaiConsentGet = function () {
+      var v = null; try { v = localStorage.getItem('cookieConsent'); } catch (e) {}
+      if (!v) { var m = document.cookie.match(/(?:^|; )cookieConsent=([^;]+)/); if (m) v = decodeURIComponent(m[1]); }
+      return v;
+    };
+    window.seeaiConsentSet = function (v) {
+      try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+      try { document.cookie = 'cookieConsent=' + encodeURIComponent(v) + '; max-age=31536000; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : ''); } catch (e) {}
+    };
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    if (window.seeaiConsentGet() === 'accepted') window.seeaiLoadGA();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261223" />
+  <link rel="stylesheet" href="fx.css?v=20261223" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://seeaidata.com.br/analise-de-vinculos-societarios.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Análise de vínculos societários: guia prático | SEEAI" />
+  <meta property="og:description" content="Como mapear sócios, holdings e procuradores até o beneficiário final, reconhecer sinais de laranja e grupo econômico, e quais fontes públicas usar." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://seeaidata.com.br/analise-de-vinculos-societarios.html" />
+
+  <!-- (Opcional) Se você tiver uma imagem OG no futuro:
+  -->
+  <!-- Favicon SEEAI -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#080d18">
+  <!-- Previa de link (Open Graph / Twitter) -->
+  <meta property="og:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="SEEAI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <script defer src="/analytics.js"></script>
+  <link rel="stylesheet" href="treinamento-i2.css?v=3" />
+  <link rel="stylesheet" href="implantacao-i2.css?v=2" />
+  <link rel="stylesheet" href="analise-de-vinculos.css?v=3" />
+  <script type="application/ld+json" id="seo-ld">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://seeaidata.com.br/analise-de-vinculos-societarios.html#artigo",
+   "headline": "Análise de vínculos societários: como descobrir quem controla uma empresa",
+   "description": "Como mapear sócios, holdings e procuradores até o beneficiário final, reconhecer sinais de laranja e grupo econômico, e quais fontes públicas usar.",
+   "inLanguage": "pt-BR",
+   "url": "https://seeaidata.com.br/analise-de-vinculos-societarios.html",
+   "mainEntityOfPage": "https://seeaidata.com.br/analise-de-vinculos-societarios.html",
+   "datePublished": "2026-12-23",
+   "dateModified": "2026-12-23",
+   "author": {
+    "@type": "Person",
+    "name": "Valdir Jacintho",
+    "jobTitle": "Gerente Comercial",
+    "worksFor": {
+     "@id": "https://seeaidata.com.br/#org"
+    },
+    "sameAs": [
+     "https://www.linkedin.com/in/valdirjacintho"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://seeaidata.com.br/#org",
+    "name": "SEEAI DATA",
+    "url": "https://seeaidata.com.br/",
+    "logo": "https://seeaidata.com.br/img/email/seeai-logo-email.png"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Vínculos societários"
+    },
+    {
+     "@type": "Thing",
+     "name": "Beneficiário final"
+    },
+    {
+     "@type": "Thing",
+     "name": "Quadro societário"
+    }
+   ],
+   "citation": [
+    "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/cadastros/cnpj/Manual_eBEF_V02_rev060426.pdf",
+    "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=127567",
+    "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50905/Circ_3978_v6_L.pdf",
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+    "https://www.gov.br/pt-br/servicos/consultar-cadastro-nacional-de-pessoas-juridicas",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+   ]
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "Análise de vínculos societários",
+   "description": "Análise de vínculos societários é a técnica que liga empresas, sócios, administradores e procuradores num gráfico para mostrar quem controla cada empresa e quais empresas estão relacionadas. Ela percorre a cadeia de participações até as pessoas físicas e cruza o quadro societário com endereços, telefones e movimentações.",
+   "url": "https://seeaidata.com.br/analise-de-vinculos-societarios.html#definicao"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://seeaidata.com.br/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Análise de vínculos",
+     "item": "https://seeaidata.com.br/analise-de-vinculos.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Vínculos societários",
+     "item": "https://seeaidata.com.br/analise-de-vinculos-societarios.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "O que são vínculos societários?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "São as relações entre uma empresa e as pessoas ou empresas que participam dela: sócio, acionista, administrador, controladora, controlada e coligada. Na investigação, entram também procuradores e representantes, que podem comandar a empresa sem aparecer como sócios."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como descobrir todas as empresas de uma pessoa?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Parta do quadro societário público do CNPJ e procure a pessoa nas demais empresas. Como a Receita Federal publica o CPF do sócio com parte dos dígitos oculta, confirme a identidade com outro dado, como endereço, telefone, data de entrada ou documento da junta comercial. Nome igual não basta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Qual a diferença entre sócio e beneficiário final?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sócio é quem consta no quadro societário, e pode ser outra empresa. Beneficiário final é sempre uma pessoa física: quem, em última instância, possui, controla ou influencia a empresa de forma significativa, direta ou indiretamente."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como calcular a participação indireta?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Multiplique os percentuais ao longo do caminho. Quem tem 70% de uma holding que tem 40% de uma empresa participa indiretamente com 28% dela. Se houver mais de um caminho, ou uma participação direta, some os resultados."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Sócio em comum prova grupo econômico?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. Para fins trabalhistas, a CLT diz que a mera identidade de sócios não caracteriza grupo econômico e pede interesse integrado, comunhão de interesses e atuação conjunta (art. 2º, § 3º). O sócio em comum é o começo da análise."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Dá para fazer análise de vínculos societários em planilha?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Para poucas empresas, sim. Com várias camadas de holdings e sócios que se repetem, a planilha exige cruzar abas a cada nível, e o gráfico mostra o caminho inteiro de uma vez."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+</head>
+
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<!-- Cookie Consent -->
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies">
+  <p>
+    Utilizamos cookies para melhorar sua experiência e analisar o tráfego do site.
+    <a href="politica-de-privacidade.html">Saiba mais</a>.
+  </p>
+  <div class="cookie-actions">
+    <button id="cookie-accept" class="btn btn-primary small-btn">Aceitar</button>
+    <button id="cookie-decline" class="btn btn-secondary small-btn">Recusar</button>
+  </div>
+</div>
+  <!-- Fundo animado -->
+  <canvas id="network-bg" aria-hidden="true"></canvas>
+
+  <div class="content-wrapper">
+
+    <!-- HEADER -->
+    <header>
+      <div class="nav-inner">
+
+        <a href="/#top" class="brand">
+          <img src="img/seeai-logo-128.webp" alt="" width="26" height="26" class="logo-small" />
+          <span class="brand-name">SEEAI</span>
+        </a>
+
+        <!-- NAV DESKTOP -->
+        <nav class="nav-desktop" aria-label="Navegação principal">
+          <ul>
+            <li><a href="/#quem-somos" class="">Quem somos</a></li>
+            <li><a href="/#servicos">Serviços</a></li>
+            <li><a href="consultoria-i2.html">Consultoria i2</a></li>
+            <li><a href="treinamento-i2.html">Treinamento i2</a></li>
+            <li><a href="datahub.html">SEEAI Data Hub</a></li>
+            <li><a href="produtos-i2.html">Produtos i2</a></li>
+            <li><a href="/#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <!-- BOTÃO MOBILE -->
+                <div class="lang-switch" aria-label="Seleção de idioma">
+          <a href="/" lang="pt-BR" class="is-active">PT</a>
+          <a href="index-en.html" lang="en">EN</a>
+          <a href="index-es.html" lang="es">ES</a>
+        </div>
+
+        <button class="nav-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-controls="mobile-nav"
+                aria-expanded="false">
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+        </button>
+
+      </div>
+
+      <!-- NAV MOBILE (drawer) -->
+      <div id="mobile-nav" class="nav-mobile" aria-hidden="true" inert>
+        <div class="nav-mobile-inner">
+          <div class="nav-mobile-top">
+            <span class="nav-mobile-title">Menu</span>
+            <button class="nav-close" type="button" aria-label="Fechar menu">
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+
+          <a href="/#quem-somos" class="nav-mobile-link">Quem somos</a>
+          <a href="/#servicos" class="nav-mobile-link">Serviços</a>
+          <a href="consultoria-i2.html" class="nav-mobile-link">Consultoria i2</a>
+          <a href="treinamento-i2.html" class="nav-mobile-link">Treinamento i2</a>
+          <a href="datahub.html" class="nav-mobile-link">SEEAI Data Hub</a>
+          <a href="produtos-i2.html" class="nav-mobile-link">Produtos i2</a>
+          <a href="/#contato" class="nav-mobile-link">Contato</a>
+
+          <div class="nav-mobile-section">
+            <div class="nav-mobile-section-title">Idioma</div>
+            <a href="/" class="nav-mobile-sublink is-active">Português</a>
+            <a href="index-en.html" class="nav-mobile-sublink">English</a>
+            <a href="index-es.html" class="nav-mobile-sublink">Español</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="nav-overlay" aria-hidden="true"></div>
+    </header>
+
+    <!-- HERO -->
+    <section class="section-large section-block alt1" id="top">
+      <p class="av-crumb"><a href="/">Início</a> <span aria-hidden="true">/</span> <a href="analise-de-vinculos.html">Análise de vínculos</a> <span aria-hidden="true">/</span> Vínculos societários</p>
+      <h1 class="section-title" id="conteudo" tabindex="-1">Análise de vínculos societários: como descobrir quem controla uma empresa</h1>
+      <p class="section-sub av-def" id="definicao">Análise de vínculos societários é a técnica que liga empresas, sócios, administradores e procuradores num gráfico para mostrar quem controla cada empresa e quais empresas estão relacionadas. Ela percorre a cadeia de participações até as pessoas físicas e cruza o quadro societário com endereços, telefones e movimentações.</p>
+      <p class="av-byline">Por <a href="https://www.linkedin.com/in/valdirjacintho" rel="noopener" target="_blank">Valdir Jacintho</a>, SEEAI DATA, 14 anos em soluções de prevenção a fraudes e crimes. Publicado em <time datetime="2026-12-23">23 de dezembro de 2026</time>.</p>
+      <nav class="av-toc" aria-label="Neste guia">
+        <a href="#para-que-serve">Para que serve</a>
+        <a href="#passo-a-passo">Passo a passo</a>
+        <a href="#exemplo">Exemplo</a>
+        <a href="#beneficiario-final">Beneficiário final</a>
+        <a href="#sinais">Sinais de laranja</a>
+        <a href="#grupo-economico">Grupo econômico</a>
+        <a href="#fontes">Fontes</a>
+        <a href="#ferramentas">Ferramentas</a>
+        <a href="#perguntas">Perguntas</a>
+      </nav>
+    </section>
+
+    <section class="section-large section-block alt2" id="para-que-serve">
+      <h2 class="section-title">Para que serve mapear vínculos societários</h2>
+      <p class="section-sub">O cadastro mostra uma empresa por vez. O mapa societário mostra quem está por trás de várias.</p>
+      <div class="grid-3">
+        <div class="card"><h3>Conhecer cliente e fornecedor</h3><p class="text-body">Antes de um contrato ou de um crédito, mostra quem controla a empresa e se ela tem ligação com outra já recusada ou já contratada.</p></div>
+        <div class="card"><h3>Prevenção à lavagem de dinheiro (PLD/FT)</h3><p class="text-body">Chega à pessoa física por trás de uma cadeia de empresas e liga a estrutura ao caminho do dinheiro.</p></div>
+        <div class="card"><h3>Investigação de fraudes corporativas</h3><p class="text-body">Encontra fornecedor que tem como sócio um empregado, um parente ou alguém com o mesmo endereço.</p></div>
+        <div class="card"><h3>Licitações e controle</h3><p class="text-body">Revela concorrentes de uma mesma disputa que dividem sócio, procurador, telefone ou sede.</p></div>
+        <div class="card"><h3>Investigação patrimonial</h3><p class="text-body">Localiza empresas e participações ligadas a um devedor, inclusive por meio de holdings.</p></div>
+        <div class="card"><h3>Investigação criminal</h3><p class="text-body">Mostra a estrutura de empresas usada por um grupo e quem aparece em cada uma delas.</p></div>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1" id="passo-a-passo">
+      <h2 class="section-title">Como fazer a análise, passo a passo</h2>
+      <p class="section-sub">Comece por uma empresa ou uma pessoa e avance uma camada de cada vez.</p>
+      <ol class="im-steps av-steps">
+        <li class="im-step"><h3>Partir de um CNPJ ou de um CPF</h3><p class="text-body">Escreva a pergunta: quem controla esta empresa, ou de quais empresas esta pessoa participa.</p></li>
+        <li class="im-step"><h3>Levantar o quadro societário</h3><p class="text-body">Registre sócios, administradores e representantes, com a qualificação e a data de entrada de cada um.</p></li>
+        <li class="im-step"><h3>Subir a cadeia</h3><p class="text-body">Quando o sócio é outra empresa, abra o quadro dela. Repita até chegar às pessoas físicas.</p></li>
+        <li class="im-step"><h3>Descer e abrir para os lados</h3><p class="text-body">Para cada pessoa encontrada, veja de quais outras empresas ela participa ou já participou.</p></li>
+        <li class="im-step"><h3>Cruzar com outros dados</h3><p class="text-body">Compare endereço, telefone, e-mail, contador, procurador e contas. É aí que surgem ligações fora do papel.</p></li>
+        <li class="im-step"><h3>Conferir e documentar</h3><p class="text-body">Confirme homônimos, anote a fonte e a data de cada vínculo e separe o fato do indício.</p></li>
+      </ol>
+    </section>
+
+    <section class="section-large section-block alt2" id="exemplo">
+      <div class="two-column">
+        <div>
+          <h2 class="section-title">Exemplo: a sócia que não aparece</h2>
+          <p class="text-body">O quadro da Empresa C lista a Pessoa 2 e a Holding A. A Pessoa 1 não está nele.</p>
+          <p class="text-body">Uma camada acima, a Pessoa 1 tem 70% da Holding A, que tem 40% da Empresa C. A participação indireta é 70% × 40% = <strong>28%</strong>, acima da marca de 25% usada para identificar o beneficiário final.</p>
+          <p class="text-body">O gráfico mostra mais uma ligação: a Empresa D funciona na mesma sede da Empresa C e tem a Pessoa 1 como procuradora. Isso não prova irregularidade, mas indica a próxima pergunta do caso.</p>
+        </div>
+        <figure class="im-fig">
+<svg class="im-model av-ex" viewBox="0 0 590 380" role="img" aria-label="Exemplo fictício: a Pessoa 1 tem 70% da Holding A, que tem 40% da Empresa C; a Pessoa 2 tem 60% da Empresa C; a Pessoa 1 é procuradora da Empresa D, que tem a mesma sede da Empresa C">
+<line x1="80" y1="165" x2="250" y2="60"/>
+<line x1="250" y1="60" x2="400" y2="165"/>
+<line x1="520" y1="60" x2="400" y2="165"/>
+<line x1="80" y1="165" x2="220" y2="320"/>
+<line x1="400" y1="165" x2="400" y2="320"/>
+<line x1="220" y1="320" x2="400" y2="320"/>
+<text class="im-el" x="165.0" y="106.5">70%</text>
+<text class="im-el" x="325.0" y="106.5">40%</text>
+<text class="im-el" x="440" y="112">60%</text>
+<text class="im-el" x="150.0" y="236.5">procurador</text>
+<text class="im-el" x="400.0" y="236.5">sede</text>
+<text class="im-el" x="310.0" y="314.0">sede</text>
+<g class="im-node av-hub"><circle cx="80" cy="165" r="22"/><text x="80" y="207">Pessoa 1</text></g>
+<g class="im-node"><circle cx="250" cy="60" r="22"/><text x="250" y="102">Holding A</text></g>
+<g class="im-node"><circle cx="400" cy="165" r="22"/><text x="400" y="207">Empresa C</text></g>
+<g class="im-node"><circle cx="520" cy="60" r="22"/><text x="520" y="102">Pessoa 2</text></g>
+<g class="im-node"><circle cx="400" cy="320" r="22"/><text x="400" y="362">Endereço</text></g>
+<g class="im-node"><circle cx="220" cy="320" r="22"/><text x="220" y="362">Empresa D</text></g>
+</svg>
+          <figcaption>Exemplo com dados fictícios.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1" id="beneficiario-final">
+      <h2 class="section-title">Beneficiário final: até onde subir na cadeia</h2>
+      <p class="section-sub">A análise societária termina numa pessoa física. As duas regras mais usadas no Brasil para chegar a ela são estas.</p>
+      <div class="av-tablewrap">
+        <table class="av-table av-table-3">
+          <thead><tr><th scope="col">Regra</th><th scope="col">Quem é o beneficiário final</th><th scope="col">Onde se aplica</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Receita Federal</th><td><span class="av-l">Quem é o beneficiário final</span>Pessoa física com mais de 25% do capital ou dos votos, direta ou indiretamente, ou com preponderância nas decisões e poder de eleger a maioria dos administradores.</td><td><span class="av-l">Onde se aplica</span>Empresas e entidades obrigadas a informar o e-BEF, o formulário digital de beneficiários finais.</td></tr>
+            <tr><th scope="row">Banco Central</th><td><span class="av-l">Quem é o beneficiário final</span>Pessoa física encontrada ao percorrer a cadeia de participação. A instituição define o percentual de referência conforme o risco, sem passar de 25%. Também conta quem exerce o comando de fato, como um procurador.</td><td><span class="av-l">Onde se aplica</span>Instituições reguladas pelo Banco Central, ao qualificar clientes pessoa jurídica.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-body av-more">Se ninguém atinge os critérios da Receita Federal, a entidade informa quem exerce a administração. Há dispensas e regras por tipo de entidade: confira a norma ou consulte um advogado antes de aplicar a um caso real.</p>
+    </section>
+
+    <section class="section-large section-block alt2" id="sinais">
+      <h2 class="section-title">Sinais que pedem uma segunda olhada</h2>
+      <p class="section-sub">Uma pessoa interposta, o chamado laranja, empresta o nome para esconder quem manda. Nenhum destes sinais prova isso sozinho.</p>
+      <div class="av-tablewrap">
+        <table class="av-table">
+          <thead><tr><th scope="col">O que aparece no mapa</th><th scope="col">O que verificar</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Sócio com perfil distante do porte da empresa</th><td>Capacidade financeira, histórico profissional e origem do capital.</td></tr>
+            <tr><th scope="row">Muitas empresas no mesmo endereço ou telefone</th><td>Se é um escritório de contabilidade ou um coworking, ou se as empresas também dividem sócios e contas.</td></tr>
+            <tr><th scope="row">Procurador com poderes amplos</th><td>Quem assina, quem movimenta a conta e em quantas empresas a mesma pessoa atua.</td></tr>
+            <tr><th scope="row">Troca de sócios perto de um fato relevante</th><td>A data da alteração em relação a uma dívida, uma fiscalização ou um contrato.</td></tr>
+            <tr><th scope="row">Empresa recente com movimentação alta</th><td>Atividade declarada, estrutura e relação com quem paga e com quem recebe.</td></tr>
+            <tr><th scope="row">Participação circular entre empresas</th><td>O caminho completo: A é sócia de B, que é sócia de C, que volta para A.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1" id="grupo-economico">
+      <h2 class="section-title">Grupo econômico: o que o gráfico mostra e o que a lei pede</h2>
+      <p class="section-sub">Empresas ligadas no gráfico nem sempre formam um grupo econômico para a lei.</p>
+      <ul class="list av-list">
+        <li><strong>No gráfico.</strong> Sócios, administradores, endereços e contas em comum formam um agrupamento, e dá para ver qual pessoa ou empresa está no centro dele.</li>
+        <li><strong>Na CLT.</strong> A mera identidade de sócios não basta. É preciso demonstrar interesse integrado, comunhão de interesses e atuação conjunta (art. 2º, § 3º).</li>
+        <li><strong>No relatório.</strong> Descreva os vínculos e as provas de cada um. O enquadramento jurídico fica com o advogado ou com a autoridade.</li>
+      </ul>
+    </section>
+
+    <section class="section-large section-block alt2" id="fontes">
+      <h2 class="section-title">Onde encontrar os dados societários</h2>
+      <p class="section-sub">Cada fonte responde a uma parte da pergunta. O ideal é cruzar pelo menos duas.</p>
+      <div class="av-tablewrap">
+        <table class="av-table av-table-3">
+          <thead><tr><th scope="col">Fonte</th><th scope="col">O que traz</th><th scope="col">Limite</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Consulta ao CNPJ e dados abertos da Receita Federal</th><td><span class="av-l">O que traz</span>Situação da empresa e quadro de sócios e administradores (QSA), com qualificação.</td><td><span class="av-l">Limite</span>Não mostra o percentual de cada sócio, e o CPF vem com parte dos dígitos oculta.</td></tr>
+            <tr><th scope="row">Juntas comerciais</th><td><span class="av-l">O que traz</span>Contrato social, alterações, percentuais, administradores e datas.</td><td><span class="av-l">Limite</span>A consulta é por estado, e os documentos podem ser pagos.</td></tr>
+            <tr><th scope="row">CVM</th><td><span class="av-l">O que traz</span>Informações de companhias abertas, com os principais acionistas.</td><td><span class="av-l">Limite</span>Só cobre companhias registradas.</td></tr>
+            <tr><th scope="row">Bases da organização</th><td><span class="av-l">O que traz</span>Cadastro, contas, contratos, telefones e histórico de relacionamento.</td><td><span class="av-l">Limite</span>Precisa de padronização, porque a mesma empresa pode estar escrita de várias formas.</td></tr>
+            <tr><th scope="row">Fontes abertas (OSINT)</th><td><span class="av-l">O que traz</span>Notícias, sites, domínios, diários oficiais e redes sociais.</td><td><span class="av-l">Limite</span>Exige conferência, porque homônimos são comuns.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-body av-more">Dado público também é dado pessoal. A LGPD continua valendo: defina a finalidade, a base legal e o registro do tratamento.</p>
+    </section>
+
+    <section class="section-large section-block alt1" id="ferramentas">
+      <h2 class="section-title">Ferramentas para análise de vínculos societários</h2>
+      <p class="section-sub">A SEEAI DATA é parceira oficial i2 no Brasil e desenvolvedora do SEEAI EXPLORE.</p>
+      <div class="grid-3">
+        <div class="card"><h3>SEEAI EXPLORE</h3><p class="text-body">Software brasileiro de análise de vínculos com IA. Importa planilhas e documentos, liga-se às bases da organização, mostra o gráfico em 2D e 3D e guarda a origem de cada dado.</p><p class="text-body"><a href="explore/" class="im-link">Conhecer o SEEAI EXPLORE</a></p></div>
+        <div class="card"><h3>i2 Analyst&#x27;s Notebook</h3><p class="text-body">Monta diagramas de vínculos e linhas do tempo a partir de planilhas e de bases conectadas.</p><p class="text-body"><a href="produtos-i2.html#analysts-notebook" class="im-link">Ver o i2 Analyst&#x27;s Notebook</a></p></div>
+        <div class="card"><h3>SEEAI Data Hub</h3><p class="text-body">Conectores e integração contínua de dados cadastrais e de risco, para alimentar a análise.</p><p class="text-body"><a href="datahub.html" class="im-link">Conhecer o SEEAI Data Hub</a></p></div>
+      </div>
+      <p class="text-body av-more">Para as técnicas gerais, como centralidade e caminho entre entidades, leia o guia <a href="analise-de-vinculos.html" class="im-link">Análise de vínculos</a>.</p>
+    </section>
+
+    <section class="section-large section-block alt2" id="perguntas">
+      <h2 class="section-title">Perguntas frequentes</h2>
+      <div class="tr-faqs">
+        <details class="tr-faq">
+          <summary>O que são vínculos societários?</summary>
+          <p class="text-body">São as relações entre uma empresa e as pessoas ou empresas que participam dela: sócio, acionista, administrador, controladora, controlada e coligada. Na investigação, entram também procuradores e representantes, que podem comandar a empresa sem aparecer como sócios.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>Como descobrir todas as empresas de uma pessoa?</summary>
+          <p class="text-body">Parta do quadro societário público do CNPJ e procure a pessoa nas demais empresas. Como a Receita Federal publica o CPF do sócio com parte dos dígitos oculta, confirme a identidade com outro dado, como endereço, telefone, data de entrada ou documento da junta comercial. Nome igual não basta.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>Qual a diferença entre sócio e beneficiário final?</summary>
+          <p class="text-body">Sócio é quem consta no quadro societário, e pode ser outra empresa. Beneficiário final é sempre uma pessoa física: quem, em última instância, possui, controla ou influencia a empresa de forma significativa, direta ou indiretamente.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>Como calcular a participação indireta?</summary>
+          <p class="text-body">Multiplique os percentuais ao longo do caminho. Quem tem 70% de uma holding que tem 40% de uma empresa participa indiretamente com 28% dela. Se houver mais de um caminho, ou uma participação direta, some os resultados.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>Sócio em comum prova grupo econômico?</summary>
+          <p class="text-body">Não. Para fins trabalhistas, a CLT diz que a mera identidade de sócios não caracteriza grupo econômico e pede interesse integrado, comunhão de interesses e atuação conjunta (art. 2º, § 3º). O sócio em comum é o começo da análise.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>Dá para fazer análise de vínculos societários em planilha?</summary>
+          <p class="text-body">Para poucas empresas, sim. Com várias camadas de holdings e sócios que se repetem, a planilha exige cruzar abas a cada nível, e o gráfico mostra o caminho inteiro de uma vez.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1" id="referencias">
+      <h2 class="section-title">Referências</h2>
+      <ul class="list av-refs">
+          <li>Receita Federal. Manual do Formulário Digital de Beneficiários Finais (e-BEF), versão 2.0, abril de 2026. <a href="https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/cadastros/cnpj/Manual_eBEF_V02_rev060426.pdf" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: Receita Federal">Acessar</a></li>
+          <li>Instrução Normativa RFB nº 2.119/2022, que trata do CNPJ e do beneficiário final, alterada pela Instrução Normativa RFB nº 2.290/2025. <a href="https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=127567" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: Instrução Normativa RFB nº 2">Acessar</a></li>
+          <li>Banco Central do Brasil. Circular nº 3.978/2020, arts. 24 e 25 (beneficiário final). <a href="https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50905/Circ_3978_v6_L.pdf" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: Banco Central do Brasil">Acessar</a></li>
+          <li>Consolidação das Leis do Trabalho, art. 2º, §§ 2º e 3º (grupo econômico). <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: Consolidação das Leis do Trabalho, art">Acessar</a></li>
+          <li>Consulta ao CNPJ e ao quadro de sócios e administradores, gov.br. <a href="https://www.gov.br/pt-br/servicos/consultar-cadastro-nacional-de-pessoas-juridicas" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: Consulta ao CNPJ e ao quadro de sócios e administradores, gov">Acessar</a></li>
+          <li>Lei nº 13.709/2018, Lei Geral de Proteção de Dados Pessoais (LGPD). <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: Lei nº 13">Acessar</a></li>
+      </ul>
+    </section>
+
+    <section class="section-large section-block alt3">
+      <h2 class="section-title">Veja a análise societária com um caso da sua área</h2>
+      <p class="section-sub">A SEEAI mostra, no seu cenário, como ligar cadastro, sócios e movimentações num só gráfico.</p>
+      <div class="hero-actions">
+        <a href="/#contato" class="btn btn-primary">Falar com a SEEAI</a>
+        <a href="explore/" class="btn btn-secondary">Conhecer o SEEAI EXPLORE</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-inner">
+        <span class="footer-copyright">© <span id="year"></span> SEEAI · Consultoria & Inteligência Investigativa</span>
+        <a class="footer-yt" href="https://www.youtube.com/@seeaidata" target="_blank" rel="noopener noreferrer" aria-label="Canal SEEAI no YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg><span>YouTube</span></a>
+      </div>
+      <div class="footer-partner">
+        <img src="img/Logoi2_2024_invertifo.png" alt="i2 Group" class="footer-i2-logo" width="300" height="120" loading="lazy">
+        <span class="footer-partner-label">Parceiro Oficial</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- WhatsApp flutuante -->
+  <a class="whatsapp-float"
+     href="https://wa.me/5511978596000"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Fale conosco no WhatsApp">
+    <span class="whatsapp-float__ring" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.14 6.44 2.14 11.9c0 1.74.46 3.44 1.34 4.95L2 22l5.26-1.38a9.86 9.86 0 004.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.77 14.29c-.24.67-1.18 1.28-1.63 1.35-.41.06-.93.09-1.5-.1-.35-.11-.8-.26-1.38-.51-2.43-1.05-4.02-3.48-4.14-3.65-.12-.17-.99-1.32-.99-2.52 0-1.2.63-1.79.85-2.03.22-.24.48-.3.64-.3h.46c.15 0 .35-.06.55.42.2.48.7 1.67.76 1.79.06.12.1.26.02.42-.08.17-.12.26-.24.4-.12.14-.25.31-.35.42-.12.12-.25.26-.1.51.15.26.66 1.1 1.42 1.78.98.88 1.81 1.15 2.07 1.28.26.12.41.11.57-.07.16-.18.65-.76.83-1.02.18-.26.35-.22.59-.13.24.09 1.5.71 1.76.84.26.13.43.2.49.31.06.11.06.65-.18 1.32z"/>
+    </svg>
+  </a>
+
+  <!-- SCRIPT: ano + animação + menu -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    /* ===== Canvas network ===== */
+    const canvas = document.getElementById("network-bg");
+    const ctx = canvas.getContext("2d");
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener("resize", resize);
+
+    let nodes = [];
+    const NODE_COUNT = 90;
+    const MAX_DISTANCE = 150;
+
+    function initNodes() {
+      nodes = [];
+      for (let i = 0; i < NODE_COUNT; i++) {
+        nodes.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          vx: (Math.random() - 0.5) * 0.6,
+          vy: (Math.random() - 0.5) * 0.6
+        });
+      }
+    }
+    initNodes();
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      ctx.fillStyle = "rgba(5, 13, 31, 1)";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      nodes.forEach(node => {
+        node.x += node.vx;
+        node.y += node.vy;
+
+        if (node.x < 0 || node.x > canvas.width) node.vx *= -1;
+        if (node.y < 0 || node.y > canvas.height) node.vy *= -1;
+
+        ctx.beginPath();
+        ctx.arc(node.x, node.y, 3, 0, Math.PI * 2);
+        ctx.fillStyle = "#1ea4ff";
+        ctx.fill();
+
+        if (Math.random() < 0.003) {
+          ctx.beginPath();
+          ctx.arc(node.x, node.y, 4, 0, Math.PI * 2);
+          ctx.fillStyle = "#e6323a";
+          ctx.fill();
+        }
+      });
+
+      for (let a = 0; a < NODE_COUNT; a++) {
+        for (let b = a + 1; b < NODE_COUNT; b++) {
+          const dx = nodes[a].x - nodes[b].x;
+          const dy = nodes[a].y - nodes[b].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+
+          if (dist < MAX_DISTANCE) {
+            ctx.strokeStyle = "rgba(30, 164, 255," + (1 - dist / MAX_DISTANCE) + ")";
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(nodes[a].x, nodes[a].y);
+            ctx.lineTo(nodes[b].x, nodes[b].y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      requestAnimationFrame(animate);
+    }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { ctx.fillStyle = "rgba(5, 13, 31, 1)"; ctx.fillRect(0, 0, canvas.width, canvas.height); } else { animate(); }
+
+    /* ===== Mobile nav (drawer) ===== */
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.querySelector(".nav-toggle");
+      const drawer = document.getElementById("mobile-nav");
+      const overlay = document.querySelector(".nav-overlay");
+      const closeBtn = document.querySelector(".nav-close");
+      const links = document.querySelectorAll(".nav-mobile-link, .nav-mobile-sublink");
+
+      if (!toggle || !drawer || !overlay || !closeBtn) return;
+
+      function openNav() {
+        root.classList.add("nav-open");
+        toggle.setAttribute("aria-expanded", "true");
+        drawer.setAttribute("aria-hidden", "false");
+        drawer.inert = false;
+        closeBtn.focus();
+        overlay.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeNav() {
+        var wasOpen = root.classList.contains("nav-open");
+        root.classList.remove("nav-open");
+        toggle.setAttribute("aria-expanded", "false");
+        drawer.setAttribute("aria-hidden", "true");
+        drawer.inert = true;
+        overlay.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        if (wasOpen) toggle.focus();
+      }
+
+      toggle.addEventListener("click", () => {
+        const isOpen = root.classList.contains("nav-open");
+        isOpen ? closeNav() : openNav();
+      });
+
+      closeBtn.addEventListener("click", closeNav);
+      overlay.addEventListener("click", closeNav);
+      links.forEach(a => a.addEventListener("click", closeNav));
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeNav();
+      });
+    })();
+  </script>
+
+<script>
+  (function () {
+    var banner = document.getElementById("cookie-banner");
+    if (!banner) return;
+    var consent = window.seeaiConsentGet();
+    if (consent) { banner.style.display = "none"; return; }
+    document.getElementById("cookie-accept").addEventListener("click", function () {
+      window.seeaiConsentSet("accepted");
+      banner.style.display = "none"; if (window.seeaiLoadGA) window.seeaiLoadGA();
+    });
+    document.getElementById("cookie-decline").addEventListener("click", function () {
+      window.seeaiConsentSet("declined");
+      banner.style.display = "none";
+    });
+  })();
+  </script>
+<script src="fx.js?v=20261223" defer></script>
+<script defer src="/festas.js?v=20261222c" data-estilo="cartao"></script>
+</body>
+</html>

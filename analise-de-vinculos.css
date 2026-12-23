@@ -29,3 +29,16 @@
 .av-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
 .av-grid2 .card{border:0}
 @media (max-width:640px){.av-grid2{grid-template-columns:1fr}}
+/* Celular: tabela de 3 colunas vira blocos, e o texto da figura cresce */
+.av-l{display:none}
+@media (max-width:640px){
+.av-table-3 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.av-table-3,.av-table-3 tbody,.av-table-3 tr,.av-table-3 tbody th,.av-table-3 td{display:block;width:auto}
+.av-table-3 tr{border-bottom:1px solid var(--line);padding:.9rem 1rem}
+.av-table-3 tr:last-child{border-bottom:0}
+.av-table-3 tbody th,.av-table-3 td{border:0;padding:0}
+.av-table-3 td{margin-top:.6rem}
+.av-l{display:block;font-size:.82rem;color:var(--faint)}
+.av-ex .im-el{font-size:19px}
+.av-ex .im-node text{font-size:21px}
+}

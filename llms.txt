@@ -15,8 +15,8 @@
 - [YouTube @seeaidata](https://www.youtube.com/@seeaidata): vídeos do SEEAI EXPLORE e das soluções i2.
 
 ## Guias
-- [Análise de vínculos: o que é, como funciona e ferramentas](https://seeaidata.com.br/analise-de-vinculos.html): definição de análise de vínculos (link analysis), usos em fraude, PLD/FT, investigação criminal e compliance, etapas, técnicas, exemplo e ferramentas.
-
+- [Análise de vínculos: o que é, como funciona e ferramentas](https://seeaidata.com.br/analise-de-vinculos.html): definição de análise de vínculos (link analysis), usos em fraude, PLD/FT, investigação criminal e compliance, etapas, técnicas, exemplo, uso de inteligência artificial e ferramentas.
+- [Análise de vínculos societários](https://seeaidata.com.br/analise-de-vinculos-societarios.html): Como mapear sócios, holdings e procuradores até o beneficiário final, reconhecer sinais de laranja e grupo econômico, e quais fontes públicas usar.
 - [Tecnologias de investigação: IA, análise de vínculos e software investigativo](https://seeaidata.com.br/tecnologias-de-investigacao.html): IA na investigação, OCR, integração de bases, rastreamento financeiro, cadeia de custódia e critérios para escolher um software de investigação.
 
 ## Temas do SEEAI EXPLORE

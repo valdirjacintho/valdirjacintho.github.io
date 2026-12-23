@@ -67,7 +67,7 @@
   <script defer src="/analytics.js"></script>
   <link rel="stylesheet" href="treinamento-i2.css?v=3" />
   <link rel="stylesheet" href="implantacao-i2.css?v=2" />
-  <link rel="stylesheet" href="analise-de-vinculos.css?v=2" />
+  <link rel="stylesheet" href="analise-de-vinculos.css?v=3" />
   <script type="application/ld+json" id="seo-ld">
 {
  "@context": "https://schema.org",
@@ -81,7 +81,7 @@
    "url": "https://seeaidata.com.br/tecnologias-de-investigacao.html",
    "mainEntityOfPage": "https://seeaidata.com.br/tecnologias-de-investigacao.html",
    "datePublished": "2026-12-16",
-   "dateModified": "2026-12-16",
+   "dateModified": "2026-12-23",
    "author": {
     "@type": "Person",
     "name": "Valdir Jacintho",
@@ -183,12 +183,20 @@
       "@type": "Answer",
       "text": "A SEEAI oferece treinamento i2 (cursos de Analyst's Notebook, Analysis Studio, iBase, Analysis Hub e i2 Connect) e demonstrações do SEEAI EXPLORE, presenciais ou online."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "Qual é a melhor IA para investigação criminal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A que mostra de onde tirou cada resposta, mantém os dados do caso no ambiente da organização e deixa a decisão com o analista. Um assistente de IA de uso geral ajuda a redigir, mas não liga as pessoas do caso num gráfico nem registra a origem de cada dado."
+     }
     }
    ]
   }
  ]
 }
-  </script>
+</script>
 </head>
 
 <body>
@@ -282,13 +290,14 @@
     <!-- HERO -->
     <section class="section-large section-block alt1" id="top">
       <p class="av-crumb"><a href="/">Início</a> <span aria-hidden="true">/</span> Guia</p>
-      <h1 class="section-title">Tecnologias de investigação: IA, análise de vínculos e software investigativo</h1>
+      <h1 class="section-title" id="conteudo" tabindex="-1">Tecnologias de investigação: IA, análise de vínculos e software investigativo</h1>
       <p class="section-sub av-def" id="definicao">Tecnologias de investigação são os softwares e métodos que ajudam analistas a reunir, ler, relacionar e comprovar as informações de um caso: análise de vínculos, inteligência artificial, leitura de documentos, integração de bases, rastreamento financeiro e cadeia de custódia digital. Elas reduzem o trabalho manual e deixam cada conclusão verificável.</p>
-      <p class="av-byline">Por <a href="https://www.linkedin.com/in/valdirjacintho" rel="noopener" target="_blank">Valdir Jacintho</a>, SEEAI DATA, 14 anos em soluções de prevenção a fraudes e crimes. Publicado em <time datetime="2026-12-16">16 de dezembro de 2026</time>.</p>
+      <p class="av-byline">Por <a href="https://www.linkedin.com/in/valdirjacintho" rel="noopener" target="_blank">Valdir Jacintho</a>, SEEAI DATA, 14 anos em soluções de prevenção a fraudes e crimes. Publicado em <time datetime="2026-12-16">16 de dezembro de 2026</time>. Atualizado em <time datetime="2026-12-23">23 de dezembro de 2026</time>.</p>
       <nav class="av-toc" aria-label="Neste guia">
         <a href="#principais">Principais tecnologias</a>
         <a href="#ia-na-investigacao">IA na investigação</a>
         <a href="#software">Software de investigação</a>
+        <a href="#por-area">Por área</a>
         <a href="#avancadas">Tecnologias avançadas</a>
         <a href="#ferramentas">Ferramentas</a>
         <a href="#perguntas">Perguntas</a>
@@ -302,14 +311,14 @@
         <table class="av-table av-table-3">
           <thead><tr><th scope="col">Tecnologia</th><th scope="col">O que faz</th><th scope="col">Exemplo de uso</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Análise de vínculos</th><td>Liga pessoas, empresas, contas, telefones e eventos num gráfico.</td><td>Descobrir quem controla um grupo de empresas.</td></tr>
-            <tr><th scope="row">Inteligência artificial</th><td>Resume dados, aponta padrões e responde perguntas sobre o caso.</td><td>Perguntar quem conecta dois grupos e ver a resposta no gráfico.</td></tr>
-            <tr><th scope="row">Leitura de documentos (OCR)</th><td>Transforma PDFs digitalizados, imagens e áudios em texto pesquisável.</td><td>Achar um telefone citado na página 2 de um cadastro escaneado.</td></tr>
-            <tr><th scope="row">Unificação de cadastros</th><td>Junta registros que são a mesma pessoa ou empresa escrita de formas diferentes.</td><td>Revelar que três cadastros usam o mesmo e-mail e endereço.</td></tr>
-            <tr><th scope="row">Integração de bases</th><td>Consulta bancos de dados, APIs e cargas agendadas da organização.</td><td>Trazer para o caso os dados de clientes e transações.</td></tr>
-            <tr><th scope="row">Rastreamento financeiro</th><td>Segue valores entre contas e carteiras de criptoativos.</td><td>Mostrar para onde foi um valor e por quantas contas passou.</td></tr>
-            <tr><th scope="row">Fontes abertas (OSINT)</th><td>Reúne informações públicas sobre pessoas, empresas e domínios.</td><td>Completar o quadro societário de uma empresa investigada.</td></tr>
-            <tr><th scope="row">Cadeia de custódia digital</th><td>Registra origem, data e hash de cada arquivo usado como prova.</td><td>Comprovar que um documento não foi alterado.</td></tr>
+            <tr><th scope="row">Análise de vínculos</th><td><span class="av-l">O que faz</span>Liga pessoas, empresas, contas, telefones e eventos num gráfico.</td><td><span class="av-l">Exemplo de uso</span>Descobrir quem controla um grupo de empresas.</td></tr>
+            <tr><th scope="row">Inteligência artificial</th><td><span class="av-l">O que faz</span>Resume dados, aponta padrões e responde perguntas sobre o caso.</td><td><span class="av-l">Exemplo de uso</span>Perguntar quem conecta dois grupos e ver a resposta no gráfico.</td></tr>
+            <tr><th scope="row">Leitura de documentos (OCR)</th><td><span class="av-l">O que faz</span>Transforma PDFs digitalizados, imagens e áudios em texto pesquisável.</td><td><span class="av-l">Exemplo de uso</span>Achar um telefone citado na página 2 de um cadastro escaneado.</td></tr>
+            <tr><th scope="row">Unificação de cadastros</th><td><span class="av-l">O que faz</span>Junta registros que são a mesma pessoa ou empresa escrita de formas diferentes.</td><td><span class="av-l">Exemplo de uso</span>Revelar que três cadastros usam o mesmo e-mail e endereço.</td></tr>
+            <tr><th scope="row">Integração de bases</th><td><span class="av-l">O que faz</span>Consulta bancos de dados, APIs e cargas agendadas da organização.</td><td><span class="av-l">Exemplo de uso</span>Trazer para o caso os dados de clientes e transações.</td></tr>
+            <tr><th scope="row">Rastreamento financeiro</th><td><span class="av-l">O que faz</span>Segue valores entre contas e carteiras de criptoativos.</td><td><span class="av-l">Exemplo de uso</span>Mostrar para onde foi um valor e por quantas contas passou.</td></tr>
+            <tr><th scope="row">Fontes abertas (OSINT)</th><td><span class="av-l">O que faz</span>Reúne informações públicas sobre pessoas, empresas e domínios.</td><td><span class="av-l">Exemplo de uso</span>Completar o quadro societário de uma empresa investigada.</td></tr>
+            <tr><th scope="row">Cadeia de custódia digital</th><td><span class="av-l">O que faz</span>Registra origem, data e hash de cada arquivo usado como prova.</td><td><span class="av-l">Exemplo de uso</span>Comprovar que um documento não foi alterado.</td></tr>
           </tbody>
         </table>
       </div>
@@ -354,7 +363,24 @@
       </div>
     </section>
 
-    <section class="section-large section-block alt1" id="avancadas">
+    <section class="section-large section-block alt1" id="por-area">
+      <h2 class="section-title">Software de investigação por área</h2>
+      <p class="section-sub">A base é a mesma, a análise de vínculos. O que muda é a fonte dos dados e a prova que o trabalho precisa entregar.</p>
+      <div class="av-tablewrap">
+        <table class="av-table">
+          <thead><tr><th scope="col">Área</th><th scope="col">O que a ferramenta precisa resolver</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Investigação policial e criminal</th><td>Reunir inquéritos, extrações de celular, bilhetagem e antenas (ERBs), montar o diagrama de vínculos e preservar a cadeia de custódia da prova digital.</td></tr>
+            <tr><th scope="row">Prevenção e detecção de fraudes</th><td>Achar cadastros e contas que dividem telefone, dispositivo ou endereço. A IA para detectar fraudes aponta grupos fora do padrão, e o analista confirma.</td></tr>
+            <tr><th scope="row">Prevenção à lavagem de dinheiro (PLD/FT)</th><td>Seguir o dinheiro entre contas e chegar ao beneficiário final. O software de PLD/FT gera o alerta, e a análise de vínculos o investiga.</td></tr>
+            <tr><th scope="row">Investigação corporativa e auditoria</th><td>Cruzar empregados, fornecedores e pagamentos para achar conflito de interesse, com registro do que cada pessoa consultou. Veja o guia de <a href="analise-de-vinculos-societarios.html" class="im-link">vínculos societários</a>.</td></tr>
+            <tr><th scope="row">Investigação digital e OSINT</th><td>Juntar o que as ferramentas OSINT encontram em perfis, domínios, telefones e publicações, com a fonte e a data de cada achado.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt2" id="avancadas">
       <h2 class="section-title">Tecnologias avançadas de investigação</h2>
       <p class="section-sub">Recursos que vão além do gráfico tradicional e já estão em uso no SEEAI EXPLORE.</p>
       <div class="grid-2 av-grid2">
@@ -365,7 +391,7 @@
       </div>
     </section>
 
-    <section class="section-large section-block alt2" id="ferramentas">
+    <section class="section-large section-block alt1" id="ferramentas">
       <h2 class="section-title">Tecnologias com que a SEEAI trabalha</h2>
       <p class="section-sub">A SEEAI DATA é parceira oficial i2 no Brasil e desenvolvedora do SEEAI EXPLORE.</p>
       <div class="grid-3">
@@ -375,7 +401,7 @@
       </div>
     </section>
 
-    <section class="section-large section-block alt1" id="perguntas">
+    <section class="section-large section-block alt2" id="perguntas">
       <h2 class="section-title">Perguntas frequentes</h2>
       <div class="tr-faqs">
         <details class="tr-faq">
@@ -385,6 +411,10 @@
         <details class="tr-faq">
           <summary>Como a inteligência artificial é usada na investigação?</summary>
           <p class="text-body">A IA na investigação lê documentos e áudios, organiza os dados num gráfico de vínculos, aponta padrões e vínculos prováveis e responde perguntas em português sobre o caso. A investigação com IA funciona melhor quando cada resposta mostra o que a sustenta.</p>
+        </details>
+        <details class="tr-faq">
+          <summary>Qual é a melhor IA para investigação criminal?</summary>
+          <p class="text-body">A que mostra de onde tirou cada resposta, mantém os dados do caso no ambiente da organização e deixa a decisão com o analista. Um assistente de IA de uso geral ajuda a redigir, mas não liga as pessoas do caso num gráfico nem registra a origem de cada dado.</p>
         </details>
         <details class="tr-faq">
           <summary>A IA substitui o investigador?</summary>
@@ -401,7 +431,7 @@
       </div>
     </section>
 
-    <section class="section-large section-block alt2" id="referencias">
+    <section class="section-large section-block alt1" id="referencias">
       <h2 class="section-title">Referências</h2>
       <ul class="list av-refs">
           <li>ROMÃO, Cide Ferreira. A utilização de ferramentas de análise de vínculos no combate aos crimes de lavagem de ativos. Revista Brasileira de Ciências Policiais, v. 4, n. 1, p. 35-67, jan./jun. 2013. <a href="https://bdjur.stj.jus.br/jspui/bitstream/2011/161279/02_utilizacao_ferramentas_analise_romao.pdf" class="im-link" rel="noopener" target="_blank">Acessar</a></li>
