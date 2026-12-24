@@ -86,8 +86,8 @@ header {
   letter-spacing:0; text-transform:none; padding:.25rem 0; position:relative; white-space:nowrap;
 }
 .nav-desktop a:hover, .nav-desktop a.is-active { color:var(--fg); }
-.nav-desktop a::after { content:""; position:absolute; left:0; right:100%; bottom:-2px; height:1px; background:var(--accent); transition:right .2s; }
-.nav-desktop a:hover::after, .nav-desktop a.is-active::after { right:0; }
+.nav-desktop a::after { content:""; position:absolute; left:0; right:0; bottom:-2px; height:1px; background:var(--accent); transform:scaleX(0); transform-origin:0 50%; transition:transform .2s; }
+.nav-desktop a:hover::after, .nav-desktop a.is-active::after { transform:none; }
 
 /* atalhos (Data Hub / EXPLORE) — override da versão inline arredondada */
 .nav-inner .app-cta, header .app-cta {
@@ -150,11 +150,11 @@ header {
 /* ===================== HERO ===================== */
 .hero {
   position:relative; overflow:hidden;
-  min-height:min(84vh,760px);
-  display:grid; grid-template-columns:1.5fr 1fr; gap:3.4rem; align-items:center;
+  min-height:min(84svh,760px);
+  display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:3.4rem; align-items:center;
   max-width:var(--maxw); margin:0 auto; padding:4.5rem 1.4rem 3.5rem;
 }
-@media (max-width:1024px){ .hero{ grid-template-columns:1fr; gap:2.2rem; min-height:auto; } }
+@media (max-width:1024px){ .hero{ grid-template-columns:minmax(0,1fr); gap:2.2rem; min-height:auto; } }
 /* fundo do herói: grafo 3D (SVG) + véu de leitura */
 .hero-bg { position:absolute; inset:0; z-index:0; opacity:.82; }
 .hero-bg svg { width:100%; height:100%; display:block; }
@@ -319,6 +319,7 @@ header {
 .contact-form label { display:block; font-family:var(--fm); font-size:.72rem; margin-top:.9rem; color:var(--muted); letter-spacing:0; text-transform:none; }
 .contact-form input, .contact-form textarea { width:100%; margin-top:.4rem; padding:.78rem .85rem; border-radius:0; border:1px solid var(--line-2); background:var(--bg-2); color:var(--fg); font-family:var(--fb); font-size:.95rem; outline:none; }
 .contact-form input:focus, .contact-form textarea:focus { border-color:var(--accent); box-shadow:none; }
+.contact-form input:focus-visible, .contact-form textarea:focus-visible { outline:2px solid var(--accent); outline-offset:1px; }
 .contact-form textarea { resize:vertical; }
 .form-note { margin-top:.8rem; font-family:var(--fm); color:var(--faint); font-size:.74rem; line-height:1.6; }
 .contact-right { display:flex; flex-direction:column; gap:1rem; }
@@ -357,7 +358,7 @@ header {
 .whatsapp-float svg { width:28px; height:28px; display:block; fill:#fff; }
 
 .cookie-banner { position:fixed; bottom:0; left:0; right:0; max-width:none; margin:0; z-index:200; padding:1rem 1.4rem; display:flex; flex-wrap:wrap; gap:1rem; align-items:center; justify-content:space-between; background:var(--bg-2); border:0; border-top:1px solid var(--line); backdrop-filter:none; box-shadow:none; }
-.cookie-banner p { font-family:var(--fm); font-size:.78rem; color:var(--muted); line-height:1.5; margin:0; }
+.cookie-banner p { font-family:var(--fb); font-size:.86rem; color:var(--muted); line-height:1.5; margin:0; }
 .cookie-banner a { color:var(--accent); text-decoration:underline; }
 .cookie-actions { display:flex; gap:.6rem; }
 @media (max-width:640px){ .cookie-banner{ flex-direction:column; align-items:flex-start; } }
@@ -446,7 +447,7 @@ footer { padding:1.8rem 1.4rem; border-top:1px solid var(--line); background:tra
 /* Link do canal no YouTube no rodapé */
 .footer-yt{ display:inline-flex; align-items:center; gap:6px; margin-left:12px; color:var(--muted,#9aa3b2); text-decoration:none; font-family:var(--fm); font-size:.78rem; vertical-align:middle; transition:color .2s ease; }
 .footer-yt svg{ width:18px; height:18px; fill:currentColor; }
-.footer-yt:hover, .footer-yt:focus-visible{ color:#fff; }
+.footer-yt:hover, .footer-yt:focus-visible{ color:var(--fg); }
 @media (max-width:600px){ .footer-yt{ display:flex; justify-content:center; margin:8px 0 0; } }
 
 /* ===== A SEEAI em números + cartão do canal ===== */
@@ -542,3 +543,16 @@ footer,.footer-yt{ font-family:var(--fb); font-size:.86rem; }
   .contact-form input[type=checkbox]{ width:24px; height:24px; }
 }
 .form-note,.contact-form .form-hint{ font-family:var(--fb); }
+
+/* ===== 24/12/2026: revisão pelas skills (hallmark, impeccable, unslop, web-design-guidelines) ===== */
+/* legibilidade: nada abaixo de 12px, rótulos na fonte do texto */
+.hero-meta,.form-note,.bases-caption,.contact-label,.yt-card__kicker{ font-family:var(--fb) !important; font-size:.86rem !important; line-height:1.6; }
+.badge{ font-size:.8rem !important; }
+.badge::before{ content:none; }
+.hero-meta{ color:var(--muted); max-width:72ch; }
+.contact-form :disabled,.btn:disabled{ opacity:.55; cursor:not-allowed; }
+.stat dt,.stat-unit{ font-variant-numeric:tabular-nums; }
+a,button,summary{ touch-action:manipulation; }
+/* sem JavaScript o menu do celular não abre: mostra os links */
+@media (scripting:none){ .nav-toggle{ display:none !important; } .nav-desktop{ display:block !important; } .nav-desktop ul{ flex-wrap:wrap; } }
+.nav-mobile-section-title{ font-size:.8rem !important; }
