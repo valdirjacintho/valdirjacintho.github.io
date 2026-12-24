@@ -132,6 +132,7 @@
  ]
 }
 </script>
+<link rel="stylesheet" href="home3d.css?v=20261224c">
 </head>
 
 <body>
@@ -220,10 +221,12 @@
     </header>
 
     <!-- HERO -->
-    <section class="section-large section-block alt1" id="top">
-      <h1 class="section-title">Consultoría, Sustentación y Formación i2</h1>
+    <section class="hero hero-3d hero-int" id="top">
+      <div class="luz luz-hero" data-cena="lance" aria-hidden="true"><picture><source media="(max-width:1100px)" srcset="img3d/lance-cel.webp?v=20261224c"><img src="img3d/lance.webp?v=20261224c" alt="" width="1600" height="860" fetchpriority="high"></picture></div>
+      <div class="hero-left">
+      <h1 class="hero-title">Consultoría, Sustentación y Formación i2</h1>
 
-      <p class="section-sub">
+      <p class="hero-subtitle">
         SEEAI ofrece consultoría especializada en i2 Analyst’s Notebook y el ecosistema i2,
         apoyando organizaciones en investigación analítica, inteligencia y prevención del fraude.
       </p>
@@ -236,6 +239,8 @@
       <p class="hero-meta">
         Consultoría i2 · Sustentación · Formación · Integración · Antifraude · Investigación analítica · i2 Analyst's Notebook
       </p>
+      </div>
+      <button type="button" class="luz-ctl" aria-pressed="false" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path class="ctl-play" d="M7 5l12 7-12 7z" fill="currentColor"/><path class="ctl-pausa" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3"/></svg><span>Activar movimiento</span></button>
     </section>
 
     <!-- BLOCO 1 -->
@@ -531,6 +536,7 @@
     });
   })();
   </script>
+<script src="luz-home.js?v=20261224c" defer></script>
 <script src="fx.js?v=20261223" defer></script>
 <script defer src="/festas.js?v=20261222c" data-estilo="cartao"></script>
 </body>
