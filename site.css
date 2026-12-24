@@ -556,3 +556,12 @@ a,button,summary{ touch-action:manipulation; }
 /* sem JavaScript o menu do celular não abre: mostra os links */
 @media (scripting:none){ .nav-toggle{ display:none !important; } .nav-desktop{ display:block !important; } .nav-desktop ul{ flex-wrap:wrap; } }
 .nav-mobile-section-title{ font-size:.8rem !important; }
+
+/* lista de páginas no rodapé */
+.nav-desktop ul{gap:1rem}
+html:lang(es) .nav-desktop ul{gap:.72rem}html:lang(es) .nav-desktop a{font-size:.81rem!important}html:lang(es) .nav-inner{gap:.7rem}
+footer{flex-wrap:wrap}
+.footer-mapa{flex:1 0 100%;display:flex;flex-wrap:wrap;justify-content:center;gap:.2rem 1.5rem;margin-bottom:1rem}
+.footer-mapa a{color:var(--muted);text-decoration:none;padding:.45rem 0;transition:color .2s}
+.footer-mapa a:hover,.footer-mapa a:focus-visible{color:var(--fg)}
+@media(max-width:760px){.footer-mapa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.footer-mapa a{min-height:44px;display:flex;align-items:center}}

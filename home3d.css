@@ -50,3 +50,54 @@
 .serv-cards{padding-top:2.6rem!important;padding-bottom:3.4rem!important}
 .serv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem}
 @media(max-width:760px){.serv-grid{grid-template-columns:minmax(0,1fr)}}
+/* Quem somos e Atuação */
+.faixa-quem .faixa-txt{max-width:33rem}
+.faixa-quem .faixa-txt p{font-size:1.04rem;margin:1rem 0}
+.faixa-txt h3{font-size:1.25rem;line-height:1.2;margin:1.8rem 0 .8rem}
+.faixa-txt .list li{color:#c0cee6}
+.faixa-quem .luz::after{background:linear-gradient(90deg,rgb(5 13 31/.9) 0,rgb(5 13 31/.72) 38%,transparent 60%)}
+.faixa-atua{min-height:clamp(540px,50vw,760px)}
+.luz-nome{position:absolute;left:0;top:0;z-index:1;opacity:0;pointer-events:none;white-space:nowrap;color:#dbe6f8;font:500 .82rem/1 var(--fb);text-shadow:0 0 6px #050d1f,0 0 12px #050d1f;will-change:transform}
+.luz-nome::before{content:none}
+.luz-nome{padding:0;margin:-.42rem 0 0 .8rem}.luz-nome.esq{margin-left:-2.9rem}.luz-nome.baixo{margin:.5rem 0 0 1rem}
+
+/* uma figura por tela: cada seção ocupa a altura da janela, com respiro entre elas, e só a figura em foco fica acesa */
+@media(min-width:1101px){
+.faixa-3d,.faixa-atua{min-height:clamp(600px,calc(100svh - 62px),960px)}
+.faixa-3d{border-top:0;background:linear-gradient(#050d1f,#050d1f)}
+.faixa-3d+.faixa-3d{--resp:clamp(5rem,16svh,10rem);margin-top:var(--resp);box-shadow:0 calc(var(--resp)*-1) 0 #050d1f}
+.faixa-3d .luz::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(#050d1f,rgb(5 13 31/0) 9%,rgb(5 13 31/0) 91%,#050d1f)}
+}
+.luz{transition:opacity .6s ease}
+.luz-foco .luz:not(.foco){opacity:.16}
+@media(prefers-reduced-motion:reduce){.luz{transition:none}}
+/* Serviços ao lado do cubo, números junto do mapa e segmentos no mesmo bloco */
+.faixa-serv .faixa-txt{max-width:36rem}
+.serv-lista{list-style:none;margin:1.4rem 0 0;padding:0}
+.serv-lista li{padding:1.05rem 0;border-top:1px solid rgb(124 201 255/.2)}
+.serv-lista h3{margin:0;font-size:1.25rem}
+.faixa-txt .serv-lista p{margin:.35rem 0 .7rem;font-size:1rem;line-height:1.55}
+.atua-num h3{margin:1.6rem 0 0}
+.atua-num .stats-grid{margin-top:.7rem}
+.atua-num .stat{padding:1rem .9rem}
+.atua-num .stat dd{font-size:2.3rem}
+.atua-num .stat dt{font-size:.84rem;color:#a9b8d2}
+.faixa-atua .faixa-txt{max-width:32rem}
+.section-block.atua-seg{border-top:0;background:#050d1f}
+@media(min-width:761px){.atua-seg .seg-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}.atua-seg .seg-col:last-child .seg-list{columns:2;column-gap:2rem}.atua-seg .seg-list li{break-inside:avoid}}
+#quem-somos,#produtos-i2,#servicos,#data-hub,#treinamento,#atuacao,#parceiros,#contato{scroll-margin-top:62px}
+.serv-lista li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1.4rem;align-items:center}
+.serv-lista h3{grid-column:1}.faixa-txt .serv-lista p{grid-column:1;margin-bottom:0}
+.serv-lista .pill{grid-column:2;grid-row:1/3;margin:0;white-space:nowrap}
+@media(max-width:560px){.serv-lista li{display:block}.faixa-txt .serv-lista p{margin-bottom:.8rem}}
+@media(min-width:1101px){.faixa-3d.faixa-serv{padding-block:2rem}}
+@media(min-width:1101px) and (max-width:1380px){.faixa-serv .faixa-txt{max-width:46%}.faixa-serv .luz{right:14%}.serv-lista li{padding:.85rem 0}.faixa-txt .serv-lista p{font-size:.94rem}}
+/* Produtos i2 */
+.faixa-prod .faixa-txt{max-width:31rem}
+.faixa-prod .faixa-txt p{margin-bottom:1.1rem}
+.faixa-prod .btn{margin-top:1.5rem}
+@media(min-width:1101px) and (max-width:1380px){.faixa-prod .faixa-txt{max-width:41%}}
+/* sem desfoque de fundo onde há figura em movimento: no Firefox ele é refeito a cada quadro e trava a animação */
+header,header.fx-hd,header.fx-hd.fx-glass,#fx-top{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+header.fx-hd,header.fx-hd.fx-glass{background:rgb(5 13 31/.95)!important}
+#fx-top{background:#0c1a33!important}

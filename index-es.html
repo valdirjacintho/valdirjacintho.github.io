@@ -45,7 +45,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="site.css?v=20261224" />
+  <link rel="stylesheet" href="site.css?v=20261224e" />
   <link rel="stylesheet" href="fx-site.css?v=20261224" />
     <link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/" />
   <link rel="alternate" hreflang="en" href="https://seeaidata.com.br/index-en.html" />
@@ -67,7 +67,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://seeaidata.com.br/img/og-seeai.png">
   <script defer src="/analytics.js"></script>
-<link rel="stylesheet" href="home3d.css?v=20261224d">
+<link rel="stylesheet" href="home3d.css?v=20261224e">
 <style id="vinculos-css">
 .vision-wrapper:has(.vision-canvas){ aspect-ratio:16/9 !important; min-height:0 !important; background:#0b1322 !important; }
 .vision-canvas, .atuacao-canvas{ display:block; width:100%; height:auto; }
@@ -83,7 +83,6 @@
 }
 </style>
   <script defer src="vinculos.js?v=3"></script>
-  <script defer src="mapa-latam.js?v=3"></script>
 <script type="application/ld+json" id="seo-ld">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://seeaidata.com.br/#org", "name": "SEEAI DATA", "alternateName": ["SEEAI", "SEEAI Data"], "url": "https://seeaidata.com.br/", "logo": "https://seeaidata.com.br/img/og-seeai.png", "sameAs": ["https://www.linkedin.com/company/seeai-data", "https://www.youtube.com/@seeaidata"], "areaServed": "BR", "knowsAbout": ["i2 Analyst's Notebook", "i2 iBase", "Análise de vínculos", "Inteligência investigativa", "Prevenção a fraudes"]}, {"@type": "WebSite", "@id": "https://seeaidata.com.br/#site", "name": "SEEAI", "url": "https://seeaidata.com.br/", "publisher": {"@id": "https://seeaidata.com.br/#org"}}]}</script>
 </head>
 
@@ -122,11 +121,13 @@
         <!-- NAV DESKTOP -->
         <nav class="nav-desktop" aria-label="Navegación principal">
           <ul>
-            <li><a href="index-es.html#quem-somos" class="is-active">Quiénes somos</a></li>
+            <li><a href="index-es.html#quem-somos">Quiénes somos</a></li>
+            <li><a href="index-es.html#produtos-i2">Productos i2</a></li>
             <li><a href="index-es.html#servicos">Servicios</a></li>
-            <li><a href="consultoria-i2-es.html">Consultoría i2</a></li>
-            <li><a href="datahub-es.html">SEEAI Data Hub</a></li>
-            <li><a href="produtos-i2-es.html">Productos i2</a></li>
+            <li><a href="index-es.html#data-hub">Data Hub</a></li>
+            <li><a href="index-es.html#treinamento">Capacitación</a></li>
+            <li><a href="index-es.html#atuacao">Dónde actuamos</a></li>
+            <li><a href="index-es.html#parceiros">Socios</a></li>
             <li><a href="index-es.html#contato">Contacto</a></li>
           </ul>
         </nav>
@@ -170,11 +171,13 @@
             </button>
           </div>
 
-          <a href="index-es.html#quem-somos" class="nav-mobile-link is-active">Quiénes somos</a>
+          <a href="index-es.html#quem-somos" class="nav-mobile-link">Quiénes somos</a>
+          <a href="index-es.html#produtos-i2" class="nav-mobile-link">Productos i2</a>
           <a href="index-es.html#servicos" class="nav-mobile-link">Servicios</a>
-          <a href="consultoria-i2-es.html" class="nav-mobile-link">Consultoría i2</a>
-          <a href="datahub-es.html" class="nav-mobile-link">SEEAI Data Hub</a>
-          <a href="produtos-i2-es.html" class="nav-mobile-link">Productos i2</a>
+          <a href="index-es.html#data-hub" class="nav-mobile-link">Data Hub</a>
+          <a href="index-es.html#treinamento" class="nav-mobile-link">Capacitación</a>
+          <a href="index-es.html#atuacao" class="nav-mobile-link">Dónde actuamos</a>
+          <a href="index-es.html#parceiros" class="nav-mobile-link">Socios</a>
           <a href="index-es.html#contato" class="nav-mobile-link">Contacto</a>
 
           <!-- ATALHOS SEEAI DATA HUB / SEEAI EXPLORE (mobile) -->
@@ -240,36 +243,44 @@
     </section>
 
     <!-- BLOCO 1 - QUEM SOMOS -->
-    <section id="quem-somos" class="section-large section-block alt1">
-      <div class="two-column">
-        <div>
-          <h2 class="section-title">Quiénes somos</h2>
-          <p class="section-sub">
-            SEEAI está especializada en inteligencia investigativa, integración de la suite i2
-            e implementación de Data Hub para análisis de vínculos, detección de fraudes,
-            análisis de comportamiento e investigaciones corporativas.
-          </p>
+    <section id="quem-somos" class="faixa-3d faixa-inv faixa-quem" aria-labelledby="quem-t">
+      <div class="luz" data-cena="blocos" role="img" aria-label="Ilustración en 3D: bloques conectados en red; un bloque sube e ilumina sus conexiones"><picture><source media="(max-width:1100px)" srcset="img3d/blocos-cel.webp?v=20261224e"><img src="img3d/blocos.webp?v=20261224e" alt="" width="1600" height="860" loading="lazy"></picture></div>
+      <div class="faixa-txt">
+        <h2 id="quem-t">Quiénes somos</h2>
+        <p>
+          SEEAI está especializada en inteligencia investigativa, integración de la suite i2
+          e implementación de Data Hub para análisis de vínculos, detección de fraudes,
+          análisis de comportamiento e investigaciones corporativas.
+        </p>
 
-          <p class="text-body">
-            Consolidamos datos dispersos, estandarizamos entidades y eventos,
-          implementamos modelos gráficos, conectores y pipelines que dan vida
-          a investigaciones complejas.
-          </p>
+        <p>
+          Consolidamos datos dispersos, estandarizamos entidades y eventos,
+        implementamos modelos gráficos, conectores y pipelines que dan vida
+        a investigaciones complejas.
+        </p>
 
-          <h3 class="section-title small">Misión, visión y valores</h3>
-          <ul class="list">
-            <li><strong>Misión:</strong> potenciar equipos de inteligencia con método y tecnología.</li>
-            <li><strong>Visión:</strong> ser referencia LATAM en Data Hub integrado al i2.</li>
-            <li><strong>Valores:</strong> ética, precisión, transparencia e impacto operacional.</li>
-          </ul>
-        </div>
+        <h3>Misión, visión y valores</h3>
+        <ul class="list">
+          <li><strong>Misión:</strong> potenciar equipos de inteligencia con método y tecnología.</li>
+          <li><strong>Visión:</strong> ser referencia LATAM en Data Hub integrado al i2.</li>
+          <li><strong>Valores:</strong> ética, precisión, transparencia e impacto operacional.</li>
+        </ul>
+      </div>
+    </section>
 
-        <div>
-          <figure class="hl-figure">
-            <div id="hl-rede" class="hl-stage" data-label="Red de vínculos interactiva: el bloque bajo el puntero sube e ilumina sus vínculos"><span class="hl-read" aria-hidden="true"></span></div>
-            <figcaption class="hl-cap"><span class="so-mouse">Pase el mouse sobre un bloque de la red</span><span class="so-toque">Toque un bloque de la red</span></figcaption>
-          </figure>
-        </div>
+    <section id="produtos-i2" class="faixa-3d faixa-prod" aria-labelledby="prod-t">
+      <div class="luz" data-cena="produtos" role="img" aria-label="Ilustración en 3D: los caracteres i2 se transforman en un gráfico de vínculos"><picture><source media="(max-width:1100px)" srcset="img3d/produtos-cel.webp?v=20261224e"><img src="img3d/produtos.webp?v=20261224e" alt="" width="1600" height="860" loading="lazy"></picture></div>
+      <div class="faixa-txt">
+        <h2 id="prod-t">Productos i2</h2>
+        <p>La suite i2 cubre todo el ciclo investigativo, desde la recopilación de datos hasta el gráfico de vínculos. SEEAI es socia oficial de i2 y se encarga de licencias, renovaciones y soporte.</p>
+        <ul class="list">
+          <li><strong>Analyst’s Notebook:</strong> análisis visual de vínculos</li>
+          <li><strong>iBase:</strong> base de datos colaborativa</li>
+          <li><strong>Analysis Studio:</strong> conexión y búsqueda bajo demanda</li>
+          <li><strong>Analysis Hub:</strong> investigación con datos centralizados</li>
+          <li><strong>TextChart:</strong> extracción de datos de textos</li>
+        </ul>
+        <a href="produtos-i2-es.html" class="btn btn-secondary">Conocer los productos i2</a>
       </div>
     </section>
 
@@ -279,31 +290,15 @@
       <div class="faixa-txt">
         <h2 id="serv-t">Servicios</h2>
         <p>Integración de la suite i2, Data Hub, consultoría investigativa, capacitación, soporte especializado y modelado operacional.</p>
+        <ul class="serv-lista">
+          <li><h3>Integración i2</h3><p>Implantación, optimización e integración avanzada de i2 con bases corporativas, APIs, sistemas internos y fuentes externas.</p></li>
+          <li><h3>Consultoría y soporte i2</h3><p>Sustentación, gobernanza y soporte avanzado para operaciones con i2 Analyst’s Notebook, Analysis Hub/Studio, iBase y TextChart, con SLAs e indicadores.</p><a href="consultoria-i2-es.html" class="pill link-pill">Ver detalles</a></li>
+        </ul>
       </div>
     </section>
 
-    <section class="section-large section-block alt2 serv-cards" aria-labelledby="serv-t">
-      <div class="serv-grid">
-        <article class="card tall-card">
-          <h3>Integración i2</h3>
-          <p class="text-body">
-            Implantación, optimización e integración avanzada de i2 con bases corporativas,
-            APIs, sistemas internos y fuentes externas.
-          </p>
-        </article>
-
-        <article class="card tall-card">
-          <h3>Consultoría i2</h3>
-          <p class="text-body">
-            Sustentación, gobernanza, capacitación y soporte avanzado para operaciones con
-            i2 Analyst’s Notebook, Analysis Hub/Studio, iBase y TextChart, con SLAs e indicadores.
-          </p>
-          <a href="consultoria-i2-es.html" class="pill link-pill">Ver detalles</a>
-        </article>
-      </div>
-    </section>
 	
-    <section class="faixa-3d" aria-labelledby="hub-t">
+    <section id="data-hub" class="faixa-3d" aria-labelledby="hub-t">
       <div class="luz" data-cena="hub" role="img" aria-label="Ilustración en 3D: seis fuentes de datos conectadas a un núcleo central"><picture><source media="(max-width:1100px)" srcset="img3d/hub-cel.webp?v=20261224b"><img src="img3d/hub.webp?v=20261224b" alt="" width="1600" height="760" loading="lazy"></picture></div>
       <div class="faixa-txt">
         <h2 id="hub-t">SEEAI Data Hub</h2>
@@ -312,37 +307,35 @@
       </div>
     </section>
 
-    <section class="faixa-3d faixa-inv" aria-labelledby="trein-t">
+    <section id="treinamento" class="faixa-3d faixa-inv" aria-labelledby="trein-t">
       <div class="luz" data-cena="rainha" role="img" aria-label="Ilustración en 3D: reina de ajedrez sobre un tablero"><picture><source media="(max-width:1100px)" srcset="img3d/rainha-cel.webp?v=20261224b"><img src="img3d/rainha.webp?v=20261224b" alt="" width="1600" height="760" loading="lazy"></picture></div>
       <div class="faixa-txt">
-        <h2 id="trein-t">Capacitación y soporte</h2>
-        <p>Capacitación completa para usuarios y administradores i2, soporte técnico y asistencia operacional continua.</p>
+        <h2 id="trein-t">Capacitación</h2>
+        <p>Capacitación completa para usuarios y administradores i2.</p>
         <a href="consultoria-i2-es.html" class="btn btn-secondary">Ver detalles</a>
       </div>
     </section>
 
     <!-- ATUAÇÃO -->
-    <section id="atuacao" class="atuacao-hero" aria-labelledby="atuacao-titulo">
-      <canvas class="atuacao-canvas" width="960" height="540" role="img" aria-label="Mapa de Brasil y América Latina con ciudades conectadas"></canvas>
-      <div class="atuacao-copy">
-        <h2 class="section-title" id="atuacao-titulo">Dónde actuamos</h2>
-        <p class="section-sub">Cobertura de servicio en Brasil y América Latina, en proyectos gubernamentales, corporativos y de cumplimiento.</p>
+    <section id="atuacao" class="faixa-3d faixa-atua" aria-labelledby="atuacao-titulo">
+      <div class="luz" data-cena="latam" role="img" aria-label="Mapa de Brasil y América Latina con ciudades conectadas"><picture><source media="(max-width:1100px)" srcset="img3d/latam-cel.webp?v=20261224e"><img src="img3d/latam.webp?v=20261224e" alt="" width="1600" height="860" loading="lazy"></picture></div>
+      <div class="faixa-txt">
+        <h2 id="atuacao-titulo">Dónde actuamos</h2>
+        <p>Cobertura de servicio en Brasil y América Latina, en proyectos gubernamentales, corporativos y de cumplimiento.</p>
         <ul class="list">
           <li>Consultoría especializada en el ecosistema i2.</li>
           <li>Integración con nube o infraestructura propia.</li>
         </ul>
-      </div>
-    </section>
-
-	<!-- NÚMEROS -->
-	<section class="section-large section-block alt1" id="numeros" aria-labelledby="numeros-titulo">
-	  <h2 class="section-title" id="numeros-titulo">SEEAI en números</h2>
+        <div id="numeros" class="atua-num"><h3>SEEAI en números</h3>
 	  <dl class="stats-grid">
 	    <div class="stat"><dt>Proyectos ejecutados</dt><dd><span class="stat-num" data-to="42">42</span></dd></div>
 	    <div class="stat"><dt>Clientes atendidos</dt><dd><span class="stat-num" data-to="35">35</span></dd></div>
 	    <div class="stat"><dt>Horas de consultoría, capacitación y soporte</dt><dd><span class="stat-num" data-to="15000" data-fmt="mil">15</span><span class="stat-unit">mil</span></dd></div>
 	  </dl>
-	</section>
+        </div>
+      </div>
+    </section>
+
 	<script>
 	(function(){var els=document.querySelectorAll('#numeros .stat-num[data-to]'); if(!els.length||!('IntersectionObserver' in window)) return;
 	 if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -354,7 +347,7 @@
 	</script>
 
 	<!-- SEGMENTOS ATENDIDOS -->
-	<section class="section-large section-block alt2" id="segmentos" aria-labelledby="segmentos-titulo">
+	<section class="section-large section-block alt2 atua-seg" id="segmentos" data-menu="atuacao" aria-labelledby="segmentos-titulo">
 	  <h2 class="section-title" id="segmentos-titulo">Segmentos atendidos</h2>
 	  <p class="section-sub">Organismos públicos y empresas privadas en Brasil y América Latina.</p>
 	  <div class="seg-grid">
@@ -566,6 +559,7 @@
 
     <!-- RODAPÉ -->
     <footer>
+      <nav class="footer-mapa" aria-label="Páginas del sitio"><a href="consultoria-i2-es.html">Consultoría i2</a><a href="produtos-i2-es.html">Productos i2</a><a href="datahub-es.html">SEEAI Data Hub</a><a href="explore/">SEEAI EXPLORE</a></nav>
       <div class="footer-inner">
         <span class="footer-copyright">© <span id="year"></span> SEEAI · Inteligencia investigativa & Data Hub.</span>
         <a class="footer-yt" href="https://www.youtube.com/@seeaidata" target="_blank" rel="noopener noreferrer" aria-label="Canal SEEAI en YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg><span>YouTube</span></a>
@@ -742,9 +736,8 @@
     });
   })();
   </script>
-<script src="luz-home.js?v=20261224d" defer></script>
+<script src="luz-home.js?v=20261224e" defer></script>
 <script src="fx.js?v=20261224" defer></script>
-<script src="hairline/rede.js?v=1" defer></script>
 <script>
 /* acesso reservado: 5 toques seguidos no © do rodapé abrem o material de apresentação */
 (function(){var el=document.querySelector('.footer-copyright');if(!el)return;var n=0,t=0;
