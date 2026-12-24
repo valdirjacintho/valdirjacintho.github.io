@@ -46,9 +46,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="style.css?v=20261223" />
-  <link rel="stylesheet" href="fx.css?v=20261223" />
-  <script src="fx.js?v=20261223" defer></script>
+  <link rel="stylesheet" href="site.css?v=20261224" />
+  <link rel="stylesheet" href="fx-site.css?v=20261224" />
+  <script src="fx.js?v=20261224" defer></script>
     <link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/produtos-i2.html" />
   <link rel="alternate" hreflang="en" href="https://seeaidata.com.br/produtos-i2-en.html" />
   <link rel="alternate" hreflang="es" href="https://seeaidata.com.br/produtos-i2-es.html" />
@@ -200,7 +200,7 @@
     <button id="cookie-decline" class="btn btn-secondary small-btn">Rechazar</button>
   </div>
 </div>
-  <canvas id="network-bg"></canvas>
+  <canvas id="network-bg" aria-hidden="true"></canvas>
 
   <div class="content-wrapper">
 
@@ -276,7 +276,6 @@
     <section class="product-hero" id="top">
       <div class="product-hero-inner">
         <div class="product-hero-left">
-          <span class="badge">Ecosistema i2</span>
           <h1 class="product-hero-title">
             Productos i2 para investigación, inteligencia y análisis de vínculos
           </h1>
@@ -369,7 +368,7 @@
     
         <div class="product-screenshot">
           <img
-            src="img/I2 Analysts Notebook.jpg"
+            src="img/I2 Analysts Notebook.jpg" width="560" height="300"
             alt="i2 Analyst's Notebook interface"
             loading="lazy"
             referrerpolicy="no-referrer"
@@ -430,7 +429,7 @@
     
         <div class="product-screenshot">
           <img
-            src="img/i2 ibase.png"
+            src="img/i2 ibase.png" width="736" height="417"
             alt="i2 iBase interface"
             loading="lazy"
             referrerpolicy="no-referrer"
@@ -491,7 +490,7 @@
     
         <div class="product-screenshot">
           <img
-            src="img/i2 Analysis Hub.jpg"
+            src="img/i2 Analysis Hub.jpg" width="560" height="285"
             alt="i2 Analysis Hub interface"
             loading="lazy"
             referrerpolicy="no-referrer"
@@ -552,7 +551,7 @@
     
         <div class="product-screenshot">
           <img
-            src="img/i2 Analysis Studio.jpg"
+            src="img/i2 Analysis Studio.jpg" width="560" height="301"
             alt="i2 Analysis Studio interface"
             loading="lazy"
             referrerpolicy="no-referrer"
@@ -613,7 +612,7 @@
     
         <div class="product-screenshot">
           <img
-            src="img/i2 Textchart.png"
+            src="img/i2 Textchart.png" width="735" height="422"
             alt="i2 TextChart interface"
             loading="lazy"
             referrerpolicy="no-referrer"
@@ -626,8 +625,8 @@
     <section class="product-band band-b" id="i2-insights">
       <div class="product-band-inner">
         <div class="product-band-left">
-          <span class="badge">Add-on</span>
           <h2 class="product-title">i2 Insights</h2>
+          <span class="badge">Add-on</span>
           <p class="product-lead">
             Add-on para Analyst's Notebook, Analysis Studio y Analysis Hub que potencia el procesamiento de datos:
             importe, normalice y visualice investigaciones en segundos, sin especificaciones de importación manuales.
@@ -677,7 +676,7 @@
     
         <div class="product-screenshot">
           <img
-            src="img/i2 insights.jpeg"
+            src="img/i2 insights.jpeg" width="1600" height="826"
             alt="i2 Insights interface"
             loading="lazy"
             referrerpolicy="no-referrer"
@@ -689,7 +688,6 @@
     <section class="product-band band-a" id="i2-overwatch">
       <div class="product-band-inner">
         <div class="product-band-left">
-          <span class="badge">Producto</span>
           <h2 class="product-title">i2 Overwatch</h2>
           <p class="product-lead">
             Plataforma de inteligencia de misión crítica para operaciones militares y de defensa: fusión de ISR, SIGINT, HUMINT, OSINT
@@ -740,7 +738,7 @@
     
         <div class="product-screenshot">
           <img
-            src="img/i2 overwatch.png"
+            src="img/i2 overwatch.png" width="734" height="417"
             alt="i2 Overwatch interface"
             loading="lazy"
             referrerpolicy="no-referrer"
@@ -752,11 +750,11 @@
     <section class="product-band band-b" id="i2-explore">
       <div class="product-band-inner">
         <div class="product-band-left">
-          <span class="badge">Add-on</span>
           <h2 class="product-title">i2 Explore</h2>
+          <span class="badge">Add-on</span>
           <p class="product-lead">
             Aplicación web de exploración de inteligencia para equipos operacionales que necesitan acceso rápido
-            al repositorio de la organización sin depender de analistas capacitados — vista 360° de objetivos en segundos.
+            al repositorio de la organización sin depender de analistas capacitados, con vista 360° de objetivos en segundos.
           </p>
 
           <div class="product-bullets">
@@ -766,7 +764,7 @@
             </div>
             <div class="bullet">
               <h3>Vista 360° de objetivos</h3>
-              <p>Búsqueda por entidad, filtrado de resultados, marcación de interés y visualización de vínculos — todo en una interfaz intuitiva.</p>
+              <p>Búsqueda por entidad, filtrado de resultados, marcación de interés y visualización de vínculos, todo en una interfaz intuitiva.</p>
             </div>
             <div class="bullet">
               <h3>Seguro y de solo lectura</h3>
@@ -803,7 +801,7 @@
     
         <div class="product-screenshot">
           <img
-            src="img/i2 explore.png"
+            src="img/i2 explore.png" width="740" height="420"
             alt="i2 Explore interface"
             loading="lazy"
             referrerpolicy="no-referrer"
@@ -977,7 +975,7 @@
         <a class="footer-yt" href="https://www.youtube.com/@seeaidata" target="_blank" rel="noopener noreferrer" aria-label="Canal SEEAI en YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg><span>YouTube</span></a>
       </div>
       <div class="footer-partner">
-        <img src="img/Logoi2_2024_invertifo.png" alt="i2 Group" class="footer-i2-logo">
+        <img src="img/Logoi2_2024_invertifo.png" width="300" height="120" alt="i2 Group" class="footer-i2-logo">
         <span class="footer-partner-label">Socio Oficial</span>
       </div>
     </footer>
