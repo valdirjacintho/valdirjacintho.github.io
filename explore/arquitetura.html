@@ -76,7 +76,7 @@
 
   .side-label{
     position:absolute;top:15px;z-index:3;
-    font-size:.78rem;color:var(--dim);font-weight:600;letter-spacing:.02em;
+    font-size:.74rem;color:var(--dim);font-weight:600;letter-spacing:.02em;
   }
   .side-label.in{left:18px} .side-label.out{right:18px}
 
@@ -92,11 +92,11 @@
   .node:hover,.node:focus-visible{border-color:var(--blue);outline:none;box-shadow:0 10px 30px rgba(0,0,0,.42)}
   .node.sel{border-color:var(--blue);background:linear-gradient(180deg,rgba(18,47,86,.98),rgba(12,30,58,.98));box-shadow:0 12px 34px rgba(0,0,0,.5)}
   .node .nt{display:flex;align-items:center;gap:8px;font-size:.9rem;font-weight:700;letter-spacing:-.01em;line-height:1.2}
-  .node .ns{margin-top:3px;color:var(--dim);font-size:.78rem;line-height:1.35}
+  .node .ns{margin-top:3px;color:var(--dim);font-size:.74rem;line-height:1.35}
   .node .ico{width:17px;height:17px;flex:0 0 auto;color:var(--blue)}
   .node.dock{width:172px;background:linear-gradient(180deg,rgba(13,36,66,.96),rgba(10,27,52,.96));border-color:#2f4a73}
   .badge{
-    margin-left:auto;font-size:.76rem;font-weight:800;letter-spacing:.06em;
+    margin-left:auto;font-size:.6rem;font-weight:800;letter-spacing:.06em;
     padding:2px 7px;border-radius:999px;background:var(--amber);color:#241700;
   }
 
@@ -125,7 +125,7 @@
     border:1px solid var(--border);border-radius:18px;padding:20px 20px 22px;
     display:flex;flex-direction:column;min-height:100%;
   }
-  .panel .pk{font-size:.78rem;font-weight:700;letter-spacing:.02em;color:var(--blue);display:flex;align-items:center;gap:8px}
+  .panel .pk{font-size:.74rem;font-weight:700;letter-spacing:.02em;color:var(--blue);display:flex;align-items:center;gap:8px}
   .panel .pk .pico{width:16px;height:16px}
   .panel h2{margin:.5rem 0 .1rem;font-size:1.32rem;font-weight:800;letter-spacing:-.01em;color:var(--ink);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
   .panel .psub{margin:.15rem 0 .9rem;color:var(--dim);font-size:.86rem}
@@ -134,7 +134,7 @@
   .panel li::before{content:"";position:absolute;left:3px;top:.52em;width:6px;height:6px;border-radius:50%;background:var(--blue);opacity:.9}
   .panel li b{color:var(--ink);font-weight:600}
   .panel .phint{margin-top:auto;padding-top:16px;color:var(--dim);font-size:.78rem;border-top:1px solid var(--border)}
-  .panel h2 .badge{font-size:.76rem}
+  .panel h2 .badge{font-size:.58rem}
 
   .foot{margin-top:16px;color:var(--dim);font-size:.82rem;max-width:80ch}
   .foot b{color:var(--muted);font-weight:600}
@@ -194,7 +194,7 @@
         <span class="side-label out">Prova e entrega</span>
 
         <!-- core -->
-        <button class="core" id="core" aria-label="Núcleo SEEAI EXPLORE: área de análise investigativa">
+        <button class="core" id="core" aria-label="Núcleo SEEAI EXPLORE — área de análise investigativa">
           <span class="core-ring pulse"></span>
           <span class="core-ring"></span>
           <span class="core-emblem">
@@ -268,7 +268,7 @@
   var CORE = {
     title:'Núcleo de análise', sub:'Gráfico de vínculos 2D e 3D',
     bullets:[
-      '<b>Gráfico de vínculos 2D e 3D</b>: grupos, ícones, halos e filtros',
+      '<b>Gráfico de vínculos 2D e 3D</b> — grupos, ícones, halos e filtros',
       'Layouts: orgânico, hierárquico, compacto e globo 3D',
       'Análise de redes: mais conectados, caminhos, comunidades, Sankey e ego',
       'Coincidências e vínculos prováveis, com o porquê de cada um',
@@ -327,7 +327,7 @@
       'Termo, pacote com originais e verificador próprio',
       'Prazo de retenção, com descarte bloqueado até a data',
       'Lacre lógico: pacote cifrado e assinado digitalmente']},
-    {id:'mcp', g:'out', ico:I.link, a:303, title:'MCP: IA nas duas vias', tag:'Integração aberta (MCP)',
+    {id:'mcp', g:'out', ico:I.link, a:303, title:'MCP — IA nas duas vias', tag:'Integração aberta (MCP)',
       sub:'Interoperar com IAs', bullets:[
       'Padrão aberto MCP (Model Context Protocol)',
       '<b>Via 1:</b> a IA da organização consulta o Explore (chave pessoal, só leitura)',
@@ -360,7 +360,7 @@
     var b=document.createElement('button');
     b.className='node'+(n.g==='dock'?' dock':'');
     b.setAttribute('data-id',n.id);
-    b.setAttribute('aria-label',n.title+': '+n.tag);
+    b.setAttribute('aria-label',n.title+' — '+n.tag);
     b.innerHTML='<span class="nt">'+svg(n.ico)+'<span>'+n.title+'</span>'+(n.badge?'<span class="badge">'+n.badge+'</span>':'')+'</span><span class="ns">'+n.tag+'</span>';
     b.addEventListener('click',function(){select(n.id)});
     b.addEventListener('mouseenter',function(){select(n.id)});
