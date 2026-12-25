@@ -578,3 +578,9 @@ footer.rodape{display:block;background:#050d1f;border-top:1px solid rgb(124 201 
 .rod-fim{justify-content:center;padding-inline:3rem}.rod-curta{grid-template-columns:2fr 1fr 1fr}
 .rodape a:focus-visible{outline:2px solid #1ea4ff;outline-offset:3px}
 @media(max-width:1100px){.rod-grade{grid-template-columns:1fr 1fr}.rod-marca{grid-column:1/-1}.rod-grade nav a,.rod-fim a{min-height:44px;display:flex;align-items:center}.rod-fim{align-items:center;padding-inline:3.4rem;text-align:center}}
+.rod-marca{display:grid;gap:1.1rem;align-content:start}.rod-marca .hr-selo{gap:.9rem}
+.rod-marca .hr-selo img{width:72px;height:56px}.rod-marca .hr-selo p{font-size:.98rem;max-width:12rem}
+.rod-seeai img{background:#09192e;box-shadow:0 0 0 1px rgb(124 201 255/.24)}
+.rod-home ul{list-style:none;columns:2;column-gap:1.2rem}.rod-home li{break-inside:avoid}
+@media(min-width:1101px){.rod-grade{grid-template-columns:1.35fr 2.3fr .85fr .85fr 1.2fr;column-gap:1.6rem}.rod-curta{grid-template-columns:1.35fr 2.3fr 1fr 1fr}.rod-home a{white-space:nowrap}}
+@media(max-width:1100px){.rod-home{grid-column:1/-1}}

@@ -190,3 +190,4 @@ header.fx-hd,header.fx-hd.fx-glass{background:rgb(5 13 31/.95)!important}
 .faixa-3d.faixa-parc{gap:clamp(2.2rem,5.6svh,4rem);padding-top:clamp(3rem,7.5svh,6rem)}.logos{row-gap:clamp(1.6rem,5.4svh,4rem)}.logos img{width:min(100%,clamp(200px,26svh,250px))}}
 .cont .contact-form [aria-invalid=true]{border-bottom-color:#ff8a8f}
 .cont-lista a:focus-visible,.rodape a:focus-visible{outline:2px solid #1ea4ff;outline-offset:3px}
+#segmentos,#canal,#perguntas{scroll-margin-top:62px}
