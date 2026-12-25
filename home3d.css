@@ -198,3 +198,24 @@ header.fx-hd,header.fx-hd.fx-glass{background:rgb(5 13 31/.95)!important}
 .hr-pe .hr-nota h2{font-size:.88rem}.hr-pe .hr-nota p{margin-top:.15rem;font-size:.78rem;line-height:1.4;max-width:74ch}
 .hr-pe .btn{min-height:0;padding:.3rem .9rem;font-size:.76rem!important;line-height:1.5;border-radius:6px}
 }
+
+/* Régua única da home: mesma coluna de texto, mesmas margens e mesmo respiro entre os blocos */
+@media(min-width:1101px){
+#quem-somos .faixa-txt,#produtos-i2 .faixa-txt,#servicos .faixa-txt,#data-hub .faixa-txt,#treinamento .faixa-txt,#atuacao .faixa-txt,#canal .faixa-txt{width:33rem;max-width:33rem;flex:none}
+#data-hub .faixa-txt p,#treinamento .faixa-txt p,#canal .faixa-txt p,#atuacao .faixa-txt>p{max-width:31rem}
+#servicos .luz{right:0}
+.hero-rede+.faixa-3d,script+.faixa-3d{--resp:clamp(5rem,16svh,10rem);margin-top:var(--resp);box-shadow:0 calc(var(--resp)*-1) 0 #050d1f}
+/* entrada: os dois lados encostam na margem */
+.hr-item,.hr-item.dir{width:15rem}.hr-item.dir{text-align:right}
+/* segmentos: lados espelhados e com a mesma altura */
+.faixa-3d.faixa-seg{align-items:stretch}
+.seg-lado{display:flex;flex-direction:column;width:23rem;margin-bottom:clamp(2.6rem,calc(2.6rem + (100svh - 683px)*.25),7rem)}
+.seg-lado li{white-space:nowrap}
+.seg-lado ul{flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.seg-lado.dir{text-align:right}
+/* perguntas e contato: mesmas duas colunas */
+.perg,.cont{grid-template-columns:minmax(0,33rem) minmax(0,33rem);justify-content:space-between;column-gap:2.4rem}
+.serv-lista .pill{min-width:8.4rem;justify-content:center;text-align:center}
+}
+.faq-item summary{padding-right:.35rem}
+@media(max-width:1100px){.faixa-3d.faixa-parc{padding-bottom:3rem}}
