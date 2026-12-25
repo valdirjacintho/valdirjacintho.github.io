@@ -101,3 +101,36 @@
 header,header.fx-hd,header.fx-hd.fx-glass,#fx-top{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 header.fx-hd,header.fx-hd.fx-glass{background:rgb(5 13 31/.95)!important}
 #fx-top{background:#0c1a33!important}
+
+/* Entrada da home: a rede é o menu */
+.hero-rede .luz img{object-position:50% 50%}
+.hero-rede .hero-title{margin:0;text-wrap:balance;font-size:clamp(2.8rem,4.6vw,4.2rem);line-height:1}
+.hero-rede a:focus-visible{outline:2px solid #1ea4ff;outline-offset:3px}
+.hr-topo{position:relative;z-index:2;text-align:center}
+.hr-linha{margin-top:.7rem;color:#c5d3ea;font-size:1.15rem;line-height:1.4;text-wrap:balance}
+.hr-fios{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;opacity:0;overflow:visible}
+.hr-fios path{fill:none;stroke:#9fd6ff;stroke-width:1.2}.hr-fios circle{fill:#fff;stroke:#1ea4ff;stroke-width:2}
+.hr-nav{position:relative;z-index:3;display:grid;grid-template-columns:1fr 1fr}
+.hr-item{display:block;padding:.2rem 0;color:#fff;text-decoration:none;transition:color .15s}
+.hr-item strong{display:block;font:600 1.75rem/1.1 var(--fd)}.hr-item span{display:block;margin-top:.35rem;color:#b5c4de;font-size:1rem}
+.hr-item:hover{color:#7cc9ff}
+.hr-pe{position:relative;z-index:3;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(1.6rem,3vw,3rem);align-items:center;border-top:1px solid rgb(124 201 255/.3);padding-top:1.2rem}
+.hr-selo{display:flex;align-items:center;gap:1rem}
+.hr-selo img{flex:none;width:92px;height:72px;object-fit:cover;background:#f4f7fc;border-radius:6px}
+.hr-selo p{font-size:1.12rem;line-height:1.3;color:#cbd7ec}.hr-selo strong{display:block;color:#fff;font-weight:600}
+.hr-nota h2{font-size:1.2rem;line-height:1.2}.hr-nota p{margin-top:.35rem;color:#c0cee6;font-size:.98rem;line-height:1.5;max-width:66ch;text-wrap:pretty}
+.faixa-quem .faixa-txt .quem-lead{font:500 1.42rem/1.3 var(--fd);color:#fff;margin:.9rem 0 .8rem;text-wrap:balance}
+@media(min-width:1101px){
+.hero.hero-rede{min-height:clamp(560px,calc(100svh - 63px),900px);grid-template-rows:auto minmax(0,1fr) auto;gap:1rem;padding-top:1.5rem;padding-bottom:1.3rem}
+.hero-rede .luz-hero::after{background:linear-gradient(0deg,rgb(5 13 31/.96) 0,rgb(5 13 31/.8) 15%,transparent 30%)}
+.hr-nav{align-self:stretch;align-content:space-evenly}
+.hr-item{justify-self:start;width:15rem}.hr-item.dir{justify-self:end;width:13rem}
+/* o botão não fica embaixo do WhatsApp */
+.hr-pe{padding-right:clamp(0px,calc(84px - (100vw - var(--maxw))/2),84px)}
+.faixa-3d.faixa-quem{padding-block:1.6rem}.faixa-quem .faixa-txt p{margin:.7rem 0}.faixa-quem .faixa-txt .quem-lead{margin:.6rem 0}.faixa-quem .faixa-txt h3{margin:1.1rem 0 .5rem}.faixa-quem .list li{padding-block:.5rem}
+}
+@media(max-width:1100px){
+.hr-fios{display:none}.hr-topo{margin-top:-1rem;text-align:left}.hero-rede .hero-title{font-size:clamp(2.6rem,11vw,4.4rem)}
+.hr-nav{gap:1.3rem 1rem;margin:1.6rem 0}.hr-item{min-height:44px}.hr-item strong{font-size:1.45rem}.hr-item span{font-size:.94rem}
+.hr-pe{grid-template-columns:minmax(0,1fr);justify-items:start;gap:1.5rem}
+}

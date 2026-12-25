@@ -46,7 +46,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="site.css?v=20261224e" />
-  <link rel="stylesheet" href="fx-site.css?v=20261224" />
+  <link rel="stylesheet" href="fx-site.css?v=20261225" />
     <link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/" />
   <link rel="alternate" hreflang="en" href="https://seeaidata.com.br/index-en.html" />
   <link rel="alternate" hreflang="es" href="https://seeaidata.com.br/index-es.html" />
@@ -67,7 +67,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://seeaidata.com.br/img/og-seeai.png">
   <script defer src="/analytics.js"></script>
-<link rel="stylesheet" href="home3d.css?v=20261224e">
+<link rel="stylesheet" href="home3d.css?v=20261225">
 <style id="vinculos-css">
 .vision-wrapper:has(.vision-canvas){ aspect-ratio:16/9 !important; min-height:0 !important; background:#0b1322 !important; }
 .vision-canvas, .atuacao-canvas{ display:block; width:100%; height:auto; }
@@ -206,40 +206,27 @@
 
     <main id="conteudo">
     <!-- HERO -->
-    <section class="hero hero-3d" id="top">
-      <div class="luz luz-hero" data-cena="hero" aria-hidden="true"><picture><source media="(max-width:1100px)" srcset="img3d/hero-cel.webp?v=20261224b"><img src="img3d/hero.webp?v=20261224b" alt="" width="1600" height="800" fetchpriority="high"></picture></div>
-      <div class="hero-left">
-
-        <img src="img/seeai-logo-128.webp" class="logo-hero" alt="SEEAI" width="44" height="44">
-
-        <h1 class="hero-title">
-          Investigative intelligence & Data Hub<br>
-          for those who need to <span class="hero-highlight">see beyond the data.</span>
-        </h1>
-
-        <p class="hero-subtitle">
-          SEEAI integrates the i2 ecosystem, delivers a complete Data Hub,
-          specialized consulting, training and advanced support
-          for investigation and fraud prevention environments.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#contato" class="btn btn-primary">Schedule a call</a>
-          <a href="#servicos" class="btn btn-secondary">View services</a>
-        </div>
-
-        <p class="hero-meta">
-          i2 Consulting, i2 Analyst’s Notebook, Analysis Hub, Analysis Studio, iBase, TextChart, OSINT, Anti-fraud
-        </p>
-
+    <section class="hero hero-3d hero-rede" id="top">
+      <div class="luz luz-hero" data-cena="hero" aria-hidden="true"><picture><source media="(max-width:1100px)" srcset="img3d/hero-cel.webp?v=20261225"><img src="img3d/hero.webp?v=20261225" alt="" width="1600" height="800" fetchpriority="high"></picture></div>
+      <svg class="hr-fios" aria-hidden="true"><g><path/><circle r='4.5'/></g><g><path/><circle r='4.5'/></g><g><path/><circle r='4.5'/></g><g><path/><circle r='4.5'/></g></svg>
+      <div class="hr-topo">
+        <h1 class="hero-title">Investigative intelligence and Data&nbsp;Hub</h1>
+        <p class="hr-linha">for those who need to see beyond the data</p>
       </div>
-
+      <!-- três frases: uma sorteada a cada entrada, sem repetir a anterior -->
+      <script>(function(){var F=[["Who is connected to&nbsp;whom?", "Investigative intelligence with i2 and Data Hub"], ["See beyond the data", "Investigative intelligence with i2 and Data Hub"], ["Investigative intelligence and Data&nbsp;Hub", "for those who need to see beyond the data"]],u=-1,i;try{u=+(localStorage.getItem('seeai-frase')||-1)}catch(e){}do{i=Math.floor(Math.random()*F.length)}while(i===u);try{localStorage.setItem('seeai-frase',i)}catch(e){}var t=document.querySelector('.hr-topo');t.children[0].innerHTML=F[i][0];t.children[1].textContent=F[i][1]})()</script>
+      <nav class="hr-nav" aria-label="Topics">
+        <a href="#data-hub" class="hr-item"><strong>Data Hub</strong><span>Brings your databases together</span></a>
+        <a href="#produtos-i2" class="hr-item dir"><strong>i2 Products</strong><span>Reveal the links</span></a>
+        <a href="#servicos" class="hr-item"><strong>Services</strong><span>Implementation and support</span></a>
+        <a href="#treinamento" class="hr-item dir"><strong>Training</strong><span>Prepares your team</span></a>
+      </nav>
+      <div class="hr-pe">
+        <div class="hr-selo"><img src="img/Logoi2_2024_invertifo.png" alt="i2" width="300" height="120"><p><strong>Official i2 partner</strong> in Brazil</p></div>
+        <div class="hr-nota"><h2>Investigate with context, not just records</h2> <p>Data alone is not enough. It must be connected into a clear narrative, capable of revealing links, patterns, risks and opportunities.</p></div>
+        <a href="#contato" class="btn btn-primary">Talk to a specialist</a>
+      </div>
       <button type="button" class="luz-ctl" aria-pressed="false" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path class="ctl-play" d="M7 5l12 7-12 7z" fill="currentColor"/><path class="ctl-pausa" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3"/></svg><span>Turn motion on</span></button>
-      <div class="hero-nota">
-        <h2>Investigate with context, not just records</h2>
-        <p>Data alone is not enough. It must be connected into a clear narrative, capable of revealing links, patterns, risks and opportunities.</p>
-      </div>
-
     </section>
 
     <!-- BLOCO 1 - QUEM SOMOS -->
@@ -247,11 +234,8 @@
       <div class="luz" data-cena="blocos" role="img" aria-label="3D illustration: blocks linked in a network; one block rises and lights up its links"><picture><source media="(max-width:1100px)" srcset="img3d/blocos-cel.webp?v=20261224e"><img src="img3d/blocos.webp?v=20261224e" alt="" width="1600" height="860" loading="lazy"></picture></div>
       <div class="faixa-txt">
         <h2 id="quem-t">About us</h2>
-        <p>
-          SEEAI specializes in investigative intelligence, i2 suite integration
-          and Data Hub implementation for link analysis, fraud detection,
-          behavioral analysis and corporate investigations.
-        </p>
+        <p class="quem-lead">Investigative intelligence and Data Hub for those who need to see beyond the data.</p>
+        <p>SEEAI integrates the i2 ecosystem, delivers a complete Data Hub, specialized consulting, training and advanced support for investigation and fraud prevention environments.</p>
 
         <p>
           We consolidate dispersed data, standardize entities and events,
@@ -736,8 +720,9 @@
     });
   })();
   </script>
-<script src="luz-home.js?v=20261224e" defer></script>
-<script src="fx.js?v=20261224" defer></script>
+<script src="entrada.js?v=20261225" defer></script>
+  <script src="luz-home.js?v=20261225" defer></script>
+<script src="fx-site.js?v=20261225" defer></script>
 <script>
 /* acesso reservado: 5 toques seguidos no © do rodapé abrem o material de apresentação */
 (function(){var el=document.querySelector('.footer-copyright');if(!el)return;var n=0,t=0;

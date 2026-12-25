@@ -46,7 +46,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="site.css?v=20261224e" />
-  <link rel="stylesheet" href="fx-site.css?v=20261224" />
+  <link rel="stylesheet" href="fx-site.css?v=20261225" />
     <link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/" />
   <link rel="alternate" hreflang="en" href="https://seeaidata.com.br/index-en.html" />
   <link rel="alternate" hreflang="es" href="https://seeaidata.com.br/index-es.html" />
@@ -67,7 +67,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://seeaidata.com.br/img/og-seeai.png">
   <script defer src="/analytics.js"></script>
-<link rel="stylesheet" href="home3d.css?v=20261224e">
+<link rel="stylesheet" href="home3d.css?v=20261225">
 <style id="vinculos-css">
 .vision-wrapper:has(.vision-canvas){ aspect-ratio:16/9 !important; min-height:0 !important; background:#0b1322 !important; }
 .vision-canvas, .atuacao-canvas{ display:block; width:100%; height:auto; }
@@ -344,38 +344,27 @@
 
     <main id="conteudo">
     <!-- HERO -->
-    <section class="hero hero-3d" id="top">
-      <div class="luz luz-hero" data-cena="hero" aria-hidden="true"><picture><source media="(max-width:1100px)" srcset="img3d/hero-cel.webp?v=20261224b"><img src="img3d/hero.webp?v=20261224b" alt="" width="1600" height="800" fetchpriority="high"></picture></div>
-      <div class="hero-left">
-
-        <img src="img/seeai-logo-128.webp" class="logo-hero" alt="SEEAI" width="44" height="44">
-
-        <h1 class="hero-title">
-          Inteligência investigativa & Data Hub<br>
-          para quem precisa <span class="hero-highlight">ver além dos dados.</span>
-        </h1>
-
-        <p class="hero-subtitle">
-          A SEEAI integra o ecossistema i2, entrega Data Hub completo,
-          consultoria especializada, capacitação e suporte avançado
-          para ambientes de investigação e prevenção a fraudes.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#contato" class="btn btn-primary">Agendar conversa</a>
-          <a href="#servicos" class="btn btn-secondary">Ver serviços</a>
-        </div>
-
-        <p class="hero-claim">A SEEAI DATA é parceira oficial i2 no Brasil.</p>
-
+    <section class="hero hero-3d hero-rede" id="top">
+      <div class="luz luz-hero" data-cena="hero" aria-hidden="true"><picture><source media="(max-width:1100px)" srcset="img3d/hero-cel.webp?v=20261225"><img src="img3d/hero.webp?v=20261225" alt="" width="1600" height="800" fetchpriority="high"></picture></div>
+      <svg class="hr-fios" aria-hidden="true"><g><path/><circle r='4.5'/></g><g><path/><circle r='4.5'/></g><g><path/><circle r='4.5'/></g><g><path/><circle r='4.5'/></g></svg>
+      <div class="hr-topo">
+        <h1 class="hero-title">Inteligência investigativa e Data&nbsp;Hub</h1>
+        <p class="hr-linha">para quem precisa ver além dos dados</p>
       </div>
-
+      <!-- três frases: uma sorteada a cada entrada, sem repetir a anterior -->
+      <script>(function(){var F=[["Quem está ligado a&nbsp;quem?", "Inteligência investigativa com i2 e Data Hub"], ["Veja além dos dados", "Inteligência investigativa com i2 e Data Hub"], ["Inteligência investigativa e Data&nbsp;Hub", "para quem precisa ver além dos dados"]],u=-1,i;try{u=+(localStorage.getItem('seeai-frase')||-1)}catch(e){}do{i=Math.floor(Math.random()*F.length)}while(i===u);try{localStorage.setItem('seeai-frase',i)}catch(e){}var t=document.querySelector('.hr-topo');t.children[0].innerHTML=F[i][0];t.children[1].textContent=F[i][1]})()</script>
+      <nav class="hr-nav" aria-label="Assuntos">
+        <a href="#data-hub" class="hr-item"><strong>Data Hub</strong><span>Reúne as suas bases</span></a>
+        <a href="#produtos-i2" class="hr-item dir"><strong>Produtos i2</strong><span>Mostram os vínculos</span></a>
+        <a href="#servicos" class="hr-item"><strong>Serviços</strong><span>Implantação e suporte</span></a>
+        <a href="#treinamento" class="hr-item dir"><strong>Treinamento</strong><span>Prepara a sua equipe</span></a>
+      </nav>
+      <div class="hr-pe">
+        <div class="hr-selo"><img src="img/Logoi2_2024_invertifo.png" alt="i2" width="300" height="120"><p><strong>Parceira oficial i2</strong> no Brasil</p></div>
+        <div class="hr-nota"><h2>Investigar com contexto, não apenas com registros</h2> <p>Não basta ter dados. É preciso conectá-los em uma narrativa clara, capaz de revelar vínculos, padrões, riscos e oportunidades.</p></div>
+        <a href="#contato" class="btn btn-primary">Falar com um especialista</a>
+      </div>
       <button type="button" class="luz-ctl" aria-pressed="false" hidden><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path class="ctl-play" d="M7 5l12 7-12 7z" fill="currentColor"/><path class="ctl-pausa" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3"/></svg><span>Ligar movimento</span></button>
-      <div class="hero-nota">
-        <h2>Investigar com contexto, não apenas com registros</h2>
-        <p>Não basta ter dados. É preciso conectá-los em uma narrativa clara, capaz de revelar vínculos, padrões, riscos e oportunidades.</p>
-      </div>
-
     </section>
 
     <!-- BLOCO 1 - QUEM SOMOS -->
@@ -383,11 +372,8 @@
       <div class="luz" data-cena="blocos" role="img" aria-label="Ilustração em 3D: blocos ligados em rede; um bloco sobe e acende as suas ligações"><picture><source media="(max-width:1100px)" srcset="img3d/blocos-cel.webp?v=20261224e"><img src="img3d/blocos.webp?v=20261224e" alt="" width="1600" height="860" loading="lazy"></picture></div>
       <div class="faixa-txt">
         <h2 id="quem-t">Quem somos</h2>
-        <p>
-          A SEEAI é especializada em inteligência investigativa, integração da suíte i2
-          e implementação de Data Hub para análise de vínculos, detecção de fraudes,
-          análise de comportamento e investigações corporativas.
-        </p>
+        <p class="quem-lead">Inteligência investigativa e Data Hub para quem precisa ver além dos dados.</p>
+        <p>A SEEAI integra o ecossistema i2, entrega Data Hub completo, consultoria especializada, capacitação e suporte avançado para ambientes de investigação e prevenção a fraudes.</p>
 
         <p>
           Consolidamos dados dispersos, padronizamos entidades e eventos,
@@ -911,8 +897,9 @@
     });
   })();
   </script>
-<script src="luz-home.js?v=20261224e" defer></script>
-<script src="fx.js?v=20261224" defer></script>
+<script src="entrada.js?v=20261225" defer></script>
+  <script src="luz-home.js?v=20261225" defer></script>
+<script src="fx-site.js?v=20261225" defer></script>
 <script>
 /* acesso reservado: 5 toques seguidos no © do rodapé abrem o material de apresentação */
 (function(){var el=document.querySelector('.footer-copyright');if(!el)return;var n=0,t=0;
