@@ -7,7 +7,7 @@
 - [Consultoria i2](https://seeaidata.com.br/consultoria-i2.html): implantação, integração, treinamento e sustentação do ecossistema i2.
 - [Treinamento i2](https://seeaidata.com.br/treinamento-i2.html): cursos em português de i2 Analyst's Notebook (20 h), Analysis Studio (25 h), iBase (20 h), Analysis Hub (30 h) e i2 Connect (10 h), presenciais ou online.
 - [Implantação i2](https://seeaidata.com.br/implantacao-i2.html): projetos de implantação i2 com levantamento das bases, instalação, modelagem de dados, cargas, conectores i2 Connect, integrações, gerente de projeto e cronograma definido pelo escopo (bases, modelo de dados, conectores e usuários).
-- [Produtos i2](https://seeaidata.com.br/produtos-i2.html): Analyst's Notebook, iBase, Analysis Hub, Analysis Studio e TextChart.
+- [Soluções i2](https://seeaidata.com.br/produtos-i2.html): Analyst's Notebook, iBase, Analysis Hub, Analysis Studio e TextChart.
 - [SEEAI Data Hub](https://seeaidata.com.br/datahub.html): ingestão contínua, conectores e padronização de entidades para investigação e antifraude.
 
 ## Perfis externos
