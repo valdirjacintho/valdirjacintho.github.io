@@ -121,7 +121,7 @@ header.fx-hd,header.fx-hd.fx-glass{background:rgb(5 13 31/.95)!important}
 .hr-nota h2{font-size:1.2rem;line-height:1.2}.hr-nota p{margin-top:.35rem;color:#c0cee6;font-size:.98rem;line-height:1.5;max-width:66ch;text-wrap:pretty}
 .faixa-quem .faixa-txt .quem-lead{font:500 1.42rem/1.3 var(--fd);color:#fff;margin:.9rem 0 .8rem;text-wrap:balance}
 @media(min-width:1101px){
-.hero.hero-rede{min-height:clamp(560px,calc(100svh - 63px),900px);grid-template-rows:auto minmax(0,1fr) auto;gap:1rem;padding-top:1.5rem;padding-bottom:1.3rem}
+.hero.hero-rede{min-height:clamp(560px,calc(100svh - 63px),900px);grid-template-rows:auto minmax(0,1fr) auto;gap:1rem;padding-top:clamp(1.9rem,calc(1.9rem + (100svh - 683px)*.2),5rem);padding-bottom:1.3rem}
 .hero-rede .luz-hero::after{background:linear-gradient(0deg,rgb(5 13 31/.96) 0,rgb(5 13 31/.8) 15%,transparent 30%)}
 .hr-nav{align-self:stretch;align-content:space-evenly}
 .hr-item{justify-self:start;width:15rem}.hr-item.dir{justify-self:end;width:13rem}
