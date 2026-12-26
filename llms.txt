@@ -20,7 +20,8 @@
 - [Tecnologias de investigação: IA, análise de vínculos e software investigativo](https://seeaidata.com.br/tecnologias-de-investigacao.html): IA na investigação, OCR, integração de bases, rastreamento financeiro, cadeia de custódia e critérios para escolher um software de investigação.
 
 ## SEEAI EXPLORE, página por página
-- [Conectores](https://seeaidata.com.br/explore/conectores/): Consulte bases e fontes externas sem sair do gráfico, encontre coincidências e ligue PostgreSQL, MySQL, SQL Server, Oracle, APIs e planilhas.
+- [Conectores](https://seeaidata.com.br/explore/conectores/): Consulte bases cadastrais e fontes externas sem sair do gráfico, encontre coincidências e enriqueça a investigação, com a origem de cada dado registrada.
+- [Integração](https://seeaidata.com.br/explore/integracao/): Ligue o SEEAI EXPLORE a PostgreSQL, MySQL, SQL Server, Oracle, APIs e planilhas da sua organização, sem programação, com cargas agendadas e só leitura.
 - [Importação](https://seeaidata.com.br/explore/importacao/): Leve pastas de PDFs, imagens, e-mails, planilhas e registros de telefonia para o gráfico, com revisão antes de importar e a origem de cada dado.
 - [Mapa e GEO](https://seeaidata.com.br/explore/mapa-e-geo/): Mapa 2D e globo 3D para investigação: endereços, raio, mapa de calor, rotas e a reprodução dos registros no tempo e no lugar.
 - [Telefonia e ERBs](https://seeaidata.com.br/explore/telefonia-e-erbs/): Leia chamadas e mensagens de bilhetagem e veja no mapa por quais antenas cada telefone passou, com trajeto, contatos e encontros.

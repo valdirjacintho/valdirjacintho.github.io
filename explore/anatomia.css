@@ -70,3 +70,14 @@
 /* trilha: mais à esquerda, com o nome abrindo para fora do texto */
 @media(min-width:1880px){.an-trilha{left:calc(var(--reg) - 124px)}.an-trilha span{left:auto;right:calc(100% + 10px)}}
 @media(min-width:900px) and (max-width:1879px){.an-trilha{left:0}.an-trilha>div{padding-left:10px}.an-trilha a[aria-current]::before{width:20px}.an-trilha a:hover::before{width:16px}.an-trilha span{left:25px;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;padding:.5rem .2rem;font-size:.8rem;line-height:1.15}}
+
+/* a lente ocupa a largura toda; o texto fica por cima, na régua */
+@media(min-width:900px){.an-grade{display:block;position:relative;padding:0}.an-lado{position:absolute;inset:0}
+.an-texto{position:relative;z-index:3;padding-inline:max(64px,var(--reg)) var(--reg);pointer-events:none}.an-ch>div>*{pointer-events:auto}.an-ch:not(.alto)>div{max-width:33rem}
+.an-palco{background:radial-gradient(44% 58% at 62% 50%,#0c2550 0,#081733 50%,#050d1f 100%)}.an-palco::before{display:none}.anatomia .an-dica{right:var(--reg)}.an-zoom{right:var(--reg)}.an-tela{inset:56px var(--reg) 22px calc(50% + 1.5rem)}.an-ctl{left:calc(50% + 20.5%)}
+.an-ch.alto>div{justify-content:space-between;padding:2.6rem 0 1.8rem}.anatomia .an-ch.alto p{max-width:27rem}.anatomia .an-ch.alto h3{max-width:34rem;font-size:clamp(1.7rem,2.6vw,2.3rem)}.anatomia .an-ch.alto p{max-width:39rem}
+.an-ch.alto .an-pecas{grid-template-columns:repeat(7,minmax(0,1fr));gap:0 1.4rem;max-width:none;width:100%;margin:auto 0 0}.anatomia .an-ch.alto .an-pecas button{font-size:.98rem;font-weight:500;color:#c4d1e6;min-height:44px;padding:.4rem 0;line-height:1.2}.anatomia .an-ch.alto .an-pecas button:hover,.anatomia .an-ch.alto .an-pecas button:focus-visible{color:#fff}}
+@media(min-width:900px) and (max-width:1199px){.an-ch.alto .an-pecas{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.an-palco.mao{cursor:pointer}.an-mov svg path{fill:none}.an-mov .pl,.an-mov.parado .pa{display:none}.an-mov.parado .pl{display:block}
+@media(max-width:899px){.an-palco{height:50vh;height:50svh}.an-zoom{display:grid;right:8px;bottom:8px;top:auto}.an-zoom button[data-z]{display:none}.an-zoom button{width:44px;height:44px}}
+@media(min-width:900px) and (max-width:1420px){.an-ch.alto .an-pecas{width:calc(100% - 3.6rem)}}
