@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Inteligência em segurança pública e governo: análise de vínculos | SEEAI</title>
+  <meta name="twitter:description" content="Como polícias, ministérios públicos e órgãos de controle usam análise de vínculos: fontes, passo a passo, exemplo, regras da inteligência e soluções." />
+  <meta name="twitter:title" content="Inteligência em segurança pública e governo: análise de vínculos | SEEAI" />
+
+  <meta name="description" content="Como polícias, ministérios públicos e órgãos de controle usam análise de vínculos: fontes, passo a passo, exemplo, regras da inteligência e soluções." />
+  <meta name="keywords" content="inteligência segurança pública, inteligência de segurança pública, análise de vínculos governo, investigação policial, análise criminal, tribunal de contas, ministério público, software de investigação" />
+
+  <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
+  <script>
+    window.seeaiConsentGet = function () {
+      var v = null; try { v = localStorage.getItem('cookieConsent'); } catch (e) {}
+      if (!v) { var m = document.cookie.match(/(?:^|; )cookieConsent=([^;]+)/); if (m) v = decodeURIComponent(m[1]); }
+      return v;
+    };
+    window.seeaiConsentSet = function (v) {
+      try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+      try { document.cookie = 'cookieConsent=' + encodeURIComponent(v) + '; max-age=31536000; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : ''); } catch (e) {}
+    };
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    if (window.seeaiConsentGet() === 'accepted') window.seeaiLoadGA();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="site.css?v=20261225d" />
+  <link rel="stylesheet" href="fx-site.css?v=20261225" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://seeaidata.com.br/inteligencia-seguranca-publica-governo.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Inteligência em segurança pública e governo: análise de vínculos | SEEAI" />
+  <meta property="og:description" content="Como polícias, ministérios públicos e órgãos de controle usam análise de vínculos: fontes, passo a passo, exemplo, regras da inteligência e soluções." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://seeaidata.com.br/inteligencia-seguranca-publica-governo.html" />
+
+  <!-- (Opcional) Se você tiver uma imagem OG no futuro:
+  -->
+  <!-- Favicon SEEAI -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#080d18">
+  <!-- Previa de link (Open Graph / Twitter) -->
+  <meta property="og:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="SEEAI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <script defer src="/analytics.js"></script>
+  <link rel="stylesheet" href="treinamento-i2.css?v=3" />
+  <link rel="stylesheet" href="implantacao-i2.css?v=2" />
+  <link rel="stylesheet" href="analise-de-vinculos.css?v=3" />
+  <script type="application/ld+json" id="seo-ld">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://seeaidata.com.br/inteligencia-seguranca-publica-governo.html#artigo",
+   "headline": "Inteligência em segurança pública e governo: como a análise de vínculos apoia o caso",
+   "description": "Como polícias, ministérios públicos e órgãos de controle usam análise de vínculos: fontes, passo a passo, exemplo, regras da inteligência e soluções.",
+   "inLanguage": "pt-BR",
+   "url": "https://seeaidata.com.br/inteligencia-seguranca-publica-governo.html",
+   "mainEntityOfPage": "https://seeaidata.com.br/inteligencia-seguranca-publica-governo.html",
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "author": {
+    "@type": "Person",
+    "name": "Valdir Jacintho",
+    "jobTitle": "Gerente Comercial",
+    "worksFor": {
+     "@id": "https://seeaidata.com.br/#org"
+    },
+    "sameAs": [
+     "https://www.linkedin.com/in/valdirjacintho"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://seeaidata.com.br/#org",
+    "name": "SEEAI DATA",
+    "url": "https://seeaidata.com.br/",
+    "logo": "https://seeaidata.com.br/img/email/seeai-logo-email.png"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Inteligência de segurança pública"
+    },
+    {
+     "@type": "Thing",
+     "name": "Análise de vínculos"
+    },
+    {
+     "@type": "Thing",
+     "name": "Controle externo"
+    }
+   ],
+   "citation": [
+    "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/decreto/d10777.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/decreto/d10778.htm",
+    "https://www.planalto.gov.br/ccivil_03/decreto/d3695.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "https://i2group.com/solutions/i2-analysts-notebook"
+   ]
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "Segurança pública e governo",
+   "description": "Análise de vínculos em segurança pública e governo é a técnica que reúne pessoas, telefones, veículos, empresas, contratos e ocorrências num só gráfico para mostrar como se relacionam. Ela apoia a investigação criminal, a atividade de inteligência e a fiscalização do gasto público, e indica onde aprofundar a apuração.",
+   "url": "https://seeaidata.com.br/inteligencia-seguranca-publica-governo.html#definicao"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://seeaidata.com.br/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Segurança pública e governo",
+     "item": "https://seeaidata.com.br/inteligencia-seguranca-publica-governo.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Qual a diferença entre inteligência e investigação criminal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A inteligência produz conhecimento para orientar decisões e antecipar ameaças. A investigação criminal reúne provas sobre um fato, para um processo. A análise de vínculos serve às duas, com regras próprias em cada caso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Análise de vínculos serve como prova?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O gráfico organiza e explica elementos que têm origem própria. O valor vem dos documentos e registros por trás dele, por isso cada vínculo precisa ter fonte identificada."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Tribunais de contas e controladorias podem usar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. As perguntas mudam: quem são os sócios dos licitantes, que empresas dividem endereço e que fornecedores se ligam a agentes públicos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Os dados precisam sair do órgão?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende da solução e da forma de instalação. Esse ponto deve ser definido no projeto, com as áreas de tecnologia e jurídica."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+  <link rel="stylesheet" href="padrao.css?v=20261225j" />
+<link rel="stylesheet" href="/cartao.css?v=20261226b">
+</head>
+
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<!-- Cookie Consent -->
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies">
+  <p>
+    Utilizamos cookies para melhorar sua experiência e analisar o tráfego do site.
+    <a href="politica-de-privacidade.html">Saiba mais</a>.
+  </p>
+  <div class="cookie-actions">
+    <button id="cookie-accept" class="btn btn-primary small-btn">Aceitar</button>
+    <button id="cookie-decline" class="btn btn-secondary small-btn">Recusar</button>
+  </div>
+</div>
+  <!-- Fundo animado -->
+  <canvas id="network-bg" aria-hidden="true"></canvas>
+
+  <div class="content-wrapper">
+
+    <!-- HEADER -->
+    <header>
+      <div class="nav-inner">
+
+        <a href="/#top" class="brand">
+          <img src="img/seeai-logo-128.webp" alt="" width="26" height="26" class="logo-small" />
+          <span class="brand-name">SEEAI</span>
+        </a>
+
+        <!-- NAV DESKTOP -->
+        <nav class="nav-desktop" aria-label="Navegação principal">
+          <ul>
+            <li><a href="/#quem-somos">Quem somos</a></li>
+            <li><a href="/#produtos-i2">Soluções i2</a></li>
+            <li><a href="/#servicos">Serviços</a></li>
+            <li><a href="/#data-hub">Data Hub</a></li>
+            <li><a href="/#treinamento">Treinamento</a></li>
+            <li><a href="/#atuacao">Atuação</a></li>
+            <li><a href="/#parceiros">Parceiros</a></li>
+            <li><a href="/#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <!-- BOTÃO MOBILE -->
+                <div class="lang-switch" aria-label="Seleção de idioma">
+          <a href="/" lang="pt-BR" class="is-active">PT</a>
+          <a href="index-en.html" lang="en">EN</a>
+          <a href="index-es.html" lang="es">ES</a>
+        </div>
+
+        <button class="nav-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-controls="mobile-nav"
+                aria-expanded="false">
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+        </button>
+
+      </div>
+
+      <!-- NAV MOBILE (drawer) -->
+      <div id="mobile-nav" class="nav-mobile" aria-hidden="true" inert>
+        <div class="nav-mobile-inner">
+          <div class="nav-mobile-top">
+            <span class="nav-mobile-title">Menu</span>
+            <button class="nav-close" type="button" aria-label="Fechar menu">
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+
+          <a href="/#quem-somos" class="nav-mobile-link">Quem somos</a>
+          <a href="/#produtos-i2" class="nav-mobile-link">Soluções i2</a>
+          <a href="/#servicos" class="nav-mobile-link">Serviços</a>
+          <a href="/#data-hub" class="nav-mobile-link">Data Hub</a>
+          <a href="/#treinamento" class="nav-mobile-link">Treinamento</a>
+          <a href="/#atuacao" class="nav-mobile-link">Atuação</a>
+          <a href="/#parceiros" class="nav-mobile-link">Parceiros</a>
+          <a href="/#contato" class="nav-mobile-link">Contato</a>
+
+          <div class="nav-mobile-section">
+            <div class="nav-mobile-section-title">Idioma</div>
+            <a href="/" class="nav-mobile-sublink is-active">Português</a>
+            <a href="index-en.html" class="nav-mobile-sublink">English</a>
+            <a href="index-es.html" class="nav-mobile-sublink">Español</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="nav-overlay" aria-hidden="true"></div>
+    </header>
+
+    <!-- HERO -->
+    <section class="section-large section-block alt1 pd-inicio" id="top">
+      <div class="pd-topo"><div>
+      <p class="av-crumb"><a href="/">Início</a> <span aria-hidden="true">/</span> Segurança pública e governo</p>
+      <h1 class="section-title" id="conteudo" tabindex="-1">Inteligência em segurança pública e governo: como a análise de vínculos apoia o caso</h1></div><div>
+      <p class="section-sub av-def" id="definicao">Análise de vínculos em segurança pública e governo é a técnica que reúne pessoas, telefones, veículos, empresas, contratos e ocorrências num só gráfico para mostrar como se relacionam. Ela apoia a investigação criminal, a atividade de inteligência e a fiscalização do gasto público, e indica onde aprofundar a apuração.</p>
+      <p class="av-byline">Por <a href="https://www.linkedin.com/in/valdirjacintho" rel="noopener" target="_blank">Valdir Jacintho</a>, SEEAI DATA, 14 anos em soluções de prevenção a fraudes e crimes. Publicado em <time datetime="2026-12-26">26 de dezembro de 2026</time>.</p></div>
+      <nav class="av-toc" aria-label="Neste guia"><a href="#aplicacoes">Aplicações</a><a href="#passo-a-passo">Passo a passo</a><a href="#exemplo">Exemplo</a><a href="#i2-analysts-notebook">i2 Analyst's Notebook</a><a href="#regras">Regras</a><a href="#seeai-explore">SEEAI EXPLORE</a><a href="#perguntas">Perguntas</a></nav></div>
+    </section>
+
+    <section class="section-large section-block alt2 pd-largo" id="aplicacoes">
+      <div class="pd-cab">
+      <h2 class="section-title">Onde a análise de vínculos ajuda</h2>
+      <p class="section-sub">O método é o mesmo. Mudam as fontes e a pergunta.</p>
+      </div>
+      <div class="pd-corpo">
+      <div class="grid-3">
+        <div class="card"><h3>Organizações criminosas</h3><p class="text-body">Papéis, hierarquia e quem faz a ligação entre grupos que parecem separados.</p></div>
+        <div class="card"><h3>Homicídios e roubos em série</h3><p class="text-body">Repetição de pessoas, veículos, locais e modo de agir entre ocorrências.</p></div>
+        <div class="card"><h3>Telefonia e localização</h3><p class="text-body">Quem fala com quem, em que horário e perto de quais antenas (ERBs).</p></div>
+        <div class="card"><h3>Lavagem de dinheiro</h3><p class="text-body">Caminho dos valores entre contas, empresas e bens.</p></div>
+        <div class="card"><h3>Licitações e contratos</h3><p class="text-body">Concorrentes que dividem sócio, endereço, telefone ou procurador.</p></div>
+        <div class="card"><h3>Benefícios e cadastros públicos</h3><p class="text-body">Dados repetidos em vários beneficiários, como conta, endereço ou representante.</p></div>
+      </div>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1 pd-largo" id="passo-a-passo">
+      <div class="pd-cab">
+      <h2 class="section-title">Do dado à decisão, passo a passo</h2>
+      </div>
+      <div class="pd-corpo">
+      <ol class="im-steps av-steps">
+        <li class="im-step"><h3>Definir a pergunta</h3><p class="text-body">Por exemplo: que pessoa liga estas três ocorrências?</p></li>
+        <li class="im-step"><h3>Reunir as fontes autorizadas</h3><p class="text-body">Ocorrências, extratos telefônicos, vínculos societários, contratos. Registre a base legal de cada uma.</p></li>
+        <li class="im-step"><h3>Preparar os dados</h3><p class="text-body">Padronize nomes, telefones e placas. Trate homônimos antes de ligar.</p></li>
+        <li class="im-step"><h3>Montar o gráfico</h3><p class="text-body">Comece pelos alvos conhecidos e avance uma camada de cada vez.</p></li>
+        <li class="im-step"><h3>Testar hipóteses</h3><p class="text-body">Procure também o que contraria a suspeita.</p></li>
+        <li class="im-step"><h3>Documentar</h3><p class="text-body">Guarde a origem de cada vínculo, para que outra pessoa possa conferir o caminho.</p></li>
+      </ol>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt2" id="exemplo"><div class="two-column"><div><h2 class="section-title">Exemplo: três ocorrências, um veículo</h2><p class="text-body">As ocorrências 1, 2 e 3 foram registradas em cidades diferentes, sem suspeito em comum.</p><p class="text-body">No gráfico, o Veículo A aparece em duas delas. O telefone do dono também está no extrato ligado à terceira.</p><p class="text-body">Isso não prova participação. Mostra que os três casos devem ser examinados juntos e quem deve ser ouvido.</p></div><figure class="im-fig"><svg class="im-model av-ex" viewBox="0 0 590 380" role="img" aria-label="Exemplo fictício: o Veículo A aparece nas ocorrências 1 e 2 e pertence à Pessoa 1, cujo telefone está ligado à ocorrência 3">
+<line x1="90" y1="65" x2="240" y2="170"/>
+<line x1="90" y1="275" x2="240" y2="170"/>
+<line x1="240" y1="170" x2="385" y2="170"/>
+<line x1="385" y1="170" x2="435" y2="55"/>
+<line x1="435" y1="55" x2="530" y2="275"/>
+<text class="im-el" x="312.5" y="164.0">dono</text>
+<text class="im-el" x="482.5" y="159.0">extrato</text>
+<g class="im-node"><circle cx="90" cy="65" r="22"/><text x="90" y="107">Ocorrência 1</text></g>
+<g class="im-node"><circle cx="90" cy="275" r="22"/><text x="90" y="317">Ocorrência 2</text></g>
+<g class="im-node av-hub"><circle cx="240" cy="170" r="22"/><text x="240" y="212">Veículo A</text></g>
+<g class="im-node"><circle cx="385" cy="170" r="22"/><text x="385" y="212">Pessoa 1</text></g>
+<g class="im-node"><circle cx="435" cy="55" r="22"/><text x="435" y="97">Telefone B</text></g>
+<g class="im-node"><circle cx="530" cy="275" r="22"/><text x="530" y="317">Ocorrência 3</text></g>
+</svg><figcaption>Exemplo com dados fictícios.</figcaption></figure></div></section>
+
+    <section class="section-large section-block alt1 pd-largo" id="i2-analysts-notebook">
+      <div class="pd-cab">
+      <h2 class="section-title">i2 Analyst's Notebook na segurança pública e no governo</h2>
+      <p class="section-sub">Software do i2 Group para o analista que monta e apresenta o gráfico do caso. A SEEAI DATA é parceira oficial i2 no Brasil.</p>
+      </div>
+      <div class="pd-corpo">
+      <div class="grid-3">
+        <div class="card"><h3>Estrutura e papéis</h3><p class="text-body">Diagramas de vínculos com medidas de rede para achar lideranças e intermediários.</p></div>
+        <div class="card"><h3>Cronologia</h3><p class="text-body">Linhas do tempo que alinham ligações, deslocamentos e ocorrências.</p></div>
+        <div class="card"><h3>Equipe pronta para usar</h3><p class="text-body">Licença, implantação, suporte e <a href="treinamento-i2.html" class="im-link">treinamento em português</a>.</p></div>
+      </div>
+      <p class="text-body av-more"><a href="i2-analysts-notebook.html" class="im-link">Conhecer o i2 Analyst's Notebook</a></p>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt2 pd-largo" id="regras">
+      <div class="pd-cab">
+      <h2 class="section-title">Regras que orientam o trabalho</h2>
+      <p class="section-sub">A ferramenta não substitui a autorização para acessar o dado.</p>
+      </div>
+      <div class="pd-corpo">
+      <div class="av-tablewrap"><table class="av-table"><thead><tr><th scope="col">Norma</th><th scope="col">O que trata</th></tr></thead><tbody><tr><th scope="row">Decreto nº 3.695/2000</th><td>Cria o Subsistema de Inteligência de Segurança Pública (SISP).</td></tr><tr><th scope="row">Decreto nº 10.777/2021</th><td>Institui a Política Nacional de Inteligência de Segurança Pública.</td></tr><tr><th scope="row">Decreto nº 10.778/2021</th><td>Aprova a Estratégia Nacional de Inteligência de Segurança Pública.</td></tr><tr><th scope="row">LGPD, art. 4º</th><td>Exclui da lei o tratamento feito exclusivamente para segurança pública e investigação penal, e prevê lei específica com princípios de proteção.</td></tr></tbody></table></div>
+      <p class="text-body av-more">O relatório de inteligência orienta a decisão. A prova no processo segue as regras do Código de Processo Penal, inclusive as de cadeia de custódia.</p>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1 pd-largo" id="seeai-explore">
+      <div class="pd-cab">
+      <h2 class="section-title">SEEAI EXPLORE na segurança pública e no governo</h2>
+      <p class="section-sub">Plataforma brasileira de investigação da SEEAI DATA, que reúne dados, gráfico e caso no mesmo lugar.</p>
+      </div>
+      <div class="pd-corpo">
+      <div class="grid-3">
+        <div class="card"><h3>Dados de várias origens</h3><p class="text-body">Importa planilhas e documentos, lê texto de imagem (OCR) e se conecta às bases da organização.</p></div>
+        <div class="card"><h3>Gráfico, mapa e telefonia</h3><p class="text-body">Rede em 2D e 3D, mapa e análise de extratos com ERBs.</p></div>
+        <div class="card"><h3>Caso documentado</h3><p class="text-body">Cada arquivo recebe uma identificação SHA-256, com registro de origem e de quem acessou.</p></div>
+      </div>
+      <p class="text-body av-more"><a href="explore/" class="im-link">Conhecer o SEEAI EXPLORE</a></p>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt2 pd-duas" id="perguntas">
+      <div class="pd-cab">
+      <h2 class="section-title">Perguntas frequentes</h2>
+      </div>
+      <div class="pd-corpo">
+      <div class="tr-faqs"><details class="tr-faq"><summary>Qual a diferença entre inteligência e investigação criminal?</summary><p class="text-body">A inteligência produz conhecimento para orientar decisões e antecipar ameaças. A investigação criminal reúne provas sobre um fato, para um processo. A análise de vínculos serve às duas, com regras próprias em cada caso.</p></details><details class="tr-faq"><summary>Análise de vínculos serve como prova?</summary><p class="text-body">O gráfico organiza e explica elementos que têm origem própria. O valor vem dos documentos e registros por trás dele, por isso cada vínculo precisa ter fonte identificada.</p></details><details class="tr-faq"><summary>Tribunais de contas e controladorias podem usar?</summary><p class="text-body">Sim. As perguntas mudam: quem são os sócios dos licitantes, que empresas dividem endereço e que fornecedores se ligam a agentes públicos.</p></details><details class="tr-faq"><summary>Os dados precisam sair do órgão?</summary><p class="text-body">Depende da solução e da forma de instalação. Esse ponto deve ser definido no projeto, com as áreas de tecnologia e jurídica.</p></details></div></div></section>
+
+    <section class="section-large section-block alt1 pd-duas" id="referencias">
+      <div class="pd-cab">
+      <h2 class="section-title">Referências</h2>
+      </div>
+      <div class="pd-corpo">
+      <ul class="list av-refs"><li>Decreto nº 10.777/2021, Política Nacional de Inteligência de Segurança Pública. <a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/decreto/d10777.htm" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: Decreto nº 10.777/2021, Política Nacional de Inteligência de Segurança Pública.">Acessar</a></li><li>Decreto nº 10.778/2021, Estratégia Nacional de Inteligência de Segurança Pública. <a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/decreto/d10778.htm" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: Decreto nº 10.778/2021, Estratégia Nacional de Inteligência de Segurança Pública">Acessar</a></li><li>Decreto nº 3.695/2000, Subsistema de Inteligência de Segurança Pública. <a href="https://www.planalto.gov.br/ccivil_03/decreto/d3695.htm" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: Decreto nº 3.695/2000, Subsistema de Inteligência de Segurança Pública.">Acessar</a></li><li>Lei nº 13.709/2018, Lei Geral de Proteção de Dados Pessoais (LGPD). <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: Lei nº 13.709/2018, Lei Geral de Proteção de Dados Pessoais (LGPD).">Acessar</a></li><li>i2 Group. i2 Analyst's Notebook, página oficial do produto (em inglês). <a href="https://i2group.com/solutions/i2-analysts-notebook" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: i2 Group. i2 Analyst&#x27;s Notebook, página oficial do produto (em inglês).">Acessar</a></li></ul></div></section>
+
+    <section class="section-large section-block alt3 pd-centro">
+      <h2 class="section-title">Veja a análise com um caso da sua área</h2>
+      <p class="section-sub">Conte o tipo de caso e as fontes que sua equipe usa. A SEEAI DATA mostra o caminho com dados fictícios.</p>
+      <div class="hero-actions">
+        <a href="/#contato" class="btn btn-primary">Falar com a SEEAI</a>
+        
+      </div>
+
+      <a class="cv" href="/vj/"><span class="cv-pilha"><span class="cv-verso"></span><span class="cv-frente"><img class="cv-foto" src="/img/cartao-valdir.webp" alt="" width="420" height="420" loading="lazy" decoding="async"><img class="cv-olho" src="/img/seeai-eye.png" alt="" width="720" height="463" loading="lazy" decoding="async"><span class="cv-quem"><b>Valdir Jacintho</b><span>Gerente Comercial</span><span>SEEAI DATA</span></span></span></span><span class="cv-diz"><b>Prefere falar direto?</b>WhatsApp, <span class="cv-j">e-mail,</span> LinkedIn e QR code em um só lugar. <u>Abrir cartão de visita</u></span></a></section>
+
+    <footer class="rodape">
+      <div class="rod-grade">
+        <div class="rod-marca">
+          <div class="hr-selo rod-seeai"><img src="img/seeai-logo-rodape.webp" alt="SEEAI" width="216" height="168" loading="lazy"><p>Inteligência investigativa<br>e Data Hub</p></div>
+          <div class="hr-selo"><img src="img/Logoi2_2024_invertifo.png" alt="i2" width="300" height="120" loading="lazy"><p><strong>Parceira oficial i2</strong> no Brasil</p></div>
+        </div>
+        <nav class="rod-home" aria-label="Página inicial"><h2>Página inicial</h2><ul><li><a href="/#quem-somos">Quem somos</a></li><li><a href="/#produtos-i2">Soluções i2</a></li><li><a href="/#servicos">Serviços</a></li><li><a href="/#data-hub">Data Hub</a></li><li><a href="/#treinamento">Treinamento</a></li><li><a href="/#atuacao">Atuação</a></li><li><a href="/#segmentos">Segmentos atendidos</a></li><li><a href="/#parceiros">Parceiros e Integrações</a></li><li><a href="/#canal">Canal no YouTube</a></li><li><a href="/#perguntas">Perguntas frequentes</a></li><li><a href="/#contato">Contato</a></li></ul></nav>
+        <nav aria-label="Soluções"><h2>Soluções</h2><a href="produtos-i2.html">Soluções i2</a><a href="datahub.html">SEEAI Data Hub</a><a href="explore/">SEEAI EXPLORE</a></nav>
+        <nav aria-label="Serviços"><h2>Serviços</h2><a href="implantacao-i2.html">Implantação i2</a><a href="consultoria-i2.html">Consultoria i2</a><a href="treinamento-i2.html">Treinamento i2</a></nav>
+        <nav aria-label="Guias"><h2>Guias</h2><a href="analise-de-vinculos.html">Análise de vínculos</a><a href="analise-de-vinculos-societarios.html">Vínculos societários</a><a href="tecnologias-de-investigacao.html">Tecnologias de investigação</a><a href="i2-analysts-notebook.html">i2 Analyst's Notebook</a><a href="inteligencia-seguranca-publica-governo.html">Segurança pública e governo</a><a href="fraude-em-seguros.html">Fraude em seguros</a><a href="fraudes-financeiras.html">Fraudes financeiras</a></nav>
+      </div>
+      <div class="rod-fim"><span>© <span id="year"></span> SEEAI</span><a href="politica-de-privacidade.html">Privacidade</a></div>
+    </footer>
+
+  </div>
+
+  <!-- WhatsApp flutuante -->
+  <a class="whatsapp-float"
+     href="https://wa.me/5511978596000"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Fale conosco no WhatsApp">
+    <span class="whatsapp-float__ring" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.14 6.44 2.14 11.9c0 1.74.46 3.44 1.34 4.95L2 22l5.26-1.38a9.86 9.86 0 004.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.77 14.29c-.24.67-1.18 1.28-1.63 1.35-.41.06-.93.09-1.5-.1-.35-.11-.8-.26-1.38-.51-2.43-1.05-4.02-3.48-4.14-3.65-.12-.17-.99-1.32-.99-2.52 0-1.2.63-1.79.85-2.03.22-.24.48-.3.64-.3h.46c.15 0 .35-.06.55.42.2.48.7 1.67.76 1.79.06.12.1.26.02.42-.08.17-.12.26-.24.4-.12.14-.25.31-.35.42-.12.12-.25.26-.1.51.15.26.66 1.1 1.42 1.78.98.88 1.81 1.15 2.07 1.28.26.12.41.11.57-.07.16-.18.65-.76.83-1.02.18-.26.35-.22.59-.13.24.09 1.5.71 1.76.84.26.13.43.2.49.31.06.11.06.65-.18 1.32z"/>
+    </svg>
+  </a>
+
+  <!-- SCRIPT: ano + animação + menu -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    /* ===== Canvas network ===== */
+    const canvas = document.getElementById("network-bg");
+    const ctx = canvas.getContext("2d");
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener("resize", resize);
+
+    let nodes = [];
+    const NODE_COUNT = 90;
+    const MAX_DISTANCE = 150;
+
+    function initNodes() {
+      nodes = [];
+      for (let i = 0; i < NODE_COUNT; i++) {
+        nodes.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          vx: (Math.random() - 0.5) * 0.6,
+          vy: (Math.random() - 0.5) * 0.6
+        });
+      }
+    }
+    initNodes();
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      ctx.fillStyle = "rgba(5, 13, 31, 1)";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      nodes.forEach(node => {
+        node.x += node.vx;
+        node.y += node.vy;
+
+        if (node.x < 0 || node.x > canvas.width) node.vx *= -1;
+        if (node.y < 0 || node.y > canvas.height) node.vy *= -1;
+
+        ctx.beginPath();
+        ctx.arc(node.x, node.y, 3, 0, Math.PI * 2);
+        ctx.fillStyle = "#1ea4ff";
+        ctx.fill();
+
+        if (Math.random() < 0.003) {
+          ctx.beginPath();
+          ctx.arc(node.x, node.y, 4, 0, Math.PI * 2);
+          ctx.fillStyle = "#e6323a";
+          ctx.fill();
+        }
+      });
+
+      for (let a = 0; a < NODE_COUNT; a++) {
+        for (let b = a + 1; b < NODE_COUNT; b++) {
+          const dx = nodes[a].x - nodes[b].x;
+          const dy = nodes[a].y - nodes[b].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+
+          if (dist < MAX_DISTANCE) {
+            ctx.strokeStyle = "rgba(30, 164, 255," + (1 - dist / MAX_DISTANCE) + ")";
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(nodes[a].x, nodes[a].y);
+            ctx.lineTo(nodes[b].x, nodes[b].y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      requestAnimationFrame(animate);
+    }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { ctx.fillStyle = "rgba(5, 13, 31, 1)"; ctx.fillRect(0, 0, canvas.width, canvas.height); } else { animate(); }
+
+    /* ===== Mobile nav (drawer) ===== */
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.querySelector(".nav-toggle");
+      const drawer = document.getElementById("mobile-nav");
+      const overlay = document.querySelector(".nav-overlay");
+      const closeBtn = document.querySelector(".nav-close");
+      const links = document.querySelectorAll(".nav-mobile-link, .nav-mobile-sublink");
+
+      if (!toggle || !drawer || !overlay || !closeBtn) return;
+
+      function openNav() {
+        root.classList.add("nav-open");
+        toggle.setAttribute("aria-expanded", "true");
+        drawer.setAttribute("aria-hidden", "false");
+        drawer.inert = false;
+        closeBtn.focus();
+        overlay.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeNav() {
+        var wasOpen = root.classList.contains("nav-open");
+        root.classList.remove("nav-open");
+        toggle.setAttribute("aria-expanded", "false");
+        drawer.setAttribute("aria-hidden", "true");
+        drawer.inert = true;
+        overlay.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        if (wasOpen) toggle.focus();
+      }
+
+      toggle.addEventListener("click", () => {
+        const isOpen = root.classList.contains("nav-open");
+        isOpen ? closeNav() : openNav();
+      });
+
+      closeBtn.addEventListener("click", closeNav);
+      overlay.addEventListener("click", closeNav);
+      links.forEach(a => a.addEventListener("click", closeNav));
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeNav();
+      });
+    })();
+  </script>
+
+<script>
+  (function () {
+    var banner = document.getElementById("cookie-banner");
+    if (!banner) return;
+    var consent = window.seeaiConsentGet();
+    if (consent) { banner.style.display = "none"; return; }
+    document.getElementById("cookie-accept").addEventListener("click", function () {
+      window.seeaiConsentSet("accepted");
+      banner.style.display = "none"; if (window.seeaiLoadGA) window.seeaiLoadGA();
+    });
+    document.getElementById("cookie-decline").addEventListener("click", function () {
+      window.seeaiConsentSet("declined");
+      banner.style.display = "none";
+    });
+  })();
+  </script>
+<script src="fx-site.js?v=20261225" defer></script>
+<script defer src="/festas.js?v=20261222c" data-estilo="cartao" data-sempre></script>
+</body>
+</html>

@@ -219,3 +219,5 @@ header.fx-hd,header.fx-hd.fx-glass{background:rgb(5 13 31/.95)!important}
 }
 .faq-item summary{padding-right:.35rem}
 @media(max-width:1100px){.faixa-3d.faixa-parc{padding-bottom:3rem}}
+
+.seg-lado li a{color:inherit;text-decoration:underline;text-decoration-color:rgb(124 201 255/.5);text-decoration-thickness:1px;text-underline-offset:.28em;transition:text-decoration-color .2s}.seg-lado li a:hover{color:#fff;text-decoration-color:#7cc9ff}.seg-lado li a:focus-visible{outline:2px solid #1ea4ff;outline-offset:4px;border-radius:4px}

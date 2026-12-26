@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fraude em seguros: como identificar e investigar | SEEAI</title>
+  <meta name="twitter:description" content="Tipos de fraude em seguros, sinais de alerta, passo a passo da investigação, exemplo de rede de sinistros e soluções para a equipe antifraude." />
+  <meta name="twitter:title" content="Fraude em seguros: como identificar e investigar | SEEAI" />
+
+  <meta name="description" content="Tipos de fraude em seguros, sinais de alerta, passo a passo da investigação, exemplo de rede de sinistros e soluções para a equipe antifraude." />
+  <meta name="keywords" content="fraude em seguros, fraude em sinistro, investigação de sinistros, antifraude seguros, sinistro suspeito, fraude seguro auto, software antifraude seguradora, análise de vínculos" />
+
+  <!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
+  <script>
+    window.seeaiConsentGet = function () {
+      var v = null; try { v = localStorage.getItem('cookieConsent'); } catch (e) {}
+      if (!v) { var m = document.cookie.match(/(?:^|; )cookieConsent=([^;]+)/); if (m) v = decodeURIComponent(m[1]); }
+      return v;
+    };
+    window.seeaiConsentSet = function (v) {
+      try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+      try { document.cookie = 'cookieConsent=' + encodeURIComponent(v) + '; max-age=31536000; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : ''); } catch (e) {}
+    };
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    if (window.seeaiConsentGet() === 'accepted') window.seeaiLoadGA();
+  </script>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="site.css?v=20261225d" />
+  <link rel="stylesheet" href="fx-site.css?v=20261225" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://seeaidata.com.br/fraude-em-seguros.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Fraude em seguros: como identificar e investigar | SEEAI" />
+  <meta property="og:description" content="Tipos de fraude em seguros, sinais de alerta, passo a passo da investigação, exemplo de rede de sinistros e soluções para a equipe antifraude." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://seeaidata.com.br/fraude-em-seguros.html" />
+
+  <!-- (Opcional) Se você tiver uma imagem OG no futuro:
+  -->
+  <!-- Favicon SEEAI -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#080d18">
+  <!-- Previa de link (Open Graph / Twitter) -->
+  <meta property="og:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="SEEAI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://seeaidata.com.br/img/og-seeai.png">
+  <script defer src="/analytics.js"></script>
+  <link rel="stylesheet" href="treinamento-i2.css?v=3" />
+  <link rel="stylesheet" href="implantacao-i2.css?v=2" />
+  <link rel="stylesheet" href="analise-de-vinculos.css?v=3" />
+  <script type="application/ld+json" id="seo-ld">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://seeaidata.com.br/fraude-em-seguros.html#artigo",
+   "headline": "Fraude em seguros: como identificar, investigar e ligar os sinistros suspeitos",
+   "description": "Tipos de fraude em seguros, sinais de alerta, passo a passo da investigação, exemplo de rede de sinistros e soluções para a equipe antifraude.",
+   "inLanguage": "pt-BR",
+   "url": "https://seeaidata.com.br/fraude-em-seguros.html",
+   "mainEntityOfPage": "https://seeaidata.com.br/fraude-em-seguros.html",
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "author": {
+    "@type": "Person",
+    "name": "Valdir Jacintho",
+    "jobTitle": "Gerente Comercial",
+    "worksFor": {
+     "@id": "https://seeaidata.com.br/#org"
+    },
+    "sameAs": [
+     "https://www.linkedin.com/in/valdirjacintho"
+    ]
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://seeaidata.com.br/#org",
+    "name": "SEEAI DATA",
+    "url": "https://seeaidata.com.br/",
+    "logo": "https://seeaidata.com.br/img/email/seeai-logo-email.png"
+   },
+   "about": [
+    {
+     "@type": "Thing",
+     "name": "Fraude em seguros"
+    },
+    {
+     "@type": "Thing",
+     "name": "Investigação de sinistros"
+    },
+    {
+     "@type": "Thing",
+     "name": "Análise de vínculos"
+    }
+   ],
+   "citation": [
+    "https://legismap.com.br/conteudos/artigos-e-noticias/cnseg-noticias-do-seguro-em-22-09-2026",
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "https://i2group.com/solutions/i2-analysts-notebook"
+   ]
+  },
+  {
+   "@type": "DefinedTerm",
+   "name": "Fraude em seguros",
+   "description": "Fraude em seguros é a ação de enganar a seguradora para obter indenização ou vantagem indevida, na contratação ou no sinistro. Pode partir do segurado, de terceiros, de prestadores ou de um grupo organizado. A análise de vínculos ajuda a investigar porque liga sinistros que, um a um, parecem normais.",
+   "url": "https://seeaidata.com.br/fraude-em-seguros.html#definicao"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://seeaidata.com.br/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Fraude em seguros",
+     "item": "https://seeaidata.com.br/fraude-em-seguros.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Fraude em seguros é crime?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. O Código Penal, no art. 171, § 2º, V, trata da fraude para receber indenização ou valor de seguro. Outras condutas, como uso de documento falso, têm artigos próprios."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como saber se um sinistro é fraude?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nenhum indicador basta. Junte os sinais, compare com casos anteriores, confirme em campo e só então conclua, com as fontes registradas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Por que usar análise de vínculos se já existe pontuação de risco?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A pontuação avalia um sinistro por vez. A análise de vínculos mostra a relação entre vários, e é nela que aparecem os grupos organizados. Uma complementa a outra."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "A LGPD permite cruzar dados para prevenir fraude?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A lei prevê bases legais que podem se aplicar, como o legítimo interesse e, para dados sensíveis, a prevenção à fraude em situações específicas. A avaliação cabe ao encarregado de dados e ao jurídico."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+  <link rel="stylesheet" href="padrao.css?v=20261225j" />
+<link rel="stylesheet" href="/cartao.css?v=20261226b">
+</head>
+
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<!-- Cookie Consent -->
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Aviso de cookies">
+  <p>
+    Utilizamos cookies para melhorar sua experiência e analisar o tráfego do site.
+    <a href="politica-de-privacidade.html">Saiba mais</a>.
+  </p>
+  <div class="cookie-actions">
+    <button id="cookie-accept" class="btn btn-primary small-btn">Aceitar</button>
+    <button id="cookie-decline" class="btn btn-secondary small-btn">Recusar</button>
+  </div>
+</div>
+  <!-- Fundo animado -->
+  <canvas id="network-bg" aria-hidden="true"></canvas>
+
+  <div class="content-wrapper">
+
+    <!-- HEADER -->
+    <header>
+      <div class="nav-inner">
+
+        <a href="/#top" class="brand">
+          <img src="img/seeai-logo-128.webp" alt="" width="26" height="26" class="logo-small" />
+          <span class="brand-name">SEEAI</span>
+        </a>
+
+        <!-- NAV DESKTOP -->
+        <nav class="nav-desktop" aria-label="Navegação principal">
+          <ul>
+            <li><a href="/#quem-somos">Quem somos</a></li>
+            <li><a href="/#produtos-i2">Soluções i2</a></li>
+            <li><a href="/#servicos">Serviços</a></li>
+            <li><a href="/#data-hub">Data Hub</a></li>
+            <li><a href="/#treinamento">Treinamento</a></li>
+            <li><a href="/#atuacao">Atuação</a></li>
+            <li><a href="/#parceiros">Parceiros</a></li>
+            <li><a href="/#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <!-- BOTÃO MOBILE -->
+                <div class="lang-switch" aria-label="Seleção de idioma">
+          <a href="/" lang="pt-BR" class="is-active">PT</a>
+          <a href="index-en.html" lang="en">EN</a>
+          <a href="index-es.html" lang="es">ES</a>
+        </div>
+
+        <button class="nav-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-controls="mobile-nav"
+                aria-expanded="false">
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+        </button>
+
+      </div>
+
+      <!-- NAV MOBILE (drawer) -->
+      <div id="mobile-nav" class="nav-mobile" aria-hidden="true" inert>
+        <div class="nav-mobile-inner">
+          <div class="nav-mobile-top">
+            <span class="nav-mobile-title">Menu</span>
+            <button class="nav-close" type="button" aria-label="Fechar menu">
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+
+          <a href="/#quem-somos" class="nav-mobile-link">Quem somos</a>
+          <a href="/#produtos-i2" class="nav-mobile-link">Soluções i2</a>
+          <a href="/#servicos" class="nav-mobile-link">Serviços</a>
+          <a href="/#data-hub" class="nav-mobile-link">Data Hub</a>
+          <a href="/#treinamento" class="nav-mobile-link">Treinamento</a>
+          <a href="/#atuacao" class="nav-mobile-link">Atuação</a>
+          <a href="/#parceiros" class="nav-mobile-link">Parceiros</a>
+          <a href="/#contato" class="nav-mobile-link">Contato</a>
+
+          <div class="nav-mobile-section">
+            <div class="nav-mobile-section-title">Idioma</div>
+            <a href="/" class="nav-mobile-sublink is-active">Português</a>
+            <a href="index-en.html" class="nav-mobile-sublink">English</a>
+            <a href="index-es.html" class="nav-mobile-sublink">Español</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="nav-overlay" aria-hidden="true"></div>
+    </header>
+
+    <!-- HERO -->
+    <section class="section-large section-block alt1 pd-inicio" id="top">
+      <div class="pd-topo"><div>
+      <p class="av-crumb"><a href="/">Início</a> <span aria-hidden="true">/</span> Fraude em seguros</p>
+      <h1 class="section-title" id="conteudo" tabindex="-1">Fraude em seguros: como identificar, investigar e ligar os sinistros suspeitos</h1></div><div>
+      <p class="section-sub av-def" id="definicao">Fraude em seguros é a ação de enganar a seguradora para obter indenização ou vantagem indevida, na contratação ou no sinistro. Pode partir do segurado, de terceiros, de prestadores ou de um grupo organizado. A análise de vínculos ajuda a investigar porque liga sinistros que, um a um, parecem normais.</p>
+      <p class="av-byline">Por <a href="https://www.linkedin.com/in/valdirjacintho" rel="noopener" target="_blank">Valdir Jacintho</a>, SEEAI DATA, 14 anos em soluções de prevenção a fraudes e crimes. Publicado em <time datetime="2026-12-26">26 de dezembro de 2026</time>.</p></div>
+      <nav class="av-toc" aria-label="Neste guia"><a href="#tipos">Tipos de fraude</a><a href="#sinais">Sinais de alerta</a><a href="#passo-a-passo">Passo a passo</a><a href="#exemplo">Exemplo</a><a href="#i2-analysts-notebook">i2 Analyst's Notebook</a><a href="#numeros">Números</a><a href="#seeai-explore">SEEAI EXPLORE</a><a href="#perguntas">Perguntas</a></nav></div>
+    </section>
+
+    <section class="section-large section-block alt2 pd-largo" id="tipos">
+      <div class="pd-cab">
+      <h2 class="section-title">Tipos de fraude em seguros</h2>
+      <p class="section-sub">Na contratação, durante a vigência ou no aviso de sinistro.</p>
+      </div>
+      <div class="pd-corpo">
+      <div class="grid-3">
+        <div class="card"><h3>Informação falsa na proposta</h3><p class="text-body">Omitir doença, condutor principal, uso comercial do veículo ou dano que já existia.</p></div>
+        <div class="card"><h3>Sinistro simulado</h3><p class="text-body">Colisão combinada, roubo que não aconteceu ou incêndio provocado.</p></div>
+        <div class="card"><h3>Dano aumentado</h3><p class="text-body">Incluir no pedido peças, objetos ou despesas que não fazem parte do evento.</p></div>
+        <div class="card"><h3>Prestador envolvido</h3><p class="text-body">Orçamentos inflados, serviço não realizado ou nota sem lastro.</p></div>
+        <div class="card"><h3>Identidade e beneficiário</h3><p class="text-body">Documentos falsos, apólice em nome de terceiro ou troca suspeita de beneficiário.</p></div>
+        <div class="card"><h3>Grupo organizado</h3><p class="text-body">As mesmas pessoas trocam de papel entre sinistros: ora segurado, ora terceiro, ora testemunha.</p></div>
+      </div>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1 pd-largo" id="sinais">
+      <div class="pd-cab">
+      <h2 class="section-title">Sinais que pedem uma segunda olhada</h2>
+      <p class="section-sub">Nenhum sinal prova fraude sozinho. Eles indicam o que conferir.</p>
+      </div>
+      <div class="pd-corpo">
+      <div class="av-tablewrap"><table class="av-table"><thead><tr><th scope="col">O que aparece</th><th scope="col">O que verificar</th></tr></thead><tbody><tr><th scope="row">Sinistro logo após a contratação ou o aumento da cobertura</th><td>Histórico em outras apólices e motivo da mudança.</td></tr><tr><th scope="row">Mesmo telefone, endereço ou conta em sinistros diferentes</th><td>Se há parentesco, corretor ou prestador em comum.</td></tr><tr><th scope="row">Terceiro que já foi segurado em outro caso</th><td>Datas, locais e oficinas dos dois eventos.</td></tr><tr><th scope="row">Oficina, clínica ou advogado que se repete</th><td>Proporção em relação ao volume da região.</td></tr><tr><th scope="row">Fotos ou documentos parecidos</th><td>Data de criação, placa, ambiente e reaproveitamento de imagem.</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt2 pd-largo" id="passo-a-passo">
+      <div class="pd-cab">
+      <h2 class="section-title">Como investigar um sinistro suspeito</h2>
+      </div>
+      <div class="pd-corpo">
+      <ol class="im-steps av-steps">
+        <li class="im-step"><h3>Separar o caso</h3><p class="text-body">Registre qual sinal levou à análise e congele os documentos recebidos.</p></li>
+        <li class="im-step"><h3>Reunir os envolvidos</h3><p class="text-body">Segurado, terceiros, testemunhas, veículos, oficinas, contas e beneficiários.</p></li>
+        <li class="im-step"><h3>Procurar repetições</h3><p class="text-body">Busque cada dado nos sinistros anteriores, não só o CPF.</p></li>
+        <li class="im-step"><h3>Montar a rede</h3><p class="text-body">Ligue os casos no gráfico e veja quem troca de papel.</p></li>
+        <li class="im-step"><h3>Verificar em campo</h3><p class="text-body">Vistoria, contato e consulta às fontes confirmam ou descartam a suspeita.</p></li>
+        <li class="im-step"><h3>Decidir e documentar</h3><p class="text-body">Registre fatos, fontes e conclusão. A negativa precisa de fundamento no contrato e na lei.</p></li>
+      </ol>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1" id="exemplo"><div class="two-column"><div><h2 class="section-title">Exemplo: dois sinistros sem relação aparente</h2><p class="text-body">No Sinistro 1, a Pessoa 1 é a segurada. No Sinistro 2, em outra cidade, ela aparece como terceira.</p><p class="text-body">Os dois veículos foram para a Oficina A. A Pessoa 2, testemunha do primeiro, recebe a indenização do segundo.</p><p class="text-body">Analisados em separado, os dois casos seriam pagos. No gráfico, a equipe vê que precisa examiná-los juntos.</p></div><figure class="im-fig"><svg class="im-model av-ex" viewBox="0 0 590 380" role="img" aria-label="Exemplo fictício: a Pessoa 1, a Pessoa 2 e a Oficina A aparecem nos sinistros 1 e 2 em papéis diferentes">
+<line x1="110" y1="170" x2="295" y2="55"/>
+<line x1="295" y1="55" x2="480" y2="170"/>
+<line x1="110" y1="170" x2="295" y2="170"/>
+<line x1="295" y1="170" x2="480" y2="170"/>
+<line x1="110" y1="170" x2="295" y2="290"/>
+<line x1="295" y1="290" x2="480" y2="170"/>
+<text class="im-el" x="202.5" y="106.5">segurada</text>
+<text class="im-el" x="387.5" y="106.5">terceira</text>
+<text class="im-el" x="202.5" y="164.0">reparo</text>
+<text class="im-el" x="387.5" y="164.0">reparo</text>
+<text class="im-el" x="202.5" y="224.0">testemunha</text>
+<text class="im-el" x="387.5" y="224.0">recebe</text>
+<g class="im-node av-hub"><circle cx="110" cy="170" r="22"/><text x="110" y="212">Sinistro 1</text></g>
+<g class="im-node av-hub"><circle cx="480" cy="170" r="22"/><text x="480" y="212">Sinistro 2</text></g>
+<g class="im-node"><circle cx="295" cy="55" r="22"/><text x="295" y="97">Pessoa 1</text></g>
+<g class="im-node"><circle cx="295" cy="170" r="22"/><text x="295" y="212">Oficina A</text></g>
+<g class="im-node"><circle cx="295" cy="290" r="22"/><text x="295" y="332">Pessoa 2</text></g>
+</svg><figcaption>Exemplo com dados fictícios.</figcaption></figure></div></section>
+
+    <section class="section-large section-block alt2 pd-largo" id="i2-analysts-notebook">
+      <div class="pd-cab">
+      <h2 class="section-title">i2 Analyst's Notebook contra fraude em seguros</h2>
+      <p class="section-sub">Software do i2 Group para o analista que investiga redes de sinistros. A SEEAI DATA é parceira oficial i2 no Brasil.</p>
+      </div>
+      <div class="pd-corpo">
+      <div class="grid-3">
+        <div class="card"><h3>Rede de sinistros</h3><p class="text-body">Liga segurados, terceiros, veículos e prestadores a partir de planilhas e bases conectadas.</p></div>
+        <div class="card"><h3>Papéis que se repetem</h3><p class="text-body">Busca e medidas de rede mostram quem aparece em vários casos.</p></div>
+        <div class="card"><h3>Apresentação do caso</h3><p class="text-body">Gráficos para o comitê e o jurídico, com versão que oculta dados pessoais.</p></div>
+      </div>
+      <p class="text-body av-more"><a href="i2-analysts-notebook.html" class="im-link">Conhecer o i2 Analyst's Notebook</a></p>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1 pd-largo" id="numeros">
+      <div class="pd-cab">
+      <h2 class="section-title">O tamanho do problema no Brasil</h2>
+      <p class="section-sub">Dados da CNseg, a confederação das seguradoras, sobre o primeiro semestre de 2025.</p>
+      </div>
+      <div class="pd-corpo">
+      <div class="grid-3">
+        <div class="card"><h3>15,1% sob suspeita</h3><p class="text-body">Dos cerca de R$ 22 bilhões em sinistros analisados, R$ 3,36 bilhões foram classificados como suspeitos.</p></div>
+        <div class="card"><h3>R$ 734 milhões comprovados</h3><p class="text-body">Foi o valor com fraude confirmada, 21,8% do total suspeito.</p></div>
+        <div class="card"><h3>Suspeito não é fraude</h3><p class="text-body">A maior parte dos casos suspeitos não teve fraude comprovada. Por isso a apuração precisa ser rápida e bem documentada.</p></div>
+      </div>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt2 pd-largo" id="seeai-explore">
+      <div class="pd-cab">
+      <h2 class="section-title">SEEAI EXPLORE contra fraude em seguros</h2>
+      <p class="section-sub">Plataforma brasileira de investigação da SEEAI DATA, para tratar o sinistro suspeito do dado ao relatório.</p>
+      </div>
+      <div class="pd-corpo">
+      <div class="grid-3">
+        <div class="card"><h3>Documentos e bases juntos</h3><p class="text-body">Importa planilhas, laudos e notas, lê texto de imagem (OCR) e se conecta às bases da organização.</p></div>
+        <div class="card"><h3>Rede e assistente</h3><p class="text-body">Gráfico em 2D e 3D e um assistente que responde a perguntas sobre o caso e indica a origem do dado.</p></div>
+        <div class="card"><h3>Caso auditável</h3><p class="text-body">Registro de quem fez o quê, arquivos com identificação SHA-256 e relatório para a decisão.</p></div>
+      </div>
+      <p class="text-body av-more"><a href="explore/" class="im-link">Conhecer o SEEAI EXPLORE</a></p>
+      </div>
+    </section>
+
+    <section class="section-large section-block alt1 pd-duas" id="perguntas">
+      <div class="pd-cab">
+      <h2 class="section-title">Perguntas frequentes</h2>
+      </div>
+      <div class="pd-corpo">
+      <div class="tr-faqs"><details class="tr-faq"><summary>Fraude em seguros é crime?</summary><p class="text-body">Sim. O Código Penal, no art. 171, § 2º, V, trata da fraude para receber indenização ou valor de seguro. Outras condutas, como uso de documento falso, têm artigos próprios.</p></details><details class="tr-faq"><summary>Como saber se um sinistro é fraude?</summary><p class="text-body">Nenhum indicador basta. Junte os sinais, compare com casos anteriores, confirme em campo e só então conclua, com as fontes registradas.</p></details><details class="tr-faq"><summary>Por que usar análise de vínculos se já existe pontuação de risco?</summary><p class="text-body">A pontuação avalia um sinistro por vez. A análise de vínculos mostra a relação entre vários, e é nela que aparecem os grupos organizados. Uma complementa a outra.</p></details><details class="tr-faq"><summary>A LGPD permite cruzar dados para prevenir fraude?</summary><p class="text-body">A lei prevê bases legais que podem se aplicar, como o legítimo interesse e, para dados sensíveis, a prevenção à fraude em situações específicas. A avaliação cabe ao encarregado de dados e ao jurídico.</p></details></div></div></section>
+
+    <section class="section-large section-block alt2 pd-duas" id="referencias">
+      <div class="pd-cab">
+      <h2 class="section-title">Referências</h2>
+      </div>
+      <div class="pd-corpo">
+      <ul class="list av-refs"><li>CNseg. Notícias do Seguro, 22/09/2026, com os dados de fraude do primeiro semestre de 2025. <a href="https://legismap.com.br/conteudos/artigos-e-noticias/cnseg-noticias-do-seguro-em-22-09-2026" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: CNseg. Notícias do Seguro, 22/09/2026, com os dados de fraude do primeiro semest">Acessar</a></li><li>Código Penal, art. 171, § 2º, V (fraude para recebimento de indenização ou valor de seguro). <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: Código Penal, art. 171, § 2º, V (fraude para recebimento de indenização ou valor">Acessar</a></li><li>Lei nº 13.709/2018, Lei Geral de Proteção de Dados Pessoais (LGPD). <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: Lei nº 13.709/2018, Lei Geral de Proteção de Dados Pessoais (LGPD).">Acessar</a></li><li>i2 Group. i2 Analyst's Notebook, página oficial do produto (em inglês). <a href="https://i2group.com/solutions/i2-analysts-notebook" class="im-link" rel="noopener" target="_blank" aria-label="Acessar: i2 Group. i2 Analyst&#x27;s Notebook, página oficial do produto (em inglês).">Acessar</a></li></ul></div></section>
+
+    <section class="section-large section-block alt3 pd-centro">
+      <h2 class="section-title">Veja uma rede de sinistros na tela</h2>
+      <p class="section-sub">Conte como sua equipe trabalha. A SEEAI DATA mostra a análise com um caso fictício de seguros.</p>
+      <div class="hero-actions">
+        <a href="/#contato" class="btn btn-primary">Falar com a SEEAI</a>
+        
+      </div>
+
+      <a class="cv" href="/vj/"><span class="cv-pilha"><span class="cv-verso"></span><span class="cv-frente"><img class="cv-foto" src="/img/cartao-valdir.webp" alt="" width="420" height="420" loading="lazy" decoding="async"><img class="cv-olho" src="/img/seeai-eye.png" alt="" width="720" height="463" loading="lazy" decoding="async"><span class="cv-quem"><b>Valdir Jacintho</b><span>Gerente Comercial</span><span>SEEAI DATA</span></span></span></span><span class="cv-diz"><b>Prefere falar direto?</b>WhatsApp, <span class="cv-j">e-mail,</span> LinkedIn e QR code em um só lugar. <u>Abrir cartão de visita</u></span></a></section>
+
+    <footer class="rodape">
+      <div class="rod-grade">
+        <div class="rod-marca">
+          <div class="hr-selo rod-seeai"><img src="img/seeai-logo-rodape.webp" alt="SEEAI" width="216" height="168" loading="lazy"><p>Inteligência investigativa<br>e Data Hub</p></div>
+          <div class="hr-selo"><img src="img/Logoi2_2024_invertifo.png" alt="i2" width="300" height="120" loading="lazy"><p><strong>Parceira oficial i2</strong> no Brasil</p></div>
+        </div>
+        <nav class="rod-home" aria-label="Página inicial"><h2>Página inicial</h2><ul><li><a href="/#quem-somos">Quem somos</a></li><li><a href="/#produtos-i2">Soluções i2</a></li><li><a href="/#servicos">Serviços</a></li><li><a href="/#data-hub">Data Hub</a></li><li><a href="/#treinamento">Treinamento</a></li><li><a href="/#atuacao">Atuação</a></li><li><a href="/#segmentos">Segmentos atendidos</a></li><li><a href="/#parceiros">Parceiros e Integrações</a></li><li><a href="/#canal">Canal no YouTube</a></li><li><a href="/#perguntas">Perguntas frequentes</a></li><li><a href="/#contato">Contato</a></li></ul></nav>
+        <nav aria-label="Soluções"><h2>Soluções</h2><a href="produtos-i2.html">Soluções i2</a><a href="datahub.html">SEEAI Data Hub</a><a href="explore/">SEEAI EXPLORE</a></nav>
+        <nav aria-label="Serviços"><h2>Serviços</h2><a href="implantacao-i2.html">Implantação i2</a><a href="consultoria-i2.html">Consultoria i2</a><a href="treinamento-i2.html">Treinamento i2</a></nav>
+        <nav aria-label="Guias"><h2>Guias</h2><a href="analise-de-vinculos.html">Análise de vínculos</a><a href="analise-de-vinculos-societarios.html">Vínculos societários</a><a href="tecnologias-de-investigacao.html">Tecnologias de investigação</a><a href="i2-analysts-notebook.html">i2 Analyst's Notebook</a><a href="inteligencia-seguranca-publica-governo.html">Segurança pública e governo</a><a href="fraude-em-seguros.html">Fraude em seguros</a><a href="fraudes-financeiras.html">Fraudes financeiras</a></nav>
+      </div>
+      <div class="rod-fim"><span>© <span id="year"></span> SEEAI</span><a href="politica-de-privacidade.html">Privacidade</a></div>
+    </footer>
+
+  </div>
+
+  <!-- WhatsApp flutuante -->
+  <a class="whatsapp-float"
+     href="https://wa.me/5511978596000"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Fale conosco no WhatsApp">
+    <span class="whatsapp-float__ring" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.14 6.44 2.14 11.9c0 1.74.46 3.44 1.34 4.95L2 22l5.26-1.38a9.86 9.86 0 004.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.77 14.29c-.24.67-1.18 1.28-1.63 1.35-.41.06-.93.09-1.5-.1-.35-.11-.8-.26-1.38-.51-2.43-1.05-4.02-3.48-4.14-3.65-.12-.17-.99-1.32-.99-2.52 0-1.2.63-1.79.85-2.03.22-.24.48-.3.64-.3h.46c.15 0 .35-.06.55.42.2.48.7 1.67.76 1.79.06.12.1.26.02.42-.08.17-.12.26-.24.4-.12.14-.25.31-.35.42-.12.12-.25.26-.1.51.15.26.66 1.1 1.42 1.78.98.88 1.81 1.15 2.07 1.28.26.12.41.11.57-.07.16-.18.65-.76.83-1.02.18-.26.35-.22.59-.13.24.09 1.5.71 1.76.84.26.13.43.2.49.31.06.11.06.65-.18 1.32z"/>
+    </svg>
+  </a>
+
+  <!-- SCRIPT: ano + animação + menu -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    /* ===== Canvas network ===== */
+    const canvas = document.getElementById("network-bg");
+    const ctx = canvas.getContext("2d");
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener("resize", resize);
+
+    let nodes = [];
+    const NODE_COUNT = 90;
+    const MAX_DISTANCE = 150;
+
+    function initNodes() {
+      nodes = [];
+      for (let i = 0; i < NODE_COUNT; i++) {
+        nodes.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          vx: (Math.random() - 0.5) * 0.6,
+          vy: (Math.random() - 0.5) * 0.6
+        });
+      }
+    }
+    initNodes();
+
+    function animate() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      ctx.fillStyle = "rgba(5, 13, 31, 1)";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      nodes.forEach(node => {
+        node.x += node.vx;
+        node.y += node.vy;
+
+        if (node.x < 0 || node.x > canvas.width) node.vx *= -1;
+        if (node.y < 0 || node.y > canvas.height) node.vy *= -1;
+
+        ctx.beginPath();
+        ctx.arc(node.x, node.y, 3, 0, Math.PI * 2);
+        ctx.fillStyle = "#1ea4ff";
+        ctx.fill();
+
+        if (Math.random() < 0.003) {
+          ctx.beginPath();
+          ctx.arc(node.x, node.y, 4, 0, Math.PI * 2);
+          ctx.fillStyle = "#e6323a";
+          ctx.fill();
+        }
+      });
+
+      for (let a = 0; a < NODE_COUNT; a++) {
+        for (let b = a + 1; b < NODE_COUNT; b++) {
+          const dx = nodes[a].x - nodes[b].x;
+          const dy = nodes[a].y - nodes[b].y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+
+          if (dist < MAX_DISTANCE) {
+            ctx.strokeStyle = "rgba(30, 164, 255," + (1 - dist / MAX_DISTANCE) + ")";
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(nodes[a].x, nodes[a].y);
+            ctx.lineTo(nodes[b].x, nodes[b].y);
+            ctx.stroke();
+          }
+        }
+      }
+
+      requestAnimationFrame(animate);
+    }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { ctx.fillStyle = "rgba(5, 13, 31, 1)"; ctx.fillRect(0, 0, canvas.width, canvas.height); } else { animate(); }
+
+    /* ===== Mobile nav (drawer) ===== */
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.querySelector(".nav-toggle");
+      const drawer = document.getElementById("mobile-nav");
+      const overlay = document.querySelector(".nav-overlay");
+      const closeBtn = document.querySelector(".nav-close");
+      const links = document.querySelectorAll(".nav-mobile-link, .nav-mobile-sublink");
+
+      if (!toggle || !drawer || !overlay || !closeBtn) return;
+
+      function openNav() {
+        root.classList.add("nav-open");
+        toggle.setAttribute("aria-expanded", "true");
+        drawer.setAttribute("aria-hidden", "false");
+        drawer.inert = false;
+        closeBtn.focus();
+        overlay.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeNav() {
+        var wasOpen = root.classList.contains("nav-open");
+        root.classList.remove("nav-open");
+        toggle.setAttribute("aria-expanded", "false");
+        drawer.setAttribute("aria-hidden", "true");
+        drawer.inert = true;
+        overlay.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        if (wasOpen) toggle.focus();
+      }
+
+      toggle.addEventListener("click", () => {
+        const isOpen = root.classList.contains("nav-open");
+        isOpen ? closeNav() : openNav();
+      });
+
+      closeBtn.addEventListener("click", closeNav);
+      overlay.addEventListener("click", closeNav);
+      links.forEach(a => a.addEventListener("click", closeNav));
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeNav();
+      });
+    })();
+  </script>
+
+<script>
+  (function () {
+    var banner = document.getElementById("cookie-banner");
+    if (!banner) return;
+    var consent = window.seeaiConsentGet();
+    if (consent) { banner.style.display = "none"; return; }
+    document.getElementById("cookie-accept").addEventListener("click", function () {
+      window.seeaiConsentSet("accepted");
+      banner.style.display = "none"; if (window.seeaiLoadGA) window.seeaiLoadGA();
+    });
+    document.getElementById("cookie-decline").addEventListener("click", function () {
+      window.seeaiConsentSet("declined");
+      banner.style.display = "none";
+    });
+  })();
+  </script>
+<script src="fx-site.js?v=20261225" defer></script>
+<script defer src="/festas.js?v=20261222c" data-estilo="cartao" data-sempre></script>
+</body>
+</html>
