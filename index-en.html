@@ -90,6 +90,7 @@ if(t==='reload'&&!document.wasDiscarded)limpa();
 if(t==='back_forward'||document.wasDiscarded)document.addEventListener('DOMContentLoaded',function(){var y=0;try{y=+sessionStorage.getItem(k)||0}catch(e){}if(y&&!location.hash)scrollTo({top:y,behavior:'instant'})});
 addEventListener('load',function(){setTimeout(function(){limpa();auto()},400)});addEventListener('hashchange',function(){setTimeout(limpa,0)});
 addEventListener('pagehide',function(){try{sessionStorage.setItem(k,Math.round(scrollY))}catch(e){}history.scrollRestoration='manual'});addEventListener('pageshow',function(e){if(e.persisted)auto()})})()</script>
+<link rel="stylesheet" href="/cartao.css?v=20261226a">
 </head>
 
 
@@ -396,6 +397,7 @@ addEventListener('pagehide',function(){try{sessionStorage.setItem(k,Math.round(s
           <li><a href="https://www.linkedin.com/company/seeai-data" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span>/company/seeai-data</a></li>
           <li><a href="https://www.youtube.com/@seeaidata" target="_blank" rel="noopener noreferrer"><span>YouTube</span>@seeaidata</a></li>
         </ul>
+        <a class="cv" href="/vj/" hreflang="pt-BR"><span class="cv-pilha"><span class="cv-verso"></span><span class="cv-frente"><img class="cv-foto" src="/img/cartao-valdir.webp" alt="" width="420" height="420" loading="lazy" decoding="async"><img class="cv-olho" src="/img/seeai-eye.png" alt="" width="720" height="463" loading="lazy" decoding="async"><span class="cv-quem"><b>Valdir Jacintho</b><span>Sales Manager</span><span>SEEAI DATA</span></span></span></span><span class="cv-diz"><b>Prefer to talk directly?</b>WhatsApp, <span class="cv-j">e-mail,</span> LinkedIn and QR code in one place. <u>Open business card</u></span></a>
       </div>
       <!-- FORMULÁRIO: serviço SEEAI na VPS (contato.seeaidata.com.br) com Turnstile -->
       <form class="contact-form" data-seeai-contato method="post" action="#">
