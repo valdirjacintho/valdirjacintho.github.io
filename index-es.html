@@ -90,7 +90,7 @@ if(t==='reload'&&!document.wasDiscarded)limpa();
 if(t==='back_forward'||document.wasDiscarded)document.addEventListener('DOMContentLoaded',function(){var y=0;try{y=+sessionStorage.getItem(k)||0}catch(e){}if(y&&!location.hash)scrollTo({top:y,behavior:'instant'})});
 addEventListener('load',function(){setTimeout(function(){limpa();auto()},400)});addEventListener('hashchange',function(){setTimeout(limpa,0)});
 addEventListener('pagehide',function(){try{sessionStorage.setItem(k,Math.round(scrollY))}catch(e){}history.scrollRestoration='manual'});addEventListener('pageshow',function(e){if(e.persisted)auto()})})()</script>
-<link rel="stylesheet" href="/cartao.css?v=20261226a">
+<link rel="stylesheet" href="/cartao.css?v=20261226b">
 </head>
 
 

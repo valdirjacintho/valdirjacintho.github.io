@@ -19,3 +19,6 @@
 .cv-foto{position:absolute;right:-13px;top:0;height:100%;width:auto;aspect-ratio:1;-webkit-mask-image:linear-gradient(90deg,transparent 2%,#000 34%);mask-image:linear-gradient(90deg,transparent 2%,#000 34%)}
 .cv-quem{text-shadow:0 1px 8px #0b1d38}
 .cv-j{white-space:nowrap}
+.pd-centro>.cv{margin:2.6rem auto 0}
+.sp-fim>.cv{margin-top:2.2rem}
+@media(max-width:640px){.pd-centro>.cv{margin-inline:0}}
