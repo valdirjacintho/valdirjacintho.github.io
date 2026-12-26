@@ -54,8 +54,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
 <link rel="stylesheet" href="/style.css?v=20261223">
 <link rel="stylesheet" href="/explore/landing-b.css?v=7">
-<link rel="stylesheet" href="/explore/anatomia.css?v=20261226b">
-<link rel="stylesheet" href="/explore/padrao.css?v=20261226b">
+<link rel="stylesheet" href="/explore/anatomia.css?v=20261226c">
+<link rel="stylesheet" href="/explore/padrao.css?v=20261226c">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -138,7 +138,7 @@
       <article class="an-ch alto" id="peca-todas" data-n="Todas as peças"><div>
         <h3>Da fonte à prova, peça por peça</h3>
         <p>Os dados chegam dispersos, passam por cada peça e saem em foco, como prova. Escolha uma peça pelo nome ou clique nela na figura.</p>
-        <ul class="an-pecas"><li><button type="button" data-p="con" data-ir="con">Conectores</button></li><li><button type="button" data-p="int" data-ir="int">Integração</button></li><li><button type="button" data-p="imp" data-ir="imp">Importação</button></li><li><button type="button" data-p="geo" data-ir="geo">Mapa e GEO</button></li><li><button type="button" data-p="tel" data-ir="tel">Telefonia e ERBs</button></li><li><button type="button" data-p="db" data-ir="db">Banco de dados e modelos</button></li><li><button type="button" data-p="nuc" data-ir="nuc">Núcleo de análise</button></li><li><button type="button" data-p="ia" data-ir="ia">Assistente de IA</button></li><li><button type="button" data-p="cas" data-ir="cas">Casos</button></li><li><button type="button" data-p="rel" data-ir="rel">Relatórios e exportação</button></li><li><button type="button" data-p="cus" data-ir="cus">Custódia de evidências</button></li><li><button type="button" data-p="mcp" data-ir="mcp">MCP: IA nas duas vias</button></li><li><button type="button" data-p="seg" data-ir="seg">Segurança</button></li></ul></div></article>
+        <ul class="an-pecas"><li><button type="button" data-p="con" data-ir="con">Conectores</button></li><li><button type="button" data-p="int" data-ir="int">Integração</button></li><li><button type="button" data-p="imp" data-ir="imp">Importação</button></li><li><button type="button" data-p="geo" data-ir="geo">Mapa e GEO</button></li><li><button type="button" data-p="tel" data-ir="tel">Telefonia e ERBs</button></li><li><button type="button" data-p="db" data-ir="db">Banco de dados e modelos</button></li><li><button type="button" data-p="nuc" data-ir="nuc">Núcleo de análise</button></li><li><button type="button" data-p="ia" data-ir="ia">Assistente de IA</button></li><li><button type="button" data-p="mcp" data-ir="mcp">MCP: IA nas duas vias</button></li><li><button type="button" data-p="cas" data-ir="cas">Casos</button></li><li><button type="button" data-p="rel" data-ir="rel">Relatórios e exportação</button></li><li><button type="button" data-p="cus" data-ir="cus">Custódia de evidências</button></li><li><button type="button" data-p="seg" data-ir="seg">Segurança</button></li></ul></div></article>
       <article class="an-ch" id="peca-con" data-m="con" data-n="Conectores"><div>
         <h3>Conectores e pesquisa</h3>
         <p class="an-abre">Por aqui entram as bases e as fontes externas, sem sair da investigação.</p>
@@ -184,6 +184,11 @@
         <p class="an-abre">Você pergunta em português, ele analisa e mostra no gráfico.</p>
         <ul class="an-itens"><li>Perguntas em linguagem natural, conferidas nos painéis</li><li>Panorama, sugestões do próximo passo e avisos do que mudou</li><li>Conversa por voz e busca por sentido</li><li>Compara de dois a cinco gráficos e copia o que têm em comum</li></ul>
         <p class="an-acao"><a class="an-bt" href="/explore/assistente/">Abrir Assistente SEEAI</a><button type="button" class="an-ver">Ver em vídeo</button></p></div></article>
+      <article class="an-ch" id="peca-mcp" data-m="mcp" data-n="MCP: IA nas duas vias"><div>
+        <h3>MCP: IA nas duas vias</h3>
+        <p class="an-abre">O Explore conversa com as IAs da sua organização, e só com o que você liberar.</p>
+        <ul class="an-itens"><li>Padrão aberto MCP (Model Context Protocol)</li><li><b>Via 1:</b> a IA da organização consulta o Explore (chave pessoal, só leitura)</li><li><b>Via 2:</b> o Explore consulta IAs e serviços da organização</li><li>Tudo começa desligado; o administrador escolhe fontes e o que pode sair</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/mcp/">Abrir MCP</a></p></div></article>
       <article class="an-ch" id="peca-cas" data-m="cas" data-n="Casos" data-video="/video/youtube/serie/serie-10.mp4" data-ini="4"><div>
         <h3>Casos</h3>
         <p class="an-abre">Cada investigação tem a sua pasta, a sua equipe e o seu histórico.</p>
@@ -199,11 +204,6 @@
         <p class="an-abre">Prova que o arquivo é o mesmo que foi recebido.</p>
         <ul class="an-itens"><li>Hash SHA-256 de cada arquivo guardado</li><li>Diário de eventos que não aceita alteração nem exclusão</li><li>Termo, pacote com originais e verificador próprio</li><li>Prazo de retenção, com descarte bloqueado até a data</li></ul>
         <p class="an-acao"><a class="an-bt" href="/explore/custodia/">Abrir Custódia</a><button type="button" class="an-ver">Ver em vídeo</button></p></div></article>
-      <article class="an-ch" id="peca-mcp" data-m="mcp" data-n="MCP: IA nas duas vias"><div>
-        <h3>MCP: IA nas duas vias</h3>
-        <p class="an-abre">O Explore conversa com as IAs da sua organização, e só com o que você liberar.</p>
-        <ul class="an-itens"><li>Padrão aberto MCP (Model Context Protocol)</li><li><b>Via 1:</b> a IA da organização consulta o Explore (chave pessoal, só leitura)</li><li><b>Via 2:</b> o Explore consulta IAs e serviços da organização</li><li>Tudo começa desligado; o administrador escolhe fontes e o que pode sair</li></ul>
-        <p class="an-acao"><a class="an-bt" href="/explore/mcp/">Abrir MCP</a></p></div></article>
       <article class="an-ch" id="peca-seg" data-m="seg" data-n="Segurança" data-foto="/explore/img/20261204/10-auditoria-por-evento.png"><div>
         <h3>Segurança em todas as camadas</h3>
         <p class="an-abre">Permissões, auditoria e LGPD em volta de tudo.</p>
@@ -215,7 +215,7 @@
         <p class="an-acao"><a class="an-bt" href="/explore/para-quem/">Para quem é e onde se aplica</a></p></div></article>
     </div>
   </div>
-  <nav class="an-trilha" aria-label="Peças do SEEAI EXPLORE"><div><a href="#por-dentro"><span>Montado</span></a><a href="#por-dentro"><span>Desmontado</span></a><a href="#por-dentro"><span>Conectores</span></a><a href="#por-dentro"><span>Integração</span></a><a href="#por-dentro"><span>Importação</span></a><a href="#por-dentro"><span>Mapa e GEO</span></a><a href="#por-dentro"><span>Telefonia e ERBs</span></a><a href="#por-dentro"><span>Banco de dados e modelos</span></a><a href="#por-dentro"><span>Núcleo de análise</span></a><a href="#por-dentro"><span>O que o núcleo revela</span></a><a href="#por-dentro"><span>Assistente de IA</span></a><a href="#por-dentro"><span>Casos</span></a><a href="#por-dentro"><span>Relatórios e exportação</span></a><a href="#por-dentro"><span>Custódia de evidências</span></a><a href="#por-dentro"><span>MCP: IA nas duas vias</span></a><a href="#por-dentro"><span>Segurança</span></a><a href="#por-dentro"><span>Montado de volta</span></a></div></nav>
+  <nav class="an-trilha" aria-label="Peças do SEEAI EXPLORE"><div><a href="#por-dentro"><span>Montado</span></a><a href="#por-dentro"><span>Desmontado</span></a><a href="#por-dentro"><span>Conectores</span></a><a href="#por-dentro"><span>Integração</span></a><a href="#por-dentro"><span>Importação</span></a><a href="#por-dentro"><span>Mapa e GEO</span></a><a href="#por-dentro"><span>Telefonia e ERBs</span></a><a href="#por-dentro"><span>Banco de dados e modelos</span></a><a href="#por-dentro"><span>Núcleo de análise</span></a><a href="#por-dentro"><span>O que o núcleo revela</span></a><a href="#por-dentro"><span>Assistente de IA</span></a><a href="#por-dentro"><span>MCP: IA nas duas vias</span></a><a href="#por-dentro"><span>Casos</span></a><a href="#por-dentro"><span>Relatórios e exportação</span></a><a href="#por-dentro"><span>Custódia de evidências</span></a><a href="#por-dentro"><span>Segurança</span></a><a href="#por-dentro"><span>Montado de volta</span></a></div></nav>
 </section>
 <script>window.HL_LABEL=window.HL_LABEL||{};
 window.HL_LABEL.olho=function(v){ return v==='foco'?'em foco':v==='olhar'?'procurando':''; };
@@ -823,4 +823,4 @@ window.HL_LABEL.documento=function(v){ return v==='rest'?'':v.replace('p. ','pá
 <script src="/explore/hairline/figuras.js?v=1" defer></script>
 
 
-<script defer src="/festas.js?v=20261222c" data-estilo="cartao" data-espera="20" data-sempre></script><script src="/contato.js?v=2" defer></script><script defer src="/explore/anatomia.js?v=20261226b"></script></body></html>
+<script defer src="/festas.js?v=20261222c" data-estilo="cartao" data-espera="20" data-sempre></script><script src="/contato.js?v=2" defer></script><script defer src="/explore/anatomia.js?v=20261226c"></script></body></html>
