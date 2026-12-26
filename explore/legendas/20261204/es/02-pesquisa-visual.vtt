@@ -1,0 +1,21 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:09.297
+Vamos a localizar personas vinculadas a una dirección en São Paulo. En
+Búsqueda visual, agregue Persona y Dirección al patrón.
+
+00:00:09.517 --> 00:00:17.297
+Una los dos tipos con Cualquier vínculo. En la dirección, agregue la
+condición Ciudad contiene São Paulo.
+
+00:00:17.517 --> 00:00:25.713
+El propio panel describe el patrón en palabras. Verifique los tipos, el
+vínculo y la ciudad antes de buscar.
+
+00:00:25.933 --> 00:00:34.588
+En esta base de demostración, la búsqueda encontró dos ocurrencias. Cada
+una muestra la persona y la dirección correspondiente.
+
+00:00:34.808 --> 00:00:43.588
+Marque una ocurrencia y haga clic en Trazar. El gráfico recibe solo las
+dos entidades y el vínculo del par elegido.

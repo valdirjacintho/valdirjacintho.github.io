@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:08.880
+Este teléfono aparece en una ficha de registro digitalizada. ¿Cómo
+verificar el origen de una llamada de cuarenta y dos segundos?
+
+00:00:09.100 --> 00:00:18.922
+Abra Documentos en el Estudio de Importación. En este ejemplo, la carpeta
+Horizonte reúne una ficha en PDF y una planilla de llamadas.
+
+00:00:19.142 --> 00:00:27.922
+Al elegir la carpeta, Explore también lee las subcarpetas. Los dos
+archivos aparecen en el mismo lote.
+
+00:00:28.142 --> 00:00:37.922
+El lote propone cinco entidades y cinco vínculos. La planilla fue
+reconocida como registro de llamadas y contiene tres llamadas.
+
+00:00:38.142 --> 00:00:46.922
+La ficha es un PDF digitalizado. El reconocimiento de texto en portugués
+encontró el teléfono en la segunda página.
+
+00:00:47.142 --> 00:00:56.922
+Después de verificar la vista previa, confirme la importación. Los
+documentos y los teléfonos pasan a formar parte del mismo gráfico.
+
+00:00:57.142 --> 00:01:06.922
+Al seleccionar el teléfono, abra Origen de los datos en Detalles. La
+referencia identifica la ficha, la página y el método de lectura.
+
+00:01:07.142 --> 00:01:16.922
+Ahora seleccione la llamada de cuarenta y dos segundos. El vínculo apunta
+a la fila dos del archivo de telefonía.
+
+00:01:17.142 --> 00:01:26.922
+En la fila dos de Chamadas Horizonte, verifique los dos números y la
+duración. Así usted puede volver del gráfico al registro original.

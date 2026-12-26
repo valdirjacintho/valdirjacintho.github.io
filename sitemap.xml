@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://seeaidata.com.br/</loc>
     <lastmod>2026-12-25</lastmod>
@@ -8,9 +8,543 @@
   </url>
   <url>
     <loc>https://seeaidata.com.br/explore/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.9</priority>
-    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/conectores/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/conectores/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/connectors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/conectores/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/conectores/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/importacao/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/importacao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/import/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/importacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/importacao/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/mapa-e-geo/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/mapa-e-geo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/map-and-geo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/mapa-y-geo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/mapa-e-geo/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/telefonia-e-erbs/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/telefonia-e-erbs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/phone-records/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/telefonia-y-antenas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/telefonia-e-erbs/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/banco-de-dados/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/banco-de-dados/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/database/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/base-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/banco-de-dados/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/nucleo-de-analise/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/nucleo-de-analise/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/analysis-core/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/nucleo-de-analisis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/nucleo-de-analise/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/assistente/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/assistente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/assistant/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/asistente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/assistente/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/casos/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/casos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/cases/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/casos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/casos/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/relatorios/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/relatorios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/reports/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/informes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/relatorios/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/custodia/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/custodia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/custody/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/custodia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/custodia/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/mcp/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/mcp/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/seguranca/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/seguranca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/security/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/seguridad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/seguranca/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/tres-olhares/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/tres-olhares/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/overview/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/tres-miradas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/tres-olhares/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/para-quem/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/para-quem/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/who-it-is-for/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/para-quien/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/para-quem/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/lgpd/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/lgpd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/lgpd/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/lgpd/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/lgpd/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/cadeia-de-custodia/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/cadeia-de-custodia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/digital-chain-of-custody/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/cadena-de-custodia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/cadeia-de-custodia/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/auditoria-e-logs/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/auditoria-e-logs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/audit-and-logs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/auditoria-y-logs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/auditoria-e-logs/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/extracao-de-dados/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/extracao-de-dados/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/data-extraction/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/extraccion-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/extracao-de-dados/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/ia-investigativa/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/ia-investigativa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/investigative-ai/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/ia-investigativa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/ia-investigativa/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/connectors/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/conectores/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/connectors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/conectores/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/conectores/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/import/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/importacao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/import/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/importacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/importacao/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/map-and-geo/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/mapa-e-geo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/map-and-geo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/mapa-y-geo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/mapa-e-geo/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/phone-records/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/telefonia-e-erbs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/phone-records/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/telefonia-y-antenas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/telefonia-e-erbs/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/database/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/banco-de-dados/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/database/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/base-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/banco-de-dados/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/analysis-core/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/nucleo-de-analise/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/analysis-core/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/nucleo-de-analisis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/nucleo-de-analise/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/assistant/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/assistente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/assistant/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/asistente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/assistente/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/cases/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/casos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/cases/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/casos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/casos/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/reports/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/relatorios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/reports/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/informes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/relatorios/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/custody/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/custodia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/custody/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/custodia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/custodia/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/mcp/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/mcp/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/security/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/seguranca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/security/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/seguridad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/seguranca/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/overview/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/tres-olhares/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/overview/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/tres-miradas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/tres-olhares/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/who-it-is-for/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/para-quem/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/who-it-is-for/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/para-quien/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/para-quem/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/lgpd/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/lgpd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/lgpd/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/lgpd/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/lgpd/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/digital-chain-of-custody/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/cadeia-de-custodia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/digital-chain-of-custody/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/cadena-de-custodia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/cadeia-de-custodia/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/audit-and-logs/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/auditoria-e-logs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/audit-and-logs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/auditoria-y-logs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/auditoria-e-logs/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/data-extraction/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/extracao-de-dados/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/data-extraction/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/extraccion-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/extracao-de-dados/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/en/investigative-ai/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/ia-investigativa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/investigative-ai/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/ia-investigativa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/ia-investigativa/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/conectores/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/conectores/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/connectors/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/conectores/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/conectores/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/importacion/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/importacao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/import/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/importacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/importacao/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/mapa-y-geo/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/mapa-e-geo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/map-and-geo/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/mapa-y-geo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/mapa-e-geo/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/telefonia-y-antenas/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/telefonia-e-erbs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/phone-records/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/telefonia-y-antenas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/telefonia-e-erbs/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/base-de-datos/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/banco-de-dados/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/database/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/base-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/banco-de-dados/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/nucleo-de-analisis/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/nucleo-de-analise/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/analysis-core/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/nucleo-de-analisis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/nucleo-de-analise/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/asistente/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/assistente/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/assistant/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/asistente/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/assistente/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/casos/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/casos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/cases/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/casos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/casos/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/informes/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/relatorios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/reports/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/informes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/relatorios/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/custodia/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/custodia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/custody/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/custodia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/custodia/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/mcp/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/mcp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/mcp/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/seguridad/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/seguranca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/security/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/seguridad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/seguranca/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/tres-miradas/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/tres-olhares/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/overview/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/tres-miradas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/tres-olhares/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/para-quien/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/para-quem/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/who-it-is-for/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/para-quien/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/para-quem/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/lgpd/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/lgpd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/lgpd/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/lgpd/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/lgpd/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/cadena-de-custodia/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/cadeia-de-custodia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/digital-chain-of-custody/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/cadena-de-custodia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/cadeia-de-custodia/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/auditoria-y-logs/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/auditoria-e-logs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/audit-and-logs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/auditoria-y-logs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/auditoria-e-logs/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/extraccion-de-datos/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/extracao-de-dados/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/data-extraction/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/extraccion-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/extracao-de-dados/"/>
+  </url>
+  <url>
+    <loc>https://seeaidata.com.br/explore/es/ia-investigativa/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/ia-investigativa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/investigative-ai/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/ia-investigativa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/ia-investigativa/"/>
   </url>
   <url>
     <loc>https://seeaidata.com.br/consultoria-i2.html</loc>
@@ -94,31 +628,6 @@
     <lastmod>2026-12-13</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://seeaidata.com.br/explore/cadeia-de-custodia/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://seeaidata.com.br/explore/lgpd/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://seeaidata.com.br/explore/auditoria-e-logs/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://seeaidata.com.br/explore/extracao-de-dados/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://seeaidata.com.br/explore/ia-investigativa/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://seeaidata.com.br/politica-de-privacidade.html</loc>

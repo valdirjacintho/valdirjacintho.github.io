@@ -1,0 +1,21 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:09.297
+Let's find people linked to an address in São Paulo. In Visual search,
+add Person and Address to the pattern.
+
+00:00:09.517 --> 00:00:17.297
+Connect the two types with Any link. On the address, add the condition
+City contains São Paulo.
+
+00:00:17.517 --> 00:00:25.713
+The panel itself describes the pattern in words. Check the types, the
+link and the city before searching.
+
+00:00:25.933 --> 00:00:34.588
+In this demo database, the search found two matches. Each one shows the
+person and the corresponding address.
+
+00:00:34.808 --> 00:00:43.588
+Select a match and click Plot. The graph receives only the two entities
+and the link of the chosen pair.

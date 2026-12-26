@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestão de casos investigativos | SEEAI EXPLORE</title>
+<meta name="description" content="Cada investigação com a sua pasta, equipe, evidências, atividades e histórico. Um analista por vez, com pedido de liberação.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#050d1f">
+<link rel="canonical" href="https://seeaidata.com.br/explore/casos/">
+<link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/casos/">
+<link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/cases/">
+<link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/casos/">
+<link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/casos/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gestão de casos investigativos | SEEAI EXPLORE">
+<meta property="og:description" content="Cada investigação com a sua pasta, equipe, evidências, atividades e histórico. Um analista por vez, com pedido de liberação.">
+<meta property="og:url" content="https://seeaidata.com.br/explore/casos/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="SEEAI">
+<meta property="og:image" content="https://seeaidata.com.br/explore/img/og-explore.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gestão de casos investigativos | SEEAI EXPLORE">
+<meta name="twitter:description" content="Cada investigação com a sua pasta, equipe, evidências, atividades e histórico. Um analista por vez, com pedido de liberação.">
+<meta name="twitter:image" content="https://seeaidata.com.br/explore/img/og-explore.jpg">
+<!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
+  <script>
+    window.seeaiConsentGet = function () {
+      var v = null; try { v = localStorage.getItem('cookieConsent'); } catch (e) {}
+      if (!v) { var m = document.cookie.match(/(?:^|; )cookieConsent=([^;]+)/); if (m) v = decodeURIComponent(m[1]); }
+      return v;
+    };
+    window.seeaiConsentSet = function (v) {
+      try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+      try { document.cookie = 'cookieConsent=' + encodeURIComponent(v) + '; max-age=31536000; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : ''); } catch (e) {}
+    };
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    if (window.seeaiConsentGet() === 'accepted') window.seeaiLoadGA();
+  </script>
+<link rel="stylesheet" href="/explore/landing-a.css?v=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="/style.css?v=20261223">
+<link rel="stylesheet" href="/explore/landing-b.css?v=7">
+<link rel="stylesheet" href="/explore/anatomia.css?v=20261225">
+<link rel="stylesheet" href="/explore/padrao.css?v=20261225">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<script defer src="/analytics.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://seeaidata.com.br/explore/casos/", "url": "https://seeaidata.com.br/explore/casos/", "name": "Gestão de casos investigativos | SEEAI EXPLORE", "description": "Cada investigação com a sua pasta, equipe, evidências, atividades e histórico. Um analista por vez, com pedido de liberação.", "inLanguage": "pt-BR", "isPartOf": {"@type": "WebSite", "name": "SEEAI", "url": "https://seeaidata.com.br/"}, "about": {"@id": "https://seeaidata.com.br/explore/#software", "@type": "SoftwareApplication", "name": "SEEAI EXPLORE", "url": "https://seeaidata.com.br/explore/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SEEAI", "item": "https://seeaidata.com.br/"}, {"@type": "ListItem", "position": 2, "name": "SEEAI EXPLORE", "item": "https://seeaidata.com.br/explore/"}, {"@type": "ListItem", "position": 3, "name": "Casos", "item": "https://seeaidata.com.br/explore/casos/"}]}]}</script>
+</head>
+<body class="pg-sub pg-casos">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="content-wrapper">
+
+    <!-- HEADER — logo + acesso à aplicação -->
+    <header>
+      <div class="nav-inner">
+        <a href="/explore/" class="brand" aria-label="SEEAI EXPLORE, página principal">
+          <img width="1024" height="1024" src="/img/seeai-logo.png" alt="Logotipo SEEAI" class="logo-small" />
+          <span class="brand-name">SEEAI <b>EXPLORE</b></span>
+        </a>
+
+        <a class="hd-volta" href="/explore/#peca-cas">← Voltar à visão geral</a><div class="ex-header-actions"><a class="ex-header-resource" role="button" aria-expanded="false" aria-controls="ex-resource-menu" href="#ex-resource-menu" aria-label="Explorar todas as funcionalidades"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Recursos</span></a>
+        <a class="explore-cta"
+           href="https://explore.seeaidata.com.br"
+           target="_blank" rel="noopener noreferrer">
+          Acessar SEEAI EXPLORE
+          <span class="explore-cta__arrow" aria-hidden="true">→</span>
+        </a>
+        <div class="lg-sel lang" role="group" aria-label="Idioma"><span aria-current="true" lang="pt-BR">PT</span><a href="/explore/en/cases/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/explore/es/casos/" hreflang="es" lang="es" aria-label="Español">ES</a></div></div>
+      </div>
+    </header><div class="rec-p" id="ex-resource-menu" hidden><div class="lg-lin lg-cel lang" role="group" aria-label="Idioma"><span aria-current="true" lang="pt-BR">Português</span><a href="/explore/en/cases/" hreflang="en" lang="en">English</a><a href="/explore/es/casos/" hreflang="es" lang="es">Español</a></div><div class="rec-c"><p class="rec-t">Todos os recursos</p><button type="button" class="rec-x" aria-label="Fechar recursos">Fechar</button></div><nav class="ex-resource-grid" aria-label="Todas as funcionalidades do SEEAI EXPLORE">
+<a class="menu-demo" href="/explore/#peca-todas">O SEEAI EXPLORE por dentro, peça por peça</a>
+<a class="menu-demo" href="/explore/tres-olhares/#demo">Assistir à demonstração · 4min43s</a>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3v.5"/></svg>Conhecer o SEEAI EXPLORE</p><ul><li><a href="/explore/tres-olhares/#vitrine">O SEEAI EXPLORE em ação</a></li><li><a href="/explore/tres-olhares/#pilares">Os seis movimentos</a></li><li><a href="/explore/para-quem/#dor">O problema que resolve</a></li><li><a href="/explore/para-quem/#para-quem">Para quem é</a></li><li><a href="/explore/para-quem/#aplicacoes">Onde aplicar</a></li><li><a href="/explore/para-quem/#fluxo">Da visão geral à evidência</a></li><li><a href="/explore/#ciclo-do-caso">Ciclo do caso</a></li><li><a href="/explore/#perguntas">Perguntas frequentes</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h8l4 4v14H7zM15 3v5h4M3 7v14M10 12h6m-6 4h6"/></svg>Importar e conectar</p><ul><li><a href="/explore/importacao/#importacao-documentos">Documentos, imagens e pastas</a></li><li><a href="/explore/importacao/#importar-excel">Importação de Excel</a></li><li><a href="/explore/importacao/#importacao-ocr">OCR e página de origem</a></li><li><a href="/explore/importacao/#importacao-telefonia">Telefonia, SITTEL e RIF</a></li><li><a href="/explore/importacao/#importacao-capturas">Origem de entidades e vínculos</a></li><li><a href="/explore/conectores/#conectores">Conectores e fontes externas</a></li><li><a href="/explore/conectores/#enriquecimento">Conectores e enriquecimento</a></li><li><a href="/explore/conectores/#estudio-integracao">Estúdio de integração</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="m7.5 6 8-1M6 8l5 8m6-9-4 9"/></svg>Explorar e encontrar</p><ul><li><a href="/explore/nucleo-de-analise/#grafos-2d-3d">Análise de vínculos em 2D e 3D</a></li><li><a href="/explore/nucleo-de-analise/#nv-layouts-detalhe">Layouts do gráfico</a></li><li><a href="/explore/nucleo-de-analise/#ver-como-cartoes">Ver como cartões</a></li><li><a href="/explore/banco-de-dados/#pesquisa-visual">Pesquisa visual no banco</a></li><li><a href="/explore/nucleo-de-analise/#nv-formas">Outras formas de ler a rede</a></li><li><a href="/explore/nucleo-de-analise/#nv-gavetas">Painéis em gaveta</a></li><li><a href="/explore/nucleo-de-analise/#nv-expansao">Expansão suave e dinâmica</a></li><li><a href="/explore/assistente/#nv-comparar">Comparar gráficos</a></li><li><a href="/explore/banco-de-dados/#busca-rapida">Busca rápida por qualquer dado</a></li><li><a href="/explore/conectores/#coincidencias">Coincidências no diagrama e no banco</a></li><li><a href="/explore/nucleo-de-analise/#comunidades-caminhos">Comunidades e caminhos</a></li><li><a href="/explore/nucleo-de-analise/#face-expand">Expansão por semelhança facial</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 3v17h17M8 15v-4m5 4V6m5 9V9"/></svg>Analisar relações e padrões</p><ul><li><a href="/explore/nucleo-de-analise/#analise-redes">Redes sociais, centralidade e conexões</a></li><li><a href="/explore/nucleo-de-analise/#nv-analise">Vínculos prováveis e score de risco</a></li><li><a href="/explore/telefonia-e-erbs/#nv-telefonia">Ligações e ERBs no mapa</a></li><li><a href="/explore/nucleo-de-analise/#fluxos-financeiros">Fluxos e padrões financeiros</a></li><li><a href="/explore/nucleo-de-analise/#criptoanalise">Criptoanálise: seguir o dinheiro</a></li><li><a href="/explore/mapa-e-geo/#mapas-linha-tempo">Mapas e linha do tempo</a></li><li><a href="/explore/mapa-e-geo/#nv-tempo-lugar-detalhe">Tempo e lugar</a></li><li><a href="/explore/mapa-e-geo/#nv-mapa">Mapa ampliado</a></li><li><a href="/explore/nucleo-de-analise/#dashboard">Dashboard analítico</a></li><li><a href="/explore/assistente/#ia">Assistente SEEAI no chat</a></li><li><a href="/explore/nucleo-de-analise/#formatacao-condicional">Formatação condicional</a></li><li><a href="/explore/nucleo-de-analise/#nv-galeria">Mais telas da análise</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h7l2-3h7a2 2 0 0 1 2 2v14H3zM3 10h18"/></svg>Organizar a investigação</p><ul><li><a href="#casos-investigativos">Casos e evidências</a></li><li><a href="#nv-caso-vez">Um analista por vez no caso</a></li><li><a href="/explore/custodia/#nv-custodia-detalhe">Cadeia de custódia</a></li><li><a href="/explore/custodia/#nv-custodia-avancada">Custódia avançada</a></li><li><a href="/explore/nucleo-de-analise/#notas-hipoteses">Notas e hipóteses</a></li><li><a href="/explore/nucleo-de-analise/#monitoramento-alertas">Monitoramento e alertas</a></li><li><a href="#nv-sino">Alertas concentrados no sino</a></li><li><a href="/explore/banco-de-dados/#banco-integrado">Banco de dados integrado</a></li><li><a href="/explore/banco-de-dados/#permissoes-dados">Acesso por grupos e schemas</a></li><li><a href="/explore/nucleo-de-analise/#fidelidade-evidencia">Fidelidade entre análise e evidência</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-3m-6 7 6 3"/></svg>Exportar e compartilhar</p><ul><li><a href="/explore/relatorios/#exportar-html">Gráfico HTML navegável</a></li><li><a href="/explore/relatorios/#exportar-pdf">Exportação em PDF</a></li><li><a href="/explore/relatorios/#exportar-excel">Prévia e exportação em Excel</a></li><li><a href="/explore/relatorios/#integracao-bi">Integração com BI</a></li><li><a href="/explore/relatorios/#relatorio-investigativo">Relatório Investigativo</a></li><li><a href="/explore/relatorios/#nv-relatorios">Relatórios ampliados</a></li><li><a href="/explore/relatorios/#nv-compartilhar">Compartilhar por link</a></li><li><a href="/explore/relatorios/#fichas-investigativas">Fichas de pessoa física e jurídica</a></li><li><a href="/explore/relatorios/#relatorio-protegido">Relatórios com dados protegidos</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5zM6 12v6c4 3 8 3 12 0v-6M22 9v8"/></svg>Aprender e administrar</p><ul><li><a href="/explore/#treinamento">Tour guiado e curso de 18 aulas</a></li><li><a href="/explore/seguranca/#auditoria-midia">Auditoria administrativa</a></li><li><a href="/explore/lgpd/">LGPD: registro do tratamento</a></li><li><a href="/explore/seguranca/#seguranca">Segurança e controle de acesso</a></li><li><a href="/explore/seguranca/#nv-ldap">Login corporativo: AD/LDAP e SSO</a></li><li><a href="/explore/seguranca/#acesso-contexto">Acesso por contexto</a></li><li><a href="/explore/seguranca/#auditoria-assinada">Auditoria assinada</a></li><li><a href="/explore/seguranca/#siem">Envio ao SIEM</a></li></ul></div>
+</nav></div><main id="conteudo"><section class="sp-topo"><div class="sp-tx"><a class="tx-volta" href="/explore/#peca-cas">← Voltar à visão geral</a><h1>Casos</h1><p>Cada investigação tem a sua pasta, a sua equipe e o seu histórico.</p></div><div class="peca" data-peca="cas" tabindex="0" role="img" aria-label="Figura em 3D do SEEAI EXPLORE. Arraste para girar."><canvas></canvas></div></section><div class="sp-corpo"><script>window.HL_LABEL=window.HL_LABEL||{};
+window.HL_LABEL.olho=function(v){ return v==='foco'?'em foco':v==='olhar'?'procurando':''; };
+
+window.HL_LABEL.documento=function(v){ return v==='rest'?'':v.replace('p. ','página '); };
+</script><section class="pc-faz"><h2>O que esta peça faz</h2><ul><li>Triagem, equipe, comentários, evidências e atividades</li><li>Gráfico de qualquer dia anterior, só para consulta</li><li>Relatório de alvos</li><li>Gravar, restaurar e fechar com histórico</li><li>Uma pessoa por vez no caso, com pedido de liberação</li></ul></section><section data-tab="Casos investigativos" class="section-block alt1" id="casos-investigativos">
+      <div class="section-large">
+        <span class="section-label">O diferencial</span>
+        <h2 class="section-title">Da análise ao caso investigativo</h2>
+        <p class="section-sub">
+          Uma investigação não termina quando uma conexão é encontrada. Em vez de análises isoladas,
+          o SEEAI EXPLORE transforma descobertas em uma investigação persistente e contextualizada.
+        </p>
+
+        <div class="cases-hero">
+          <div class="cases-hero-text">
+            <h3>O Caso é o espaço onde a investigação vive</h3>
+            <p>
+              O SEEAI EXPLORE permite organizar o trabalho em <strong>Casos Investigativos</strong>,
+              preservando contexto, participantes, atividades, gráficos e evidências ao longo da investigação.
+            </p>
+            <p>
+              O Caso funciona como um espaço estruturado para manter o trabalho investigativo organizado
+              e permitir sua <strong>continuidade entre analistas e sessões</strong>, sem reconstruir todo
+              o raciocínio a cada retomada.
+            </p>
+          </div>
+          <div class="cases-diagram">
+            <div class="case-node accent">
+              <div class="case-node-ico">📁</div>
+              <div><div class="case-node-txt">Caso Investigativo</div><div class="case-node-sub">Operação, ocorrência, fraude, suspeita…</div></div>
+            </div>
+            <div class="case-connector">╎</div>
+            <div class="case-node"><div class="case-node-ico">🎯</div><div><div class="case-node-txt">Targets</div><div class="case-node-sub">Entidades de interesse</div></div></div>
+            <div class="case-node"><div class="case-node-ico">🕸</div><div><div class="case-node-txt">Gráficos associados</div><div class="case-node-sub">O contexto visual acompanha o caso</div></div></div>
+            <div class="case-node"><div class="case-node-ico">📋</div><div><div class="case-node-txt">Atividades</div><div class="case-node-sub">Ações, responsáveis, períodos</div></div></div>
+            <div class="case-node"><div class="case-node-ico">🔖</div><div><div class="case-node-txt">Evidências e anotações</div><div class="case-node-sub">Elementos relevantes preservados</div></div></div>
+          </div>
+        </div>
+
+        <!-- Demonstração atual de Casos Investigativos -->
+        <div class="media-video video" style="aspect-ratio:1916 / 914;margin:2.5rem 0 0;border-radius:1.2rem;max-width:960px;margin-left:auto;margin-right:auto;">
+          <video class="slot-video fit-contain" poster="/explore/img/20261204/posters/sx-casos-20261203.jpg" controls muted playsinline preload="metadata" aria-label="Demonstração de casos investigativos no SEEAI EXPLORE">
+    <source src="/video/webm/sx-casos-20261203.webm" type="video/webm">
+    <source src="/video/sx-casos-20261203.mp4" type="video/mp4">Seu navegador não suporta vídeos HTML5. <a href="/video/sx-casos-20261203.mp4">Baixar vídeo de casos investigativos</a>.</video>
+          
+        </div>
+        <p style="text-align:center;font-size:0.82rem;color:var(--muted);opacity:0.6;margin-top:0.9rem;">Do registro de evidências à gestão do caso e ao relatório investigativo</p>
+
+        <div class="cases-caps">
+          <div class="case-cap">
+            <div class="case-cap-ico">📁</div>
+            <h4>Casos estruturados</h4>
+            <p>Organize investigações por assunto, operação, ocorrência, suspeita, fraude ou qualquer contexto definido pela organização.</p>
+          </div>
+          <div class="case-cap">
+            <div class="case-cap-ico">👥</div>
+            <h4>Analistas e grupos de trabalho</h4>
+            <p>Associe usuários autorizados aos casos, respeitando grupos, equipes e permissões do ambiente.</p>
+          </div>
+          <div class="case-cap">
+            <div class="case-cap-ico">📋</div>
+            <h4>Atividades investigativas</h4>
+            <p>Registre e acompanhe ações relacionadas à investigação, com responsáveis e períodos de execução.</p>
+          </div>
+          <div class="case-cap">
+            <div class="case-cap-ico">🕸</div>
+            <h4>Gráficos associados à investigação</h4>
+            <p>O contexto visual acompanha o Caso, permitindo que a investigação evolua sem perder o vínculo com a análise realizada.</p>
+          </div>
+          <div class="case-cap">
+            <div class="case-cap-ico">🔖</div>
+            <h4>Evidências e anotações</h4>
+            <p>Registre elementos relevantes encontrados durante a investigação e preserve o contexto necessário para análise posterior.</p>
+          </div>
+          <div class="case-cap" id="caso-uma-pessoa">
+            <div class="case-cap-ico">🔒</div>
+            <h4>Um analista por vez no caso</h4>
+            <p>O caso fica aberto para uma pessoa da equipe por vez. O colega pede a liberação e é avisado quando o caso fica livre.</p>
+          </div>
+          <div class="case-cap">
+            <div class="case-cap-ico">🔄</div>
+            <h4>Continuidade investigativa</h4>
+            <p>O trabalho permanece disponível entre sessões, permitindo retomar a investigação sem reconstruir todo o raciocínio.</p>
+          </div>
+        </div>
+      </div>
+    </section><section class="section-block pc-mais"><div class="section-large"><h2 class="section-title">Também em Casos</h2><div class="pc-g"><div class="pc-item" id="nv-casos" data-explore-destination tabindex="-1">
+            <h3>Casos revisados</h3>
+            <div class="ex-feat-desc">Gestão e triagem por situação, prioridade, risco e responsável. Abra o gráfico como estava em um dia anterior e gere o relatório por caso.</div>
+            <a class="ex-update-link" href="/explore/relatorios/#nv-relatorios"><span>Ver casos e relatórios</span></a>
+          </div><div class="pc-item" id="nv-caso-vez" data-explore-destination tabindex="-1">
+            <h3>Um analista por vez no caso</h3>
+            <div class="ex-feat-desc">O caso fica aberto para uma pessoa da equipe por vez; o colega pede a liberação e é avisado quando o caso fica livre.</div>
+            <a class="ex-update-link" href="#caso-uma-pessoa"><span>Ver os casos</span></a>
+          </div><div class="pc-item" id="nv-sino" data-explore-destination tabindex="-1">
+            <h3>Alertas concentrados no sino</h3>
+            <div class="ex-feat-desc">Monitoramento, custódia, importações e atividades pendentes dos casos num só lugar, com um botão que leva direto ao painel certo.</div>
+          </div></div></div></section></div><section class="sp-fim"><h2>Agende uma apresentação técnica</h2><p>Mostramos o SEEAI EXPLORE no seu contexto investigativo.</p><p class="sp-ir"><a class="btn btn-primary" href="/explore/#contato">Agendar apresentação</a><a class="btn btn-secondary" href="/explore/#peca-cas">← Voltar à visão geral</a></p><p class="sp-prox">Próxima peça: <a href="/explore/relatorios/">Relatórios e exportação</a></p></section></main><footer>
+      <nav class="footer-temas" aria-label="Temas do SEEAI EXPLORE"><span>Temas:</span><a href="/explore/cadeia-de-custodia/">Cadeia de custódia digital</a><a href="/explore/lgpd/">LGPD e registro de tratamento</a><a href="/explore/auditoria-e-logs/">Auditoria, logs e SIEM</a><a href="/explore/extracao-de-dados/">Extração de dados</a><a href="/explore/ia-investigativa/">IA investigativa</a></nav>
+      <div class="lg-lin lang" role="group" aria-label="Idioma"><span aria-current="true" lang="pt-BR">Português</span><a href="/explore/en/cases/" hreflang="en" lang="en">English</a><a href="/explore/es/casos/" hreflang="es" lang="es">Español</a></div><div class="footer-inner">
+        <span class="footer-copyright">© <span id="year"></span> SEEAI · SEEAI EXPLORE, Inteligência investigativa para compreender relações, revelar contextos e apoiar decisões</span>
+      </div>
+    </footer>
+  
+
+  <a class="whatsapp-float" href="https://wa.me/5511978596000" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp">
+    <span class="whatsapp-float__ring" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.14 6.44 2.14 11.9c0 1.74.46 3.44 1.34 4.95L2 22l5.26-1.38a9.86 9.86 0 004.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.77 14.29c-.24.67-1.18 1.28-1.63 1.35-.41.06-.93.09-1.5-.1-.35-.11-.8-.26-1.38-.51-2.43-1.05-4.02-3.48-4.14-3.65-.12-.17-.99-1.32-.99-2.52 0-1.2.63-1.79.85-2.03.22-.24.48-.3.64-.3h.46c.15 0 .35-.06.55.42.2.48.7 1.67.76 1.79.06.12.1.26.02.42-.08.17-.12.26-.24.4-.12.14-.25.31-.35.42-.12.12-.25.26-.1.51.15.26.66 1.1 1.42 1.78.98.88 1.81 1.15 2.07 1.28.26.12.41.11.57-.07.16-.18.65-.76.83-1.02.18-.26.35-.22.59-.13.24.09 1.5.71 1.76.84.26.13.43.2.49.31.06.11.06.65-.18 1.32z"/></svg>
+  </a>
+
+  <script>
+  (function(){
+    const b=document.getElementById("cookie-banner"),a=document.getElementById("cookie-accept"),d=document.getElementById("cookie-decline");
+    if(!b)return;
+    function get(){return window.seeaiConsentGet();}
+    function save(v){b.style.display="none";window.seeaiConsentSet(v);}
+    if(get()){b.style.display="none";return;}
+    if(a)a.addEventListener("click",function(){save("accepted"); if(window.seeaiLoadGA) window.seeaiLoadGA();});
+    if(d)d.addEventListener("click",function(){save("declined");});
+  })();
+
+  document.getElementById("year").textContent=new Date().getFullYear();
+
+  /* grafo de entidades do hero removido — hero limpo, emblema flutuante */
+  </script>
+  
+
+<dialog class="ex-screen-dialog" id="explore-screen-dialog" aria-labelledby="explore-screen-title">
+  <header><h2 id="explore-screen-title">Tela do SEEAI EXPLORE</h2><button type="button" id="explore-screen-close">Fechar</button></header>
+  <img id="explore-screen-image" alt="">
+  <footer><button type="button" id="explore-screen-previous">Anterior</button><p id="explore-screen-position" aria-live="polite"></p><button type="button" id="explore-screen-next">Próxima</button></footer>
+</dialog>
+<script>
+(() => {
+  const screenLinks=Array.from(document.querySelectorAll('a[data-explore-screen]'));
+  const screens=Array.from(new Map(screenLinks.map(link=>[link.getAttribute('href'),link])).values());
+  const dialog=document.getElementById('explore-screen-dialog');
+  const image=document.getElementById('explore-screen-image');
+  const title=document.getElementById('explore-screen-title');
+  const position=document.getElementById('explore-screen-position');
+  let index=0;
+  let origin=null;
+  function showScreen(next){
+    index=(next+screens.length)%screens.length;
+    const link=screens[index];
+    image.src=link.getAttribute('href');
+    image.alt=link.dataset.screenTitle;
+    title.textContent=link.dataset.screenTitle;
+    position.textContent=(index+1)+' de '+screens.length;
+  }
+  screenLinks.forEach(link=>link.addEventListener('click',event=>{
+    if(typeof dialog.showModal!=='function')return;
+    event.preventDefault();
+    origin=link;
+    showScreen(screens.findIndex(item=>item.getAttribute('href')===link.getAttribute('href')));
+    dialog.showModal();
+  }));
+  document.getElementById('explore-screen-close').addEventListener('click',()=>dialog.close());
+  document.getElementById('explore-screen-previous').addEventListener('click',()=>showScreen(index-1));
+  document.getElementById('explore-screen-next').addEventListener('click',()=>showScreen(index+1));
+  dialog.addEventListener('keydown',event=>{
+    if(event.key==='ArrowRight'){event.preventDefault();showScreen(index+1);}
+    if(event.key==='ArrowLeft'){event.preventDefault();showScreen(index-1);}
+  });
+  dialog.addEventListener('close',()=>{image.removeAttribute('src');if(origin)origin.focus();});
+
+  const videos=Array.from(document.querySelectorAll('video[data-explore-media-video]'));
+  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const ratios=new Map(videos.map(video=>[video,0]));
+  videos.forEach(video=>{video.muted=true;video.defaultMuted=true;});
+  function setVisibilityPlayback(){
+    const active=reduced.matches?null:Array.from(ratios).filter(([video,ratio])=>ratio>=.25&&!video.closest('details:not([open])')).sort((a,b)=>b[1]-a[1])[0]?.[0];
+    videos.forEach(video=>{
+      if(video===active){if(video.paused){video.muted=true;const result=video.play();if(result)result.catch(()=>{});}}
+      else if(!video.paused)video.pause();
+    });
+  }
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>ratios.set(entry.target,entry.isIntersecting?entry.intersectionRatio:0));setVisibilityPlayback();},{threshold:[0,.25,.5,.75,1]});
+    videos.forEach(video=>observer.observe(video));
+    reduced.addEventListener('change',setVisibilityPlayback);
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)videos.forEach(video=>video.pause());else setVisibilityPlayback();});
+  }else if(reduced.matches){videos.forEach(video=>video.pause());}
+})();
+</script>
+
+<script id="cap-js">
+(() => {
+  const header = document.querySelector('header'), nav = document.querySelector('.cap-nav');
+  const setOffsets = () => { const hh = header ? header.offsetHeight : 0; document.documentElement.style.setProperty('--cap-hh', hh + 'px'); document.documentElement.style.setProperty('--cap-offset', (hh + (nav ? nav.offsetHeight : 0)) + 'px'); };
+  setOffsets(); addEventListener('resize', setOffsets);
+  const caps = [...document.querySelectorAll('[data-cap]')];
+  caps.forEach(cap => {
+    const panels = [...cap.querySelectorAll(':scope > .cap-panels > section')];
+    if (panels.length < 2) return;
+    const list = document.createElement('div'); list.className = 'cap-tabs'; list.setAttribute('role', 'tablist');
+    list.setAttribute('aria-label', cap.querySelector('.cap-name').textContent);
+    const step = document.createElement('div'); step.className = 'cap-step';
+    const prev = document.createElement('button'), next = document.createElement('button'); prev.type = next.type = 'button'; step.append(prev, next);
+    let current = 0;
+    const tabs = panels.map((panel, i) => {
+      const tab = document.createElement('button'); tab.type = 'button'; tab.className = 'cap-tab'; tab.setAttribute('role', 'tab');
+      tab.id = 'tab-' + panel.id; tab.textContent = panel.dataset.tab; tab.setAttribute('aria-controls', panel.id);
+      panel.setAttribute('role', 'tabpanel'); panel.setAttribute('aria-labelledby', tab.id);
+      tab.addEventListener('click', () => select(i, false));
+      tab.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; e.preventDefault(); const n = (i + d + panels.length) % panels.length; select(n, false); tabs[n].focus(); });
+      list.append(tab); return tab;
+    });
+    function select(i, scroll) {
+      current = i;
+      panels.forEach((p, k) => { const on = k === i; p.hidden = !on; tabs[k].setAttribute('aria-selected', on); tabs[k].tabIndex = on ? 0 : -1; if (!on) p.querySelectorAll('video').forEach(v => v.pause()); else if (!matchMedia('(prefers-reduced-motion: reduce)').matches) p.querySelectorAll('video[autoplay]:not([data-explore-media-video])').forEach(v => { v.muted = true; v.play().catch(() => {}); }); });
+      prev.disabled = i === 0; next.disabled = i === panels.length - 1;
+      prev.textContent = i > 0 ? '← ' + panels[i - 1].dataset.tab : ''; next.textContent = i < panels.length - 1 ? panels[i + 1].dataset.tab + ' →' : '';
+      if (scroll) cap.scrollIntoView({ block: 'start' });
+    }
+    prev.addEventListener('click', () => select(current - 1, true)); next.addEventListener('click', () => select(current + 1, true));
+    cap.querySelector('.cap-head').after(list); cap.append(step); cap.classList.add('is-tabbed'); cap._select = select; cap._panels = panels; select(0, false);
+  });
+  function collapse(container, itemSel, titleSel, cls) {
+    container.classList.add(cls);
+    const items = [...container.querySelectorAll(itemSel)];
+    items.forEach(item => { const t = item.querySelector(titleSel); if (!t) return; const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-expanded', 'false'); b.textContent = t.textContent; t.textContent = ''; t.append(b);
+      b.addEventListener('click', () => { const on = item.classList.toggle('is-open'); b.setAttribute('aria-expanded', on); }); });
+    const all = document.createElement('button'); all.type = 'button'; all.className = 'ex-all'; all.textContent = 'Abrir todos';
+    all.addEventListener('click', () => { const open = all.textContent === 'Abrir todos'; items.forEach(it => { it.classList.toggle('is-open', open); const b = it.querySelector(titleSel + ' button'); if (b) b.setAttribute('aria-expanded', open); }); all.textContent = open ? 'Fechar todos' : 'Abrir todos'; });
+    container.before(all);
+  }
+  document.querySelectorAll('#nova-versao .ex-features, #novidades .ex-features, #funcionalidades .ex-features').forEach(el => collapse(el, '.ex-feature', '.ex-feat-title', 'ex-compact'));
+  document.querySelectorAll('#perguntas .objections-grid').forEach(el => collapse(el, '.objection', '.objection-q', 'obj-compact'));
+  window.__capReveal = dest => {
+    const panel = dest.closest('.cap-panels > section'); const cap = dest.closest('[data-cap]');
+    if (panel && cap && cap._select) { const i = cap._panels.indexOf(panel); if (i >= 0 && panel.hidden) cap._select(i, false); }
+    const item = dest.closest('.ex-compact .ex-feature, .obj-compact .objection');
+    if (item && !item.classList.contains('is-open')) { item.classList.add('is-open'); const b = item.querySelector('button[aria-expanded]'); if (b) b.setAttribute('aria-expanded', 'true'); }
+  };
+  if (nav && nav.querySelector('a[href^="#"]')) {
+    /* marca no menu o capítulo que está na tela; no alto da página, o primeiro */
+    const links = [...nav.querySelectorAll('a')].map(a => [a, (a.getAttribute('href')[0]==='#'?document.querySelector(a.getAttribute('href')):null)]).filter(x => x[1]);
+    const box = nav.firstElementChild; let atual = null, pedido = false;
+    const marca = () => {
+      pedido = false; const linha = nav.getBoundingClientRect().bottom + innerHeight * .3; let alvo = links[0][0];
+      links.forEach(([a, el]) => { if (el.offsetParent !== null && (el.closest('.ciclo') || el).getBoundingClientRect().top <= linha) alvo = a; });
+      if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) alvo = links[links.length - 1][0];
+      if (alvo === atual) return; atual = alvo;
+      links.forEach(([a]) => { a.classList.toggle('is-current', a === alvo); if (a === alvo) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      box.scrollLeft = alvo.offsetLeft - (box.clientWidth - alvo.offsetWidth) / 2;
+    };
+    window.__capMarca = marca; const pede = () => { if (!pedido) { pedido = true; requestAnimationFrame(marca); } };
+    addEventListener('scroll', pede, { passive: true }); addEventListener('resize', pede); marca();
+  }
+})();
+
+(() => {
+  const ids = ['explore','connect','analyze','understand','investigate','evidence'].map(k => document.getElementById('cap-' + k)).filter(Boolean);
+  if (ids.length < 6) return;
+  const wrap = document.createElement('div'); wrap.className = 'ciclo'; wrap.id = 'ciclo';
+  wrap.innerHTML = '<div class="ciclo-head"><p class="cap-name" role="heading" aria-level="2">Seis movimentos, dos dados à decisão</p><p class="cap-sub">Escolha um movimento para ver o que a plataforma faz em cada etapa da investigação.</p></div>';
+  const rail = document.createElement('div'); rail.className = 'ciclo-rail'; rail.setAttribute('role', 'tablist'); rail.setAttribute('aria-label', 'Movimentos do ciclo investigativo');
+  const ind = document.createElement('span'); ind.className = 'ciclo-ind'; rail.append(ind);
+  ids[0].before(wrap); wrap.append(rail);
+  let cur = 0;
+  const btns = ids.map((cap, i) => {
+    wrap.append(cap);
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'ciclo-btn'; b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', cap.id);
+    b.innerHTML = '<b>' + cap.dataset.step + '</b><strong>' + cap.dataset.en + '</strong><span>' + cap.querySelector('.cap-name').textContent + '</span>';
+    b.addEventListener('click', () => pick(i));
+    b.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; e.preventDefault(); const n = (i + d + 6) % 6; pick(n); btns[n].focus(); });
+    rail.append(b); return b;
+  });
+  function pick(i) {
+    cur = i;
+    ids.forEach((c, k) => { const on = k === i; c.hidden = !on; btns[k].setAttribute('aria-selected', on); btns[k].tabIndex = on ? 0 : -1; if (!on) c.querySelectorAll('video').forEach(v => v.pause()); });
+    ind.style.transform = 'translateX(' + (i * 100) + '%)';
+    ids[i].classList.remove('cap-enter'); void ids[i].offsetWidth; ids[i].classList.add('cap-enter');
+    if (window.__capMarca) window.__capMarca();
+  }
+  pick(0);
+  const old = window.__capReveal;
+  window.__capReveal = dest => { const cap = dest.closest('.ciclo > [data-cap]'); if (cap) { const i = ids.indexOf(cap); if (i !== cur) pick(i); } if (old) old(dest); };
+  document.querySelectorAll('[data-cap]').forEach(cap => { if (!cap._select) return; const sel = cap._select; cap._select = (i, s) => { sel(i, s); const p = cap._panels[i]; p.classList.remove('cap-enter'); void p.offsetWidth; p.classList.add('cap-enter'); }; });
+  document.querySelectorAll('.cap-tab').forEach(t => t.addEventListener('click', () => { const p = document.getElementById(t.getAttribute('aria-controls')); p.classList.remove('cap-enter'); void p.offsetWidth; p.classList.add('cap-enter'); }));
+})();
+(() => { const v = document.querySelector('.hero-video video'); if (!v) return; if (matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); return; } v.playbackRate = 1; })();
+(() => { const el = document.querySelector('.ass-ask-txt'); if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return; const ph = el.dataset.phrases.split('|'); let i = 0, n = ph[0].length, dir = -1, wait = 40;
+  setInterval(() => { if (wait > 0) { wait--; return; } n += dir; el.textContent = ph[i].slice(0, n); if (n === 0) { i = (i + 1) % ph.length; dir = 1; } else if (n === ph[i].length && dir === 1) { dir = -1; wait = 45; } }, 45);
+  const v = document.querySelector('.ass-video video'); if (v && 'IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? v.play().catch(() => {}) : v.pause()), { threshold: .25 }).observe(v); })();
+
+</script>
+<script id="explore-resource-navigation">
+(() => {
+  const menu = document.getElementById('ex-resource-menu');
+  function revealDestination(hash, focus) {
+    if (!hash || hash === '#') return;
+    let destination;
+    try { destination = document.getElementById(decodeURIComponent(hash.slice(1))); } catch { return; }
+    if (!destination) return;
+    if (window.__capReveal) window.__capReveal(destination);
+    if (destination instanceof HTMLDetailsElement) destination.open = true;
+    for (let node = destination.parentElement; node; node = node.parentElement) {
+      if (node instanceof HTMLDetailsElement) node.open = true;
+    }
+    if (focus) requestAnimationFrame(() => {
+      if (!destination.hasAttribute('tabindex')) destination.setAttribute('tabindex', '-1');
+      destination.focus({ preventScroll: true });
+      destination.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
+    });
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (menu && link.closest('.ex-resource-grid')) menu.open = false;
+    revealDestination(link.getAttribute('href'), true);
+  });
+  window.addEventListener('hashchange', () => revealDestination(location.hash, true));
+  revealDestination(location.hash, Boolean(location.hash));
+})();
+</script>
+<script>
+(() => {
+  const compact = matchMedia('(max-width: 700px)');
+  const groups = [...document.querySelectorAll('.ex-resource-group')];
+  function updateGroups() {
+    for (const [i, group] of groups.entries()) {
+      const heading = group.querySelector('.ex-rg-title, h3');
+      const list = group.querySelector('ul');
+      if (!heading || !list) continue;
+      let button = heading.querySelector('button');
+      if (compact.matches && !button) {
+        list.id = 'resource-group-' + (i + 1);
+        button = document.createElement('button');
+        button.type = 'button';
+        button.setAttribute('aria-controls', list.id);
+        button.setAttribute('aria-expanded', 'false');
+        button.append(...heading.childNodes);
+        heading.append(button);
+        list.hidden = true;
+        button.addEventListener('click', () => {
+          list.hidden = !list.hidden;
+          button.setAttribute('aria-expanded', String(!list.hidden));
+        });
+      } else if (!compact.matches && button) {
+        button.replaceWith(...button.childNodes);
+        list.hidden = false;
+      }
+    }
+  }
+  updateGroups();
+  const intro = document.querySelector('.intro-explore');
+  const contact = document.querySelector('.whatsapp-float');
+  if (contact && intro && 'IntersectionObserver' in window) {
+    let inIntro = false;
+    function adjustContact() { contact.style.visibility = compact.matches && inIntro ? 'hidden' : ''; }
+    new IntersectionObserver(([entry]) => { inIntro = entry.isIntersecting; adjustContact(); }).observe(intro);
+    compact.addEventListener('change', adjustContact);
+  }
+  compact.addEventListener('change', updateGroups);
+  const videos = [...document.querySelectorAll('#demo video, #casos-investigativos video')];
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  for (const video of videos) {
+    let visible = false;
+    let ended = false;
+    let pausedByUser = false;
+    let autoPausing = false;
+    if (video.closest('#demo')) {
+      const startWithGraph = () => { if (video.currentTime === 0 && video.duration > 8) video.currentTime = 8; };
+      if (video.readyState >= 1) startWithGraph();
+      else video.addEventListener('loadedmetadata', startWithGraph, {once:true});
+    }
+    function playback() {
+      if (!visible || document.hidden) {
+        if (!video.paused) { autoPausing = true; video.pause(); }
+      } else if (!reduced.matches && !pausedByUser && !ended) {
+        video.play().catch(() => {});
+      }
+    }
+    video.addEventListener('pause', () => { if (!autoPausing && !video.ended) pausedByUser = true; autoPausing = false; });
+    video.addEventListener('play', () => { pausedByUser = false; ended = false; });
+    video.addEventListener('ended', () => { ended = true; });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => { visible = entry.intersectionRatio >= 0.25; playback(); }, {threshold:[0,0.25]}).observe(video);
+      document.addEventListener('visibilitychange', playback);
+    }
+  }
+})();
+</script>
+<script src="/explore/js/seeai-auth-hero.js"></script>
+<!-- ═══ FX: menu de vidro, tilt 3D + spotlight, scroll reveal, voltar ao topo ═══ -->
+<button id="fx-top" type="button" aria-label="Voltar ao topo" title="Voltar ao topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script id="fx-js">
+(function(){
+  try{
+    var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+    var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+    var MAX=10;
+
+    /* tilt 3D + spotlight com molas (apple-design: interrompível, parte do valor atual, sem quique) */
+    var TAU=Math.PI*2;
+    function spring(resp, zeta){ var k=Math.pow(TAU/resp,2), c=2*TAU*zeta/resp; return {k:k,c:c}; }
+    var SP=spring(0.35,1.0);
+    document.querySelectorAll('.pain-item, .ex-sec-item, .use-case, .ex-target, .ex-ia-item, .ex-update-feature, .roadmap-item, .pillar').forEach(function(c){
+      c.classList.add('fx-card');
+      if(reduce || !fine) return;
+      var st={rx:0,ry:0,s:1}, vel={rx:0,ry:0,s:0}, tg={rx:0,ry:0,s:1}, raf=null, last=0, hover=false, down=false;
+      function tick(t){
+        var dt=Math.min(0.064,(t-(last||t))/1000)||0.016; last=t;
+        var steps=Math.ceil(dt/0.008), h=dt/steps, moving=false;
+        for(var i=0;i<steps;i++){ for(var key in st){ var a=-SP.k*(st[key]-tg[key])-SP.c*vel[key]; vel[key]+=a*h; st[key]+=vel[key]*h; } }
+        for(var k2 in st){ if(Math.abs(st[k2]-tg[k2])>0.0005||Math.abs(vel[k2])>0.001) moving=true; }
+        if(moving || hover){
+          c.style.setProperty('transform','perspective(700px) rotateX('+st.rx.toFixed(3)+'deg) rotateY('+st.ry.toFixed(3)+'deg) scale('+st.s.toFixed(4)+')','important');
+        }
+        if(moving){ raf=requestAnimationFrame(tick); }
+        else { raf=null; last=0; if(!hover) c.style.removeProperty('transform'); }
+      }
+      function kick(){ if(!raf){ last=0; raf=requestAnimationFrame(tick); } }
+      c.addEventListener('pointermove', function(e){
+        var r=c.getBoundingClientRect(); if(!r.width) return;
+        var px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
+        c.style.setProperty('--fx-x', (px*100).toFixed(1)+'%');
+        c.style.setProperty('--fx-y', (py*100).toFixed(1)+'%');
+        tg.rx=(0.5-py)*MAX*2; tg.ry=(px-0.5)*MAX*2; tg.s=down?1.005:1.035; kick();
+      });
+      c.addEventListener('pointerenter', function(){ hover=true; c.classList.add('fx-on'); tg.s=1.035; kick(); });
+      c.addEventListener('pointerleave', function(){ hover=false; down=false; c.classList.remove('fx-on'); tg.rx=0; tg.ry=0; tg.s=1; kick(); });
+      /* resposta no pointer-down, não no clique */
+      c.addEventListener('pointerdown', function(){ down=true; tg.s=1.005; kick(); });
+      c.addEventListener('pointerup', function(){ down=false; tg.s=hover?1.035:1; kick(); });
+    });
+
+    /* scroll reveal: entra ao rolar, uma vez só */
+    if(!reduce && 'IntersectionObserver' in window){
+      var sel='.section-label, .section-title, .section-sub, .cap-head, .pain-item, .ex-sec-item, .use-case, .ex-target, .ex-ia-item, .ex-update-feature, .roadmap-item, .pillar, .ex-feature, .media-video, .ex-screen, .rx-shot, .hlx-arq-grid';
+      var all=[].slice.call(document.querySelectorAll(sel));
+      var els=all.filter(function(el){ if(el.closest('.hero-stage, header, .cap-nav, .ex-screen-dialog, #cookie-banner')) return false; var p=el.parentElement; while(p){ if(all.indexOf(p)>-1) return false; p=p.parentElement; } return true; });
+      els.forEach(function(el){
+        var sib=el.parentElement?[].slice.call(el.parentElement.children).filter(function(x){return els.indexOf(x)>-1;}):[el];
+        el.style.setProperty('--fx-d', (Math.max(0,sib.indexOf(el))%6*90)+'ms');
+        el.classList.add('fx-reveal');
+      });
+      var io=new IntersectionObserver(function(es){ es.forEach(function(en){
+        if(en.isIntersecting || en.boundingClientRect.top<0){ en.target.classList.add('fx-in'); io.unobserve(en.target); }
+      }); }, {rootMargin:'0px 0px 0px 0px', threshold:0});
+      els.forEach(function(el){ io.observe(el); });
+      /* num salto (menu, tecla End), mostra também o que ficou para trás */
+      var ped=false, passou=function(){ ped=false; els=els.filter(function(el){
+        if(el.classList.contains('fx-in')) return false;
+        if(el.offsetParent && el.getBoundingClientRect().bottom<0){ el.classList.add('fx-in'); io.unobserve(el); return false; }
+        return true; }); if(!els.length) removeEventListener('scroll',rola); };
+      var rola=function(){ if(!ped){ ped=true; requestAnimationFrame(passou); } };
+      addEventListener('scroll',rola,{passive:true});
+    }
+
+    /* menu de vidro ao rolar */
+    var hd=document.querySelector('body > header, header'); var cn=document.querySelector('.cap-nav');
+    if(hd) hd.classList.add('fx-hd');
+    var os=function(){ var on=window.scrollY>40; if(hd) hd.classList.toggle('fx-glass',on); if(cn) cn.classList.toggle('fx-glass',on); };
+    addEventListener('scroll',os,{passive:true}); os();
+
+    /* voltar ao topo */
+    var bt=document.getElementById('fx-top');
+    if(bt){ var ts=function(){ bt.classList.toggle('fx-show', window.scrollY>600); }; addEventListener('scroll',ts,{passive:true}); ts();
+      bt.addEventListener('click', function(){ window.scrollTo({top:0, behavior: reduce?'auto':'smooth'}); }); }
+  }catch(e){}
+})();
+</script>
+<script src="/explore/hairline/figuras.js?v=1" defer></script>
+
+
+<script defer src="/explore/anatomia.js?v=20261225"></script></body></html>

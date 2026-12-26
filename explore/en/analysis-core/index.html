@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Network analysis, risk score and crypto tracing | SEEAI EXPLORE</title>
+<meta name="description" content="2D and 3D link graph with layouts, likely links, risk score, crypto analysis, facial similarity and financial patterns.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#050d1f">
+<link rel="canonical" href="https://seeaidata.com.br/explore/en/analysis-core/">
+<link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/nucleo-de-analise/">
+<link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/analysis-core/">
+<link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/nucleo-de-analisis/">
+<link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/nucleo-de-analise/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Network analysis, risk score and crypto tracing | SEEAI EXPLORE">
+<meta property="og:description" content="2D and 3D link graph with layouts, likely links, risk score, crypto analysis, facial similarity and financial patterns.">
+<meta property="og:url" content="https://seeaidata.com.br/explore/en/analysis-core/">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="SEEAI">
+<meta property="og:image" content="https://seeaidata.com.br/explore/img/og-explore.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Network analysis, risk score and crypto tracing | SEEAI EXPLORE">
+<meta name="twitter:description" content="2D and 3D link graph with layouts, likely links, risk score, crypto analysis, facial similarity and financial patterns.">
+<meta name="twitter:image" content="https://seeaidata.com.br/explore/img/og-explore.jpg">
+<!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
+  <script>
+    window.seeaiConsentGet = function () {
+      var v = null; try { v = localStorage.getItem('cookieConsent'); } catch (e) {}
+      if (!v) { var m = document.cookie.match(/(?:^|; )cookieConsent=([^;]+)/); if (m) v = decodeURIComponent(m[1]); }
+      return v;
+    };
+    window.seeaiConsentSet = function (v) {
+      try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+      try { document.cookie = 'cookieConsent=' + encodeURIComponent(v) + '; max-age=31536000; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : ''); } catch (e) {}
+    };
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    if (window.seeaiConsentGet() === 'accepted') window.seeaiLoadGA();
+  </script>
+<link rel="stylesheet" href="/explore/landing-a.css?v=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="/style.css?v=20261223">
+<link rel="stylesheet" href="/explore/landing-b.css?v=7">
+<link rel="stylesheet" href="/explore/anatomia.css?v=20261225">
+<link rel="stylesheet" href="/explore/padrao.css?v=20261225">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<script defer src="/analytics.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://seeaidata.com.br/explore/en/analysis-core/", "url": "https://seeaidata.com.br/explore/en/analysis-core/", "name": "Network analysis, risk score and crypto tracing | SEEAI EXPLORE", "description": "2D and 3D link graph with layouts, likely links, risk score, crypto analysis, facial similarity and financial patterns.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "SEEAI", "url": "https://seeaidata.com.br/"}, "about": {"@id": "https://seeaidata.com.br/explore/#software", "@type": "SoftwareApplication", "name": "SEEAI EXPLORE", "url": "https://seeaidata.com.br/explore/", "applicationCategory": "BusinessApplication", "operatingSystem": "Web"}}, {"@type": "VideoObject", "name": "SEEAI EXPLORE: Crypto analysis", "description": "SEEAI EXPLORE Crypto analysis panel: overview, follow the money between wallets and patterns, with fictitious demo transactions.", "thumbnailUrl": "https://seeaidata.com.br/explore/img/novo/criptoanalise-demo-poster.jpg", "uploadDate": "2026-12-14T09:00:00-03:00", "duration": "PT58S", "contentUrl": "https://seeaidata.com.br/explore/img/novo/criptoanalise-demo-web.mp4", "inLanguage": "pt-BR"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SEEAI", "item": "https://seeaidata.com.br/index-en.html"}, {"@type": "ListItem", "position": 2, "name": "SEEAI EXPLORE", "item": "https://seeaidata.com.br/explore/en/"}, {"@type": "ListItem", "position": 3, "name": "Analysis core", "item": "https://seeaidata.com.br/explore/en/analysis-core/"}]}]}</script>
+</head>
+<body class="pg-sub pg-nucleo-de-analise">
+<a class="skip-link" href="#conteudo">Skip to content</a>
+  <div class="content-wrapper">
+
+    <!-- HEADER — logo + acesso à aplicação -->
+    <header>
+      <div class="nav-inner">
+        <a href="/explore/en/" class="brand" aria-label="SEEAI EXPLORE, main page">
+          <img width="1024" height="1024" src="/img/seeai-logo.png" alt="SEEAI logo" class="logo-small" />
+          <span class="brand-name">SEEAI <b>EXPLORE</b></span> </a> <a class="hd-volta" href="/explore/en/#peca-nuc">← Back to overview</a><div class="ex-header-actions"><a class="ex-header-resource" role="button" aria-expanded="false" aria-controls="ex-resource-menu" href="#ex-resource-menu" aria-label="Browse all features"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Features</span></a> <a class="explore-cta"
+           href="https://explore.seeaidata.com.br"
+           target="_blank" rel="noopener noreferrer"> Open SEEAI EXPLORE <span class="explore-cta__arrow" aria-hidden="true">→</span> </a> <div class="lg-sel lang" role="group" aria-label="Language"><a href="/explore/nucleo-de-analise/" hreflang="pt-BR" lang="pt-BR" aria-label="Português">PT</a><span aria-current="true" lang="en">EN</span><a href="/explore/es/nucleo-de-analisis/" hreflang="es" lang="es" aria-label="Español">ES</a></div></div>
+      </div>
+    </header><div class="rec-p" id="ex-resource-menu" hidden><div class="lg-lin lg-cel lang" role="group" aria-label="Language"><a href="/explore/nucleo-de-analise/" hreflang="pt-BR" lang="pt-BR">Português</a><span aria-current="true" lang="en">English</span><a href="/explore/es/nucleo-de-analisis/" hreflang="es" lang="es">Español</a></div><div class="rec-c"><p class="rec-t">All features</p><button type="button" class="rec-x" aria-label="Close features">Close</button></div><nav class="ex-resource-grid" aria-label="All SEEAI EXPLORE features">
+<a class="menu-demo" href="/explore/en/#peca-todas">Inside SEEAI EXPLORE, piece by piece</a> <a class="menu-demo" href="/explore/en/overview/#demo">Watch the demo · 4 min 43 s</a>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3v.5"/></svg>Get to know SEEAI EXPLORE</p><ul><li><a href="/explore/en/overview/#vitrine">SEEAI EXPLORE in action</a></li><li><a href="/explore/en/overview/#pilares">The six moves</a></li><li><a href="/explore/en/who-it-is-for/#dor">The problem it solves</a></li><li><a href="/explore/en/who-it-is-for/#para-quem">Who it is for</a></li><li><a href="/explore/en/who-it-is-for/#aplicacoes">Where to use it</a></li><li><a href="/explore/en/who-it-is-for/#fluxo">From overview to evidence</a></li><li><a href="/explore/en/#ciclo-do-caso">Case life cycle</a></li><li><a href="/explore/en/#perguntas">Frequently asked questions</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h8l4 4v14H7zM15 3v5h4M3 7v14M10 12h6m-6 4h6"/></svg>Import and connect</p><ul><li><a href="/explore/en/import/#importacao-documentos">Documents, images and folders</a></li><li><a href="/explore/en/import/#importar-excel">Excel import</a></li><li><a href="/explore/en/import/#importacao-ocr">OCR and source page</a></li><li><a href="/explore/en/import/#importacao-telefonia">Phone records, SITTEL and RIF</a></li><li><a href="/explore/en/import/#importacao-capturas">Source of entities and links</a></li><li><a href="/explore/en/connectors/#conectores">Connectors and external sources</a></li><li><a href="/explore/en/connectors/#enriquecimento">Connectors and enrichment</a></li><li><a href="/explore/en/connectors/#estudio-integracao">Integration studio</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="m7.5 6 8-1M6 8l5 8m6-9-4 9"/></svg>Explore and find</p><ul><li><a href="#grafos-2d-3d">Link analysis in 2D and 3D</a></li><li><a href="#nv-layouts-detalhe">Graph layouts</a></li><li><a href="#ver-como-cartoes">View as cards</a></li><li><a href="/explore/en/database/#pesquisa-visual">Visual search in the database</a></li><li><a href="#nv-formas">Other ways to read the network</a></li><li><a href="#nv-gavetas">Drawer panels</a></li><li><a href="#nv-expansao">Smooth and dynamic expansion</a></li><li><a href="/explore/en/assistant/#nv-comparar">Compare graphs</a></li><li><a href="/explore/en/database/#busca-rapida">Quick search by any detail</a></li><li><a href="/explore/en/connectors/#coincidencias">Matches in the chart and the database</a></li><li><a href="#comunidades-caminhos">Communities and paths</a></li><li><a href="#face-expand">Expansion by facial similarity</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 3v17h17M8 15v-4m5 4V6m5 9V9"/></svg>Analyze relationships and patterns</p><ul><li><a href="#analise-redes">Social networks, centrality and connections</a></li><li><a href="#nv-analise">Likely links and risk score</a></li><li><a href="/explore/en/phone-records/#nv-telefonia">Calls and cell towers on the map</a></li><li><a href="#fluxos-financeiros">Financial flows and patterns</a></li><li><a href="#criptoanalise">Crypto analysis: follow the money</a></li><li><a href="/explore/en/map-and-geo/#mapas-linha-tempo">Maps and timeline</a></li><li><a href="/explore/en/map-and-geo/#nv-tempo-lugar-detalhe">Time and place</a></li><li><a href="/explore/en/map-and-geo/#nv-mapa">Extended map</a></li><li><a href="#dashboard">Analytics dashboard</a></li><li><a href="/explore/en/assistant/#ia">SEEAI Assistant in the chat</a></li><li><a href="#formatacao-condicional">Conditional formatting</a></li><li><a href="#nv-galeria">More analysis screens</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h7l2-3h7a2 2 0 0 1 2 2v14H3zM3 10h18"/></svg>Organize the investigation</p><ul><li><a href="/explore/en/cases/#casos-investigativos">Cases and evidence</a></li><li><a href="/explore/en/cases/#nv-caso-vez">One analyst at a time per case</a></li><li><a href="/explore/en/custody/#nv-custodia-detalhe">Chain of custody</a></li><li><a href="/explore/en/custody/#nv-custodia-avancada">Advanced custody</a></li><li><a href="#notas-hipoteses">Notes and hypotheses</a></li><li><a href="#monitoramento-alertas">Monitoring and alerts</a></li><li><a href="/explore/en/cases/#nv-sino">Alerts gathered in the bell</a></li><li><a href="/explore/en/database/#banco-integrado">Built-in database</a></li><li><a href="/explore/en/database/#permissoes-dados">Access by groups and schemas</a></li><li><a href="#fidelidade-evidencia">Fidelity between analysis and evidence</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-3m-6 7 6 3"/></svg>Export and share</p><ul><li><a href="/explore/en/reports/#exportar-html">Navigable HTML graph</a></li><li><a href="/explore/en/reports/#exportar-pdf">PDF export</a></li><li><a href="/explore/en/reports/#exportar-excel">Excel preview and export</a></li><li><a href="/explore/en/reports/#integracao-bi">BI integration</a></li><li><a href="/explore/en/reports/#relatorio-investigativo">Investigative Report</a></li><li><a href="/explore/en/reports/#nv-relatorios">Extended reports</a></li><li><a href="/explore/en/reports/#nv-compartilhar">Share by link</a></li><li><a href="/explore/en/reports/#fichas-investigativas">Person and company profiles</a></li><li><a href="/explore/en/reports/#relatorio-protegido">Reports with protected data</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5zM6 12v6c4 3 8 3 12 0v-6M22 9v8"/></svg>Learn and administer</p><ul><li><a href="/explore/en/#treinamento">Guided tour and 18-lesson course</a></li><li><a href="/explore/en/security/#auditoria-midia">Administrative audit</a></li><li><a href="/explore/en/lgpd/">LGPD: record of processing</a></li><li><a href="/explore/en/security/#seguranca">Security and access control</a></li><li><a href="/explore/en/security/#nv-ldap">Corporate sign-in: AD/LDAP and SSO</a></li><li><a href="/explore/en/security/#acesso-contexto">Context-based access</a></li><li><a href="/explore/en/security/#auditoria-assinada">Signed audit trail</a></li><li><a href="/explore/en/security/#siem">SIEM forwarding</a></li></ul></div>
+</nav></div><main id="conteudo"><section class="sp-topo"><div class="sp-tx"><a class="tx-volta" href="/explore/en/#peca-nuc">← Back to overview</a><h1>Analysis core</h1><p>The center of SEEAI EXPLORE: where data becomes links, hypotheses and evidence.</p></div><div class="peca" data-peca="nuc" tabindex="0" role="img" aria-label="3D figure of SEEAI EXPLORE. Drag to rotate."><canvas></canvas></div></section><div class="sp-corpo"><script>window.HL_LABEL=window.HL_LABEL||{};
+window.HL_LABEL.olho=function(v){ return v==='foco'?'in focus':v==='olhar'?'searching':''; };
+
+window.HL_LABEL.documento=function(v){ return v==='rest'?'':v.replace('p. ','page '); };
+</script><section class="pc-faz"><h2>What this piece does</h2><ul><li><b>2D and 3D link graph</b>: groups, icons, halos and filters</li><li>Layouts: organic, hierarchical, compact and 3D globe</li><li>Network analysis: most connected, paths, communities, Sankey and ego</li><li>Matches and likely links, with the reason for each</li><li>Deterministic, explainable risk score</li><li>Timeline and "Time and place": the network across time and space</li><li>Expansion by facial similarity</li><li>Crypto analysis: follow the money between wallets, same owner and patterns</li><li>Monitoring, conditional formatting, notes and hypotheses</li></ul></section><div class="cap" id="cap-nucleo" data-cap><div class="cap-head"><p class="cap-name" role="heading" aria-level="2">The core in detail</p><p class="cap-sub">Capabilities available in the platform to support real investigations, from visual exploration to analyses on the graph and the evidence behind each result.</p></div><div class="cap-panels"><section data-tab="Interface" class="section-block alt1" id="interface">
+      <div class="section-large">
+        <span class="section-label">Interface</span>
+        <h2 class="section-title">Designed for investigative analysts</h2>
+        <p class="section-sub">A modern web interface, used in the browser, with all the analytical depth complex investigations require, and no local installation.</p>
+        <div class="ex-screens">
+          <!-- Q3: grafo investigativo 3D -->
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img width="1600" height="766" class="slot-video" src="/explore/img/sx-financeiro.jpg" alt="Analysis of money movement on the graph" loading="lazy">
+            <span class="media-video-tag">Money movement</span>
+          </div>
+          <!-- Q4: evidência visual 2D -->
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img width="1600" height="764" class="slot-video" src="/explore/img/sx-coincidencias.jpg" alt="Matches in the chart in SEEAI EXPLORE" loading="lazy">
+            <span class="media-video-tag">Matches in the chart</span>
+          </div>
+          <!-- Q5: painel de análise e detalhes -->
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img width="1600" height="764" class="slot-video" src="/explore/img/sx-ficha.jpg" alt="Person profile and details panel" loading="lazy">
+            <span class="media-video-tag">Person profile</span>
+          </div>
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img width="1600" height="768" class="slot-video" src="/explore/img/sx-monitoramento.jpg" alt="Monitoring and alerts on the graph in SEEAI EXPLORE" loading="lazy">
+            <span class="media-video-tag">Monitoring and alerts</span>
+          </div>
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img width="1600" height="768" id="formatacao-condicional" data-explore-destination tabindex="-1" class="slot-video" src="/explore/img/sx-formatacao.jpg" alt="Rule-based conditional formatting in the chart" loading="lazy">
+            <span class="media-video-tag">Conditional formatting</span>
+          </div>
+          <div class="media-video screenshot" style="border-radius:1rem;">
+            <img width="1600" height="767" class="slot-video" src="/explore/img/sx-analytics.jpg" alt="Connection analytics: ranking, centrality and concentration" loading="lazy">
+            <span class="media-video-tag">Connection analytics</span>
+          </div>
+        </div>
+      </div>
+    </section><section data-tab="Layouts" class="rx-show" id="nv-layouts-detalhe" style="background:var(--card2)">
+      <div class="rx-wrap">
+        <h2 class="rx-h2">One graph, several ways to see it.</h2>
+        <p class="rx-lead">Peacock separates the clusters into fans. Hierarchical and Org chart show chains of command and ownership. Minimize crossings cleans up tangled networks. The 3D globe spreads large networks over a sphere, and the 3D organic layout lets you rotate the network.</p>
+        <div class="nv-quad">
+          <figure class="nv-shot"><img src="/explore/img/novo/01_rede_inteira.png" alt="Full network in the 2D organic layout" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>2D organic (starting point)</figcaption></figure>
+          <figure class="nv-shot"><img src="/explore/img/novo/02_layout_peacock.png" alt="Peacock 2D layout with the views drawer" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Peacock 2D</figcaption></figure>
+          <figure class="nv-shot"><img src="/explore/img/novo/03_layout_compact_peacock.png" alt="Compact Peacock 2D layout with the views drawer" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Compact Peacock 2D</figcaption></figure>
+          <figure class="nv-shot"><img src="/explore/img/novo/05_layout_3d_organico.png" alt="Network in the 3D organic layout, rotated" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>3D organic, with the network rotated</figcaption></figure>
+        </div>
+        <div class="nv-cards" id="ver-como-cartoes" data-explore-destination tabindex="-1">
+          <figure class="nv-shot nv-shot--free"><img src="/explore/img/novo/40_ver_como_cartoes.jpg" alt="Graph with entities viewed as cards at the full level and the Compact, Standard and Full selector on the bottom bar" loading="lazy" decoding="async" width="1080" height="725" /><figcaption>View as cards, at the full level (fictitious data)</figcaption></figure>
+          <div class="nv-cards-txt">
+            <h3>View as cards</h3>
+            <p>A button on the bottom bar shows each entity as a card, on the 2D and 3D graph. The card's data are the properties chosen in Details, and a selector defines how much appears:</p>
+            <ul>
+              <li><strong>Compact</strong>: name and type only.</li>
+              <li><strong>Standard</strong>: up to four fields.</li>
+              <li><strong>Full</strong>: up to eight fields.</li>
+            </ul>
+            <p>Target, note and hypothesis marks remain on the card's edge. On graphs of up to 500 entities the cards are always visible. On larger networks, the card appears when you zoom in on the entity, so the graph stays light. The choice is saved for each user and works in the light, dark and glass themes.</p>
+          </div>
+        </div>
+      </div>
+    </section><section data-tab="Likely links and score" class="rx-show" id="nv-analise">
+      <div class="rx-wrap rx-split">
+        <figure class="nv-shot rx-split-media">
+          <img src="/explore/img/novo/07_vinculos_provaveis.png" alt="Likely links in SEEAI EXPLORE: suggestions with the Why column" loading="lazy" decoding="async" width="1600" height="849" />
+          <figcaption>Each suggestion comes with its reason, and the analyst decides</figcaption>
+        </figure>
+        <div class="rx-split-text">
+          <h2 class="rx-h2">Likely links and Risk score: where to start.</h2>
+          <p class="rx-lead">Two aids for prioritizing what to check, both calculated locally, with no external AI. Neither one is proof or a probability.</p>
+          <ul class="rx-ul">
+            <li><strong>Likely links</strong> suggests pairs with the same value in an attribute, the same cell tower, money movement or neighbors in common, with a "Why" column.</li>
+            <li><strong>Accept as hypothesis</strong> creates a dashed link with an opinion recorded in Notes and hypotheses.</li>
+            <li><strong>Risk score</strong> ranks entities from 0 to 100, adding up connections, betweenness, type and variety of links: high from 60, medium from 30 to 59, low below 30.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="rx-wrap">
+        <div class="nv-duo">
+          <figure class="nv-shot"><img src="/explore/img/novo/06_score_risco.png" alt="Risk score table with entities ranked by points and level" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Risk score: points, level and a shortcut to highlight on the graph</figcaption></figure>
+          <figure class="nv-shot"><img src="/explore/img/novo/09_ego_network.png" alt="A person's ego network, with first-level neighbors" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Ego network: an entity's first-level neighbors</figcaption></figure>
+        </div>
+      </div>
+    </section><section data-tab="Crypto analysis" class="rx-show" id="criptoanalise">
+      <div class="rx-wrap rx-split">
+        <figure class="nv-shot rx-split-media">
+          <video src="/explore/img/novo/criptoanalise-demo-web.mp4" poster="/explore/img/novo/criptoanalise-demo-poster.jpg" autoplay muted loop playsinline controls preload="metadata" width="1280" height="612" aria-label="SEEAI EXPLORE Crypto analysis panel: overview, follow the money and patterns, with fictitious transactions" style="display:block;width:100%;height:auto"></video>
+          <figcaption>Real SEEAI EXPLORE screen with fictitious demo transactions</figcaption>
+        </figure>
+        <div class="rx-split-text">
+          <h2 class="rx-h2">Crypto analysis: follow the money between wallets.</h2>
+          <p class="rx-lead">A panel for graphs with crypto asset transactions, under Advanced analysis. It calculates on what is visible and does not change entities or links.</p>
+          <ul class="rx-ul">
+            <li><strong>Overview:</strong> wallets, transactions, value moved and period, movement over time and who received, sent and had the most counterparties. Assets with no value in Brazilian reais accept a manual rate, shown as an estimate.</li>
+            <li><strong>Follow the money:</strong> starting from a wallet, where the value went or came from, hop by hop, in a flow diagram connected to the graph. With two wallets selected, the path of the money between them, in time order.</li>
+            <li><strong>Same owner:</strong> wallets with a probable common controller, by common input in the same transaction or probable change output, with the evidence for each group.</li>
+            <li><strong>Patterns:</strong> peel chain, rapid pass-through, dispersion, convergence, circular flow and risky wallets, each of which can be focused on the graph.</li>
+          </ul>
+          <p class="nv-note">Same owner and patterns are indications to check, not proof. In the Investigative report, wallets and transactions go into the Financial section.</p>
+        </div>
+      </div>
+      <div class="rx-wrap">
+        <div class="nv-duo">
+          <figure class="nv-shot"><img src="/explore/img/novo/cripto-seguir-o-dinheiro-web.jpg" alt="Follow the money: hop-by-hop flow diagram from a wallet, with values and percentages" loading="lazy" decoding="async" width="1280" height="586" /><figcaption>Follow the money: a wallet's value, hop by hop</figcaption></figure>
+          <figure class="nv-shot"><img src="/explore/img/novo/cripto-padroes-web.jpg" alt="Patterns: circular flow found and isolated on the graph" loading="lazy" decoding="async" width="1280" height="584" /><figcaption>Patterns: a circular flow isolated on the graph</figcaption></figure>
+        </div>
+      </div>
+    </section><section data-tab="Facial similarity" class="rx-show" id="face-expand" style="background:var(--card2)">
+      <div class="rx-wrap rx-split">
+        <div class="rx-split-text">
+          <h2 class="rx-h2">Expansion by facial similarity: candidates for review.</h2>
+          <p class="rx-lead">Starting from an image, Expansion by facial similarity (formerly Face Expand) finds candidates by facial similarity for the analyst to review, within the scopes available to the service and the account. Similarity is an indication and does not, on its own, confirm that the records belong to the same person.</p>
+          <ul class="rx-ul">
+            <li>Looks for candidates by facial similarity, beyond registry attributes.</li>
+            <li>Lets you check the results before taking them to the graph.</li>
+            <li>Interpretation and decision stay with the analyst.</li>
+          </ul>
+        </div>
+        <figure class="rx-shot rx-split-media">
+          <img width="1600" height="770" src="/explore/img/sx-faceexpand.jpg" alt="Expansion by facial similarity: candidates for review in SEEAI EXPLORE" loading="lazy" />
+          <figcaption>Candidates by facial similarity for the analyst to review</figcaption>
+        </figure>
+      </div>
+    </section><section data-tab="More screens" class="rx-show" id="nv-galeria" style="background:var(--card2)">
+      <div class="rx-wrap">
+        <h2 class="rx-h2">More screens from the platform.</h2>
+        <p class="rx-lead">All screens on this page use fictitious sample data.</p>
+        <div class="nv-gal">
+          <figure class="nv-shot"><img src="/explore/img/novo/10_matriz_adjacencia.png" alt="Adjacency matrix with entities in rows and columns" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Adjacency matrix</figcaption></figure>
+          <figure class="nv-shot"><img src="/explore/img/novo/11_expansao_facial.png" alt="Expansion by facial similarity: reference person and results for review" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Expansion by facial similarity: suggestions for the analyst to review</figcaption></figure>
+          <figure class="nv-shot"><img src="/explore/img/novo/12_gavetas.png" alt="Most connected drawer, with the entity ranking by criterion" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Most connected: who leads on each criterion</figcaption></figure>
+          <figure class="nv-shot"><img src="/explore/img/novo/13_sino_alertas.png" alt="Alert bell reporting a file imported outside custody" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Custody alert bell</figcaption></figure>
+          <figure class="nv-shot"><img src="/explore/img/novo/31_timeline.png" alt="Timeline on the graph, with events by type over time" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Timeline on the graph</figcaption></figure>
+          <figure class="nv-shot"><img src="/explore/img/novo/32_importacao_dados.png" alt="Import Studio, Structured data, with column mapping" loading="lazy" decoding="async" width="1600" height="849" /><figcaption>Import Studio: structured data</figcaption></figure>
+        </div>
+      </div>
+    </section><section class="section-block pc-mais" data-tab="More capabilities" id="mais-mais"><div class="section-large"><h2 class="section-title">More capabilities of the core</h2><div class="pc-g"><div class="pc-item" id="grafos-2d-3d" data-explore-destination tabindex="-1">
+            <h3>Visual investigation on 3D/2D graphs</h3>
+            <div class="ex-feat-desc">Explore complex networks of entities and links in an interactive environment. Navigate, select, filter and organize information to understand structures that are hard to see in traditional views.</div>
+            <span class="ex-tag">Interactive 3D/2D</span>
+          </div><div class="pc-item" id="analise-redes" data-explore-destination tabindex="-1">
+            <h3>Investigative analytics on the graph</h3>
+            <div class="ex-feat-desc">The platform analyzes real characteristics of the network to reveal the most connected entities, articulation points, relevant structures, communities, paths, neighborhoods and graph components.</div>
+            <span class="ex-tag">Structure and centrality</span>
+          </div><div class="pc-item" id="comunidades-caminhos" data-explore-destination tabindex="-1">
+            <h3>Communities and paths</h3>
+            <div class="ex-feat-desc">Identify natural groupings of entities, compare communities and investigate how two entities are related and which elements take part in a given chain of links.</div>
+            <span class="ex-tag">Communities · Paths</span>
+          </div><div class="pc-item" id="nv-provaveis" data-explore-destination tabindex="-1">
+            <h3>Likely links</h3>
+            <div class="ex-feat-desc">Pairs with no link on the graph that are probably related, each with a "Why" column. Nothing enters the graph without the analyst's decision.</div>
+            <a class="ex-update-link" href="#nv-analise"><span>See suggestions and score</span></a>
+          </div><div class="pc-item" id="nv-score" data-explore-destination tabindex="-1">
+            <h3>Risk score</h3>
+            <div class="ex-feat-desc">A score from 0 to 100, with the factors for each entity, to decide what to review first. Calculated on the network's structure, with no AI and no judgment about the person.</div>
+            <a class="ex-update-link" href="#nv-analise"><span>How to read the score</span></a>
+          </div><div class="pc-item" id="fluxos-financeiros" data-explore-destination tabindex="-1">
+            <h3>Ready-made financial patterns, with explanations</h3>
+            <div class="ex-feat-desc">Eight ready-to-use patterns: structuring (smurfing), round trip, triangulation / circular flow, pass-through account, activity spike, convergence and dispersion, account reactivation and outlier value. Each pattern explains what it is, why it matters and how to read the result, with adjustable parameters. The results are indications for analysis, not automatic detection, proof or conclusion.</div>
+            <span class="ex-tag">Indications for analysis</span>
+          </div><div class="pc-item" id="nv-layouts" data-explore-destination tabindex="-1">
+            <h3>Graph layouts</h3>
+            <div class="ex-feat-desc">Peacock, Compact Peacock, Hierarchical, Org chart, Minimize crossings and 3D globe, with entities also viewed as cards. Changing positions neither creates nor deletes any relationship.</div>
+            <a class="ex-update-link" href="#nv-layouts-detalhe"><span>See the layouts</span></a>
+          </div><div class="pc-item" id="nv-formas" data-explore-destination tabindex="-1">
+            <h3>Other ways to read the network</h3>
+            <div class="ex-feat-desc">Adjacency matrix, Sankey for flows, ego network and communities: the same network seen from angles that answer different questions.</div>
+          </div><div class="pc-item" id="nv-expansao" data-explore-destination tabindex="-1">
+            <h3>Smooth and dynamic expansion</h3>
+            <div class="ex-feat-desc">Smooth expansion fits the neighbors in without undoing what you arranged; dynamic expansion redistributes the network to make room. Open another chart in parallel, with its own case and work.</div>
+          </div><div class="pc-item" id="nv-gavetas" data-explore-destination tabindex="-1">
+            <h3>Drawer panels</h3>
+            <div class="ex-feat-desc">Open panels become tabs on the side. Switch between search, cases, analyses and studios without closing anything, drag to reorder and change sides.</div>
+          </div><div class="pc-item" id="dashboard" data-explore-destination tabindex="-1">
+            <h3>Analytics dashboard on the graph</h3>
+            <div class="ex-feat-desc">Pie and bar charts, seasonality, timeline and heat maps, calculated on the open graph. You choose the color palette.</div>
+            <span class="ex-tag">Dashboard on the graph</span>
+          </div><div class="pc-item" id="monitoramento-alertas" data-explore-destination tabindex="-1">
+            <h3>Your rules at work while you investigate</h3>
+            <div class="ex-feat-desc">Create saved queries once, such as "address with 2 or more companies" or "phone used by 3 or more people", and watchlists for CPF, CNPJ, phone, license plate, e-mail, account or PIX key. The rules stay in your profile and follow you to any workstation. When you open a graph or import data, Explore tells you what it found, and "Focus on graph" goes straight to the entities involved.</div>
+            <span class="ex-tag">Monitoring · queries and watchlists</span>
+          </div><div class="pc-item" id="notas-hipoteses" data-explore-destination tabindex="-1">
+            <h3>The reasoning behind the investigation, recorded on the graph</h3>
+            <div class="ex-feat-desc">Right-click an entity or link to record a note or a hypothesis (open, supported or refuted) with references to documents, links and quotations. A small marker shows where there are annotations; notes are saved with the work and can go into the report.</div>
+            <span class="ex-tag">Notes · Hypotheses</span>
+          </div><div class="pc-item" id="fidelidade-evidencia" data-explore-destination tabindex="-1">
+            <h3>Fidelity between analysis and evidence</h3>
+            <div class="ex-feat-desc">Entities, links, directions, communities and quantities represent the factual context analyzed. The platform keeps what is shown consistent with what the analysis identified, and never creates artificial relationships to improve the look.</div>
+            <span class="ex-tag">Traceability</span>
+          </div></div><ul class="pc-tb"><li><strong>Six interface themes</strong> (Dark, Light, Mist, Linen, Forest and Plum), with minimum font size, reduced motion and screen reader support.</li><li><strong>Notes and hypotheses</strong> and <strong>targets</strong>: the hypothesis is kept separate from the fact in every analysis.</li><li><strong>Paths between selected entities</strong> and <strong>structural analysis</strong> (components and bridges).</li><li><strong>Timeline on the graph</strong> (analytical) and <strong>Group</strong>, which turns the result of an analysis into a visual group.</li></ul></div></section></div></div></div><section class="sp-fim"><h2>Book a technical presentation</h2><p>We show SEEAI EXPLORE in the context of your investigations.</p><p class="sp-ir"><a class="btn btn-primary" href="/explore/en/#contato">Book a presentation</a><a class="btn btn-secondary" href="/explore/en/#peca-nuc">← Back to overview</a></p><p class="sp-prox">Next piece: <a href="/explore/en/assistant/">SEEAI Assistant</a></p></section></main><footer>
+      <nav class="footer-temas" aria-label="SEEAI EXPLORE topics"><span>Topics:</span><a href="/explore/en/digital-chain-of-custody/">Digital chain of custody</a><a href="/explore/en/lgpd/">LGPD and record of processing</a><a href="/explore/en/audit-and-logs/">Audit trail, logs and SIEM</a><a href="/explore/en/data-extraction/">Data extraction</a><a href="/explore/en/investigative-ai/">Investigative AI</a></nav>
+      <div class="lg-lin lang" role="group" aria-label="Language"><a href="/explore/nucleo-de-analise/" hreflang="pt-BR" lang="pt-BR">Português</a><span aria-current="true" lang="en">English</span><a href="/explore/es/nucleo-de-analisis/" hreflang="es" lang="es">Español</a></div><div class="footer-inner">
+        <span class="footer-copyright">© <span id="year"></span> SEEAI · SEEAI EXPLORE, investigative intelligence to understand relationships, reveal context and support decisions</span>
+      </div>
+    </footer>
+  
+
+  <a class="whatsapp-float" href="https://wa.me/5511978596000" target="_blank" rel="noopener noreferrer" aria-label="Talk to us on WhatsApp">
+    <span class="whatsapp-float__ring" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.14 6.44 2.14 11.9c0 1.74.46 3.44 1.34 4.95L2 22l5.26-1.38a9.86 9.86 0 004.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.77 14.29c-.24.67-1.18 1.28-1.63 1.35-.41.06-.93.09-1.5-.1-.35-.11-.8-.26-1.38-.51-2.43-1.05-4.02-3.48-4.14-3.65-.12-.17-.99-1.32-.99-2.52 0-1.2.63-1.79.85-2.03.22-.24.48-.3.64-.3h.46c.15 0 .35-.06.55.42.2.48.7 1.67.76 1.79.06.12.1.26.02.42-.08.17-.12.26-.24.4-.12.14-.25.31-.35.42-.12.12-.25.26-.1.51.15.26.66 1.1 1.42 1.78.98.88 1.81 1.15 2.07 1.28.26.12.41.11.57-.07.16-.18.65-.76.83-1.02.18-.26.35-.22.59-.13.24.09 1.5.71 1.76.84.26.13.43.2.49.31.06.11.06.65-.18 1.32z"/></svg>
+  </a>
+
+  <script>
+  (function(){
+    const b=document.getElementById("cookie-banner"),a=document.getElementById("cookie-accept"),d=document.getElementById("cookie-decline");
+    if(!b)return;
+    function get(){return window.seeaiConsentGet();}
+    function save(v){b.style.display="none";window.seeaiConsentSet(v);}
+    if(get()){b.style.display="none";return;}
+    if(a)a.addEventListener("click",function(){save("accepted"); if(window.seeaiLoadGA) window.seeaiLoadGA();});
+    if(d)d.addEventListener("click",function(){save("declined");});
+  })();
+
+  document.getElementById("year").textContent=new Date().getFullYear();
+
+  /* grafo de entidades do hero removido — hero limpo, emblema flutuante */
+  </script>
+  
+
+<dialog class="ex-screen-dialog" id="explore-screen-dialog" aria-labelledby="explore-screen-title">
+  <header><h2 id="explore-screen-title">SEEAI EXPLORE screen</h2><button type="button" id="explore-screen-close">Close</button></header>
+  <img id="explore-screen-image" alt="">
+  <footer><button type="button" id="explore-screen-previous">Previous</button><p id="explore-screen-position" aria-live="polite"></p><button type="button" id="explore-screen-next">Next</button></footer>
+</dialog>
+<script>
+(() => {
+  const screenLinks=Array.from(document.querySelectorAll('a[data-explore-screen]'));
+  const screens=Array.from(new Map(screenLinks.map(link=>[link.getAttribute('href'),link])).values());
+  const dialog=document.getElementById('explore-screen-dialog');
+  const image=document.getElementById('explore-screen-image');
+  const title=document.getElementById('explore-screen-title');
+  const position=document.getElementById('explore-screen-position');
+  let index=0;
+  let origin=null;
+  function showScreen(next){
+    index=(next+screens.length)%screens.length;
+    const link=screens[index];
+    image.src=link.getAttribute('href');
+    image.alt=link.dataset.screenTitle;
+    title.textContent=link.dataset.screenTitle;
+    position.textContent=(index+1)+' de '+screens.length;
+  }
+  screenLinks.forEach(link=>link.addEventListener('click',event=>{
+    if(typeof dialog.showModal!=='function')return;
+    event.preventDefault();
+    origin=link;
+    showScreen(screens.findIndex(item=>item.getAttribute('href')===link.getAttribute('href')));
+    dialog.showModal();
+  }));
+  document.getElementById('explore-screen-close').addEventListener('click',()=>dialog.close());
+  document.getElementById('explore-screen-previous').addEventListener('click',()=>showScreen(index-1));
+  document.getElementById('explore-screen-next').addEventListener('click',()=>showScreen(index+1));
+  dialog.addEventListener('keydown',event=>{
+    if(event.key==='ArrowRight'){event.preventDefault();showScreen(index+1);}
+    if(event.key==='ArrowLeft'){event.preventDefault();showScreen(index-1);}
+  });
+  dialog.addEventListener('close',()=>{image.removeAttribute('src');if(origin)origin.focus();});
+
+  const videos=Array.from(document.querySelectorAll('video[data-explore-media-video]'));
+  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const ratios=new Map(videos.map(video=>[video,0]));
+  videos.forEach(video=>{video.muted=true;video.defaultMuted=true;});
+  function setVisibilityPlayback(){
+    const active=reduced.matches?null:Array.from(ratios).filter(([video,ratio])=>ratio>=.25&&!video.closest('details:not([open])')).sort((a,b)=>b[1]-a[1])[0]?.[0];
+    videos.forEach(video=>{
+      if(video===active){if(video.paused){video.muted=true;const result=video.play();if(result)result.catch(()=>{});}}
+      else if(!video.paused)video.pause();
+    });
+  }
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>ratios.set(entry.target,entry.isIntersecting?entry.intersectionRatio:0));setVisibilityPlayback();},{threshold:[0,.25,.5,.75,1]});
+    videos.forEach(video=>observer.observe(video));
+    reduced.addEventListener('change',setVisibilityPlayback);
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)videos.forEach(video=>video.pause());else setVisibilityPlayback();});
+  }else if(reduced.matches){videos.forEach(video=>video.pause());}
+})();
+</script>
+
+<script id="cap-js">
+(() => {
+  const header = document.querySelector('header'), nav = document.querySelector('.cap-nav');
+  const setOffsets = () => { const hh = header ? header.offsetHeight : 0; document.documentElement.style.setProperty('--cap-hh', hh + 'px'); document.documentElement.style.setProperty('--cap-offset', (hh + (nav ? nav.offsetHeight : 0)) + 'px'); };
+  setOffsets(); addEventListener('resize', setOffsets);
+  const caps = [...document.querySelectorAll('[data-cap]')];
+  caps.forEach(cap => {
+    const panels = [...cap.querySelectorAll(':scope > .cap-panels > section')];
+    if (panels.length < 2) return;
+    const list = document.createElement('div'); list.className = 'cap-tabs'; list.setAttribute('role', 'tablist');
+    list.setAttribute('aria-label', cap.querySelector('.cap-name').textContent);
+    const step = document.createElement('div'); step.className = 'cap-step';
+    const prev = document.createElement('button'), next = document.createElement('button'); prev.type = next.type = 'button'; step.append(prev, next);
+    let current = 0;
+    const tabs = panels.map((panel, i) => {
+      const tab = document.createElement('button'); tab.type = 'button'; tab.className = 'cap-tab'; tab.setAttribute('role', 'tab');
+      tab.id = 'tab-' + panel.id; tab.textContent = panel.dataset.tab; tab.setAttribute('aria-controls', panel.id);
+      panel.setAttribute('role', 'tabpanel'); panel.setAttribute('aria-labelledby', tab.id);
+      tab.addEventListener('click', () => select(i, false));
+      tab.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; e.preventDefault(); const n = (i + d + panels.length) % panels.length; select(n, false); tabs[n].focus(); });
+      list.append(tab); return tab;
+    });
+    function select(i, scroll) {
+      current = i;
+      panels.forEach((p, k) => { const on = k === i; p.hidden = !on; tabs[k].setAttribute('aria-selected', on); tabs[k].tabIndex = on ? 0 : -1; if (!on) p.querySelectorAll('video').forEach(v => v.pause()); else if (!matchMedia('(prefers-reduced-motion: reduce)').matches) p.querySelectorAll('video[autoplay]:not([data-explore-media-video])').forEach(v => { v.muted = true; v.play().catch(() => {}); }); });
+      prev.disabled = i === 0; next.disabled = i === panels.length - 1;
+      prev.textContent = i > 0 ? '← ' + panels[i - 1].dataset.tab : ''; next.textContent = i < panels.length - 1 ? panels[i + 1].dataset.tab + ' →' : '';
+      if (scroll) cap.scrollIntoView({ block: 'start' });
+    }
+    prev.addEventListener('click', () => select(current - 1, true)); next.addEventListener('click', () => select(current + 1, true));
+    cap.querySelector('.cap-head').after(list); cap.append(step); cap.classList.add('is-tabbed'); cap._select = select; cap._panels = panels; select(0, false);
+  });
+  function collapse(container, itemSel, titleSel, cls) {
+    container.classList.add(cls);
+    const items = [...container.querySelectorAll(itemSel)];
+    items.forEach(item => { const t = item.querySelector(titleSel); if (!t) return; const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-expanded', 'false'); b.textContent = t.textContent; t.textContent = ''; t.append(b);
+      b.addEventListener('click', () => { const on = item.classList.toggle('is-open'); b.setAttribute('aria-expanded', on); }); });
+    const all = document.createElement('button'); all.type = 'button'; all.className = 'ex-all'; all.textContent = 'Open all';
+    all.addEventListener('click', () => { const open = all.textContent === 'Open all'; items.forEach(it => { it.classList.toggle('is-open', open); const b = it.querySelector(titleSel + ' button'); if (b) b.setAttribute('aria-expanded', open); }); all.textContent = open ? 'Close all' : 'Open all'; });
+    container.before(all);
+  }
+  document.querySelectorAll('#nova-versao .ex-features, #novidades .ex-features, #funcionalidades .ex-features').forEach(el => collapse(el, '.ex-feature', '.ex-feat-title', 'ex-compact'));
+  document.querySelectorAll('#perguntas .objections-grid').forEach(el => collapse(el, '.objection', '.objection-q', 'obj-compact'));
+  window.__capReveal = dest => {
+    const panel = dest.closest('.cap-panels > section'); const cap = dest.closest('[data-cap]');
+    if (panel && cap && cap._select) { const i = cap._panels.indexOf(panel); if (i >= 0 && panel.hidden) cap._select(i, false); }
+    const item = dest.closest('.ex-compact .ex-feature, .obj-compact .objection');
+    if (item && !item.classList.contains('is-open')) { item.classList.add('is-open'); const b = item.querySelector('button[aria-expanded]'); if (b) b.setAttribute('aria-expanded', 'true'); }
+  };
+  if (nav && nav.querySelector('a[href^="#"]')) {
+    /* marca no menu o capítulo que está na tela; no alto da página, o primeiro */
+    const links = [...nav.querySelectorAll('a')].map(a => [a, (a.getAttribute('href')[0]==='#'?document.querySelector(a.getAttribute('href')):null)]).filter(x => x[1]);
+    const box = nav.firstElementChild; let atual = null, pedido = false;
+    const marca = () => {
+      pedido = false; const linha = nav.getBoundingClientRect().bottom + innerHeight * .3; let alvo = links[0][0];
+      links.forEach(([a, el]) => { if (el.offsetParent !== null && (el.closest('.ciclo') || el).getBoundingClientRect().top <= linha) alvo = a; });
+      if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) alvo = links[links.length - 1][0];
+      if (alvo === atual) return; atual = alvo;
+      links.forEach(([a]) => { a.classList.toggle('is-current', a === alvo); if (a === alvo) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      box.scrollLeft = alvo.offsetLeft - (box.clientWidth - alvo.offsetWidth) / 2;
+    };
+    window.__capMarca = marca; const pede = () => { if (!pedido) { pedido = true; requestAnimationFrame(marca); } };
+    addEventListener('scroll', pede, { passive: true }); addEventListener('resize', pede); marca();
+  }
+})();
+
+(() => {
+  const ids = ['explore','connect','analyze','understand','investigate','evidence'].map(k => document.getElementById('cap-' + k)).filter(Boolean);
+  if (ids.length < 6) return;
+  const wrap = document.createElement('div'); wrap.className = 'ciclo'; wrap.id = 'ciclo';
+  wrap.innerHTML = '<div class="ciclo-head"><p class="cap-name" role="heading" aria-level="2">Seis movimentos, dos dados à decisão</p><p class="cap-sub">Escolha um movimento para ver o que a plataforma faz em cada etapa da investigação.</p></div>';
+  const rail = document.createElement('div'); rail.className = 'ciclo-rail'; rail.setAttribute('role', 'tablist'); rail.setAttribute('aria-label', 'Movimentos do ciclo investigativo');
+  const ind = document.createElement('span'); ind.className = 'ciclo-ind'; rail.append(ind);
+  ids[0].before(wrap); wrap.append(rail);
+  let cur = 0;
+  const btns = ids.map((cap, i) => {
+    wrap.append(cap);
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'ciclo-btn'; b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', cap.id);
+    b.innerHTML = '<b>' + cap.dataset.step + '</b><strong>' + cap.dataset.en + '</strong><span>' + cap.querySelector('.cap-name').textContent + '</span>';
+    b.addEventListener('click', () => pick(i));
+    b.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; e.preventDefault(); const n = (i + d + 6) % 6; pick(n); btns[n].focus(); });
+    rail.append(b); return b;
+  });
+  function pick(i) {
+    cur = i;
+    ids.forEach((c, k) => { const on = k === i; c.hidden = !on; btns[k].setAttribute('aria-selected', on); btns[k].tabIndex = on ? 0 : -1; if (!on) c.querySelectorAll('video').forEach(v => v.pause()); });
+    ind.style.transform = 'translateX(' + (i * 100) + '%)';
+    ids[i].classList.remove('cap-enter'); void ids[i].offsetWidth; ids[i].classList.add('cap-enter');
+    if (window.__capMarca) window.__capMarca();
+  }
+  pick(0);
+  const old = window.__capReveal;
+  window.__capReveal = dest => { const cap = dest.closest('.ciclo > [data-cap]'); if (cap) { const i = ids.indexOf(cap); if (i !== cur) pick(i); } if (old) old(dest); };
+  document.querySelectorAll('[data-cap]').forEach(cap => { if (!cap._select) return; const sel = cap._select; cap._select = (i, s) => { sel(i, s); const p = cap._panels[i]; p.classList.remove('cap-enter'); void p.offsetWidth; p.classList.add('cap-enter'); }; });
+  document.querySelectorAll('.cap-tab').forEach(t => t.addEventListener('click', () => { const p = document.getElementById(t.getAttribute('aria-controls')); p.classList.remove('cap-enter'); void p.offsetWidth; p.classList.add('cap-enter'); }));
+})();
+(() => { const v = document.querySelector('.hero-video video'); if (!v) return; if (matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); return; } v.playbackRate = 1; })();
+(() => { const el = document.querySelector('.ass-ask-txt'); if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return; const ph = el.dataset.phrases.split('|'); let i = 0, n = ph[0].length, dir = -1, wait = 40;
+  setInterval(() => { if (wait > 0) { wait--; return; } n += dir; el.textContent = ph[i].slice(0, n); if (n === 0) { i = (i + 1) % ph.length; dir = 1; } else if (n === ph[i].length && dir === 1) { dir = -1; wait = 45; } }, 45);
+  const v = document.querySelector('.ass-video video'); if (v && 'IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? v.play().catch(() => {}) : v.pause()), { threshold: .25 }).observe(v); })();
+
+</script>
+<script id="explore-resource-navigation">
+(() => {
+  const menu = document.getElementById('ex-resource-menu');
+  function revealDestination(hash, focus) {
+    if (!hash || hash === '#') return;
+    let destination;
+    try { destination = document.getElementById(decodeURIComponent(hash.slice(1))); } catch { return; }
+    if (!destination) return;
+    if (window.__capReveal) window.__capReveal(destination);
+    if (destination instanceof HTMLDetailsElement) destination.open = true;
+    for (let node = destination.parentElement; node; node = node.parentElement) {
+      if (node instanceof HTMLDetailsElement) node.open = true;
+    }
+    if (focus) requestAnimationFrame(() => {
+      if (!destination.hasAttribute('tabindex')) destination.setAttribute('tabindex', '-1');
+      destination.focus({ preventScroll: true });
+      destination.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
+    });
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (menu && link.closest('.ex-resource-grid')) menu.open = false;
+    revealDestination(link.getAttribute('href'), true);
+  });
+  window.addEventListener('hashchange', () => revealDestination(location.hash, true));
+  revealDestination(location.hash, Boolean(location.hash));
+})();
+</script>
+<script>
+(() => {
+  const compact = matchMedia('(max-width: 700px)');
+  const groups = [...document.querySelectorAll('.ex-resource-group')];
+  function updateGroups() {
+    for (const [i, group] of groups.entries()) {
+      const heading = group.querySelector('.ex-rg-title, h3');
+      const list = group.querySelector('ul');
+      if (!heading || !list) continue;
+      let button = heading.querySelector('button');
+      if (compact.matches && !button) {
+        list.id = 'resource-group-' + (i + 1);
+        button = document.createElement('button');
+        button.type = 'button';
+        button.setAttribute('aria-controls', list.id);
+        button.setAttribute('aria-expanded', 'false');
+        button.append(...heading.childNodes);
+        heading.append(button);
+        list.hidden = true;
+        button.addEventListener('click', () => {
+          list.hidden = !list.hidden;
+          button.setAttribute('aria-expanded', String(!list.hidden));
+        });
+      } else if (!compact.matches && button) {
+        button.replaceWith(...button.childNodes);
+        list.hidden = false;
+      }
+    }
+  }
+  updateGroups();
+  const intro = document.querySelector('.intro-explore');
+  const contact = document.querySelector('.whatsapp-float');
+  if (contact && intro && 'IntersectionObserver' in window) {
+    let inIntro = false;
+    function adjustContact() { contact.style.visibility = compact.matches && inIntro ? 'hidden' : ''; }
+    new IntersectionObserver(([entry]) => { inIntro = entry.isIntersecting; adjustContact(); }).observe(intro);
+    compact.addEventListener('change', adjustContact);
+  }
+  compact.addEventListener('change', updateGroups);
+  const videos = [...document.querySelectorAll('#demo video, #casos-investigativos video')];
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  for (const video of videos) {
+    let visible = false;
+    let ended = false;
+    let pausedByUser = false;
+    let autoPausing = false;
+    if (video.closest('#demo')) {
+      const startWithGraph = () => { if (video.currentTime === 0 && video.duration > 8) video.currentTime = 8; };
+      if (video.readyState >= 1) startWithGraph();
+      else video.addEventListener('loadedmetadata', startWithGraph, {once:true});
+    }
+    function playback() {
+      if (!visible || document.hidden) {
+        if (!video.paused) { autoPausing = true; video.pause(); }
+      } else if (!reduced.matches && !pausedByUser && !ended) {
+        video.play().catch(() => {});
+      }
+    }
+    video.addEventListener('pause', () => { if (!autoPausing && !video.ended) pausedByUser = true; autoPausing = false; });
+    video.addEventListener('play', () => { pausedByUser = false; ended = false; });
+    video.addEventListener('ended', () => { ended = true; });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => { visible = entry.intersectionRatio >= 0.25; playback(); }, {threshold:[0,0.25]}).observe(video);
+      document.addEventListener('visibilitychange', playback);
+    }
+  }
+})();
+</script>
+<script src="/explore/js/seeai-auth-hero.js"></script>
+<!-- ═══ FX: menu de vidro, tilt 3D + spotlight, scroll reveal, voltar ao topo ═══ -->
+<button id="fx-top" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script id="fx-js">
+(function(){
+  try{
+    var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+    var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+    var MAX=10;
+
+    /* tilt 3D + spotlight com molas (apple-design: interrompível, parte do valor atual, sem quique) */
+    var TAU=Math.PI*2;
+    function spring(resp, zeta){ var k=Math.pow(TAU/resp,2), c=2*TAU*zeta/resp; return {k:k,c:c}; }
+    var SP=spring(0.35,1.0);
+    document.querySelectorAll('.pain-item, .ex-sec-item, .use-case, .ex-target, .ex-ia-item, .ex-update-feature, .roadmap-item, .pillar').forEach(function(c){
+      c.classList.add('fx-card');
+      if(reduce || !fine) return;
+      var st={rx:0,ry:0,s:1}, vel={rx:0,ry:0,s:0}, tg={rx:0,ry:0,s:1}, raf=null, last=0, hover=false, down=false;
+      function tick(t){
+        var dt=Math.min(0.064,(t-(last||t))/1000)||0.016; last=t;
+        var steps=Math.ceil(dt/0.008), h=dt/steps, moving=false;
+        for(var i=0;i<steps;i++){ for(var key in st){ var a=-SP.k*(st[key]-tg[key])-SP.c*vel[key]; vel[key]+=a*h; st[key]+=vel[key]*h; } }
+        for(var k2 in st){ if(Math.abs(st[k2]-tg[k2])>0.0005||Math.abs(vel[k2])>0.001) moving=true; }
+        if(moving || hover){
+          c.style.setProperty('transform','perspective(700px) rotateX('+st.rx.toFixed(3)+'deg) rotateY('+st.ry.toFixed(3)+'deg) scale('+st.s.toFixed(4)+')','important');
+        }
+        if(moving){ raf=requestAnimationFrame(tick); }
+        else { raf=null; last=0; if(!hover) c.style.removeProperty('transform'); }
+      }
+      function kick(){ if(!raf){ last=0; raf=requestAnimationFrame(tick); } }
+      c.addEventListener('pointermove', function(e){
+        var r=c.getBoundingClientRect(); if(!r.width) return;
+        var px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
+        c.style.setProperty('--fx-x', (px*100).toFixed(1)+'%');
+        c.style.setProperty('--fx-y', (py*100).toFixed(1)+'%');
+        tg.rx=(0.5-py)*MAX*2; tg.ry=(px-0.5)*MAX*2; tg.s=down?1.005:1.035; kick();
+      });
+      c.addEventListener('pointerenter', function(){ hover=true; c.classList.add('fx-on'); tg.s=1.035; kick(); });
+      c.addEventListener('pointerleave', function(){ hover=false; down=false; c.classList.remove('fx-on'); tg.rx=0; tg.ry=0; tg.s=1; kick(); });
+      /* resposta no pointer-down, não no clique */
+      c.addEventListener('pointerdown', function(){ down=true; tg.s=1.005; kick(); });
+      c.addEventListener('pointerup', function(){ down=false; tg.s=hover?1.035:1; kick(); });
+    });
+
+    /* scroll reveal: entra ao rolar, uma vez só */
+    if(!reduce && 'IntersectionObserver' in window){
+      var sel='.section-label, .section-title, .section-sub, .cap-head, .pain-item, .ex-sec-item, .use-case, .ex-target, .ex-ia-item, .ex-update-feature, .roadmap-item, .pillar, .ex-feature, .media-video, .ex-screen, .rx-shot, .hlx-arq-grid';
+      var all=[].slice.call(document.querySelectorAll(sel));
+      var els=all.filter(function(el){ if(el.closest('.hero-stage, header, .cap-nav, .ex-screen-dialog, #cookie-banner')) return false; var p=el.parentElement; while(p){ if(all.indexOf(p)>-1) return false; p=p.parentElement; } return true; });
+      els.forEach(function(el){
+        var sib=el.parentElement?[].slice.call(el.parentElement.children).filter(function(x){return els.indexOf(x)>-1;}):[el];
+        el.style.setProperty('--fx-d', (Math.max(0,sib.indexOf(el))%6*90)+'ms');
+        el.classList.add('fx-reveal');
+      });
+      var io=new IntersectionObserver(function(es){ es.forEach(function(en){
+        if(en.isIntersecting || en.boundingClientRect.top<0){ en.target.classList.add('fx-in'); io.unobserve(en.target); }
+      }); }, {rootMargin:'0px 0px 0px 0px', threshold:0});
+      els.forEach(function(el){ io.observe(el); });
+      /* num salto (menu, tecla End), mostra também o que ficou para trás */
+      var ped=false, passou=function(){ ped=false; els=els.filter(function(el){
+        if(el.classList.contains('fx-in')) return false;
+        if(el.offsetParent && el.getBoundingClientRect().bottom<0){ el.classList.add('fx-in'); io.unobserve(el); return false; }
+        return true; }); if(!els.length) removeEventListener('scroll',rola); };
+      var rola=function(){ if(!ped){ ped=true; requestAnimationFrame(passou); } };
+      addEventListener('scroll',rola,{passive:true});
+    }
+
+    /* menu de vidro ao rolar */
+    var hd=document.querySelector('body > header, header'); var cn=document.querySelector('.cap-nav');
+    if(hd) hd.classList.add('fx-hd');
+    var os=function(){ var on=window.scrollY>40; if(hd) hd.classList.toggle('fx-glass',on); if(cn) cn.classList.toggle('fx-glass',on); };
+    addEventListener('scroll',os,{passive:true}); os();
+
+    /* voltar ao topo */
+    var bt=document.getElementById('fx-top');
+    if(bt){ var ts=function(){ bt.classList.toggle('fx-show', window.scrollY>600); }; addEventListener('scroll',ts,{passive:true}); ts();
+      bt.addEventListener('click', function(){ window.scrollTo({top:0, behavior: reduce?'auto':'smooth'}); }); }
+  }catch(e){}
+})();
+</script>
+<script src="/explore/hairline/figuras.js?v=1" defer></script>
+
+
+<script defer src="/explore/anatomia-en.js?v=20261225"></script></body></html>

@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEEAI EXPLORE | Investigative AI and link analysis</title>
+<meta name="description" content="Brazilian investigative AI platform: 2D and 3D link graph, document import, digital chain of custody and cases. Watch the demo.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#050d1f">
+<link rel="canonical" href="https://seeaidata.com.br/explore/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://seeaidata.com.br/explore/">
+<link rel="alternate" hreflang="en" href="https://seeaidata.com.br/explore/en/">
+<link rel="alternate" hreflang="es" href="https://seeaidata.com.br/explore/es/">
+<link rel="alternate" hreflang="x-default" href="https://seeaidata.com.br/explore/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SEEAI EXPLORE | Investigative AI and link analysis">
+<meta property="og:description" content="Brazilian investigative AI platform: 2D and 3D link graph, document import, digital chain of custody and cases. Watch the demo.">
+<meta property="og:url" content="https://seeaidata.com.br/explore/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="SEEAI">
+<meta property="og:image" content="https://seeaidata.com.br/explore/img/og-explore.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SEEAI EXPLORE | Investigative AI and link analysis">
+<meta name="twitter:description" content="Brazilian investigative AI platform: 2D and 3D link graph, document import, digital chain of custody and cases. Watch the demo.">
+<meta name="twitter:image" content="https://seeaidata.com.br/explore/img/og-explore.jpg">
+<!-- Google Analytics GA4: só carrega com consentimento ("Aceitar" no aviso de cookies) -->
+  <script>
+    window.seeaiConsentGet = function () {
+      var v = null; try { v = localStorage.getItem('cookieConsent'); } catch (e) {}
+      if (!v) { var m = document.cookie.match(/(?:^|; )cookieConsent=([^;]+)/); if (m) v = decodeURIComponent(m[1]); }
+      return v;
+    };
+    window.seeaiConsentSet = function (v) {
+      try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+      try { document.cookie = 'cookieConsent=' + encodeURIComponent(v) + '; max-age=31536000; path=/; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : ''); } catch (e) {}
+    };
+    window.seeaiLoadGA = function () {
+      if (window.__gaLoaded) return; window.__gaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', 'G-8H4KREJX27');
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8H4KREJX27';
+      document.head.appendChild(s);
+    };
+    if (window.seeaiConsentGet() === 'accepted') window.seeaiLoadGA();
+  </script>
+<link rel="stylesheet" href="/explore/landing-a.css?v=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="/style.css?v=20261223">
+<link rel="stylesheet" href="/explore/landing-b.css?v=7">
+<link rel="stylesheet" href="/explore/anatomia.css?v=20261225">
+<link rel="stylesheet" href="/explore/padrao.css?v=20261225">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<script defer src="/analytics.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "SEEAI EXPLORE", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://seeaidata.com.br/explore/en/", "inLanguage": "en", "description": "Brazilian investigative AI platform: 2D and 3D link graph, document import, digital chain of custody and cases. Watch the demo.", "publisher": {"@id": "https://seeaidata.com.br/#org"}, "image": "https://seeaidata.com.br/explore/img/og-explore.jpg", "countryOfOrigin": {"@type": "Country", "name": "Brazil"}, "author": {"@id": "https://seeaidata.com.br/#org"}, "@id": "https://seeaidata.com.br/explore/#software", "applicationSubCategory": "Investigation and link analysis", "featureList": ["2D and 3D link graph, with entities viewed as cards", "Document import with OCR in Portuguese, spreadsheets and Parquet", "Integration with the organization's databases and scheduled loads", "Crypto analysis: follow the money between wallets", "Cases and chain of custody with SHA-256 hash", "Reports in HTML, PDF and Excel", "LGPD record of processing operations", "AI assistant that runs on SEEAI EXPLORE's own server"], "sameAs": ["https://www.g2.com/products/seeai-explore/reviews"]}, {"@type": "Organization", "@id": "https://seeaidata.com.br/#org", "name": "SEEAI DATA", "url": "https://seeaidata.com.br/", "sameAs": ["https://www.linkedin.com/company/seeai-data", "https://www.youtube.com/@seeaidata"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SEEAI", "item": "https://seeaidata.com.br/index-en.html"}, {"@type": "ListItem", "position": 2, "name": "SEEAI EXPLORE", "item": "https://seeaidata.com.br/explore/en/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "We already use spreadsheets to investigate.", "acceptedAnswer": {"@type": "Answer", "text": "Spreadsheets organize data, but they do not easily reveal structures, hubs, bridges and relational patterns. The graph, and the context built on it, shows what the table hides."}}, {"@type": "Question", "name": "Our data comes from several different sources.", "acceptedAnswer": {"@type": "Answer", "text": "SEEAI EXPLORE was designed to work with different connectors, imports, databases and schemas, bringing everything into a single visual and analytical environment."}}, {"@type": "Question", "name": "We need to comply with the LGPD.", "acceptedAnswer": {"@type": "Answer", "text": "Explore builds the record of processing operations required by art. 37 of the LGPD, Brazil's data protection law, from its own configuration. The data protection officer reviews it and generates the PDF for audits and for the ANPD, the Brazilian authority. The document supports compliance but does not replace the officer or legal advice."}}, {"@type": "Question", "name": "Our data is in our own databases.", "acceptedAnswer": {"@type": "Answer", "text": "The Integration studio connects Explore to PostgreSQL, MySQL, SQL Server, Oracle, APIs and spreadsheets with no programming. It reads directly from the database, query only, with the source recorded."}}, {"@type": "Question", "name": "We need to control access by team and by area.", "acceptedAnswer": {"@type": "Answer", "text": "The platform supports users, groups, permissions and segmentation by schema and scope. Data from different teams and areas stays isolated."}}, {"@type": "Question", "name": "I do not want an AI that makes up conclusions.", "acceptedAnswer": {"@type": "Answer", "text": "The AI works connected to the facts: it interprets the graph's analyses and evidence without creating artificial relationships. The analyst keeps control and the final decision."}}, {"@type": "Question", "name": "We need to preserve investigative work between sessions.", "acceptedAnswer": {"@type": "Answer", "text": "The product has autosave, multiple workspaces, structured cases and recovery after sign-in, so the work continues where it stopped."}}, {"@type": "Question", "name": "Can we trace crypto asset transactions?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Crypto analysis panel follows a wallet's value hop by hop, groups wallets that probably share an owner and points out patterns such as peel chains, rapid pass-through and circular flow, based on the transactions in the graph."}}, {"@type": "Question", "name": "Can I see entity data directly on the graph?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. With View as cards, each entity appears as a card on the 2D and 3D graph. The card shows the name, the type and the properties chosen in Details, at three levels: compact, standard and full. Target, note and hypothesis marks remain on the card's edge."}}, {"@type": "Question", "name": "Does the analyst need to query our systems at every click?", "acceptedAnswer": {"@type": "Answer", "text": "No. With scheduled loads, Explore brings in, at set times, what a query to the organization's databases returns, only reading the source. After that, the analyst searches and expands inside Explore, and each load is recorded in the audit trail."}}, {"@type": "Question", "name": "Does this replace the platforms we already use?", "acceptedAnswer": {"@type": "Answer", "text": "No. It works alongside them: SEEAI EXPLORE connects, modernizes and extends visual exploration and context building, and you keep the systems you already have."}}, {"@type": "Question", "name": "Is SEEAI EXPLORE investigation software?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is investigation and link analysis software with artificial intelligence that runs in the browser. It brings together a 2D and 3D link graph, document reading with OCR in Portuguese, integration with the organization's databases, crypto analysis, cases and chain of custody."}}, {"@type": "Question", "name": "How does AI help in an investigation?", "acceptedAnswer": {"@type": "Answer", "text": "The SEEAI Assistant summarizes the network, points out who deserves attention and answers questions about the graph in Portuguese. It is AI with an explanation: each answer shows the entities and links that support it, and the analyst decides."}}, {"@type": "Question", "name": "Who develops SEEAI EXPLORE?", "acceptedAnswer": {"@type": "Answer", "text": "SEEAI DATA, a Brazilian developer. SEEAI EXPLORE is a 100% Brazilian product, with support and development done in Brazil, in Portuguese."}}]}]}</script>
+</head>
+<body class="pg-home">
+<a class="skip-link" href="#conteudo">Skip to content</a>
+  <div class="content-wrapper">
+
+    <!-- HEADER — logo + acesso à aplicação -->
+    <header>
+      <div class="nav-inner">
+        <a href="/explore/en/" class="brand" aria-label="SEEAI EXPLORE, main page">
+          <img width="1024" height="1024" src="/img/seeai-logo.png" alt="SEEAI logo" class="logo-small" />
+          <span class="brand-name">SEEAI <b>EXPLORE</b></span>
+        </a>
+
+        <div class="ex-header-actions"><a class="ex-header-resource" role="button" aria-expanded="false" aria-controls="ex-resource-menu" href="#ex-resource-menu" aria-label="Browse all features"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Features</span></a> <a class="explore-cta"
+           href="https://explore.seeaidata.com.br"
+           target="_blank" rel="noopener noreferrer"> Open SEEAI EXPLORE <span class="explore-cta__arrow" aria-hidden="true">→</span> </a> <div class="lg-sel lang" role="group" aria-label="Language"><a href="/explore/" hreflang="pt-BR" lang="pt-BR" aria-label="Português">PT</a><span aria-current="true" lang="en">EN</span><a href="/explore/es/" hreflang="es" lang="es" aria-label="Español">ES</a></div></div>
+      </div>
+    </header><div class="rec-p" id="ex-resource-menu" hidden><div class="lg-lin lg-cel lang" role="group" aria-label="Language"><a href="/explore/" hreflang="pt-BR" lang="pt-BR">Português</a><span aria-current="true" lang="en">English</span><a href="/explore/es/" hreflang="es" lang="es">Español</a></div><div class="rec-c"><p class="rec-t">All features</p><button type="button" class="rec-x" aria-label="Close features">Close</button></div><nav class="ex-resource-grid" aria-label="All SEEAI EXPLORE features">
+<a class="menu-demo" href="#peca-todas">Inside SEEAI EXPLORE, piece by piece</a> <a class="menu-demo" href="/explore/en/overview/#demo">Watch the demo · 4 min 43 s</a>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3v.5"/></svg>Get to know SEEAI EXPLORE</p><ul><li><a href="/explore/en/overview/#vitrine">SEEAI EXPLORE in action</a></li><li><a href="/explore/en/overview/#pilares">The six moves</a></li><li><a href="/explore/en/who-it-is-for/#dor">The problem it solves</a></li><li><a href="/explore/en/who-it-is-for/#para-quem">Who it is for</a></li><li><a href="/explore/en/who-it-is-for/#aplicacoes">Where to use it</a></li><li><a href="/explore/en/who-it-is-for/#fluxo">From overview to evidence</a></li><li><a href="#ciclo-do-caso">Case life cycle</a></li><li><a href="#perguntas">Frequently asked questions</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h8l4 4v14H7zM15 3v5h4M3 7v14M10 12h6m-6 4h6"/></svg>Import and connect</p><ul><li><a href="/explore/en/import/#importacao-documentos">Documents, images and folders</a></li><li><a href="/explore/en/import/#importar-excel">Excel import</a></li><li><a href="/explore/en/import/#importacao-ocr">OCR and source page</a></li><li><a href="/explore/en/import/#importacao-telefonia">Phone records, SITTEL and RIF</a></li><li><a href="/explore/en/import/#importacao-capturas">Source of entities and links</a></li><li><a href="/explore/en/connectors/#conectores">Connectors and external sources</a></li><li><a href="/explore/en/connectors/#enriquecimento">Connectors and enrichment</a></li><li><a href="/explore/en/connectors/#estudio-integracao">Integration studio</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="6" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="m7.5 6 8-1M6 8l5 8m6-9-4 9"/></svg>Explore and find</p><ul><li><a href="/explore/en/analysis-core/#grafos-2d-3d">Link analysis in 2D and 3D</a></li><li><a href="/explore/en/analysis-core/#nv-layouts-detalhe">Graph layouts</a></li><li><a href="/explore/en/analysis-core/#ver-como-cartoes">View as cards</a></li><li><a href="/explore/en/database/#pesquisa-visual">Visual search in the database</a></li><li><a href="/explore/en/analysis-core/#nv-formas">Other ways to read the network</a></li><li><a href="/explore/en/analysis-core/#nv-gavetas">Drawer panels</a></li><li><a href="/explore/en/analysis-core/#nv-expansao">Smooth and dynamic expansion</a></li><li><a href="/explore/en/assistant/#nv-comparar">Compare graphs</a></li><li><a href="/explore/en/database/#busca-rapida">Quick search by any detail</a></li><li><a href="/explore/en/connectors/#coincidencias">Matches in the chart and the database</a></li><li><a href="/explore/en/analysis-core/#comunidades-caminhos">Communities and paths</a></li><li><a href="/explore/en/analysis-core/#face-expand">Expansion by facial similarity</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 3v17h17M8 15v-4m5 4V6m5 9V9"/></svg>Analyze relationships and patterns</p><ul><li><a href="/explore/en/analysis-core/#analise-redes">Social networks, centrality and connections</a></li><li><a href="/explore/en/analysis-core/#nv-analise">Likely links and risk score</a></li><li><a href="/explore/en/phone-records/#nv-telefonia">Calls and cell towers on the map</a></li><li><a href="/explore/en/analysis-core/#fluxos-financeiros">Financial flows and patterns</a></li><li><a href="/explore/en/analysis-core/#criptoanalise">Crypto analysis: follow the money</a></li><li><a href="/explore/en/map-and-geo/#mapas-linha-tempo">Maps and timeline</a></li><li><a href="/explore/en/map-and-geo/#nv-tempo-lugar-detalhe">Time and place</a></li><li><a href="/explore/en/map-and-geo/#nv-mapa">Extended map</a></li><li><a href="/explore/en/analysis-core/#dashboard">Analytics dashboard</a></li><li><a href="/explore/en/assistant/#ia">SEEAI Assistant in the chat</a></li><li><a href="/explore/en/analysis-core/#formatacao-condicional">Conditional formatting</a></li><li><a href="/explore/en/analysis-core/#nv-galeria">More analysis screens</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h7l2-3h7a2 2 0 0 1 2 2v14H3zM3 10h18"/></svg>Organize the investigation</p><ul><li><a href="/explore/en/cases/#casos-investigativos">Cases and evidence</a></li><li><a href="/explore/en/cases/#nv-caso-vez">One analyst at a time per case</a></li><li><a href="/explore/en/custody/#nv-custodia-detalhe">Chain of custody</a></li><li><a href="/explore/en/custody/#nv-custodia-avancada">Advanced custody</a></li><li><a href="/explore/en/analysis-core/#notas-hipoteses">Notes and hypotheses</a></li><li><a href="/explore/en/analysis-core/#monitoramento-alertas">Monitoring and alerts</a></li><li><a href="/explore/en/cases/#nv-sino">Alerts gathered in the bell</a></li><li><a href="/explore/en/database/#banco-integrado">Built-in database</a></li><li><a href="/explore/en/database/#permissoes-dados">Access by groups and schemas</a></li><li><a href="/explore/en/analysis-core/#fidelidade-evidencia">Fidelity between analysis and evidence</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-3m-6 7 6 3"/></svg>Export and share</p><ul><li><a href="/explore/en/reports/#exportar-html">Navigable HTML graph</a></li><li><a href="/explore/en/reports/#exportar-pdf">PDF export</a></li><li><a href="/explore/en/reports/#exportar-excel">Excel preview and export</a></li><li><a href="/explore/en/reports/#integracao-bi">BI integration</a></li><li><a href="/explore/en/reports/#relatorio-investigativo">Investigative Report</a></li><li><a href="/explore/en/reports/#nv-relatorios">Extended reports</a></li><li><a href="/explore/en/reports/#nv-compartilhar">Share by link</a></li><li><a href="/explore/en/reports/#fichas-investigativas">Person and company profiles</a></li><li><a href="/explore/en/reports/#relatorio-protegido">Reports with protected data</a></li></ul></div>
+<div class="ex-resource-group"><p class="ex-rg-title"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5zM6 12v6c4 3 8 3 12 0v-6M22 9v8"/></svg>Learn and administer</p><ul><li><a href="#treinamento">Guided tour and 18-lesson course</a></li><li><a href="#auditoria-midia">Administrative audit</a></li><li><a href="/explore/en/lgpd/">LGPD: record of processing</a></li><li><a href="#seguranca">Security and access control</a></li><li><a href="/explore/en/security/#nv-ldap">Corporate sign-in: AD/LDAP and SSO</a></li><li><a href="#acesso-contexto">Context-based access</a></li><li><a href="#auditoria-assinada">Signed audit trail</a></li><li><a href="#siem">SIEM forwarding</a></li></ul></div>
+</nav></div><main id="conteudo"><div class="hero-stage"><div class="hero-video" aria-hidden="true"><video poster="/explore/img/novo/hero-conexao-20261222.jpg" autoplay muted loop playsinline preload="metadata"></video><script>(function(){var v=document.querySelector('.hero-video video'),b='/video/sx-hero-conexao-20261222';if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;v.muted=true;var av=v.canPlayType('video/mp4; codecs="av01.0.08M.10"')==='probably';v.src=matchMedia('(max-width:850px)').matches?b+'-cel.mp4':av?b+'-av1.mp4':b+'.mp4';v.addEventListener('error',function f(){v.removeEventListener('error',f);v.src=b+'.mp4'})})()</script></div><section id="top" class="intro-explore" aria-labelledby="intro-title">
+  <div class="intro-copy">
+    <div class="ex-logo-animado">
+      <div class="logo-lockup">
+        <div class="auth-v2-emblem" aria-hidden="true" data-auth-hero>
+          <canvas class="auth-v2-hero-canvas"></canvas>
+          <span class="auth-v2-ring"></span>
+          <span class="auth-v2-tick t"></span><span class="auth-v2-tick b"></span><span class="auth-v2-tick l"></span><span class="auth-v2-tick r"></span>
+          <img width="512" height="512" src="/explore/img/seeai-icon-512.svg" alt="SEEAI EXPLORE">
+        </div>
+        <div class="wordmark">
+          <div class="wm-main">SEE<span>AI</span></div>
+          <div class="wm-rule"></div>
+          <div class="wm-sub">
+            <div class="wm-explore">EXPLORE</div>
+            <div class="wm-tag">investigative intelligence</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <h1 id="intro-title"><span class="h1-kicker">SEEAI EXPLORE · Investigative AI and link analysis</span> <span>Among thousands of connections, one changes everything.</span> <span>Find it.</span></h1>
+    <p class="intro-description">SEEAI EXPLORE turns your scattered data into a living network and takes you from the whole picture to the link that matters, with maps, a timeline and proof of where each piece of data came from. A 100% Brazilian product, developed by SEEAI DATA.</p>
+    <div class="hero-acoes"><a href="/explore/en/overview/#demo" class="watch-demo"><span aria-hidden="true">▶</span> Watch the demo <small>4 min 43 s</small></a> <a href="/explore/en/lgpd/" class="hero-lgpd"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4.4 3.4 8.3 8 9 4.6-.7 8-4.6 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><strong>LGPD-ready</strong> with the record of processing</span></a></div>
+  </div>
+</section></div><span id="arquitetura" class="an-anc"></span><section class="anatomia" id="por-dentro" aria-label="Inside SEEAI EXPLORE">
+  <div class="an-grade">
+    <div class="an-lado"><div class="an-palco" tabindex="0" role="group" aria-label="3D figure of SEEAI EXPLORE and its modules. Drag or use the arrow keys to rotate.">
+      <canvas aria-hidden="true"></canvas><div class="an-rot" aria-hidden="true"></div>
+      <div class="an-tela"><video hidden controls muted loop playsinline preload="none"></video><img hidden alt="" decoding="async"><button type="button">Back to the figure</button></div>
+      <p class="an-leg" aria-live="polite"></p><p class="an-dica" aria-hidden="true">Drag to rotate, click to open</p>
+      <div class="an-zoom"><button type="button" data-z="1.25" aria-label="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></button><button type="button" data-z=".8" aria-label="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10"/></svg></button><button type="button" data-z="0" aria-label="Reset view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.4 5.4A5.4 5.4 0 1 1 2.6 8.6M3.4 2v3.6H7"/></svg></button></div>
+      <div class="an-ctl an-exp"><button type="button"><span>Hold to expand</span></button></div>
+    </div></div>
+    <div class="an-texto">
+      <article class="an-ch" id="peca-inicio" data-n="SEEAI EXPLORE"><div>
+        <h2>Inside SEEAI EXPLORE</h2>
+        <p>Assembled, it is a single thing: sources come in, become links at the center and leave as a case, a report and proof.</p>
+        <p>Scroll down to take it apart, piece by piece.</p>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/overview/">See SEEAI EXPLORE in use</a></p></div></article>
+      <article class="an-ch alto" id="peca-todas" data-n="All the pieces"><div>
+        <h3>A core and everything that fits into it</h3>
+        <p>On the left, where data comes in. On the right, what comes out ready. On top, the Assistant. Below, the database and security.</p>
+        <ul class="an-pecas"><li><button type="button" data-p="con" data-ir="con">Connectors</button></li><li><button type="button" data-p="imp" data-ir="imp">Import</button></li><li><button type="button" data-p="geo" data-ir="geo">Map and GEO</button></li><li><button type="button" data-p="tel" data-ir="tel">Phone records and cell towers</button></li><li><button type="button" data-p="db" data-ir="db">Database and models</button></li><li><button type="button" data-p="nuc" data-ir="nuc">Analysis core</button></li><li><button type="button" data-p="ia" data-ir="ia">AI Assistant</button></li><li><button type="button" data-p="cas" data-ir="cas">Cases</button></li><li><button type="button" data-p="rel" data-ir="rel">Reports and export</button></li><li><button type="button" data-p="cus" data-ir="cus">Evidence custody</button></li><li><button type="button" data-p="mcp" data-ir="mcp">MCP: two-way AI</button></li><li><button type="button" data-p="seg" data-ir="seg">Security</button></li></ul>
+        <p>Point at a name and the piece lights up. Click the name or the piece itself to go to it.</p></div></article>
+      <article class="an-ch" id="peca-con" data-m="con" data-n="Connectors"><div>
+        <h3>Connectors and search</h3>
+        <p class="an-abre">This is where databases and external sources come in, without leaving the investigation.</p>
+        <ul class="an-itens"><li>SEEAI database and connectors to registry databases and external sources</li><li>Expand the selection through the connector</li><li>Queue for long queries, with cancel and retry</li><li>History of the session's queries</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/connectors/">Open Connectors</a></p></div></article>
+      <article class="an-ch" id="peca-imp" data-m="imp" data-n="Import" data-video="/video/youtube/serie/serie-12.mp4" data-ini="11"><div>
+        <h3>Import</h3>
+        <p class="an-abre">Investigation material goes through a review before it becomes a graph.</p>
+        <ul class="an-itens"><li>Spreadsheets and tables (Excel, CSV and Parquet) with saved column mapping</li><li>Documents, e-mails, photos (OCR), audio and video (transcription)</li><li>Forensic packages and extractions, file by file</li><li>SIMBA, CDR, SITTEL, RIF and UFDR importers</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/import/">Open Import</a><button type="button" class="an-ver">Watch the video</button></p></div></article>
+      <article class="an-ch" id="peca-geo" data-m="geo" data-n="Map and GEO" data-video="/video/sx-explore-mapa-20261225.mp4" data-ini="0"><div>
+        <h3>Map and GEO</h3>
+        <p class="an-abre">The network leaves the graph and gains an address.</p>
+        <ul class="an-itens"><li>2D map and 3D globe, with layers, radius and proximity</li><li>Search for businesses by region</li><li>Address resolution that applies confirmed matches on its own</li><li>Takes the graph to the map and the map to the graph</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/map-and-geo/">Open Map and GEO</a><button type="button" class="an-ver">Watch the video</button></p></div></article>
+      <article class="an-ch" id="peca-tel" data-m="tel" data-n="Phone records and cell towers" data-video="/video/youtube/serie/serie-08.mp4" data-ini="4"><div>
+        <h3>Phone records and cell towers</h3>
+        <p class="an-abre">Call records show who the phone talked to and which towers it went through.</p>
+        <ul class="an-itens"><li>Call records by contact, time and tower</li><li>Contacts, times, calls and route</li><li>Likely home and likely workplace</li><li>Encounters between phones on the same tower</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/phone-records/">Open Phone records</a><button type="button" class="an-ver">Watch the video</button></p></div></article>
+      <article class="an-ch" id="peca-db" data-m="db" data-n="Database and models" data-video="/video/explore-20261204/02-pesquisa-visual.mp4" data-ini="0"><div>
+        <h3>Database and models</h3>
+        <p class="an-abre">Fitted under the core, it keeps the work and the shape of your data.</p>
+        <ul class="an-itens"><li>Graphs and cases saved with versions and history</li><li>Recover work and the graph from any previous day</li><li>Your organization's data models</li><li>Search and matches directly in the database</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/database/">Open Database</a><button type="button" class="an-ver">Watch the video</button></p></div></article>
+      <article class="an-ch" id="peca-nuc" data-m="nuc" data-n="Analysis core" data-video="/video/youtube/serie/serie-01.mp4" data-ini="4"><div>
+        <h3>Analysis core</h3>
+        <p class="an-abre">With everything around it removed, the center remains: where data becomes links, hypotheses and evidence.</p>
+        <ul class="an-itens"><li><b>2D and 3D link graph</b>: groups, icons, halos and filters</li><li>Layouts: organic, hierarchical, compact and 3D globe</li><li>Network analysis: most connected, paths, communities, Sankey and ego</li><li>Timeline and "Time and place": the network across time and space</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/analysis-core/">Open Analysis core</a><button type="button" class="an-ver">Watch the video</button></p></div></article>
+      <article class="an-ch" id="peca-nuc2" data-m="nuc" data-n="What the core reveals" data-video="/video/youtube/serie/serie-03.mp4" data-ini="4"><div>
+        <h3>What the core reveals</h3>
+        <p class="an-abre">The same network, with different questions.</p>
+        <ul class="an-itens"><li>Matches and likely links, with the reason for each</li><li>Deterministic, explainable risk score</li><li>Crypto analysis: follow the money between wallets, same owner and patterns</li><li>Monitoring, conditional formatting, notes and hypotheses</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/analysis-core/#nv-analise">Open the analyses</a><button type="button" class="an-ver">Watch the video</button></p></div></article>
+      <article class="an-ch" id="peca-ia" data-m="ia" data-n="AI Assistant" data-video="/video/youtube/serie/serie-02.mp4" data-ini="4"><div>
+        <h3>AI Assistant</h3>
+        <p class="an-abre">It is attached to the core. You ask in plain language, it analyzes and shows the answer on the graph.</p>
+        <ul class="an-itens"><li>Questions in natural language, checked against the panels</li><li>Overview, next-step suggestions and notices of what changed</li><li>Voice conversation and search by meaning</li><li>Compares two to five graphs and copies what they have in common</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/assistant/">Open SEEAI Assistant</a><button type="button" class="an-ver">Watch the video</button></p></div></article>
+      <article class="an-ch" id="peca-cas" data-m="cas" data-n="Cases" data-video="/video/youtube/serie/serie-10.mp4" data-ini="4"><div>
+        <h3>Cases</h3>
+        <p class="an-abre">Each investigation has its own folder, team and history.</p>
+        <ul class="an-itens"><li>Triage, team, comments, evidence and activities</li><li>The graph from any previous day, read-only</li><li>Target report</li><li>Save, restore and close with history</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/cases/">Open Cases</a><button type="button" class="an-ver">Watch the video</button></p></div></article>
+      <article class="an-ch" id="peca-rel" data-m="rel" data-n="Reports and export" data-video="/video/youtube/serie/serie-13.mp4" data-ini="4"><div>
+        <h3>Reports and export</h3>
+        <p class="an-abre">The graph leaves as a document, ready for whoever makes the decision.</p>
+        <ul class="an-itens"><li>Investigative report with templates and automatic narrative</li><li>Standalone HTML, PDF and Excel</li><li>COAF and SIMBA studios</li><li>Share the graph by link</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/reports/">Open Reports</a><button type="button" class="an-ver">Watch the video</button></p></div></article>
+      <article class="an-ch" id="peca-cus" data-m="cus" data-n="Evidence custody" data-video="/video/youtube/serie/serie-11.mp4" data-ini="4"><div>
+        <h3>Evidence custody</h3>
+        <p class="an-abre">Proof that the file is the same one that was received.</p>
+        <ul class="an-itens"><li>SHA-256 hash of every stored file</li><li>Event log that accepts no changes or deletions</li><li>Statement, package with originals and its own verifier</li><li>Retention period, with disposal blocked until the date</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/custody/">Open Custody</a><button type="button" class="an-ver">Watch the video</button></p></div></article>
+      <article class="an-ch" id="peca-mcp" data-m="mcp" data-n="MCP: two-way AI"><div>
+        <h3>MCP: two-way AI</h3>
+        <p class="an-abre">Explore talks to your organization's AIs, and only with what you allow.</p>
+        <ul class="an-itens"><li>Open MCP standard (Model Context Protocol)</li><li><b>Way 1:</b> the organization's AI queries Explore (personal key, read-only)</li><li><b>Way 2:</b> Explore queries the organization's AIs and services</li><li>Everything starts switched off; the administrator chooses the sources and what may leave</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/mcp/">Open MCP</a></p></div></article>
+      <article class="an-ch" id="peca-seg" data-m="seg" data-n="Security" data-foto="/explore/img/20261204/10-auditoria-por-evento.png"><div>
+        <h3>Security at every layer</h3>
+        <p class="an-abre">It is the base everything rests on.</p>
+        <ul class="an-itens"><li>Groups and permissions per data model</li><li>Visibility by type and attribute</li><li>Context-based access: time and network</li><li>Corporate sign-in: AD/LDAP and SSO</li></ul>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/security/">Open Security</a><button type="button" class="an-ver">See it in the system</button><a href="/explore/en/lgpd/">LGPD-ready</a></p></div></article>
+      <article class="an-ch" id="peca-fim" data-n="SEEAI EXPLORE"><div>
+        <h3>From collection to proof, in one place</h3>
+        <p>Each piece returns to its place, and the whole investigation happens in the same environment, in the browser.</p>
+        <p class="an-acao"><a class="an-bt" href="/explore/en/who-it-is-for/">Who it is for and where it applies</a></p></div></article>
+    </div>
+  </div>
+  <nav class="an-trilha" aria-label="SEEAI EXPLORE pieces"><div><a href="#por-dentro"><span>Assembled</span></a><a href="#por-dentro"><span>Taken apart</span></a><a href="#por-dentro"><span>Connectors</span></a><a href="#por-dentro"><span>Import</span></a><a href="#por-dentro"><span>Map and GEO</span></a><a href="#por-dentro"><span>Phone records and cell towers</span></a><a href="#por-dentro"><span>Database and models</span></a><a href="#por-dentro"><span>Analysis core</span></a><a href="#por-dentro"><span>What the core reveals</span></a><a href="#por-dentro"><span>AI Assistant</span></a><a href="#por-dentro"><span>Cases</span></a><a href="#por-dentro"><span>Reports and export</span></a><a href="#por-dentro"><span>Evidence custody</span></a><a href="#por-dentro"><span>MCP: two-way AI</span></a><a href="#por-dentro"><span>Security</span></a><a href="#por-dentro"><span>Reassembled</span></a></div></nav>
+</section>
+<script>window.HL_LABEL=window.HL_LABEL||{};
+window.HL_LABEL.olho=function(v){ return v==='foco'?'in focus':v==='olhar'?'searching':''; };
+
+window.HL_LABEL.documento=function(v){ return v==='rest'?'':v.replace('p. ','page '); };
+</script><div class="cap" id="cap-adocao" data-cap>
+      <div class="cap-head">
+        <p class="cap-name" role="heading" aria-level="2">For those evaluating</p>
+        <p class="cap-sub">Security, LGPD, training, the full case life cycle and answers to the most common questions.</p>
+      </div>
+      <div class="cap-panels">
+    <section data-tab="Security" class="section-block alt1" id="seguranca">
+      <div class="section-large">
+        <span class="section-label">Governance</span>
+        <h2 class="section-title">Security and control for corporate environments</h2>
+        <p class="section-sub">
+          Different investigations may require different teams and access levels. Users, groups, permissions and data structures keep teams, areas and investigative contexts isolated, and <strong style="color:#fff">Investigative Cases inherit this model</strong>, keeping each investigation within the right scope.
+        </p>
+        <div class="ctx-block" id="acesso-contexto" tabindex="-1">
+          <div class="ctx-text">
+            <h3>Context-based access</h3>
+            <p>Beyond who the person is, Explore checks when and from where they sign in. The administrator defines the usual hours and networks. Outside them, the rule refuses access, hides what is confidential or asks for the code from the phone. It also applies to the AI Assistant and to MCP.</p>
+            <ul>
+              <li>Time-limited exceptions of up to 90 days</li>
+              <li>"Simulate" shows the effect of the rule before you turn it on</li>
+            </ul>
+          </div>
+          <div class="ctx-compare" aria-label="Example: the same sign-in in two contexts">
+            <div class="ctx-case ctx-ok">
+              <p class="ctx-when"><span class="ctx-dot"></span>On the agency network · during working hours</p>
+              <p class="ctx-what">The analyst sees everything.</p>
+              <div class="ctx-fields"><div><span>Document</span><i style="--w:70%"></i></div><div><span>Phone</span><i style="--w:56%"></i></div><div><span>Address</span><i style="--w:82%"></i></div></div>
+            </div>
+            <div class="ctx-case ctx-warn">
+              <p class="ctx-when"><span class="ctx-dot"></span>At home · at night</p>
+              <p class="ctx-what">The same sign-in asks for the code from the phone, or shows the data as restricted.</p>
+              <div class="ctx-fields"><div><span>Document</span><b>••• restricted</b></div><div><span>Phone</span><b>••• restricted</b></div><div class="ctx-code"><span>Phone code</span><b>_ _ _ _ _ _</b></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-security">
+          <div class="ex-sec-item" id="visibilidade-atributos"><h4>Visibility by type and attribute</h4><p>Each group sees only the entity types and fields released to it. Everything else appears as restricted, on the graph, in searches, in reports and in the assistant.</p></div>
+          <div class="ex-sec-item" id="auditoria-assinada"><h4>Signed audit trail</h4><p>A chain of hashes (SHA-256) and digitally signed seals (Ed25519). "Check now" shows on screen whether the audit trail is intact, and a verifiable package goes to the auditor or expert, who checks it without depending on Explore.</p></div>
+          <div class="ex-sec-item" id="siem"><h4>SIEM forwarding</h4><p>Continuous forwarding of the audit trail via syslog (RFC 5424, with optional TLS), Elastic/OpenSearch or HTTP, in JSON or CEF. If the SIEM goes down, Explore keeps the events and resends them later. Compatible, for example, with Splunk, QRadar, Sentinel and Elastic.</p></div>
+          <div class="ex-sec-item" id="sso"><h4>Corporate sign-in and SSO</h4><p>Sign in with the organization's account: Active Directory or OpenLDAP, and SSO via OpenID Connect and SAML, with access defined by directory groups.</p></div>
+          <div class="ex-sec-item"><h4>App-based second factor</h4><p>A code generated by an app on the phone. The panel details sessions, refused attempts and second-factor events, and the alert about refusals across several accounts appears only to the administrator.</p></div>
+          <div class="ex-sec-item"><h4>Browser security policy</h4><p>The application limits what the browser can load and run, which reduces the risk of code injected into the page.</p></div>
+          <div class="ex-sec-item"><h4>Administrative audit</h4><p>The administrator checks who signed in, when, which connector they searched, which value they looked up, which entity an expansion started from and what was imported. Each event can be opened in detail.</p></div>
+          <div class="ex-sec-item"><h4>Groups, permissions and team separation</h4><p>Working groups separate teams, areas or investigations, with permissions by profile and by data model. Each analyst works in an isolated session.</p></div>
+        </div>
+        <div id="auditoria-midia" class="ex-media-grid" data-media-ready="true">
+<figure class="ex-screen ex-screen-featured">
+  <a href="/explore/img/20261204/10-auditoria-por-evento.png" class="ex-screen-open" data-explore-screen data-screen-title="Audit by event" aria-label="Enlarge screen: Audit by event" target="_blank" rel="noopener">
+    <img src="/explore/img/20261204/10-auditoria-por-evento.png" alt="The administrator checks the user, date, connector, value searched and result of the action." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Enlarge screen</span>
+  </a>
+  <figcaption><strong>Audit by event</strong><span>The administrator checks the user, date, connector, value searched and result of the action.</span><a href="/explore/img/20261204/10-auditoria-por-evento.png" data-explore-screen data-screen-title="Audit by event" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Enlarge screen</span></a></figcaption>
+</figure>
+</div>
+      </div>
+    </section>
+    <section data-tab="Tour and training" class="section-block alt1" id="treinamento" aria-labelledby="treinamento-titulo">
+      <div class="section-large">
+        <h2 class="section-title" id="treinamento-titulo">Guided tour and training</h2>
+        <p class="section-sub">Get to know the interface on first access and move through a basic track of 18 lessons, with practice material, progress you can resume and a PDF certificate on completion.</p>
+        <div class="ex-update-layout">
+          <article class="ex-update-feature"><h3>Get to know the tool from the inside</h3><p>The first access offers an interactive tour, at the user's choice and with fictitious data. The tour and the training are also available from Help and Profile.</p></article>
+          <article class="ex-update-feature"><h3>Learn with the real interface</h3><p>The basic track follows the analyst's tasks. Lessons 3, 14 and 17 show Excel import, matches in the chart and export to HTML, PDF and Excel.</p></article>
+        </div>
+        <div id="treinamento-midia" class="ex-media-grid" data-media-ready="true">
+<div class="ex-screens"><figure class="ex-screen">
+  <a href="/explore/img/20261204/13-tour-guiado.png" class="ex-screen-open" data-explore-screen data-screen-title="Get to know the interface on the tour" aria-label="Enlarge screen: Get to know the interface on the tour" target="_blank" rel="noopener">
+    <img src="/explore/img/20261204/13-tour-guiado.png" alt="A demo network accompanies the guided visit through the tool's controls." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Enlarge screen</span>
+  </a>
+  <figcaption><strong>Get to know the interface on the tour</strong><span>A demo network accompanies the guided visit through the tool's controls.</span><a href="/explore/img/20261204/13-tour-guiado.png" data-explore-screen data-screen-title="Get to know the interface on the tour" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Enlarge screen</span></a></figcaption>
+</figure>
+<figure class="ex-screen">
+  <a href="/explore/img/20261204/14-treinamento-basico.png" class="ex-screen-open" data-explore-screen data-screen-title="Basic track of 18 lessons" aria-label="Enlarge screen: Basic track of 18 lessons" target="_blank" rel="noopener">
+    <img src="/explore/img/20261204/14-treinamento-basico.png" alt="Students follow the steps completed and resume where they left off." width="1920" height="1080" loading="lazy" decoding="async"><span class="ex-screen-open__hint" aria-hidden="true"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg>Enlarge screen</span>
+  </a>
+  <figcaption><strong>Basic track of 18 lessons</strong><span>Students follow the steps completed and resume where they left off.</span><a href="/explore/img/20261204/14-treinamento-basico.png" data-explore-screen data-screen-title="Basic track of 18 lessons" class="ex-update-link" target="_blank" rel="noopener"><svg class="ex-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Enlarge screen</span></a></figcaption>
+</figure></div>
+</div>
+      </div>
+    </section>
+    <section data-tab="Case life cycle" class="section-block alt1" id="ciclo-do-caso">
+      <div class="section-large">
+        <span class="section-label">Cases</span>
+        <h2 class="section-title">The full case life cycle</h2>
+        <p class="section-sub">From evidence to report, with the team, the versions and the audit trail in the same place.</p>
+        <div class="roadmap-grid">
+          <div class="roadmap-item">
+            <span class="roadmap-dot"></span>
+            <div>
+              <h3>Evidence and custody</h3>
+              <p>Files stored with a SHA-256 hash, a log that accepts no changes or deletions, a statement and package with the originals, and an encrypted, signed logical seal. On demand: possession, physical evidence and timestamping.</p>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <span class="roadmap-dot"></span>
+            <div>
+              <h3>Versions and history</h3>
+              <p>Graphs and cases saved with versions. Open the graph from any previous day, read-only, and restore it when you need to.</p>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <span class="roadmap-dot"></span>
+            <div>
+              <h3>Comparison between graphs</h3>
+              <p>The assistant compares two to five graphs and copies what they have in common to a separate graph.</p>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <span class="roadmap-dot"></span>
+            <div>
+              <h3>Signed audit trail</h3>
+              <p>Each action goes into a chain of hashes with signed seals. "Check now" shows whether everything is intact, and the auditor checks it independently.</p>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <span class="roadmap-dot"></span>
+            <div>
+              <h3>Case reports</h3>
+              <p>Target report and investigative report, with templates and automatic narrative, in PDF, Word and Excel.</p>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <span class="roadmap-dot"></span>
+            <div>
+              <h3>Team on the case</h3>
+              <p>Team triage, comments and activities. The case is open to one person at a time; a colleague requests release and is notified when it becomes free.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section data-tab="Frequently asked questions" class="section-block" id="perguntas">
+      <div class="section-large">
+        <span class="section-label">Common questions</span>
+        <h2 class="section-title">Answers for those evaluating</h2>
+        <p class="section-sub">The main objections investigative teams raise when evaluating a platform, and how SEEAI EXPLORE answers them.</p>
+        <div class="objections-grid">
+          <div class="objection">
+            <div class="objection-q">We already use spreadsheets to investigate.</div>
+            <div class="objection-a">Spreadsheets organize data, but they do not easily reveal structures, hubs, bridges and relational patterns. The graph, and the context built on it, shows what the table hides.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">Our data comes from several different sources.</div>
+            <div class="objection-a">SEEAI EXPLORE was designed to work with different connectors, imports, databases and schemas, bringing everything into a single visual and analytical environment.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">We need to comply with the LGPD.</div>
+            <div class="objection-a">Explore builds the record of processing operations required by art. 37 of the LGPD, Brazil's data protection law, from its own configuration. The data protection officer reviews it and generates the PDF for audits and for the ANPD, the Brazilian authority. The document supports compliance but does not replace the officer or legal advice.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">Our data is in our own databases.</div>
+            <div class="objection-a">The Integration studio connects Explore to PostgreSQL, MySQL, SQL Server, Oracle, APIs and spreadsheets with no programming. It reads directly from the database, query only, with the source recorded.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">We need to control access by team and by area.</div>
+            <div class="objection-a">The platform supports users, groups, permissions and segmentation by schema and scope. Data from different teams and areas stays isolated.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">I do not want an AI that makes up conclusions.</div>
+            <div class="objection-a">The AI works connected to the facts: it interprets the graph's analyses and evidence without creating artificial relationships. The analyst keeps control and the final decision.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">We need to preserve investigative work between sessions.</div>
+            <div class="objection-a">The product has autosave, multiple workspaces, structured cases and recovery after sign-in, so the work continues where it stopped.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">Can we trace crypto asset transactions?</div>
+            <div class="objection-a">Yes. The Crypto analysis panel follows a wallet's value hop by hop, groups wallets that probably share an owner and points out patterns such as peel chains, rapid pass-through and circular flow, based on the transactions in the graph.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">Can I see entity data directly on the graph?</div>
+            <div class="objection-a">Yes. With View as cards, each entity appears as a card on the 2D and 3D graph. The card shows the name, the type and the properties chosen in Details, at three levels: compact, standard and full. Target, note and hypothesis marks remain on the card's edge.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">Does the analyst need to query our systems at every click?</div>
+            <div class="objection-a">No. With scheduled loads, Explore brings in, at set times, what a query to the organization's databases returns, only reading the source. After that, the analyst searches and expands inside Explore, and each load is recorded in the audit trail.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">Does this replace the platforms we already use?</div>
+            <div class="objection-a">No. It works alongside them: SEEAI EXPLORE connects, modernizes and extends visual exploration and context building, and you keep the systems you already have.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">Is SEEAI EXPLORE investigation software?</div>
+            <div class="objection-a">Yes. It is investigation and link analysis software with artificial intelligence that runs in the browser. It brings together a 2D and 3D link graph, document reading with OCR in Portuguese, integration with the organization's databases, crypto analysis, cases and chain of custody.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">How does AI help in an investigation?</div>
+            <div class="objection-a">The SEEAI Assistant summarizes the network, points out who deserves attention and answers questions about the graph in Portuguese. It is AI with an explanation: each answer shows the entities and links that support it, and the analyst decides.</div>
+          </div>
+          <div class="objection">
+            <div class="objection-q">Who develops SEEAI EXPLORE?</div>
+            <div class="objection-a">SEEAI DATA, a Brazilian developer. SEEAI EXPLORE is a 100% Brazilian product, with support and development done in Brazil, in Portuguese.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+      </div>
+    </div><section class="section-block alt3" id="contato">
+      <div class="section-large ex-cta-strip">
+        
+        <h2 class="section-title">Book a technical presentation</h2>
+        <p class="section-sub">
+          We show SEEAI EXPLORE in the context of your investigations: fraud, AML/CFT, insurance, OSINT or public safety. No commitment, no generic script.
+        </p>
+        <form class="contact-form ex-contact-form" data-seeai-contato method="post" action="#">
+          <div class="ex-form-row">
+            <div><label for="ex-nome">Name*</label>
+            <input id="ex-nome" name="name" type="text" autocomplete="name" required /></div>
+            <div><label for="ex-email">Work e-mail*</label>
+            <input id="ex-email" name="email" type="email" autocomplete="email" spellcheck="false" required /></div>
+          </div>
+          <label for="ex-org">Organization</label>
+          <input id="ex-org" name="organization" type="text" autocomplete="organization" />
+          <label for="ex-msg">What would you like to investigate or see in the presentation?*</label>
+          <textarea id="ex-msg" name="message" rows="5" required></textarea>
+          <div class="hp-field" aria-hidden="true">
+            <label for="ex-website">Website</label>
+            <input id="ex-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+          <label class="consent-field"><input type="checkbox" name="consent" required /> <span>I authorize SEEAI DATA to use this information to reply to my message, according to the <a href="https://seeaidata.com.br/politica-de-privacidade.html">Privacy Policy</a>.</span></label>
+          <div class="ts-box"></div>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <div class="ex-cta-btns">
+            <button type="submit" class="btn btn-primary">Request a demo</button>
+            <a href="https://explore.seeaidata.com.br" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Open SEEAI EXPLORE</a>
+          </div>
+        </form>
+      </div>
+    </section></main><footer>
+      <nav class="footer-temas" aria-label="SEEAI EXPLORE topics"><span>Topics:</span><a href="/explore/en/digital-chain-of-custody/">Digital chain of custody</a><a href="/explore/en/lgpd/">LGPD and record of processing</a><a href="/explore/en/audit-and-logs/">Audit trail, logs and SIEM</a><a href="/explore/en/data-extraction/">Data extraction</a><a href="/explore/en/investigative-ai/">Investigative AI</a></nav>
+      <div class="lg-lin lang" role="group" aria-label="Language"><a href="/explore/" hreflang="pt-BR" lang="pt-BR">Português</a><span aria-current="true" lang="en">English</span><a href="/explore/es/" hreflang="es" lang="es">Español</a></div><div class="footer-inner">
+        <span class="footer-copyright">© <span id="year"></span> SEEAI · SEEAI EXPLORE, investigative intelligence to understand relationships, reveal context and support decisions</span>
+      </div>
+    </footer>
+  
+
+  <a class="whatsapp-float" href="https://wa.me/5511978596000" target="_blank" rel="noopener noreferrer" aria-label="Talk to us on WhatsApp">
+    <span class="whatsapp-float__ring" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.14 6.44 2.14 11.9c0 1.74.46 3.44 1.34 4.95L2 22l5.26-1.38a9.86 9.86 0 004.78 1.22h.01c5.46 0 9.9-4.44 9.9-9.9S17.5 2 12.04 2zm5.77 14.29c-.24.67-1.18 1.28-1.63 1.35-.41.06-.93.09-1.5-.1-.35-.11-.8-.26-1.38-.51-2.43-1.05-4.02-3.48-4.14-3.65-.12-.17-.99-1.32-.99-2.52 0-1.2.63-1.79.85-2.03.22-.24.48-.3.64-.3h.46c.15 0 .35-.06.55.42.2.48.7 1.67.76 1.79.06.12.1.26.02.42-.08.17-.12.26-.24.4-.12.14-.25.31-.35.42-.12.12-.25.26-.1.51.15.26.66 1.1 1.42 1.78.98.88 1.81 1.15 2.07 1.28.26.12.41.11.57-.07.16-.18.65-.76.83-1.02.18-.26.35-.22.59-.13.24.09 1.5.71 1.76.84.26.13.43.2.49.31.06.11.06.65-.18 1.32z"/></svg>
+  </a>
+
+  <script>
+  (function(){
+    const b=document.getElementById("cookie-banner"),a=document.getElementById("cookie-accept"),d=document.getElementById("cookie-decline");
+    if(!b)return;
+    function get(){return window.seeaiConsentGet();}
+    function save(v){b.style.display="none";window.seeaiConsentSet(v);}
+    if(get()){b.style.display="none";return;}
+    if(a)a.addEventListener("click",function(){save("accepted"); if(window.seeaiLoadGA) window.seeaiLoadGA();});
+    if(d)d.addEventListener("click",function(){save("declined");});
+  })();
+
+  document.getElementById("year").textContent=new Date().getFullYear();
+
+  /* grafo de entidades do hero removido — hero limpo, emblema flutuante */
+  </script>
+  
+
+<dialog class="ex-screen-dialog" id="explore-screen-dialog" aria-labelledby="explore-screen-title">
+  <header><h2 id="explore-screen-title">SEEAI EXPLORE screen</h2><button type="button" id="explore-screen-close">Close</button></header>
+  <img id="explore-screen-image" alt="">
+  <footer><button type="button" id="explore-screen-previous">Previous</button><p id="explore-screen-position" aria-live="polite"></p><button type="button" id="explore-screen-next">Next</button></footer>
+</dialog>
+<script>
+(() => {
+  const screenLinks=Array.from(document.querySelectorAll('a[data-explore-screen]'));
+  const screens=Array.from(new Map(screenLinks.map(link=>[link.getAttribute('href'),link])).values());
+  const dialog=document.getElementById('explore-screen-dialog');
+  const image=document.getElementById('explore-screen-image');
+  const title=document.getElementById('explore-screen-title');
+  const position=document.getElementById('explore-screen-position');
+  let index=0;
+  let origin=null;
+  function showScreen(next){
+    index=(next+screens.length)%screens.length;
+    const link=screens[index];
+    image.src=link.getAttribute('href');
+    image.alt=link.dataset.screenTitle;
+    title.textContent=link.dataset.screenTitle;
+    position.textContent=(index+1)+' de '+screens.length;
+  }
+  screenLinks.forEach(link=>link.addEventListener('click',event=>{
+    if(typeof dialog.showModal!=='function')return;
+    event.preventDefault();
+    origin=link;
+    showScreen(screens.findIndex(item=>item.getAttribute('href')===link.getAttribute('href')));
+    dialog.showModal();
+  }));
+  document.getElementById('explore-screen-close').addEventListener('click',()=>dialog.close());
+  document.getElementById('explore-screen-previous').addEventListener('click',()=>showScreen(index-1));
+  document.getElementById('explore-screen-next').addEventListener('click',()=>showScreen(index+1));
+  dialog.addEventListener('keydown',event=>{
+    if(event.key==='ArrowRight'){event.preventDefault();showScreen(index+1);}
+    if(event.key==='ArrowLeft'){event.preventDefault();showScreen(index-1);}
+  });
+  dialog.addEventListener('close',()=>{image.removeAttribute('src');if(origin)origin.focus();});
+
+  const videos=Array.from(document.querySelectorAll('video[data-explore-media-video]'));
+  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const ratios=new Map(videos.map(video=>[video,0]));
+  videos.forEach(video=>{video.muted=true;video.defaultMuted=true;});
+  function setVisibilityPlayback(){
+    const active=reduced.matches?null:Array.from(ratios).filter(([video,ratio])=>ratio>=.25&&!video.closest('details:not([open])')).sort((a,b)=>b[1]-a[1])[0]?.[0];
+    videos.forEach(video=>{
+      if(video===active){if(video.paused){video.muted=true;const result=video.play();if(result)result.catch(()=>{});}}
+      else if(!video.paused)video.pause();
+    });
+  }
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>ratios.set(entry.target,entry.isIntersecting?entry.intersectionRatio:0));setVisibilityPlayback();},{threshold:[0,.25,.5,.75,1]});
+    videos.forEach(video=>observer.observe(video));
+    reduced.addEventListener('change',setVisibilityPlayback);
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)videos.forEach(video=>video.pause());else setVisibilityPlayback();});
+  }else if(reduced.matches){videos.forEach(video=>video.pause());}
+})();
+</script>
+
+<script id="cap-js">
+(() => {
+  const header = document.querySelector('header'), nav = document.querySelector('.cap-nav');
+  const setOffsets = () => { const hh = header ? header.offsetHeight : 0; document.documentElement.style.setProperty('--cap-hh', hh + 'px'); document.documentElement.style.setProperty('--cap-offset', (hh + (nav ? nav.offsetHeight : 0)) + 'px'); };
+  setOffsets(); addEventListener('resize', setOffsets);
+  const caps = [...document.querySelectorAll('[data-cap]')];
+  caps.forEach(cap => {
+    const panels = [...cap.querySelectorAll(':scope > .cap-panels > section')];
+    if (panels.length < 2) return;
+    const list = document.createElement('div'); list.className = 'cap-tabs'; list.setAttribute('role', 'tablist');
+    list.setAttribute('aria-label', cap.querySelector('.cap-name').textContent);
+    const step = document.createElement('div'); step.className = 'cap-step';
+    const prev = document.createElement('button'), next = document.createElement('button'); prev.type = next.type = 'button'; step.append(prev, next);
+    let current = 0;
+    const tabs = panels.map((panel, i) => {
+      const tab = document.createElement('button'); tab.type = 'button'; tab.className = 'cap-tab'; tab.setAttribute('role', 'tab');
+      tab.id = 'tab-' + panel.id; tab.textContent = panel.dataset.tab; tab.setAttribute('aria-controls', panel.id);
+      panel.setAttribute('role', 'tabpanel'); panel.setAttribute('aria-labelledby', tab.id);
+      tab.addEventListener('click', () => select(i, false));
+      tab.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; e.preventDefault(); const n = (i + d + panels.length) % panels.length; select(n, false); tabs[n].focus(); });
+      list.append(tab); return tab;
+    });
+    function select(i, scroll) {
+      current = i;
+      panels.forEach((p, k) => { const on = k === i; p.hidden = !on; tabs[k].setAttribute('aria-selected', on); tabs[k].tabIndex = on ? 0 : -1; if (!on) p.querySelectorAll('video').forEach(v => v.pause()); else if (!matchMedia('(prefers-reduced-motion: reduce)').matches) p.querySelectorAll('video[autoplay]:not([data-explore-media-video])').forEach(v => { v.muted = true; v.play().catch(() => {}); }); });
+      prev.disabled = i === 0; next.disabled = i === panels.length - 1;
+      prev.textContent = i > 0 ? '← ' + panels[i - 1].dataset.tab : ''; next.textContent = i < panels.length - 1 ? panels[i + 1].dataset.tab + ' →' : '';
+      if (scroll) cap.scrollIntoView({ block: 'start' });
+    }
+    prev.addEventListener('click', () => select(current - 1, true)); next.addEventListener('click', () => select(current + 1, true));
+    cap.querySelector('.cap-head').after(list); cap.append(step); cap.classList.add('is-tabbed'); cap._select = select; cap._panels = panels; select(0, false);
+  });
+  function collapse(container, itemSel, titleSel, cls) {
+    container.classList.add(cls);
+    const items = [...container.querySelectorAll(itemSel)];
+    items.forEach(item => { const t = item.querySelector(titleSel); if (!t) return; const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-expanded', 'false'); b.textContent = t.textContent; t.textContent = ''; t.append(b);
+      b.addEventListener('click', () => { const on = item.classList.toggle('is-open'); b.setAttribute('aria-expanded', on); }); });
+    const all = document.createElement('button'); all.type = 'button'; all.className = 'ex-all'; all.textContent = 'Open all';
+    all.addEventListener('click', () => { const open = all.textContent === 'Open all'; items.forEach(it => { it.classList.toggle('is-open', open); const b = it.querySelector(titleSel + ' button'); if (b) b.setAttribute('aria-expanded', open); }); all.textContent = open ? 'Close all' : 'Open all'; });
+    container.before(all);
+  }
+  document.querySelectorAll('#nova-versao .ex-features, #novidades .ex-features, #funcionalidades .ex-features').forEach(el => collapse(el, '.ex-feature', '.ex-feat-title', 'ex-compact'));
+  document.querySelectorAll('#perguntas .objections-grid').forEach(el => collapse(el, '.objection', '.objection-q', 'obj-compact'));
+  window.__capReveal = dest => {
+    const panel = dest.closest('.cap-panels > section'); const cap = dest.closest('[data-cap]');
+    if (panel && cap && cap._select) { const i = cap._panels.indexOf(panel); if (i >= 0 && panel.hidden) cap._select(i, false); }
+    const item = dest.closest('.ex-compact .ex-feature, .obj-compact .objection');
+    if (item && !item.classList.contains('is-open')) { item.classList.add('is-open'); const b = item.querySelector('button[aria-expanded]'); if (b) b.setAttribute('aria-expanded', 'true'); }
+  };
+  if (nav && nav.querySelector('a[href^="#"]')) {
+    /* marca no menu o capítulo que está na tela; no alto da página, o primeiro */
+    const links = [...nav.querySelectorAll('a')].map(a => [a, (a.getAttribute('href')[0]==='#'?document.querySelector(a.getAttribute('href')):null)]).filter(x => x[1]);
+    const box = nav.firstElementChild; let atual = null, pedido = false;
+    const marca = () => {
+      pedido = false; const linha = nav.getBoundingClientRect().bottom + innerHeight * .3; let alvo = links[0][0];
+      links.forEach(([a, el]) => { if (el.offsetParent !== null && (el.closest('.ciclo') || el).getBoundingClientRect().top <= linha) alvo = a; });
+      if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) alvo = links[links.length - 1][0];
+      if (alvo === atual) return; atual = alvo;
+      links.forEach(([a]) => { a.classList.toggle('is-current', a === alvo); if (a === alvo) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      box.scrollLeft = alvo.offsetLeft - (box.clientWidth - alvo.offsetWidth) / 2;
+    };
+    window.__capMarca = marca; const pede = () => { if (!pedido) { pedido = true; requestAnimationFrame(marca); } };
+    addEventListener('scroll', pede, { passive: true }); addEventListener('resize', pede); marca();
+  }
+})();
+
+(() => {
+  const ids = ['explore','connect','analyze','understand','investigate','evidence'].map(k => document.getElementById('cap-' + k)).filter(Boolean);
+  if (ids.length < 6) return;
+  const wrap = document.createElement('div'); wrap.className = 'ciclo'; wrap.id = 'ciclo';
+  wrap.innerHTML = '<div class="ciclo-head"><p class="cap-name" role="heading" aria-level="2">Seis movimentos, dos dados à decisão</p><p class="cap-sub">Escolha um movimento para ver o que a plataforma faz em cada etapa da investigação.</p></div>';
+  const rail = document.createElement('div'); rail.className = 'ciclo-rail'; rail.setAttribute('role', 'tablist'); rail.setAttribute('aria-label', 'Movimentos do ciclo investigativo');
+  const ind = document.createElement('span'); ind.className = 'ciclo-ind'; rail.append(ind);
+  ids[0].before(wrap); wrap.append(rail);
+  let cur = 0;
+  const btns = ids.map((cap, i) => {
+    wrap.append(cap);
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'ciclo-btn'; b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', cap.id);
+    b.innerHTML = '<b>' + cap.dataset.step + '</b><strong>' + cap.dataset.en + '</strong><span>' + cap.querySelector('.cap-name').textContent + '</span>';
+    b.addEventListener('click', () => pick(i));
+    b.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; e.preventDefault(); const n = (i + d + 6) % 6; pick(n); btns[n].focus(); });
+    rail.append(b); return b;
+  });
+  function pick(i) {
+    cur = i;
+    ids.forEach((c, k) => { const on = k === i; c.hidden = !on; btns[k].setAttribute('aria-selected', on); btns[k].tabIndex = on ? 0 : -1; if (!on) c.querySelectorAll('video').forEach(v => v.pause()); });
+    ind.style.transform = 'translateX(' + (i * 100) + '%)';
+    ids[i].classList.remove('cap-enter'); void ids[i].offsetWidth; ids[i].classList.add('cap-enter');
+    if (window.__capMarca) window.__capMarca();
+  }
+  pick(0);
+  const old = window.__capReveal;
+  window.__capReveal = dest => { const cap = dest.closest('.ciclo > [data-cap]'); if (cap) { const i = ids.indexOf(cap); if (i !== cur) pick(i); } if (old) old(dest); };
+  document.querySelectorAll('[data-cap]').forEach(cap => { if (!cap._select) return; const sel = cap._select; cap._select = (i, s) => { sel(i, s); const p = cap._panels[i]; p.classList.remove('cap-enter'); void p.offsetWidth; p.classList.add('cap-enter'); }; });
+  document.querySelectorAll('.cap-tab').forEach(t => t.addEventListener('click', () => { const p = document.getElementById(t.getAttribute('aria-controls')); p.classList.remove('cap-enter'); void p.offsetWidth; p.classList.add('cap-enter'); }));
+})();
+(() => { const v = document.querySelector('.hero-video video'); if (!v) return; if (matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); return; } v.playbackRate = 1; })();
+(() => { const el = document.querySelector('.ass-ask-txt'); if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return; const ph = el.dataset.phrases.split('|'); let i = 0, n = ph[0].length, dir = -1, wait = 40;
+  setInterval(() => { if (wait > 0) { wait--; return; } n += dir; el.textContent = ph[i].slice(0, n); if (n === 0) { i = (i + 1) % ph.length; dir = 1; } else if (n === ph[i].length && dir === 1) { dir = -1; wait = 45; } }, 45);
+  const v = document.querySelector('.ass-video video'); if (v && 'IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? v.play().catch(() => {}) : v.pause()), { threshold: .25 }).observe(v); })();
+
+</script>
+<script id="explore-resource-navigation">
+(() => {
+  const menu = document.getElementById('ex-resource-menu');
+  function revealDestination(hash, focus) {
+    if (!hash || hash === '#') return;
+    let destination;
+    try { destination = document.getElementById(decodeURIComponent(hash.slice(1))); } catch { return; }
+    if (!destination) return;
+    if (window.__capReveal) window.__capReveal(destination);
+    if (destination instanceof HTMLDetailsElement) destination.open = true;
+    for (let node = destination.parentElement; node; node = node.parentElement) {
+      if (node instanceof HTMLDetailsElement) node.open = true;
+    }
+    if (focus) requestAnimationFrame(() => {
+      if (!destination.hasAttribute('tabindex')) destination.setAttribute('tabindex', '-1');
+      destination.focus({ preventScroll: true });
+      destination.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
+    });
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (menu && link.closest('.ex-resource-grid')) menu.open = false;
+    revealDestination(link.getAttribute('href'), true);
+  });
+  window.addEventListener('hashchange', () => revealDestination(location.hash, true));
+  revealDestination(location.hash, Boolean(location.hash));
+})();
+</script>
+<script>
+(() => {
+  const compact = matchMedia('(max-width: 700px)');
+  const groups = [...document.querySelectorAll('.ex-resource-group')];
+  function updateGroups() {
+    for (const [i, group] of groups.entries()) {
+      const heading = group.querySelector('.ex-rg-title, h3');
+      const list = group.querySelector('ul');
+      if (!heading || !list) continue;
+      let button = heading.querySelector('button');
+      if (compact.matches && !button) {
+        list.id = 'resource-group-' + (i + 1);
+        button = document.createElement('button');
+        button.type = 'button';
+        button.setAttribute('aria-controls', list.id);
+        button.setAttribute('aria-expanded', 'false');
+        button.append(...heading.childNodes);
+        heading.append(button);
+        list.hidden = true;
+        button.addEventListener('click', () => {
+          list.hidden = !list.hidden;
+          button.setAttribute('aria-expanded', String(!list.hidden));
+        });
+      } else if (!compact.matches && button) {
+        button.replaceWith(...button.childNodes);
+        list.hidden = false;
+      }
+    }
+  }
+  updateGroups();
+  const intro = document.querySelector('.intro-explore');
+  const contact = document.querySelector('.whatsapp-float');
+  if (contact && intro && 'IntersectionObserver' in window) {
+    let inIntro = false;
+    function adjustContact() { contact.style.visibility = compact.matches && inIntro ? 'hidden' : ''; }
+    new IntersectionObserver(([entry]) => { inIntro = entry.isIntersecting; adjustContact(); }).observe(intro);
+    compact.addEventListener('change', adjustContact);
+  }
+  compact.addEventListener('change', updateGroups);
+  const videos = [...document.querySelectorAll('#demo video, #casos-investigativos video')];
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  for (const video of videos) {
+    let visible = false;
+    let ended = false;
+    let pausedByUser = false;
+    let autoPausing = false;
+    if (video.closest('#demo')) {
+      const startWithGraph = () => { if (video.currentTime === 0 && video.duration > 8) video.currentTime = 8; };
+      if (video.readyState >= 1) startWithGraph();
+      else video.addEventListener('loadedmetadata', startWithGraph, {once:true});
+    }
+    function playback() {
+      if (!visible || document.hidden) {
+        if (!video.paused) { autoPausing = true; video.pause(); }
+      } else if (!reduced.matches && !pausedByUser && !ended) {
+        video.play().catch(() => {});
+      }
+    }
+    video.addEventListener('pause', () => { if (!autoPausing && !video.ended) pausedByUser = true; autoPausing = false; });
+    video.addEventListener('play', () => { pausedByUser = false; ended = false; });
+    video.addEventListener('ended', () => { ended = true; });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => { visible = entry.intersectionRatio >= 0.25; playback(); }, {threshold:[0,0.25]}).observe(video);
+      document.addEventListener('visibilitychange', playback);
+    }
+  }
+})();
+</script>
+<script src="/explore/js/seeai-auth-hero.js"></script>
+<!-- ═══ FX: menu de vidro, tilt 3D + spotlight, scroll reveal, voltar ao topo ═══ -->
+<button id="fx-top" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script id="fx-js">
+(function(){
+  try{
+    var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+    var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+    var MAX=10;
+
+    /* tilt 3D + spotlight com molas (apple-design: interrompível, parte do valor atual, sem quique) */
+    var TAU=Math.PI*2;
+    function spring(resp, zeta){ var k=Math.pow(TAU/resp,2), c=2*TAU*zeta/resp; return {k:k,c:c}; }
+    var SP=spring(0.35,1.0);
+    document.querySelectorAll('.pain-item, .ex-sec-item, .use-case, .ex-target, .ex-ia-item, .ex-update-feature, .roadmap-item, .pillar').forEach(function(c){
+      c.classList.add('fx-card');
+      if(reduce || !fine) return;
+      var st={rx:0,ry:0,s:1}, vel={rx:0,ry:0,s:0}, tg={rx:0,ry:0,s:1}, raf=null, last=0, hover=false, down=false;
+      function tick(t){
+        var dt=Math.min(0.064,(t-(last||t))/1000)||0.016; last=t;
+        var steps=Math.ceil(dt/0.008), h=dt/steps, moving=false;
+        for(var i=0;i<steps;i++){ for(var key in st){ var a=-SP.k*(st[key]-tg[key])-SP.c*vel[key]; vel[key]+=a*h; st[key]+=vel[key]*h; } }
+        for(var k2 in st){ if(Math.abs(st[k2]-tg[k2])>0.0005||Math.abs(vel[k2])>0.001) moving=true; }
+        if(moving || hover){
+          c.style.setProperty('transform','perspective(700px) rotateX('+st.rx.toFixed(3)+'deg) rotateY('+st.ry.toFixed(3)+'deg) scale('+st.s.toFixed(4)+')','important');
+        }
+        if(moving){ raf=requestAnimationFrame(tick); }
+        else { raf=null; last=0; if(!hover) c.style.removeProperty('transform'); }
+      }
+      function kick(){ if(!raf){ last=0; raf=requestAnimationFrame(tick); } }
+      c.addEventListener('pointermove', function(e){
+        var r=c.getBoundingClientRect(); if(!r.width) return;
+        var px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
+        c.style.setProperty('--fx-x', (px*100).toFixed(1)+'%');
+        c.style.setProperty('--fx-y', (py*100).toFixed(1)+'%');
+        tg.rx=(0.5-py)*MAX*2; tg.ry=(px-0.5)*MAX*2; tg.s=down?1.005:1.035; kick();
+      });
+      c.addEventListener('pointerenter', function(){ hover=true; c.classList.add('fx-on'); tg.s=1.035; kick(); });
+      c.addEventListener('pointerleave', function(){ hover=false; down=false; c.classList.remove('fx-on'); tg.rx=0; tg.ry=0; tg.s=1; kick(); });
+      /* resposta no pointer-down, não no clique */
+      c.addEventListener('pointerdown', function(){ down=true; tg.s=1.005; kick(); });
+      c.addEventListener('pointerup', function(){ down=false; tg.s=hover?1.035:1; kick(); });
+    });
+
+    /* scroll reveal: entra ao rolar, uma vez só */
+    if(!reduce && 'IntersectionObserver' in window){
+      var sel='.section-label, .section-title, .section-sub, .cap-head, .pain-item, .ex-sec-item, .use-case, .ex-target, .ex-ia-item, .ex-update-feature, .roadmap-item, .pillar, .ex-feature, .media-video, .ex-screen, .rx-shot, .hlx-arq-grid';
+      var all=[].slice.call(document.querySelectorAll(sel));
+      var els=all.filter(function(el){ if(el.closest('.hero-stage, header, .cap-nav, .ex-screen-dialog, #cookie-banner')) return false; var p=el.parentElement; while(p){ if(all.indexOf(p)>-1) return false; p=p.parentElement; } return true; });
+      els.forEach(function(el){
+        var sib=el.parentElement?[].slice.call(el.parentElement.children).filter(function(x){return els.indexOf(x)>-1;}):[el];
+        el.style.setProperty('--fx-d', (Math.max(0,sib.indexOf(el))%6*90)+'ms');
+        el.classList.add('fx-reveal');
+      });
+      var io=new IntersectionObserver(function(es){ es.forEach(function(en){
+        if(en.isIntersecting || en.boundingClientRect.top<0){ en.target.classList.add('fx-in'); io.unobserve(en.target); }
+      }); }, {rootMargin:'0px 0px 0px 0px', threshold:0});
+      els.forEach(function(el){ io.observe(el); });
+      /* num salto (menu, tecla End), mostra também o que ficou para trás */
+      var ped=false, passou=function(){ ped=false; els=els.filter(function(el){
+        if(el.classList.contains('fx-in')) return false;
+        if(el.offsetParent && el.getBoundingClientRect().bottom<0){ el.classList.add('fx-in'); io.unobserve(el); return false; }
+        return true; }); if(!els.length) removeEventListener('scroll',rola); };
+      var rola=function(){ if(!ped){ ped=true; requestAnimationFrame(passou); } };
+      addEventListener('scroll',rola,{passive:true});
+    }
+
+    /* menu de vidro ao rolar */
+    var hd=document.querySelector('body > header, header'); var cn=document.querySelector('.cap-nav');
+    if(hd) hd.classList.add('fx-hd');
+    var os=function(){ var on=window.scrollY>40; if(hd) hd.classList.toggle('fx-glass',on); if(cn) cn.classList.toggle('fx-glass',on); };
+    addEventListener('scroll',os,{passive:true}); os();
+
+    /* voltar ao topo */
+    var bt=document.getElementById('fx-top');
+    if(bt){ var ts=function(){ bt.classList.toggle('fx-show', window.scrollY>600); }; addEventListener('scroll',ts,{passive:true}); ts();
+      bt.addEventListener('click', function(){ window.scrollTo({top:0, behavior: reduce?'auto':'smooth'}); }); }
+  }catch(e){}
+})();
+</script>
+<script src="/explore/hairline/figuras.js?v=1" defer></script>
+
+
+<script defer src="/festas.js?v=20261222c" data-estilo="cartao" data-espera="20" data-sempre></script><script src="/contato.js?v=2" defer></script><script defer src="/explore/anatomia-en.js?v=20261225"></script></body></html>

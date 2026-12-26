@@ -39,7 +39,7 @@
       if (/youtube\.com|youtu\.be/i.test(href)) return track('YouTube', data);
       if (/instagram\.com/i.test(href)) return track('Instagram', data);
       if (el.matches('.watch-demo, .menu-demo, [data-video], .media-video, .media-video *') || /demonstra|demo/i.test(label)) return track('Demonstração', data);
-      if (/(^|\/)index-(en|es)\.html|-(en|es)\.html$/.test(href) && el.closest('.lang-switch, .lang, [class*="lang"]')) return track('Idioma', { idioma: href, pagina: path });
+      if ((el.hasAttribute('hreflang') || /(^|\/)index-(en|es)\.html|-(en|es)\.html$/.test(href)) && el.closest('.lang-switch, .lang, [class*="lang"]')) return track('Idioma', { idioma: href, pagina: path });
       if (el.matches('.btn, .pill, .explore-cta, [class*="cta"], button[type="submit"]')) return track('Botão', data);
       if (/^https?:\/\//i.test(href) && href.indexOf(location.host) < 0) return track('Link externo', { destino: href.slice(0, 120), pagina: path });
     }, true);

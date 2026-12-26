@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:08.880
+This phone number appears in a scanned registration form. How do you
+check the source of a forty-two-second call?
+
+00:00:09.100 --> 00:00:18.922
+Open Documents in the Import Studio. In this example, the Horizonte
+folder holds a registration form in PDF and a spreadsheet of calls.
+
+00:00:19.142 --> 00:00:27.922
+When you choose the folder, Explore also reads the subfolders. Both files
+appear in the same batch.
+
+00:00:28.142 --> 00:00:37.922
+The batch proposes five entities and five links. The spreadsheet was
+recognized as a call record and contains three calls.
+
+00:00:38.142 --> 00:00:46.922
+The form is a scanned PDF. Text recognition in Portuguese found the phone
+number on the second page.
+
+00:00:47.142 --> 00:00:56.922
+After checking the preview, confirm the import. The documents and the
+phones become part of the same graph.
+
+00:00:57.142 --> 00:01:06.922
+With the phone selected, open Data source in Details. The reference
+identifies the form, the page and the reading method.
+
+00:01:07.142 --> 00:01:16.922
+Now select the forty-two-second call. The link points to row two of the
+phone records file.
+
+00:01:17.142 --> 00:01:26.922
+On row two of Chamadas Horizonte, check the two numbers and the duration.
+That is how you go from the graph back to the original record.
