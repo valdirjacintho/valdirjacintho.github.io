@@ -81,3 +81,24 @@
 .an-palco.mao{cursor:pointer}.an-mov svg path{fill:none}.an-mov .pl,.an-mov.parado .pa{display:none}.an-mov.parado .pl{display:block}
 @media(max-width:899px){.an-palco{height:50vh;height:50svh}.an-zoom{display:grid;right:8px;bottom:8px;top:auto}.an-zoom button[data-z]{display:none}.an-zoom button{width:44px;height:44px}}
 @media(min-width:900px) and (max-width:1420px){.an-ch.alto .an-pecas{width:calc(100% - 3.6rem)}}
+
+/* ── hero da lente: aparece na segunda visita e alterna com o hero do gráfico ── */
+[data-hero=lente] .so-rede,html:not([data-hero=lente]) .so-lente{display:none!important}
+.lx{position:absolute;inset:0;z-index:-1;background:radial-gradient(46% 62% at 76% 50%,#0b2a5c 0,rgb(8 28 64/.55) 45%,transparent 75%)}
+.lx canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .9s cubic-bezier(.16,1,.3,1)}
+.lx.pronta canvas{opacity:1}
+.lx::after{content:"";position:absolute;inset:auto 0 0;height:16%;background:linear-gradient(transparent,#050d1f);pointer-events:none}
+[data-hero=lente] .intro-explore{pointer-events:none}[data-hero=lente] .intro-copy a{pointer-events:auto}
+[data-hero=lente] .hero-stage{isolation:isolate}[data-hero=lente] .hero-stage .lx{z-index:0}[data-hero=lente] .intro-explore{position:relative;z-index:1}
+@media(min-width:851px){[data-hero=lente] #intro-title{max-width:37rem!important}[data-hero=lente] .intro-description{max-width:31rem!important}}
+@media(max-width:850px){
+ [data-hero=lente] .hero-stage{display:flex!important;flex-direction:column;align-items:stretch}
+ .lx{position:relative;inset:auto;width:100%;flex:none;height:min(94vw,440px);background:radial-gradient(60% 60% at 50% 50%,#0b2a5c,transparent)}
+ [data-hero=lente] .intro-explore{padding-top:.4rem!important}
+}
+@media(prefers-reduced-motion:reduce){.lx canvas{transition:none}}
+/* o desfoque atrás destes botões não aparece e fazia o Firefox redesenhar a tela inteira a cada quadro das figuras 3D */
+html .whatsapp-float,html #fx-top{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+/* sem 3D no navegador: a mesma peça em imagem, no mesmo lugar, até o 3D abrir */
+.sem3d .an-palco{background:#050d1f 50% 50%/cover no-repeat}.sem3d .an-palco canvas,.sem3d .an-rot{display:none}
+@media(max-width:899px){.sem3d .an-palco{background-size:auto 128%;background-position:76% 50%}}
