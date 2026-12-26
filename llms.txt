@@ -38,7 +38,7 @@
 - [Cadeia de custódia digital](https://seeaidata.com.br/explore/cadeia-de-custodia/): Cadeia de custódia de vestígios digitais com hash SHA-256, diário que não aceita alteração, termo, pacote verificável e lacre lógico. Conheça.
 - [Auditoria, logs e SIEM](https://seeaidata.com.br/explore/auditoria-e-logs/): Trilha de auditoria com corrente de hashes e selos assinados, envio de logs ao SIEM (syslog, CEF, JSON), acesso por contexto, SSO e segundo fator.
 - [Extração de dados](https://seeaidata.com.br/explore/extracao-de-dados/): Extraia CPF, CNPJ, telefones, e-mails e placas de PDFs, imagens com OCR, e-mails, áudios e extrações forenses, com a origem de cada dado guardada.
-- [IA investigativa](https://seeaidata.com.br/explore/ia-investigativa/): Assistente de IA que conversa com o gráfico em português, aponta vínculos prováveis e explica cada achado. Roda no servidor do próprio SEEAI EXPLORE.
+- [IA investigativa](https://seeaidata.com.br/explore/ia-investigativa/): Como funciona uma investigação com IA: ela lê documentos e áudios, monta o gráfico de vínculos e explica cada achado. O analista confere e decide.
 
 ## Outras línguas
 - [SEEAI EXPLORE in English](https://seeaidata.com.br/explore/en/): Brazilian investigative AI platform: 2D and 3D link graph, document import, digital chain of custody and cases. Watch the demo.
