@@ -109,14 +109,14 @@ $('#salvar').addEventListener('click', () => { const u = URL.createObjectURL(new
 $('#enviar')?.addEventListener('click', async () => { const url = 'https://seeaidata.com.br/vj/'; try { if (navigator.share) return await navigator.share({ title: 'Valdir Jacintho, SEEAI DATA', url }); await navigator.clipboard.writeText(url); avisa('Link do cartão copiado'); } catch (e) { if (e.name !== 'AbortError') avisa('seeaidata.com.br/vj'); } });
 const D = $('dialog'); if (D) { document.querySelectorAll('[data-qr]').forEach(b => b.addEventListener('click', () => D.showModal())); $('#fechar').addEventListener('click', () => D.close()); D.addEventListener('click', e => { if (e.target === D) D.close(); }); }
 const CALMO = matchMedia('(prefers-reduced-motion:reduce)').matches;
-/* movimento: ligado, a não ser que o aparelho peça calma; o botão sempre deixa mudar */
-let andando = !CALMO; const M = $('.mov');
+/* movimento: ligado por padrão; o botão pausa e a escolha fica guardada */
+let andando = true; const M = $('.mov');
 function rotulo() { M.textContent = andando ? 'Pausar movimento' : 'Ligar movimento'; }
 M.addEventListener('click', () => { andando = !andando; rotulo(); }); rotulo();
 </script>
 <script>{const ME=$('#mesa'),PL=$('.pilha'),GR=$('.gr3'),MI=$('.meio'),CA=[...document.querySelectorAll('.ca')],n=CA.length,QR=n-1,TD=$('#todos'),PI=Math.PI;
 let ordem=CA.map((_,i)=>i),t=0,mx=0,my=0,px=-1e4,py=-1e4,gx=0,gy=0,aberto=false,sobre=-1,grade=[],amplo=1;
-const E=CA.map((c,i)=>({s:CALMO?i:i+3+i*1.6,v:0,l:0,lv:0,a:0,av:0,at:0,h:0,tx:0,ty:0}));
+const E=CA.map((c,i)=>({s:i+3+i*1.6,v:0,l:0,lv:0,a:0,av:0,at:0,h:0,tx:0,ty:0}));
 GR.style.visibility='visible';const pinta=()=>{CA.forEach((c,i)=>{const f=ordem[0]===i;c.tabIndex=aberto||f?-1:0;c.setAttribute('role',aberto||f?'group':'button');c.setAttribute('aria-label',aberto||f?c.dataset.n:'Trazer para a frente: '+c.dataset.n);c.querySelectorAll('a').forEach(a=>a.tabIndex=aberto||f?0:-1)});
  ME.classList.toggle('aberto',aberto);TD.textContent=aberto?'Juntar os cartões':'Ver todos os cartões';TD.setAttribute('aria-pressed',aberto)};
 /* lugares na mesa: QR code grande no centro, os outros em volta */
@@ -125,7 +125,7 @@ const mede=()=>{amplo=innerWidth>820;const w=PL.offsetWidth,h=CA[0].offsetHeight
   for(let i=0;i<6;i++)grade[i]={x:i<3?xe:xe+cw+w*q+g*2.4,y:y0+(i%3)*(ch+g),e};const qy=y0+6;grade[QR]={x:xe+cw+g*1.2,y:qy,e:q};MI.style.top=(qy-oy+h*q+34)+'px'}
  else{const g=12,e=(1-g/w)/2,ch=h*e;PL.style.setProperty('--alt',(h+22+(ch+g)*3)+'px');grade[QR]={x:0,y:6,e:1};for(let i=0;i<6;i++)grade[i]={x:(i%2)*(w*e+g),y:h+28+(i>>1)*(ch+g),e}}
  E.forEach((o,i)=>{o.w=w;o.hh=h})};
-const abre=v=>{if(aberto===v)return;mede();aberto=v;E.forEach((o,i)=>{const p=ordem.indexOf(i);o.at=t2+(v?(i===QR?.42:p*.055):(i===QR?0:p*.03))});pinta();mede();if(!amplo&&v)scrollTo({top:0,behavior:CALMO&&!andando?'auto':'smooth'})};let t2=0;
+const abre=v=>{if(aberto===v)return;mede();aberto=v;E.forEach((o,i)=>{const p=ordem.indexOf(i);o.at=t2+(v?(i===QR?.42:p*.055):(i===QR?0:p*.03))});pinta();mede();if(!amplo&&v)scrollTo({top:0,behavior:!andando?'auto':'smooth'})};let t2=0;
 TD.addEventListener('click',()=>abre(!aberto));$('#juntar').addEventListener('click',()=>{abre(false);TD.focus({preventScroll:true})});$('#salvar2').addEventListener('click',()=>$('#salvar').click());addEventListener('keydown',e=>{if(e.key=='Escape')abre(false)});
 const frente=i=>{if(ordem[0]===i)return;ordem=[i,...ordem.filter(x=>x!==i)];E[i].lv=1;pinta()};pinta();mede();addEventListener('resize',mede);
 CA.forEach((c,i)=>{c.addEventListener('click',e=>{if(aberto){if(!e.target.closest('a'))c.querySelector('a')?.click();return}if(ordem[0]!==i){e.preventDefault();frente(i)}});
@@ -134,9 +134,9 @@ CA.forEach((c,i)=>{c.addEventListener('click',e=>{if(aberto){if(!e.target.closes
 addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){px=e.clientX;py=e.clientY;mx=px/innerWidth*2-1;my=py/innerHeight*2-1}});document.addEventListener('pointerleave',()=>{mx=my=0;sobre=-1});
 /* escolha de movimento fica guardada neste aparelho */
 try{const g=localStorage.getItem('vj-mov');if(g!==null){andando=g=='1';rotulo()}}catch(e){}
-const cara=()=>{M.classList.toggle('liga',!andando);ME.classList.toggle('quieto',CALMO&&!andando)};cara();M.addEventListener('click',()=>{cara();try{localStorage.setItem('vj-mov',andando?'1':'0')}catch(e){}});
+const cara=()=>{M.classList.toggle('liga',!andando);ME.classList.toggle('quieto',!andando)};cara();M.addEventListener('click',()=>{cara();try{localStorage.setItem('vj-mov',andando?'1':'0')}catch(e){}});
 const mola=(o,x,v,alvo,k,z,dt)=>{const d=2*Math.sqrt(k)*z;o[v]+=(k*(alvo-o[x])-d*o[v])*dt;o[x]+=o[v]*dt;if(Math.abs(alvo-o[x])<.0006&&Math.abs(o[v])<.01){o[x]=alvo;o[v]=0}},vai=(a,b,q)=>Math.abs(b-a)<.0006?b:a+(b-a)*q;
-window.quadro=dt=>{if(andando)t+=dt;t2+=dt;const F=amplo?58:50,calmo=CALMO&&!andando,forca=(calmo?.35:1)*(amplo?1:.35),q=Math.min(1,dt*7);
+window.quadro=dt=>{if(andando)t+=dt;t2+=dt;const F=amplo?58:50,calmo=!andando,forca=(calmo?.35:1)*(amplo?1:.35),q=Math.min(1,dt*7);
  gx=vai(gx,mx*.42*forca,q);gy=vai(gy,-my*.24*forca,q);const ab=E.reduce((s,o)=>s+o.a,0)/n,fe=Math.max(0,1-ab);
  const gt=`rotateX(${((amplo?.2:.12)+gy)*fe}rad) rotateY(${((amplo?-.3:0)+gx)*fe}rad) rotateZ(${amplo?.035*fe:0}rad)`;if(gt!==GR.gt)GR.style.transform=GR.gt=gt;
  CA.forEach((c,i)=>{const o=E[i],alvo=ordem.indexOf(i),meta=aberto?1:0,g=grade[i];

@@ -42,7 +42,7 @@
     });
 
     /* scroll reveal: entra ao rolar, uma vez só. Vale também para quem tem as animações do sistema desligadas mas ligou o movimento no site */
-    var mov=false; try{ mov=localStorage.getItem('seeai-movimento')==='1'; }catch(e){}
+    var mov=true; try{ mov=localStorage.getItem('seeai-movimento')!=='0'; }catch(e){}
     if(reduce && mov) document.documentElement.classList.add('fx-mov');
     if((!reduce || mov) && 'IntersectionObserver' in window){
       var sel=['h1','h2','h3','h4','p','ul','ol','figure','picture','img','video','table','form','blockquote','.badge',
