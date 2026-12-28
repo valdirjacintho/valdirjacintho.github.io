@@ -132,6 +132,7 @@
 <link rel="stylesheet" href="home3d.css?v=20261225i">
   <link rel="stylesheet" href="padrao.css?v=20261225j" />
 <link rel="stylesheet" href="/cartao.css?v=20261226b">
+<link rel="stylesheet" href="/bases-iso.css?v=20261228">
 </head>
 
 <body>
@@ -531,7 +532,8 @@
     </section>
 
     <!-- BASES DE DADOS INTEGRADAS -->
-    <section class="section-large section-block alt1 pd-largo" id="bases-integradas">
+    <section class="section-large section-block alt1 pd-largo bi-sec" id="bases-integradas">
+      <div class="bi-rola"><div class="bi-preso">
       <div class="pd-cab">
       <h2 class="section-title">Principais Bases de Dados Integradas ao i2</h2>
       <p class="section-sub">
@@ -539,13 +541,9 @@
         entregando inteligência unificada e acionável para investigação, antifraude e compliance.
       </p>
       </div>
-      <div class="pd-corpo">
-            <div class="bases-net-wrap">
-        <div class="network bases-network" id="bases-network"><canvas id="bases-canvas" role="img" aria-label="Animação: bases integradas ao SEEAI Data Hub"></canvas></div>
-      </div>
-      <script>initHub('bases-canvas','bases-network');</script>
-      <p class="bases-caption">Fontes integradas, Dados unificados, Inteligência acionável</p>
-      </div>
+      <div class="bi"><picture><source media="(max-width:900px)" srcset="/img/bases-iso-cel.webp"><img src="/img/bases-iso.webp" alt="" width="1600" height="800" loading="lazy"></picture><canvas role="img" aria-label="Animação em 3D: as bases se ligam ao SEEAI Data Hub, os dados se unem e formam um gráfico de conexões. Bases: Nova Vida TI, ShadowDragon, Sherlockeye, ALAI, PH3A, Hexcov, Credilink e BigDataCorp"></canvas><button type="button" class="bi-pz" aria-pressed="false" aria-label="Pausar movimento" data-pausa="Pausar movimento" data-toca="Retomar movimento"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="i" d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.5"/><path class="p" d="M8 5l11 7-11 7z" fill="currentColor"/></svg></button></div>
+      <ol class="bi-et"><li class="on"><button type="button">Fontes integradas</button></li><li><button type="button">Dados unificados</button></li><li><button type="button">Inteligência acionável</button></li></ol>
+      </div></div>
     </section>
 
     <!-- CONTATO -->
@@ -772,6 +770,7 @@
   })();
   </script>
 <script src="luz-home.js?v=20261227" defer></script>
+<script src="/bases-iso.js?v=20261228" defer></script>
 <script src="fx-site.js?v=20261227" defer></script>
 <script defer src="/festas.js?v=20261222c" data-estilo="cartao" data-sempre></script>
 <script src="contato.js?v=2" defer></script>

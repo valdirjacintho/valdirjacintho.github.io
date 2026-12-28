@@ -1,0 +1,37 @@
+/* Data Hub: bases integradas em isometria, conduzida pela rolagem */
+.bi-sec{background:#050d1f!important}
+.bi{position:relative;height:clamp(420px,50vw,760px)}
+.bi::after{content:"";position:absolute;inset:-1px;pointer-events:none;background:linear-gradient(#050d1f,rgb(5 13 31/0) 8%,rgb(5 13 31/0) 92%,#050d1f),linear-gradient(90deg,#050d1f,rgb(5 13 31/0) 6%,rgb(5 13 31/0) 94%,#050d1f)}
+.bi picture,.bi img,.bi canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.bi img{object-fit:contain;transition:opacity .6s}
+.bi canvas{opacity:0;transition:opacity .6s;cursor:grab}
+.bi.on canvas{opacity:1}.bi.on img{opacity:0}
+.bi-pz{position:absolute;z-index:1;right:max(6%,1rem);bottom:.4rem;width:44px;height:44px;display:none;place-items:center;background:none;border:0;border-radius:6px;color:#8fa6c9;cursor:pointer}
+.bi.on .bi-pz{display:grid}.bi-pz:hover{color:#fff}
+.bi-pz:focus-visible,.bi-et button:focus-visible{outline:2px solid #1ea4ff;outline-offset:2px}
+.bi-pz .p,.bi-pz[aria-pressed=true] .i{display:none}.bi-pz[aria-pressed=true] .p{display:inline}
+.bi-et{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.6rem,2vw,2rem);width:min(960px,92vw);margin:.4rem auto 0;padding:0;list-style:none}
+.bi-et li{margin:0;padding:0}.bi-et li::before{display:none}
+.bi-et button{width:100%;height:100%;min-height:48px;padding:.7rem 0 .2rem;background:none;border:0;border-radius:0;position:relative;color:#8fa6c9;font:500 clamp(.86rem,1.25vw,1.08rem)/1.25 var(--fb,"IBM Plex Sans",sans-serif);text-align:left;cursor:pointer;touch-action:manipulation;transition:color .3s}
+.bi-et button:hover,.bi-et .on button{color:#fff}
+.bi-et button::before,.bi-et button::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:#1b3358}
+.bi-et button::after{background:#1ea4ff;transform:scaleX(var(--k,0));transform-origin:0 50%}
+/* com 3D: a seção fica presa enquanto a cena avança */
+.bi-sec.bi-viva{padding:0!important;overflow:visible!important}
+.bi-viva .bi-rola{height:380vh;height:380svh;position:relative}
+.bi-viva .bi-preso{position:sticky;top:var(--bi-topo,62px);height:calc(100vh - var(--bi-topo,62px));height:calc(100svh - var(--bi-topo,62px));box-sizing:border-box;display:flex;flex-direction:column;padding:clamp(1rem,3vh,2.2rem) 0 clamp(.7rem,2vh,1.4rem);overflow:clip}
+.bi-viva .pd-cab{flex:none;width:min(1280px,92vw);margin:0 auto}.bi-viva .section-sub{margin-bottom:0}
+.bi-viva .bi{flex:1;min-height:0;height:auto}.bi-viva .bi-et{flex:none}
+@media(max-width:900px){.bi{height:min(150vw,900px)}.bi-viva .section-title{font-size:1.55rem}.bi-viva .section-sub{font-size:.92rem;line-height:1.4}}
+@media(max-height:760px) and (min-width:901px){.bi-viva .section-title{font-size:1.9rem}}
+/* bloco do Data Hub na home: texto à esquerda, cena à direita */
+.bi-home .bi-rola{width:100%}
+.bi-home .bi-preso{position:relative;min-height:inherit;display:flex;align-items:center}
+.bi-home .bi{position:absolute;inset:0 0 0 39%;height:auto}
+#data-hub.bi-home.bi-viva{display:block;min-height:0;cursor:auto}
+.bi-home.bi-viva .bi-rola{height:320vh;height:320svh}
+.bi-home.bi-viva .bi-preso{position:sticky;min-height:0;flex-direction:row;padding:0 max(1.4rem,calc((100% - var(--maxw))/2 + 1.4rem))}
+@media(min-width:1101px) and (max-width:1380px){#data-hub.bi-home .faixa-txt{width:27rem}}
+@media(max-width:1100px){.bi-home .bi-preso{display:block}.bi-home .bi{position:relative;inset:auto;height:min(118vw,520px);margin:0 -1.4rem}
+#data-hub.bi-home .faixa-txt{width:auto;max-width:none;flex:none}
+.bi-home.bi-viva .bi-preso{display:flex;flex-direction:column;align-items:stretch;padding:0 1.4rem 1.2rem}.bi-home.bi-viva .bi{height:auto;flex:1}.bi-home.bi-viva .faixa-txt p{font-size:1rem;line-height:1.5;margin:.6rem 0 1rem}}
