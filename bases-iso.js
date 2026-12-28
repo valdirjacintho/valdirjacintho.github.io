@@ -14,7 +14,7 @@
   et.forEach(function(e,i){e.firstElementChild.addEventListener('click',function(){var m=medida();scrollTo({top:scrollY+m.y+m.l*[.30,.62,1][i],behavior:'smooth'})})});
   z.addEventListener('click',function(){if(!A)return;A.para=!A.para;z.setAttribute('aria-pressed',A.para);z.setAttribute('aria-label',A.para?z.dataset.toca:z.dataset.pausa)});
   function falha(){S.classList.remove('bi-viva')}
-  function liga(){var s=document.createElement('script');s.src='/bases-iso-3d.js?v=20261228';s.onerror=falha;s.onload=function(){
+  function liga(){var s=document.createElement('script');s.src='/bases-iso-3d.js?v=20261228b';s.onerror=falha;s.onload=function(){
     var P=[['NOVAVIDA_TI'],['SHADOWDRAGON'],['Sherlockeye'],['Logo_OALAI_bom'],['PH3A',1],['HEXCOV'],['Aimart-Credilink-logo-transparente'],['BIGDATA_CORP']].map(function(p){return{src:'/img/'+p[0]+'.png',tons:!!p[1]}});
     SEEAIVivo.isometria(c,P,'/img/seeai-eye.png',{leve:matchMedia('(max-width:900px),(pointer:coarse)').matches}).then(function(a){if(!a)return falha();A=S._cena=a;q.classList.add('on');try{if(localStorage.getItem('seeai-movimento')==='0')z.click()}catch(e){}passo()},falha)};document.head.appendChild(s)}
   var o=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){o.disconnect();liga()}},{rootMargin:'1200px 0px'});o.observe(S);

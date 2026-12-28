@@ -20,10 +20,9 @@
 .bi-sec.bi-viva{padding:0!important;overflow:visible!important}
 .bi-viva .bi-rola{height:380vh;height:380svh;position:relative}
 .bi-viva .bi-preso{position:sticky;top:var(--bi-topo,62px);height:calc(100vh - var(--bi-topo,62px));height:calc(100svh - var(--bi-topo,62px));box-sizing:border-box;display:flex;flex-direction:column;padding:clamp(1rem,3vh,2.2rem) 0 clamp(.7rem,2vh,1.4rem);overflow:clip}
-.bi-viva .pd-cab{flex:none;width:min(1280px,92vw);margin:0 auto}.bi-viva .section-sub{margin-bottom:0}
+.bi-viva .section-sub{margin-bottom:0}
 .bi-viva .bi{flex:1;min-height:0;height:auto}.bi-viva .bi-et{flex:none}
-@media(max-width:900px){.bi{height:min(150vw,900px)}.bi-viva .section-title{font-size:1.55rem}.bi-viva .section-sub{font-size:.92rem;line-height:1.4}}
-@media(max-height:760px) and (min-width:901px){.bi-viva .section-title{font-size:1.9rem}}
+@media(max-width:900px){.bi{height:min(150vw,900px)}}
 /* bloco do Data Hub na home: texto à esquerda, cena à direita */
 .bi-home .bi-rola{width:100%}
 .bi-home .bi-preso{position:relative;min-height:inherit;display:flex;align-items:center}
@@ -35,3 +34,15 @@
 @media(max-width:1100px){.bi-home .bi-preso{display:block}.bi-home .bi{position:relative;inset:auto;height:min(118vw,520px);margin:0 -1.4rem}
 #data-hub.bi-home .faixa-txt{width:auto;max-width:none;flex:none}
 .bi-home.bi-viva .bi-preso{display:flex;flex-direction:column;align-items:stretch;padding:0 1.4rem 1.2rem}.bi-home.bi-viva .bi{height:auto;flex:1}.bi-home.bi-viva .faixa-txt p{font-size:1rem;line-height:1.5;margin:.6rem 0 1rem}}
+/* respiro: título e texto acima, a cena sozinha na tela */
+.bi-sec>.pd-cab{width:min(1280px,92vw);margin:0 auto}
+.bi-sec.bi-viva>.pd-cab{padding:clamp(4.5rem,13vh,8rem) 0 clamp(2rem,5vh,3.5rem)}
+.bi-sec>.pd-cab .section-title{margin-bottom:clamp(1.1rem,2.4vh,1.6rem)}
+.bi-sec:not(.bi-home).bi-viva .bi-preso{padding:clamp(1.2rem,3.5vh,2.5rem) 0 clamp(1.8rem,5vh,3.2rem)}
+.bi-sec:not(.bi-home) .bi-et{margin-top:clamp(1.4rem,4vh,2.6rem)}
+.bi-sec:not(.bi-home).bi-viva{padding-bottom:clamp(2rem,6vh,4rem)!important}
+@media(min-width:1101px){.bi-home .bi{inset:3% 0 3% 44%}#data-hub.bi-home .faixa-txt{width:min(30rem,36vw)}#data-hub.bi-home .faixa-txt h2{margin-bottom:1.4rem}#data-hub.bi-home .faixa-txt p{margin-bottom:2.2rem}}
+@media(max-width:1100px){.bi-home.bi-viva .bi-preso{padding-top:1rem;padding-bottom:2.2rem}.bi-home.bi-viva .bi{margin-bottom:1.6rem}.bi-home.bi-viva .faixa-txt p{margin:.9rem 0 1.4rem}}
+/* celular: legenda e botão acima dos botões fixos; o que está na área presa não espera a entrada */
+.bi-viva .bi-preso .fx-reveal{opacity:1!important;transform:none!important}
+@media(max-width:1100px){.bi-sec:not(.bi-home).bi-viva .bi-preso,.bi-home.bi-viva .bi-preso{padding-bottom:5.6rem}}
