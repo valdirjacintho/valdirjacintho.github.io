@@ -54,7 +54,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
 <link rel="stylesheet" href="/style.css?v=20261223">
-<link rel="stylesheet" href="/explore/landing-b.css?v=9">
+<link rel="stylesheet" href="/explore/landing-b.css?v=11">
 <link rel="stylesheet" href="/explore/anatomia.css?v=20261226f">
 <link rel="stylesheet" href="/explore/padrao.css?v=20261226f">
 <link rel="stylesheet" href="/cartao.css?v=20261226b">
@@ -781,7 +781,11 @@ window.HL_LABEL.documento=function(v){ return v==='rest'?'':v.replace('p. ','pá
     /* voltar ao topo */
     var bt=document.getElementById('fx-top');
     if(bt){ var ts=function(){ bt.classList.toggle('fx-show', window.scrollY>600); }; addEventListener('scroll',ts,{passive:true}); ts();
-      bt.addEventListener('click', function(){ window.scrollTo({top:0, behavior: reduce?'auto':'smooth'}); }); }
+      var solta=0, fora=true, libera=function(){ if(fora && Date.now()>=solta) bt.classList.remove('fx-segura'); };
+      /* depois do clique, a seta some mas continua recebendo cliques no lugar dela: um segundo clique não pode cair na peça que passa por baixo e abrir outra página */
+      bt.addEventListener('pointerenter', function(){ fora=false; });
+      bt.addEventListener('pointerleave', function(){ fora=true; libera(); });
+      bt.addEventListener('click', function(){ solta=Date.now()+1500; bt.classList.add('fx-segura'); setTimeout(libera,1520); window.scrollTo({top:0, behavior: reduce?'auto':'smooth'}); }); }
   }catch(e){}
 })();
 </script>
