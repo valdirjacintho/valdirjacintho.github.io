@@ -155,6 +155,17 @@ footer:has(.footer-inner){display:block!important;padding-inline:var(--reg)!impo
 [aria-expanded=true].ad-ver svg{transform:rotate(180deg)}
 @media(prefers-reduced-motion:reduce){.ad-ver,.ad-ver svg{transition:none}}
 #conteudo #treinamento .ex-update-layout{margin-top:2.2rem!important}
-/* logo do SEEAI EXPLORE na barra do alto */
-.brand .bx-barra{display:block;height:36px;width:auto;flex:none}
-@media(max-width:700px){.brand .bx-barra{height:27px}}
+/* barra do alto: logo do SEEAI EXPLORE e, ao lado, o da SEEAI, que leva à página da empresa */
+header .brand{min-width:0;flex:none}
+.brand .bx-barra{display:block;height:34px;width:auto;flex:none}
+.bx-seeai{display:flex;align-items:center;flex:none;min-height:44px;padding-left:1rem;position:relative}
+.bx-seeai::before{content:"";position:absolute;left:0;top:50%;height:28px;margin-top:-14px;border-left:1px solid rgb(169 215 255/.28)}
+.bx-seeai img{display:block;height:34px;width:auto;transition:opacity .2s}
+.bx-seeai:hover img{opacity:.78}
+.bx-seeai:focus-visible{outline:2px solid #1ea4ff;outline-offset:3px;border-radius:4px}
+@media(min-width:701px){header .ex-header-actions :is(.ex-header-resource,.explore-cta,.lg-sel){height:40px;min-height:40px;box-sizing:border-box;border-radius:8px!important}
+header .ex-header-actions :is(.ex-header-resource,.explore-cta){padding:0 1rem!important;font-size:.875rem!important;font-weight:500!important;line-height:1;gap:.5rem}
+header .ex-header-actions .ex-header-resource{color:#eaf1fb}
+header .lg-sel{margin-left:0}header .lg-sel>*{display:flex;align-items:center;padding-block:0}}
+@media(max-width:700px){header .nav-inner{gap:.6rem!important}.brand .bx-barra{height:24px}.bx-seeai{padding-left:.6rem}.bx-seeai::before{height:22px;margin-top:-11px}.bx-seeai img{height:25px}header .explore-cta{gap:0!important}header .explore-cta .explore-cta__arrow{display:none}}
+@media(max-width:374px){.brand .bx-barra{height:22px}.bx-seeai img{height:23px}header .ex-header-actions{gap:.5rem}}
