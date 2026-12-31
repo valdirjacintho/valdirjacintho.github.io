@@ -76,7 +76,7 @@ header {
   display:flex; align-items:center; gap:1rem; justify-content:flex-start;
 }
 .brand { display:flex; align-items:center; gap:.65rem; min-width:0; flex:none; }
-.logo-small { height:26px; width:auto; }
+.logo-small { height:42px; width:auto; }
 .brand-name { font-family:var(--fd); font-weight:700; font-size:1.15rem; letter-spacing:.07em; text-transform:uppercase; }
 
 .nav-desktop { margin-left:.6rem; }
@@ -584,3 +584,13 @@ footer.rodape{display:block;background:#050d1f;border-top:1px solid rgb(124 201 
 .rod-home ul{list-style:none;columns:2;column-gap:1.2rem}.rod-home li{break-inside:avoid}
 @media(min-width:1101px){.rod-grade{grid-template-columns:1.35fr 2.3fr .85fr .85fr 1.2fr;column-gap:1.6rem}.rod-curta{grid-template-columns:1.35fr 2.3fr 1fr 1fr}.rod-home a{white-space:nowrap}}
 @media(max-width:1100px){.rod-home{grid-column:1/-1}}
+
+/* rodape das homes: logos 3D apoiados, sem quadro */
+.rod-marca .hr-selo.apoiado{gap:.35rem;margin-left:-11px}
+.rod-marca .hr-selo.apoiado strong{white-space:nowrap}
+.rod-marca .hr-selo.apoiado p{font-size:.95rem}
+.rod-marca .hr-selo.apoiado img{width:98px;height:auto;object-fit:contain;background:none;box-shadow:none;border-radius:0}
+.rod-marca .hr-selo.apoiado.ex img{width:80px;margin:0 9px}
+/* topo: so o olho em 3D, como no cartao digital; o nome fica para leitores de tela */
+header .brand-name{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+header .brand{position:relative}
