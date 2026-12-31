@@ -155,3 +155,6 @@ footer:has(.footer-inner){display:block!important;padding-inline:var(--reg)!impo
 [aria-expanded=true].ad-ver svg{transform:rotate(180deg)}
 @media(prefers-reduced-motion:reduce){.ad-ver,.ad-ver svg{transition:none}}
 #conteudo #treinamento .ex-update-layout{margin-top:2.2rem!important}
+/* logo do SEEAI EXPLORE na barra do alto */
+.brand .bx-barra{display:block;height:36px;width:auto;flex:none}
+@media(max-width:700px){.brand .bx-barra{height:27px}}
